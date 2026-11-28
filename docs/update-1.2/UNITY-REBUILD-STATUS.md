@@ -153,6 +153,7 @@ Brief: `docs/update-1.2/UNITY-REBUILD-BRIEF.md`. Plan: `docs/update-1.2/PLAYABLE
 
 | Item | State | Proof | Commit |
 |---|---|---|---|
+| Full harness after 9, 5 and 10 (29 Nov) | Two of three runs: 142/144 on `61fd2a6b`, **143/144** on `bc60e77a`; each failure passed alone (ai club economy failed alone too, then passed in run 2: a gap in its set-up, explained, not changed) | `proof/harness-29nov/` | game (this commit) |
 | 10 The five venues, demo 4 (29 Nov) | Done: north_america, south_america, europe, asia (no bungalow), africa_middle_east built from Rob's packs to D1's looks, each its own bundle (69 to 110 MB) with its own terrain and sea; sections 2, 3, 6 applied; sand ripples (a small gain, no cost); 55.5 to 57.2 fps at every venue and time; missing pieces listed for Tripo. Demo 4 packaged, not installed: 1.2.0-demo4, 808.6 MB | `proof/10/` (sheets, per-venue pictures, packs, sand before/after, `fps/`, `packaged/`), `DEMO-CHECKLIST.md` | Unity `3c83948c`, game (this commit) |
 | 5 The commentary team (29 Nov) | Done, PASS: Rob's sheet as data (57 lines, a new guest is data only); career: the reporter on, a guest at random, a Settings switch for guests; exhibition: guest and reporter picked; the three in the commentary tent's front deck, Nicole on the sand with a microphone; missing clips skipped in silence; levelling script (-18.5 dBFS). The booth had been on the tent's roof (9e): fixed | `harness/commentary-team.mjs --unity` 26/26, `proof/5/` | Unity `6eac297b`, game (this commit) |
 | Demo 3 (29 Nov) | Packaged, not installed (install test skipped, as Rob said): 1.2.0-demo3, 458 MB; proof on its own files 21/22, 57 fps; the director's band and booth shots are picked but covered by the point's cutaways (a finding, not changed) | `proof/demo3/`, `DEMO-CHECKLIST.md` | game (this commit) |
@@ -2256,3 +2257,19 @@ Rob approved the songs playing from the band's stage and on through the match. H
 
 - `DEMO-CHECKLIST.md` is updated for demo 4: the venues and the commentary team at the top of what's new, the repeated pieces under what Rob may notice.
 
+### Full harness, sections 9, 5 and 10 (29 Nov 2026): two runs of Rob's three
+
+| Run | On | Result | What failed | Run alone on the same code |
+|---|---|---|---|---|
+| 1 | `61fd2a6b` (section 9, demo 3, section 5) | 142 of 144 | `ai club economy` (2 of 22 checks), `ai injuries` (1 of 16) | ai injuries 16/16; ai club economy failed the same 2 checks again (20/22, below) |
+| 2 | `bc60e77a` (section 10, demo 4) | **143 of 144** | `youth loans` (1 check, then the run stopped) | 26/26 |
+
+The logs: `proof/harness-29nov/` (`harness-run1.log`, `harness-run2.log`, and each suite run alone). The third run was not needed.
+
+- **ai club economy passed in run 2** (22/22: "at AiEconomy FC all 30 seasons"), as it did in all three Part D and demo runs (27 and 28 Nov).
+- **Why it failed twice before that:** the suite's own club ran out of players. In season 12 or 13 it went 46 days without two contracted players, and the game's abandonment rule (R-48) sacked its manager, who took an AI club. The league places it counts moved with him (europe 5 in one run, 7 in the other): the suite's second failure. The game did what its rule says.
+  - The suite turns down AI bids, renews contracts and fields its bench, but it never signs anyone: once its players retire faster than its academy promotes, it cannot refill. That is a gap in the suite's set-up, met by chance in some 30-season worlds and not others.
+  - Nothing in sections 9, 5 or 10 touches squads, contracts, retirement or the board: the server's only changes since the last full pass are the store, the prints, the exhibition and four lines of the court's match data.
+  - **Not changed:** a set-up that signs a free agent when the side falls below two would close it. That is a change to the harness, for Rob to say.
+- **ai injuries in run 1:** a chance check on a contract (her club did not renew her; an AI club took her on a wage the check did not expect). It passed alone and in run 2.
+- **youth loans in run 2:** the AI club's youth the suite borrows left its academy between the list and the confirm step ("That youth is no longer in an academy"), and the run stopped on the missing loan. It passed alone and in run 1. No youth or loan code changed.

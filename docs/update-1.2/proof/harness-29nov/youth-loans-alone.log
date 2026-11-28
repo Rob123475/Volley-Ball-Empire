@@ -1,0 +1,53 @@
+========================================================================
+  OVERNIGHT 30 SEP, C15: THE YOUTH LOAN MARKET
+========================================================================
+
+1. AI ACADEMIES
+  PASS  every AI club keeps an academy of 4 (its own youths, wherever they play), a youth team of 3  60 clubs, 240 youths, 3 already on loan; 4 own, youth team 3
+  PASS  an AI club's youth is not in the youth market  72 in the market
+  PASS  and cannot be signed: she is at an AI club's academy  422: Annika Fischer is at an AI club's academy: ask her club for her on loan or to buy (Other Clubs page).
+  PASS  the AI clubs list their reserves (no court time) for loan  57 listed
+
+2. THE PLAYER'S ACADEMY: COURT TIME
+  PASS  the academy's youth team is its best 3; the 4th is a reserve  Eleni Stavrou 60 youth_team | Lena Fischer 60 youth_team | Litia Vakatale 60 youth_team | Lea Brunner 40 reserve
+  PASS  with the same stats and potential, a reserve develops at half the youth team's rate  youth team +19 XP, reserve +10 XP
+
+3. LISTING
+  PASS  a youth-team player cannot be listed (she has court time)  She plays in your youth team. Only a reserve (no court time) can be listed.
+  PASS  a reserve is listed  201 
+  PASS  and not twice  She is already listed.
+
+4. AN AI CLUB BORROWS HER, BY ITS NEED
+  PASS  an AI club borrows her for 12 months (she is 16)  club 31, 2026-02-19 to 2027-02-19
+  PASS  she plays for the borrower: in its academy, in its youth team  {"team_id":null,"pool_team_id":31,"academy_role":"youth_team"}
+  PASS  the page lists her on loan out  Lea Brunner to Montevideo Río Elites
+  PASS  the Team page's academy count still holds her while she is away (she comes back)  banner {"size":4,"cap":6}, Youth Loans 4
+
+5. THE WAGE, 50/50, EACH WEEK
+  PASS  each week the player's ledger carries half her wage, on loan to the AI club  50: Youth loan: half of Lea Brunner's academy wage ($50 of $100), on loan to Montevideo Río Elites | 50: Youth loan: half of Lea Brunner's academy wage ($50 of $100), on loan to Montevideo Río Elites | 50: Youth loan: half of Lea Brunner's academy wage ($50 of $100), on loan to Montevideo Río Elites
+  PASS  and the AI club pays the other half; the halves add to her wage, every week  $50 + $50, $50 + $50, $50 + $50
+  PASS  her wage is not on the academy's own line as well (3 at the club)  Weekly player salaries (6 players, 3 in the academy)
+
+6. NO EARLY RECALL
+  PASS  there is no recall route, an active loan cannot be taken off the list, and she cannot be signed back  recall 404, unlist 400, sign 422
+
+7. SHE COMES BACK ON THE END DATE
+  PASS  still away the day before; back on the end date, in the player's academy  before: active; on 2026-03-14: returned, {"team_id":1,"pool_team_id":null,"academy_role":"reserve"}
+
+8. THE PLAYER BORROWS AN AI CLUB'S YOUTH
+  PASS  borrowing needs the confirm step  Confirm the loan: she plays for you until it ends, and you pay half her wage each week.
+  PASS  confirmed, she joins the player's academy on loan for 6 months: in the reserves, the youth team being full  201  Emily Tremblay: reserve, from Kingston Reggae Spikers until 2026-09-14
+  PASS  a week on: the player's ledger carries her half, on loan from the AI club, and the AI club the other half  37: Youth loan: half of Emily Tremblay's academy wage ($37 of $75), on loan from Kingston Reggae Spikers; owner +38, borrower +37 of $75
+
+9. THE CAP
+  PASS  with 6 in the academy (one on loan in) the club cannot borrow another  6 of 6; 400 Your academy is full (6).
+
+10. THE AI CLUBS' MARKET
+  PASS  AI clubs borrow from each other by their needs  26 AI-to-AI loans of 100 rows
+  PASS  never both sides of one loan
+  PASS  no AI academy past 6 (its youths away on loan counted)  largest 6
+
+11. TEAM > YOUTH LOANS
+  PASS  the Team page has a Youth Loans tab; the page lists, borrows with a confirm, and has no recall
+
+=== 26/26 passed ===
