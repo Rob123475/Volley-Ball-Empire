@@ -1,0 +1,14 @@
+11o: THE MASCOTS
+  Idle: idle1 (Assets/Citizens PRO/Animations/Man/idle1.FBX)
+  Wave: KA_Idle16_WaveHands (Assets/KAWAII_ANIMATIOMS_100/Assets/Animations/Idle/@KA_Idle16_WaveHands.FBX)
+  Clap: claphands (Assets/Citizens PRO/Animations/Man/claphands.FBX)
+  Cheer: cheer (Assets/Citizens PRO/Animations/Man/cheer.FBX)
+  Dance: Dance_man (Assets/Citizens PRO/Animations/Man/Dance_man.FBX)
+  sunny: the rig converts to Humanoid; 52 bones mapped (Hips, LeftUpperLeg, RightUpperLeg, LeftLowerLeg, RightLowerLeg, LeftFoot, RightFoot, Spine...)
+  sunny: its own animation takes: clap, dance_04, flip, scratch, look_around, greet_02, walk, swagger, dance_02
+  sunny: its own takes used: Idle look_around, Wave greet_02, Clap clap, Dance dance_04; the shared clips for the rest
+  sunny: prefab Assets/Resources/Mascots/sunny/sunny.prefab, 2.0 m tall, 62,770 triangles, full detail (no lighter copy)
+  bump: the rig converts to Humanoid; 52 bones mapped (Hips, LeftUpperLeg, RightUpperLeg, LeftLowerLeg, RightLowerLeg, LeftFoot, RightFoot, Spine...)
+  bump: its own animation takes: laugh_01, standing_relax, swagger, dance_03, chop, flip, greet_04, walk, scratch, dance_01, volleyball, cheer
+  bump: its own takes used: Idle standing_relax, Wave greet_04, Cheer cheer, Dance dance_03; the shared clips for the rest
+  bump: prefab Assets/Resources/Mascots/bump/bump.prefab, 2.0 m tall, 61,668 triangles, full detail (no lighter copy)

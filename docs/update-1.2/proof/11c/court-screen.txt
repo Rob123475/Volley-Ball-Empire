@@ -1,0 +1,61 @@
+1280x720:
+    [Camera] remembered looks from the page: played game:1, watched tv:1
+    [Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5
+    [Camera] fixed views framed at 1.90 wide: 1 Behind your baseline 19.1 m, 16 deg up; 2 Behind the far baseline 19.1 m, 16 deg up; 3 Side-on at the net 21.6 m, 10 deg up; 4 High sideline 19.6 m, 26 deg up; 5 Overhead 14.8 m, 89 deg up; 6 Low courtside 18.0 m, 6 deg up
+    [Manual] mode Manual (page): a played match from the next serve
+    [Camera] Game look, view 1 (Behind your baseline)
+    [Camera] fixed views framed at 1.90 wide: 1 Behind your baseline 22.4 m, 24 deg up (raised 8 degrees to see past what stood in the way); 2 Behind the far baseline 22.4 m, 24 deg up (raised 8 degrees to see past what stood in the way); 3 Side-on at the net 21.2 m, 22 deg up (raised 12 degrees to see past what stood in the way); 4 High sideline 19.6 m, 26 deg up; 5 Overhead 14.8 m, 89 deg up; 6 Low courtside 17.7 m, 14 deg up (raised 8 degrees to see past what stood in the way)
+    [Camera] keep-out rebuilt for the venue: 128 boxes, 101 of them props
+    [Camera] Game look, view 1 (Behind your baseline) (chosen)
+    [Camera] Game look, view 2 (Behind the far baseline) (chosen)
+    [Camera] Game look, view 3 (Side-on at the net) (chosen)
+    [Camera] Game look, view 4 (High sideline) (chosen)
+    [Camera] Game look, view 5 (Overhead) (chosen)
+    [Camera] Game look, view 6 (Low courtside) (chosen)
+    [Camera] TV look (chosen)
+1920x1080:
+    [Camera] remembered looks from the page: played tv:6, watched tv:1
+    [Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5
+    [Camera] fixed views framed at 1.86 wide: 1 Behind your baseline 19.1 m, 16 deg up; 2 Behind the far baseline 19.1 m, 16 deg up; 3 Side-on at the net 22.0 m, 10 deg up; 4 High sideline 19.6 m, 26 deg up; 5 Overhead 14.9 m, 89 deg up; 6 Low courtside 18.2 m, 6 deg up
+    [Manual] mode Manual (page): a played match from the next serve
+    [Camera] TV look
+    [Camera] fixed views framed at 1.86 wide: 1 Behind your baseline 22.4 m, 24 deg up (raised 8 degrees to see past what stood in the way); 2 Behind the far baseline 22.4 m, 24 deg up (raised 8 degrees to see past what stood in the way); 3 Side-on at the net 21.5 m, 22 deg up (raised 12 degrees to see past what stood in the way); 4 High sideline 19.6 m, 26 deg up; 5 Overhead 14.9 m, 89 deg up; 6 Low courtside 17.9 m, 14 deg up (raised 8 degrees to see past what stood in the way)
+    [Camera] keep-out rebuilt for the venue: 128 boxes, 101 of them props
+    [Camera] Game look, view 1 (Behind your baseline) (chosen)
+    [Camera] Game look, view 2 (Behind the far baseline) (chosen)
+    [Camera] Game look, view 3 (Side-on at the net) (chosen)
+    [Camera] Game look, view 4 (High sideline) (chosen)
+    [Camera] Game look, view 5 (Overhead) (chosen)
+    [Camera] Game look, view 6 (Low courtside) (chosen)
+    [Camera] TV look (chosen)
+2560x1440:
+    [Camera] fixed views framed at 1.84 wide: 1 Behind your baseline 22.4 m, 24 deg up (raised 8 degrees to see past what stood in the way); 2 Behind the far baseline 22.4 m, 24 deg up (raised 8 degrees to see past what stood in the way); 3 Side-on at the net 21.7 m, 22 deg up (raised 12 degrees to see past what stood in the way); 4 High sideline 19.6 m, 26 deg up; 5 Overhead 15.0 m, 89 deg up; 6 Low courtside 18.0 m, 14 deg up (raised 8 degrees to see past what stood in the way)
+    [Camera] remembered looks from the page: played tv:6, watched tv:1
+    [Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5
+    [Camera] fixed views framed at 1.84 wide: 1 Behind your baseline 19.1 m, 16 deg up; 2 Behind the far baseline 19.1 m, 16 deg up; 3 Side-on at the net 22.1 m, 10 deg up; 4 High sideline 19.6 m, 26 deg up; 5 Overhead 15.0 m, 89 deg up; 6 Low courtside 18.3 m, 6 deg up
+    [Manual] mode Manual (page): a played match from the next serve
+    [Camera] TV look
+    [Camera] fixed views framed at 1.84 wide: 1 Behind your baseline 22.4 m, 24 deg up (raised 8 degrees to see past what stood in the way); 2 Behind the far baseline 22.4 m, 24 deg up (raised 8 degrees to see past what stood in the way); 3 Side-on at the net 21.7 m, 22 deg up (raised 12 degrees to see past what stood in the way); 4 High sideline 19.6 m, 26 deg up; 5 Overhead 15.0 m, 89 deg up; 6 Low courtside 18.0 m, 14 deg up (raised 8 degrees to see past what stood in the way)
+    [Camera] keep-out rebuilt for the venue: 128 boxes, 101 of them props
+    [Camera] Game look, view 1 (Behind your baseline) (chosen)
+    [Camera] Game look, view 2 (Behind the far baseline) (chosen)
+    [Camera] Game look, view 3 (Side-on at the net) (chosen)
+    [Camera] Game look, view 4 (High sideline) (chosen)
+    [Camera] Game look, view 5 (Overhead) (chosen)
+    [Camera] Game look, view 6 (Low courtside) (chosen)
+    [Camera] TV look (chosen)
+2276x1424:
+    [Camera] remembered looks from the page: played tv:6, watched tv:1
+    [Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5
+    [Camera] fixed views framed at 1.65 wide: 1 Behind your baseline 19.1 m, 16 deg up; 2 Behind the far baseline 19.1 m, 16 deg up; 3 Side-on at the net 24.1 m, 10 deg up; 4 High sideline 21.4 m, 26 deg up; 5 Overhead 16.8 m, 89 deg up; 6 Low courtside 19.8 m, 6 deg up
+    [Manual] mode Manual (page): a played match from the next serve
+    [Camera] TV look
+    [Camera] fixed views framed at 1.65 wide: 1 Behind your baseline 22.4 m, 24 deg up (raised 8 degrees to see past what stood in the way); 2 Behind the far baseline 22.4 m, 24 deg up (raised 8 degrees to see past what stood in the way); 3 Side-on at the net 23.7 m, 22 deg up (raised 12 degrees to see past what stood in the way); 4 High sideline 21.4 m, 26 deg up; 5 Overhead 16.8 m, 89 deg up; 6 Low courtside 19.5 m, 18 deg up (moved 0.26 m out of LOD1)
+    [Camera] keep-out rebuilt for the venue: 128 boxes, 101 of them props
+    [Camera] Game look, view 1 (Behind your baseline) (chosen)
+    [Camera] Game look, view 2 (Behind the far baseline) (chosen)
+    [Camera] Game look, view 3 (Side-on at the net) (chosen)
+    [Camera] Game look, view 4 (High sideline) (chosen)
+    [Camera] Game look, view 5 (Overhead) (chosen)
+    [Camera] Game look, view 6 (Low courtside) (chosen)
+    [Camera] TV look (chosen)

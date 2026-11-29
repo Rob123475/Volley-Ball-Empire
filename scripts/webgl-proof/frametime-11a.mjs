@@ -20,10 +20,9 @@
  *          [--seconds 20] [--venues a,b] [--times midday,night] [--looks tv,game] [--shots] [--quality high]
  * Writes summary.json, frametime.md and the pictures to outDir.
  */
-import { spawn } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
-import { startCareer } from "../../harness/harness-club.mjs";
+import { realApp, sleep } from "./real-app.mjs";
 
 const args = process.argv.slice(2);
 const opt = (n, d) => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : d; };
@@ -35,65 +34,11 @@ const TIMES = opt("--times", "midday,night").split(",");
 const LOOKS = opt("--looks", "tv,game").split(",");
 const SHOTS = args.includes("--shots");
 const QUALITY = opt("--quality", null);
-const PORT = 4174, CDP = 9397;
 const SHOT_VIEWS = [[1, "baseline"], [3, "net"], [4, "high-sideline"], [6, "low-courtside"]];
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-const exe = fs.readdirSync(appDir).find((f) => /^Beach Volleyball Empire.*Demo\.exe$/.test(f));
-if (!exe) throw new Error(`no demo app in ${appDir}`);
-try { await fetch(`http://localhost:${PORT}/api/healthz`); throw new Error(`port ${PORT} is in use: close the demo first`); } catch (e) { if (/in use/.test(e.message)) throw e; }
-
-// The app's save goes to <user-data-dir>/../<app name>: here, inside the work folder.
-const root = path.join(path.resolve(workDir), "root");
-const saveDir = path.join(path.resolve(workDir), "Beach Volleyball Empire 1.2 Demo");
-fs.mkdirSync(root, { recursive: true });
-fs.mkdirSync(saveDir, { recursive: true });
-fs.writeFileSync(path.join(saveDir, "window-settings.json"), JSON.stringify({ mode: "fullscreen", size: null, zoom: 1 }));
-fs.mkdirSync(outDir, { recursive: true });
-
-const app = spawn(path.join(appDir, exe), [`--user-data-dir=${root}`, `--remote-debugging-port=${CDP}`, "--disable-gpu-vsync", "--disable-frame-rate-limit"], { stdio: "ignore" });
-for (let i = 0; i < 240; i++) { try { if ((await fetch(`http://localhost:${PORT}/api/healthz`)).ok) break; } catch { /* booting */ } await sleep(500); }
-
-let cookie = "";
-const call = async (m, p, b) => {
-  const r = await fetch(`http://localhost:${PORT}/api${p}`, { method: m, headers: { "content-type": "application/json", ...(cookie ? { cookie } : {}) }, body: b === undefined ? undefined : JSON.stringify(b) });
-  const sc = r.headers.get("set-cookie"); if (sc) cookie = sc.split(";")[0];
-  const t = await r.text(); let data; try { data = JSON.parse(t); } catch { data = t; }
-  return { status: r.status, data };
-};
-const prof = (await call("POST", "/profiles", { name: "Frame Time" })).data;
-await call("POST", `/profiles/${prof.id}/select`);
-const club = (await call("GET", "/club-templates")).data.clubs.find((c) => c.name === "Sydney Riptide");
-await startCareer(call, { managerFaceId: 8, slotNumber: 1, managerName: "Frame Time", managerNationality: "Australia", clubName: club.name, originalClubName: club.name,
-  budget: club.startingBudget, difficulty: "established", primaryColor: "#1e3a8a", secondaryColor: "#f59e0b", crestShapeIndex: 0 });
-
-let wsUrl = null;
-for (let i = 0; i < 120 && !wsUrl; i++) { try { wsUrl = (await (await fetch(`http://127.0.0.1:${CDP}/json/list`)).json()).find((t) => t.type === "page" && t.url.includes(`:${PORT}`))?.webSocketDebuggerUrl; } catch { /* up soon */ } if (!wsUrl) await sleep(500); }
-const ws = new WebSocket(wsUrl);
-await new Promise((res, rej) => { ws.onopen = res; ws.onerror = rej; });
-let id = 1; const pending = new Map(); const lines = [];
-ws.onmessage = (ev) => {
-  const m = JSON.parse(ev.data);
-  if (m.id && pending.has(m.id)) { pending.get(m.id)(m); pending.delete(m.id); return; }
-  if (m.method === "Runtime.consoleAPICalled") lines.push({ at: Date.now(), text: (m.params.args ?? []).map((a) => a.value ?? a.description ?? "").join(" ") });
-};
-const send = (method, params = {}, ms = 20000) => { const i = id++; ws.send(JSON.stringify({ id: i, method, params }));
-  return new Promise((r) => { const t = setTimeout(() => { pending.delete(i); r({}); }, ms); pending.set(i, (m) => { clearTimeout(t); r(m); }); }); };
-const js = async (e) => (await send("Runtime.evaluate", { expression: e, returnByValue: true, awaitPromise: true })).result?.result?.value;
-const waitFor = async (re, ms, from) => { const t = Date.now(); while (Date.now() - t < ms) { if (lines.some((x) => x.at >= from && re.test(x.text))) return true; await sleep(250); } return false; };
-await send("Runtime.enable"); await send("Page.enable"); await send("Network.enable");
-const [cn, cv] = cookie.split("="); await send("Network.setCookie", { name: cn, value: cv, url: `http://localhost:${PORT}` });
-const go = async (p, wait = 2500) => { await send("Page.navigate", { url: `http://localhost:${PORT}${p}` }); await sleep(wait); };
-const shot = async (name) => { const s = await send("Page.captureScreenshot", { format: "png" }); if (s.result) fs.writeFileSync(path.join(outDir, name), Buffer.from(s.result.data, "base64")); };
-
-await go("/", 3000);
-const screen = await js(`({ w: innerWidth, h: innerHeight, dpr: devicePixelRatio, gpu: (() => { const g = document.createElement("canvas").getContext("webgl2"); const d = g && g.getExtension("WEBGL_debug_renderer_info"); return d ? g.getParameter(d.UNMASKED_RENDERER_WEBGL) : "?"; })() })`);
-const quality = QUALITY ? `localStorage.setItem("vbe-graphics-quality", ${JSON.stringify(QUALITY)});` : "";
-await js(`localStorage.setItem("vbe-court-control-mode", "auto"); localStorage.removeItem("vbe-court-skips"); ${quality}`);
-for (let i = 0; i < 40; i++) {
-  const gone = await js(`(() => { const b = [...document.querySelectorAll("button")].find(b => /^ *continue *$/i.test(b.textContent.trim())); if (b) { b.click(); return false; } return !!document.querySelector("nav"); })()`);
-  if (gone) break; await sleep(500);
-}
+const app = await realApp({ appDir, workDir, outDir, uncapped: true, managerName: "Frame Time" });
+const { js, go, shot, lines, waitFor, screen } = app;
+if (QUALITY) await js(`localStorage.setItem("vbe-graphics-quality", ${JSON.stringify(QUALITY)})`);
 
 // Unity's main loop runs on the iframe's requestAnimationFrame. Every callback the browser runs for one frame
 // shares its timestamp, so a frame is the callbacks with one timestamp: their work summed is the CPU time and the
@@ -139,14 +84,12 @@ const stats = (a) => {
   return { n: s.length, mean: s.length ? +(s.reduce((x, y) => x + y, 0) / s.length).toFixed(2) : null, p50: pct(0.5), p95: pct(0.95), p99: pct(0.99) };
 };
 
-const o = (await call("GET", "/exhibition/options")).data;
-const team = (x) => ({ poolTeamId: x.id, name: x.name, primary: x.primary, secondary: x.secondary, players: x.players.map((pid) => ({ poolPlayerId: pid, name: o.players.find((p) => p.id === pid).name, wear: [] })) });
 const runs = [];
 let openedAt = 0;
 const graphicsLine = () => lines.find((l) => l.at >= openedAt && /\[Graphics\]/.test(l.text))?.text ?? "no [Graphics] line";
 async function openMatch(venue, time, camera) {
   await js(`localStorage.setItem("vbe-court-camera", ${JSON.stringify(JSON.stringify(camera))})`);
-  const made = await call("POST", "/exhibition", { home: team(o.teams[0]), away: team(o.teams[1]), venue, timeOfDay: time, weather: "sunny", difficulty: "medium", seats: [-1, -1, -1, -1] });
+  const made = await app.exhibition(venue, time);
   if (made.status >= 300) return `exhibition refused: ${made.status}`;
   const from = Date.now(); openedAt = from;
   await go(`/exhibition/court?exhibitionId=${made.data.id}`, 500);
@@ -172,13 +115,11 @@ try {
     }
   }
 } catch (e) { runs.push({ error: String(e?.stack ?? e) }); console.error(e); }
-fs.writeFileSync(path.join(outDir, "summary.json"), JSON.stringify({ app: path.join(appDir, exe), screen, seconds: SECONDS, quality: QUALITY, runs }, null, 2));
+fs.writeFileSync(path.join(outDir, "summary.json"), JSON.stringify({ app: app.exe, screen, seconds: SECONDS, quality: QUALITY, runs }, null, 2));
 const rows = runs.map((r) => r.error ? `| ${r.venue} | ${r.time} | ${r.look} | ERROR ${r.error} ||||` :
   `| ${r.venue} | ${r.time} | ${r.look === "tv" ? "TV look" : "Game view"} | ${r.frame.p50} / ${r.frame.p95} | ${r.cpu.p50} / ${r.cpu.p95} | ${r.gpu.p50 ?? "-"} / ${r.gpu.p95 ?? "-"} | ${(1000 / r.frame.mean).toFixed(0)} |`);
 const table = [`Screen ${screen?.w} x ${screen?.h} (x${screen?.dpr}), ${screen?.gpu}; ${SECONDS} s per run, vsync and frame limit off${QUALITY ? `; quality ${QUALITY}` : ""}.`, "",
   "| Venue | Time | Camera | frame ms (median / 95th) | CPU ms | GPU ms | fps uncapped |", "|---|---|---|---|---|---|---|", ...rows].join("\n");
 fs.writeFileSync(path.join(outDir, "frametime.md"), table + "\n");
 console.log(table);
-ws.close();
-try { process.kill(app.pid); } catch { /* gone */ }
-spawn("taskkill", ["/PID", String(app.pid), "/T", "/F"], { stdio: "ignore" });
+app.close();

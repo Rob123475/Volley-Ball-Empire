@@ -1,0 +1,52 @@
+THE CLEAR ZONE: placed things within 6 m of the court's lines
+
+  the match scene: 18 inside the zone
+      0.7 m  VenueGroup/tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6  (0.3 x 1.5 m, 0.4 m tall)
+      0.7 m  VenueGroup/tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (1)  (0.3 x 1.5 m, 0.4 m tall)
+      0.7 m  VenueGroup/tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (2)  (0.3 x 1.5 m, 0.4 m tall)
+      0.7 m  VenueGroup/tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (3)  (0.4 x 1.5 m, 0.5 m tall)
+      0.7 m  VenueGroup/tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (4)  (0.3 x 1.5 m, 0.4 m tall)
+      0.7 m  VenueGroup/tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (5)  (0.3 x 1.5 m, 0.4 m tall)
+      0.7 m  VenueGroup/tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7  (1.0 x 0.4 m, 0.4 m tall)
+      0.7 m  VenueGroup/tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (1)  (1.0 x 0.4 m, 0.4 m tall)
+      0.7 m  VenueGroup/tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (2)  (1.0 x 0.4 m, 0.3 m tall)
+      0.9 m  VenueGroup/tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (3)  (1.0 x 0.4 m, 0.3 m tall)
+      0.9 m  VenueGroup/tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (4)  (1.0 x 0.4 m, 0.3 m tall)
+      0.9 m  VenueGroup/tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (5)  (1.0 x 0.4 m, 0.3 m tall)
+      1.0 m  VenueGroup/tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f  (0.3 x 1.5 m, 0.3 m tall)
+      1.0 m  VenueGroup/tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (1)  (0.3 x 1.5 m, 0.3 m tall)
+      1.0 m  VenueGroup/tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (2)  (0.3 x 1.5 m, 0.3 m tall)
+      1.0 m  VenueGroup/tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (3)  (0.3 x 1.5 m, 0.3 m tall)
+      1.0 m  VenueGroup/tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (4)  (0.3 x 1.5 m, 0.3 m tall)
+      1.0 m  VenueGroup/tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (5)  (0.3 x 1.5 m, 0.3 m tall)
+
+  oceania: 19 inside the zone
+      0.0 m  Venue_oceania/Dressing/Always/vip-tent  (9.5 x 9.4 m, 7.5 m tall)
+      0.0 m  Venue_oceania/tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891  (0.7 x 0.4 m, 1.5 m tall)
+      0.0 m  Venue_oceania/tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (1)  (0.7 x 0.4 m, 1.5 m tall)
+      0.0 m  Venue_oceania/tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (2)  (0.7 x 0.4 m, 1.5 m tall)
+      0.0 m  Venue_oceania/tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (3)  (0.7 x 0.4 m, 1.5 m tall)
+      2.7 m  Venue_oceania/tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674 (5)  (0.5 x 1.0 m, 0.1 m tall)
+      3.0 m  Venue_oceania/tripo_convert_250a9b7e-9be4-4b28-8130-e3d0822ab054 (3)  (1.0 x 0.8 m, 0.1 m tall)
+      3.1 m  Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (1)  (1.0 x 0.6 m, 0.5 m tall)
+      3.3 m  Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235  (1.5 x 1.0 m, 0.8 m tall)
+      3.5 m  Venue_oceania/tripo_convert_250a9b7e-9be4-4b28-8130-e3d0822ab054 (4)  (1.0 x 0.8 m, 0.1 m tall)
+      3.6 m  Venue_oceania/tripo_convert_250a9b7e-9be4-4b28-8130-e3d0822ab054 (1)  (1.0 x 0.8 m, 0.1 m tall)
+      3.7 m  Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (6)  (0.6 x 1.0 m, 0.5 m tall)
+      3.8 m  Venue_oceania/tripo_convert_250a9b7e-9be4-4b28-8130-e3d0822ab054 (2)  (1.0 x 0.8 m, 0.1 m tall)
+      4.2 m  Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (3)  (0.6 x 1.0 m, 0.5 m tall)
+      4.3 m  Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (4)  (0.6 x 1.0 m, 0.5 m tall)
+      4.5 m  Venue_oceania/tripo_convert_250a9b7e-9be4-4b28-8130-e3d0822ab054  (1.0 x 0.8 m, 0.1 m tall)
+      4.7 m  Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (7)  (0.6 x 1.0 m, 0.5 m tall)
+      5.4 m  Venue_oceania/tripo_convert_1fbd7ae5-f6aa-4b87-b705-f5cd0085339d  (2.9 x 2.9 m, 2.9 m tall)
+      5.7 m  Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (2)  (1.2 x 1.2 m, 0.6 m tall)
+
+  north_america: 0 inside the zone
+
+  south_america: 0 inside the zone
+
+  europe: 0 inside the zone
+
+  asia: 0 inside the zone
+
+  africa_middle_east: 0 inside the zone

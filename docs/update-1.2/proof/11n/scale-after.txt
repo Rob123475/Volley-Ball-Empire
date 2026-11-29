@@ -1,0 +1,44 @@
+11n: THE SCALE OF EVERYTHING IN THE OCEANIA VENUE'S KIT, beside a player 1.79 m tall
+      062e2141                                       0.00 wide   0.00 tall   (no real measure to hand)   e.g. Venue_oceania/tripo_convert_062e2141-647c-411f-bfc0-00a25f8acdf4
+      18789716                                      29.39 wide  16.46 tall   (no real measure to hand)   e.g. Venue_oceania/tripo_convert_18789716-4b6e-4ef4-ad0f-778a5b76dc78
+      1d5161d4                                       3.60 wide   4.92 tall   (no real measure to hand)   e.g. Venue_oceania/Feature_commentaryScaffold/tripo_convert_1d5161d4-eae0-4492-a0df-1c3fe6f45afe
+      1f969517                                       0.67 wide   1.47 tall   a surfboard, 2.1 m (70% of it)   5 of them, 1.47 to 2.45 m tall   e.g. Venue_oceania/tripo_convert_1f969517-4466-4c36-9084-6584bf11fa71
+      1fbd7ae5                                       2.93 wide   2.86 tall   a sun umbrella, 2.4 m (119% of it)   e.g. Venue_oceania/tripo_convert_1fbd7ae5-f6aa-4b87-b705-f5cd0085339d
+      2629a417                                       4.74 wide   7.00 tall   a coconut palm, 6 to 12 m (78% of it)   13 of them, 7.00 to 7.00 m tall   e.g. Venue_oceania/tripo_convert_2629a417-d0a0-4be5-9804-774838909636
+      3f8c16ef                                       0.55 wide   2.10 tall   a surfboard, 2.1 m (100% of it)   5 of them, 2.10 to 2.45 m tall   e.g. Venue_oceania/tripo_convert_3f8c16ef-3311-4b5a-8258-be4a2e4c92e1
+      54222dbd                                       4.93 wide   3.01 tall   a food van, 2.7 m (112% of it)   e.g. Venue_oceania/Feature_foodStand/tripo_convert_54222dbd-c0fa-4475-9f26-65f5c97272e7
+      5fc5e5a6                                      29.41 wide   4.17 tall   (no real measure to hand)   e.g. Venue_oceania/tripo_convert_5fc5e5a6-d595-4cea-b5fd-d5b800a0b523
+      7aab40df                                       2.96 wide   2.80 tall   (no real measure to hand)   7 of them, 2.80 to 2.94 m tall   e.g. Venue_oceania/tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222
+      7bcd0727                                       1.43 wide   3.00 tall   a beach flag, 3 m (100% of it)   11 of them, 2.95 to 3.00 m tall   e.g. Venue_oceania/tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891
+      a4727f45                                       1.47 wide   0.79 tall   a deck chair, 0.9 m (87% of it)   8 of them, 0.64 to 0.90 m tall   e.g. Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235
+      a5a391af                                      11.01 wide   2.10 tall   a surfboard, 2.1 m (100% of it)   4 of them, 2.10 to 2.10 m tall   e.g. Venue_oceania/tripo_convert_a5a391af-cf00-4c90-81d8-fedae86cd176
+      b5df6070                                       1.22 wide   2.60 tall   a signpost, 2.6 m (100% of it)   e.g. Venue_oceania/tripo_convert_b5df6070-8056-4e38-9e75-bf2ee7ac4dfb
+      Booth                                          1.73 wide   0.57 tall   (no real measure to hand)   e.g. Venue_oceania/Dressing/Feature_commentaryStand/Booth
+      commentary-stand                               5.76 wide   5.00 tall   a commentary stand, 5 m (100% of it)   e.g. Venue_oceania/Dressing/Feature_commentaryStand/commentary-stand
+      dee4a94e                                       4.36 wide   7.00 tall   a coconut palm, 6 to 12 m (78% of it)   12 of them, 7.00 to 7.34 m tall   e.g. Venue_oceania/tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd
+      drink-bottle                                   0.10 wide   0.25 tall   a bottle, 0.25 m (100% of it)   2 of them, 0.25 to 0.25 m tall   e.g. Venue_oceania/Dressing/Feature_kiosk/drink-bottle
+      drink-cup                                      0.10 wide   0.18 tall   a cup, 0.18 m (100% of it)   e.g. Venue_oceania/Dressing/Feature_kiosk/drink-cup
+      drink-jug                                      0.11 wide   0.25 tall   a jug, 0.3 m (83% of it)   e.g. Venue_oceania/Dressing/Feature_kiosk/drink-jug
+      drink-three                                    0.29 wide   0.25 tall   bottles, 0.25 m (100% of it)   e.g. Venue_oceania/Dressing/Feature_kiosk/drink-three
+      GuitarStack                                    0.78 wide   1.22 tall   (no real measure to hand)   2 of them, 1.22 to 1.22 m tall   e.g. Venue_oceania/Dressing/Feature_band/GuitarStack
+      ice-cream-cart                                 3.31 wide   2.20 tall   an ice-cream tricycle, 2.2 m (100% of it)   e.g. Venue_oceania/Dressing/Feature_iceCreamCart/ice-cream-cart
+      Keyboard_A                                     1.28 wide   0.99 tall   (no real measure to hand)   e.g. Venue_oceania/Dressing/Feature_band/Keyboard_A
+      kiosk                                          6.58 wide   3.00 tall   a kiosk, 3.2 m (94% of it)   e.g. Venue_oceania/Dressing/Feature_kiosk/kiosk
+      lifeguard-tower                                3.45 wide   4.00 tall   a lifeguard tower, 4.5 m (89% of it)   e.g. Venue_oceania/Dressing/Feature_lifeguardTower/lifeguard-tower
+      Merged                                        38.58 wide   1.90 tall   (no real measure to hand)   e.g. Venue_oceania/Dressing/Merged
+      Mic                                            0.05 wide   0.22 tall   (no real measure to hand)   e.g. Venue_oceania/Dressing/Feature_band/Mic
+      MicStand                                       0.79 wide   1.52 tall   (no real measure to hand)   e.g. Venue_oceania/Dressing/Feature_band/MicStand
+      Monitor                                        0.45 wide   0.35 tall   (no real measure to hand)   2 of them, 0.35 to 0.35 m tall   e.g. Venue_oceania/Dressing/Feature_band/Monitor
+      seagull                                        0.46 wide   0.35 tall   a gull, 0.35 m standing (100% of it)   6 of them, 0.35 to 0.35 m tall   e.g. Venue_oceania/Dressing/Feature_gulls/seagull
+      signpost                                       1.44 wide   2.50 tall   a signpost, 2.6 m (96% of it)   e.g. Venue_oceania/Dressing/Always/signpost
+      Stage_Built_B                                  7.01 wide   5.10 tall   an open-air stage, 5 m to the truss (102% of it)   e.g. Venue_oceania/Dressing/Feature_band/Stage_Built_B
+      surfboard-lying                                2.12 wide   0.38 tall   a surfboard, 2.1 m (101% of it)   e.g. Venue_oceania/Dressing/Always/surfboard-lying
+      surfboard-rack                                 3.38 wide   2.20 tall   a rack of upright surfboards, 2.2 m (100% of it)   e.g. Venue_oceania/Dressing/Always/surfboard-rack
+      surfboard-upright                              0.66 wide   2.00 tall   a surfboard, 2.1 m (95% of it)   e.g. Venue_oceania/Dressing/Always/surfboard-upright
+      thatched-food-stall                            6.09 wide   3.20 tall   a thatched stall, 3.2 m (100% of it)   e.g. Venue_oceania/Dressing/Feature_juiceBar/thatched-food-stall
+      towel1                                         1.80 wide   0.15 tall   a beach towel, 1.8 m long (100% of it)   e.g. Venue_oceania/towel1
+      towel-palm-ball                                1.80 wide   0.40 tall   a beach towel, 1.8 m long (100% of it)   8 of them, 0.40 to 0.40 m tall   e.g. Venue_oceania/towel-palm-ball
+      towel-stripes                                  1.80 wide   0.06 tall   a beach towel, 1.8 m long (100% of it)   8 of them, 0.06 to 0.06 m tall   e.g. Venue_oceania/towel-stripes
+      tshirt-shop                                    4.66 wide   2.80 tall   a beach shop stall, 3.2 m (88% of it)   e.g. Venue_oceania/Dressing/Always/tshirt-shop
+      vip-tent                                       6.44 wide   3.94 tall   a marquee, 4 m to the peak (99% of it)   e.g. Venue_oceania/Dressing/Always/vip-tent
+      Wooden_Beach_Table                             1.17 wide   0.57 tall   a table, 0.75 m (76% of it)   e.g. Venue_oceania/Dressing/Feature_kiosk/Wooden_Beach_Table

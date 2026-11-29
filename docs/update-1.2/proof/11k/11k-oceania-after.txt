@@ -1,0 +1,15 @@
+A VENUE IN PICTURES (11k-oceania-after), V19 IN PLAY MODE (batch), A WATCHED MATCH, venue asked: oceania
+  log: [Venue] oceania (Island Beach) in after 2.5s, 0.0 MB; features on 8, off 1
+  log: [Camera] keep-out rebuilt for the venue: 128 boxes, 101 of them props
+  the match's continent: (none sent); venue loaded: oceania (Island Beach), 2.5 s
+  features: foodStand on, commentaryScaffold off, commentaryStand on, juiceBar on, kiosk on, lifeguardTower on, iceCreamCart on, gulls on, band on
+  the venue's triangles, every level of every LOD counted: 37,813,692
+  keep-out: 128 boxes, 101 props
+  time of day: Sunset (the game sent none, the proof asked sunset); sun 12 degrees up, 1.45; floodlights 0 on
+  banners: GO BLUE SHARKS! | GO RED GIANTS! | ACE IT! | BLOCK PARTY | DIG DEEP | SET. SPIKE. SCORE. | SUN'S OUT, SPIKES OUT | NO SAND, NO GLORY | SIDE OUT! | BEACH VOLLEYBALL FOREVER
+  -> 11k-oceania-after-tv.png
+  the band: idle; the stage's loudness last sent to the page from the TV camera: 0.35
+  -> 11k-oceania-after-court.png
+     the stage from there: 0.37 loud; the band idle
+  -> 11k-oceania-after-players.png
+     the stage from there: 0.44 loud; the band idle

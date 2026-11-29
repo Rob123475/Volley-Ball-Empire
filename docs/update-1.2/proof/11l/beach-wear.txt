@@ -1,0 +1,3 @@
+11l: BEACH CLOTHES ONLY
+  taken out of the crowd's people: 35 (casual01_f_highpoly, casual04_f_highpoly, casual09_f_highpoly, casual10_f_highpoly, casual11_f_highpoly, casual12_f_highpoly, granny01, granny02, sportive01_f_highpoly, sportive02_f_highpoly, sportive04_f_highpoly, sportive05_f_highpoly, sportive06_f_highpoly, sportive07_f_highpoly, casual09_m_highpoly, casual12_m_highpoly, casual17_m_highpoly, casual18_m_highpoly, casual22_m_highpoly, casual23_m_highpoly, casual25_m_highpoly, casual28_m_highpoly, casual29_m_highpoly, Man_11, Man_111, Man_22, Man_33, Man_44, Man_55, Man_66, Man_77, Man_88, Man_99, sportive01_m_highpoly, sportive10_m_highpoly)
+  left: 42 (23 women, 19 men)

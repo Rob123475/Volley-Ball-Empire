@@ -1,24 +1,14 @@
 D1 / SECTIONS 3 AND 6: THE OCEANIA VENUE DRESSED
-  commentary tent (9e): the light yellow tower's model, a copy of its texture recoloured (215,631 yellow pixels to navy, 7,427 red to orange, of 1,048,576); -> Assets/my assets/Props 1.2/commentary-tent/commentary-tent.prefab
-  Feature_commentaryStand: commentary-tent at (62.0, 20.0), 14.9 m from the court
-  commentary booth: flat levels found 1.75 m (150 rays), 2.27 m (11 rays), 2.29 m (5 rays), 3.00 m (68 rays), 3.05 m (44 rays), 3.10 m (22 rays), 3.15 m (25 rays), 3.20 m (10 rays), 3.25 m (13 rays)
+  Feature_commentaryStand: commentary-stand at (62.0, 20.0), 14.9 m from the court
+  commentary booth: flat levels found 1.65 m (7 rays), 1.83 m (5 rays), 1.96 m (30 rays), 2.00 m (46 rays), 2.05 m (95 rays), 2.08 m (53 rays), 2.14 m (7 rays), 2.55 m (19 rays), 2.60 m (28 rays), 2.66 m (55 rays), 2.70 m (43 rays), 2.74 m (17 rays), 2.82 m (14 rays), 2.84 m (71 rays), 2.89 m (31 rays), 2.94 m (34 rays), 3.15 m (7 rays), 3.26 m (33 rays), 3.95 m (12 rays), 4.04 m (7 rays), 4.10 m (16 rays), 4.16 m (15 rays), 4.20 m (27 rays), 4.24 m (28 rays), 4.30 m (34 rays), 4.35 m (32 rays), 4.40 m (26 rays), 4.45 m (18 rays), 4.49 m (23 rays), 4.55 m (25 rays), 4.60 m (17 rays), 4.65 m (21 rays), 4.69 m (7 rays)
   commentary booth: the desk on the floor's front 1.0 m, on the court's side
-  Booth: Wooden_Beach_Table at (61.1, 20.0), 14.0 m from the court
-  Booth: Seat at (61.6, 19.4), 14.6 m from the court
-  Booth: Seat at (61.6, 20.0), 14.5 m from the court
-  Booth: Seat at (61.6, 20.7), 14.6 m from the court
-  commentary booth: the platform 1.75 m up, 2.40 m across and 1.06 m deep; a desk and 3 seats of three, facing the court
+  Booth: Wooden_Beach_Table at (61.4, 20.0), 14.3 m from the court
+  Booth: Seat at (62.0, 19.4), 14.9 m from the court
+  Booth: Seat at (62.0, 20.0), 14.9 m from the court
+  Booth: Seat at (62.0, 20.6), 14.9 m from the court
+  commentary booth: the platform 1.96 m up, 5.11 m across and 1.12 m deep; a desk and 3 seats of three, facing the court
   drinks: 4 kinds in 5 colours each (the original and 4 hue turns), Assets/Textures/Venue/Drinks
-  Feature_juiceBar: tiki-bar at (69.0, 32.0), 24.9 m from the court
-  Feature_juiceBar: drink-bottle at (68.8, 32.9), 25.2 m from the court
-  Feature_juiceBar: drink-jug at (68.8, 32.6), 25.1 m from the court
-  Feature_juiceBar: drink-cup at (68.8, 32.3), 24.9 m from the court
-  Feature_juiceBar: drink-three at (68.8, 32.0), 24.8 m from the court
-  Feature_juiceBar: drink-bottle at (68.8, 31.7), 24.6 m from the court
-  Feature_juiceBar: drink-jug at (69.4, 31.9), 25.2 m from the court
-  Feature_juiceBar: drink-cup at (69.0, 31.4), 24.6 m from the court
-  Feature_juiceBar: drink-three at (69.2, 31.1), 24.6 m from the court
-  the tiki bar's counter: 8 drinks on a surface 1.31 m up
+  Feature_juiceBar: thatched-food-stall at (69.0, 32.0), 24.9 m from the court
   Feature_kiosk: kiosk at (66.0, 6.0), 23.6 m from the court
   kiosk sign: found 4.47 x 0.55 m, 1.39 m up, 1.74 m in front of the middle (783 of 1916 rays on it); covered (WordmarkPanel)
   Feature_kiosk: Wooden_Beach_Table at (65.3, 6.5), 22.7 m from the court
@@ -31,6 +21,46 @@ D1 / SECTIONS 3 AND 6: THE OCEANIA VENUE DRESSED
   Feature_lifeguardTower: lifeguard-tower at (23.0, 37.0), 29.4 m from the court
   Feature_iceCreamCart: ice-cream-cart at (52.5, 1.5), 19.4 m from the court
   the cart's far side: found 1.59 x 0.76 m, 0.81 m up, 0.38 m in front of the middle (522 of 1737 rays on it); covered (IceCreamPanel)
+  11h: the palm by the ice-cream cart (tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (3), -0.8 m from it) out of the venue
+  11m: 16 old towels replaced by Rob's two new ones, turn about, laid where they lay
+  11n: tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (a coconut palm, 6 to 12 m) was 0.98 m, now 7.00 m
+  11n: tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (a coconut palm, 6 to 12 m) was 3.93 m, now 7.00 m
+  11n: tripo_convert_1f969517-4466-4c36-9084-6584bf11fa71 (1) (a surfboard, 2.1 m) was 0.98 m, now 2.10 m
+  11n: tripo_convert_1f969517-4466-4c36-9084-6584bf11fa71 (2) (a surfboard, 2.1 m) was 0.98 m, now 2.10 m
+  11n: tripo_convert_1f969517-4466-4c36-9084-6584bf11fa71 (3) (a surfboard, 2.1 m) was 0.98 m, now 2.10 m
+  11n: tripo_convert_3f8c16ef-3311-4b5a-8258-be4a2e4c92e1 (a surfboard, 2.1 m) was 0.98 m, now 2.10 m
+  11n: tripo_convert_3f8c16ef-3311-4b5a-8258-be4a2e4c92e1 (1) (a surfboard, 2.1 m) was 0.98 m, now 2.10 m
+  11n: tripo_convert_3f8c16ef-3311-4b5a-8258-be4a2e4c92e1 (2) (a surfboard, 2.1 m) was 0.98 m, now 2.10 m
+  11n: tripo_convert_a5a391af-cf00-4c90-81d8-fedae86cd176 (a surfboard, 2.1 m) was 0.19 m, now 2.10 m
+  11n: tripo_convert_a5a391af-cf00-4c90-81d8-fedae86cd176 (1) (a surfboard, 2.1 m) was 0.19 m, now 2.10 m
+  11n: tripo_convert_a5a391af-cf00-4c90-81d8-fedae86cd176 (2) (a surfboard, 2.1 m) was 0.19 m, now 2.10 m
+  11n: tripo_convert_b5df6070-8056-4e38-9e75-bf2ee7ac4dfb (a signpost, 2.6 m) was 3.92 m, now 2.60 m
+  11n: tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (1) (a deck chair, 0.9 m) was 0.52 m, now 0.90 m
+  11n: tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (3) (a deck chair, 0.9 m) was 0.52 m, now 0.90 m
+  11n: tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (4) (a deck chair, 0.9 m) was 0.52 m, now 0.90 m
+  11n: tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (5) (a deck chair, 0.9 m) was 0.52 m, now 0.90 m
+  11n: tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (6) (a deck chair, 0.9 m) was 0.52 m, now 0.90 m
+  11n: tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (7) (a deck chair, 0.9 m) was 0.52 m, now 0.90 m
+  11n: tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (a beach flag, 3 m) was 1.47 m, now 3.00 m
+  11n: tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (1) (a beach flag, 3 m) was 1.47 m, now 3.00 m
+  11n: tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (2) (a beach flag, 3 m) was 1.47 m, now 3.00 m
+  11n: tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (3) (a beach flag, 3 m) was 1.47 m, now 3.00 m
+  11n: tripo_convert_a5a391af-cf00-4c90-81d8-fedae86cd176 (3) (a surfboard, 2.1 m) was 0.47 m, now 2.10 m
+  11n: towel1 (a beach towel, 1.8 m long) was 0.98 m, now 1.80 m
+  11n: tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (4) (a beach flag, 3 m) was 0.98 m, now 3.00 m
+  11n: tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (1) (a coconut palm, 6 to 12 m) was 3.93 m, now 7.00 m
+  11n: tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (2) (a coconut palm, 6 to 12 m) was 3.93 m, now 7.00 m
+  11n: tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (3) (a coconut palm, 6 to 12 m) was 3.93 m, now 7.00 m
+  11n: tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (4) (a coconut palm, 6 to 12 m) was 3.93 m, now 7.00 m
+  11n: tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (5) (a coconut palm, 6 to 12 m) was 3.93 m, now 7.00 m
+  11n: tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (6) (a coconut palm, 6 to 12 m) was 0.98 m, now 7.00 m
+  11n: tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (7) (a coconut palm, 6 to 12 m) was 3.93 m, now 7.00 m
+  11n: tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (8) (a coconut palm, 6 to 12 m) was 3.93 m, now 7.00 m
+  11n: tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (9) (a coconut palm, 6 to 12 m) was 3.93 m, now 7.00 m
+  11n: tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (10) (a coconut palm, 6 to 12 m) was 3.93 m, now 7.00 m
+  11n: tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (11) (a coconut palm, 6 to 12 m) was 3.93 m, now 7.00 m
+  11n: tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (12) (a coconut palm, 6 to 12 m) was 3.93 m, now 7.00 m
+  11n: 37 of the island's pieces brought to their real size
   Feature_gulls: seagull at (56.0, 3.0), 19.3 m from the court
   Feature_gulls: seagull at (57.5, 1.8), 21.0 m from the court
   Feature_gulls: seagull at (34.0, 45.0), 28.1 m from the court
@@ -54,8 +84,41 @@ D1 / SECTIONS 3 AND 6: THE OCEANIA VENUE DRESSED
   the T-shirt shop: the old one (696a4cae) was at (60.0, 13.0), 4.87 m across and 3.10 m tall; out of the scene (its model stays on file)
   Always: tshirt-shop at (60.0, 13.0), 14.8 m from the court
   the T-shirt shop: Rob's new one, 3.85 x 4.66 m, 2.80 m tall
-  band: stage Stage_Built_B, 8.5 x 8.5 m, 5.1 m tall, deck 1.03 m up, 39 m from the court's centre
+  11d: the VIP tent 6.4 x 6.4 m, 3.9 m to the peak, at (36.0, -7.0), 16.1 m from the lines
+  band: stage Stage_Built_B, 7.0 x 5.0 m, 5.1 m tall, deck 1.03 m up, 40 m from the court's centre
+  band: its audience, 21 spots in 3 rows from 4.0 m in front of the stage's centre, facing it (the crowd's people stand there in the match)
   band: drums (casual18_m_highpoly, the rig carries SM_DrumStick, rig scaled 1.04), guitar (casual12_m_highpoly, the rig carries SM_Guitar, rig scaled 1.05), bass (casual22_m_highpoly, the rig carries SM_BassGuitar, rig scaled 1.04), keyboard (casual09_f_highpoly, rig scaled 0.98), singer at a microphone; 10 animators switched by the music (BandStage)
   band: 284,982 triangles drawn at its nearest
-  real-time shadows off on 5 more renderers (the new props)
+  12a: real-time shadows from 74 renderers within 22 m of the lines (standing 0.5 m or more); 2153 further out or flat do not cast
+  11b: Venue_oceania/tripo_convert_1fbd7ae5-f6aa-4b87-b705-f5cd0085339d out of the clear zone, 5.4 m to 6.7 m from the lines
+  11b: Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 out of the clear zone, 3.3 m to 6.6 m from the lines
+  11b: Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (1) out of the clear zone, 2.9 m to 6.6 m from the lines
+  11b: Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (2) out of the clear zone, 5.7 m to 6.7 m from the lines
+  11b: Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (3) out of the clear zone, 3.9 m to 6.7 m from the lines
+  11b: Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (4) out of the clear zone, 4.1 m to 6.6 m from the lines
+  11b: Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (6) out of the clear zone, 3.5 m to 6.5 m from the lines
+  11b: Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (7) out of the clear zone, 4.3 m to 6.5 m from the lines
+  11b: Venue_oceania/tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 out of the clear zone, 0.0 m to 6.6 m from the lines
+  11b: Venue_oceania/tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (1) out of the clear zone, 0.0 m to 6.7 m from the lines
+  11b: Venue_oceania/tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (2) out of the clear zone, 0.0 m to 6.5 m from the lines
+  11b: Venue_oceania/tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (3) out of the clear zone, 0.0 m to 6.7 m from the lines
+  11b: Venue_oceania/towel-palm-ball out of the clear zone, 4.4 m to 6.6 m from the lines
+  11b: Venue_oceania/towel-stripes out of the clear zone, 3.1 m to 6.6 m from the lines
+  11b: Venue_oceania/towel-palm-ball out of the clear zone, 3.3 m to 6.5 m from the lines
+  11b: Venue_oceania/towel-stripes out of the clear zone, 2.9 m to 6.6 m from the lines
+  11b: Venue_oceania/towel-palm-ball out of the clear zone, 3.0 m to 6.5 m from the lines
+  11b: Venue_oceania/towel-palm-ball out of the clear zone, 5.9 m to 6.7 m from the lines
+  11b: Venue_oceania/towel-palm-ball out of the clear zone, 2.1 m to 6.6 m from the lines
+  11h: Venue_oceania/towel-stripes went through Venue_oceania/tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222 (1): moved 1.0 m clear
+  11h: Venue_oceania/tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 went through Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235: moved 0.4 m clear
+  11h: Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (1) went through Venue_oceania/towel-stripes: moved 0.4 m clear
+  11h: Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (6) went through Venue_oceania/towel-stripes: moved 0.4 m clear
+  11h: Venue_oceania/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (7) went through Venue_oceania/towel-palm-ball: moved 0.2 m clear
+  11h: Venue_oceania/tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (2) went through Venue_oceania/towel-palm-ball: moved 0.4 m clear
+  11h: Venue_oceania/Dressing/Always/surfboard-rack went through Venue_oceania/tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (9): moved 1.0 m clear
+  11h: Venue_oceania/towel-palm-ball went through Venue_oceania/Feature_foodStand: moved 0.4 m clear
+  11h: Venue_oceania/Feature_commentaryScaffold went through Venue_oceania/Dressing/Feature_commentaryStand: moved 2.4 m clear
+  11h: Venue_oceania/towel-stripes went through Venue_oceania/towel-palm-ball: moved 0.6 m clear
+  11h: Venue_oceania/tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (2) went through Venue_oceania/towel-palm-ball: moved 0.2 m clear
+  11b and 11h: 19 moved out of the clear zone, 10 that went through something moved clear
   saved Assets/Venues/oceania/Venue_oceania.prefab

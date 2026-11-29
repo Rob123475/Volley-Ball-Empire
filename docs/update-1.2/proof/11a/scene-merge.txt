@@ -29,9 +29,7 @@ MERGING THE PIECES THAT NEVER MOVE (merged): Assets/BeachVolleyball V19.unity
 
 MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/north_america/Venue_north_america.prefab
 
-  Dressing: 5 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off, 6 alone in its material
-    draws 5 -> 1; shadow draws 0 -> 0
-      merged-0: 5 pieces, 74,310 vertices
+  Dressing: already merged (to merge again, take the scene back from git first)
 
   Pier: 104 pieces merge; stay as they are: 1 alone in its material
     draws 104 -> 1; shadow draws 0 -> 0
@@ -56,9 +54,7 @@ MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/north_america/Venue_n
 
 MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/south_america/Venue_south_america.prefab
 
-  Dressing: 5 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off, 6 alone in its material
-    draws 5 -> 1; shadow draws 0 -> 0
-      merged-0: 5 pieces, 74,310 vertices
+  Dressing: already merged (to merge again, take the scene back from git first)
 
   Hotel row: 10 pieces merge; stay as they are: none
     draws 10 -> 2; shadow draws 0 -> 0
@@ -71,9 +67,7 @@ MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/south_america/Venue_s
 
 MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/europe/Venue_europe.prefab
 
-  Dressing: 5 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off, 6 alone in its material
-    draws 5 -> 1; shadow draws 0 -> 0
-      merged-0: 5 pieces, 74,310 vertices
+  Dressing: already merged (to merge again, take the scene back from git first)
 
   Pavilions on the promenade: 3 pieces merge; stay as they are: 6 several materials
     draws 3 -> 1; shadow draws 0 -> 0
@@ -106,9 +100,7 @@ MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/europe/Venue_europe.p
 
 MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/asia/Venue_asia.prefab
 
-  Dressing: 5 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off, 6 alone in its material
-    draws 5 -> 1; shadow draws 0 -> 0
-      merged-0: 5 pieces, 74,310 vertices
+  Dressing: already merged (to merge again, take the scene back from git first)
 
   Limestone islets: 28 pieces merge; stay as they are: none
     draws 28 -> 2; shadow draws 0 -> 0
@@ -126,9 +118,7 @@ MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/asia/Venue_asia.prefa
 
 MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/africa_middle_east/Venue_africa_middle_east.prefab
 
-  Dressing: 5 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off, 6 alone in its material
-    draws 5 -> 1; shadow draws 0 -> 0
-      merged-0: 5 pieces, 74,310 vertices
+  Dressing: already merged (to merge again, take the scene back from git first)
 
   Sandstone rocks: 16 pieces merge; stay as they are: none
     draws 16 -> 1; shadow draws 0 -> 0
@@ -144,15 +134,4 @@ MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/africa_middle_east/Ve
       merged-1: 18 pieces, 1,584 vertices
       merged-2: 3 pieces, 18 vertices
       merged-3: 3 pieces, 18 vertices
-
-MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/oceania/Venue_oceania.prefab
-
-  BeachVolleyballVenue: 300 pieces merge; stay as they are: 1728 has a LODGroup
-    draws 300 -> 2; shadow draws 0 -> 0
-      merged-0: 2 pieces, 7,202 vertices
-      merged-1: 298 pieces, 153,470 vertices
-
-  Dressing: 5 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off, 6 alone in its material
-    draws 5 -> 1; shadow draws 0 -> 0
-      merged-0: 5 pieces, 74,310 vertices
 

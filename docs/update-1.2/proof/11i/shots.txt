@@ -1,0 +1,21 @@
+VENUE SHOTS at oceania
+  where kiosk: at (66.01, 0.00, 5.99), 6.38 x 6.58 m, 3.00 m tall
+  where ice-cream-cart: at (52.50, 0.00, 1.50), 3.31 x 2.24 m, 2.20 m tall
+  where signpost: at (38.50, 0.00, 38.00), 1.44 x 1.43 m, 2.50 m tall
+  where WordmarkPanel: at (64.59, 1.11, 7.04), 2.67 x 3.58 m, 0.55 m tall
+  where IceCreamPanel: at (52.13, 0.43, 0.97), 1.53 x 0.44 m, 0.76 m tall
+  where SandAndSurfPanel: at (38.62, 1.44, 37.88), 0.88 x 0.39 m, 0.26 m tall
+
+VENUE SHOTS at oceania
+  -> 11i-kiosk-sign-before.png
+  -> 11i-cart-sign-before.png
+  -> 11i-signpost-before.png
+
+VENUE SHOTS at oceania
+  -> 11i-kiosk-sign-after.png
+  -> 11i-cart-sign-after.png
+  -> 11i-signpost-after.png
+
+VENUE SHOTS at oceania
+  -> 11i-cart-sign-after.png
+

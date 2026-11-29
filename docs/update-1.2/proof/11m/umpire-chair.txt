@@ -1,0 +1,4 @@
+11m: THE UMPIRE'S CHAIR
+  the old chair: 4.59 m tall, its seat 2.88 m up; switched off (kept for the cameras' keep-out)
+  the new chair: 2.08 m across, 3.60 m tall, its seat 2.30 m up, facing the court
+  the umpire moved 0.15, -0.58, 0.20 m, to sit on it

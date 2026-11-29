@@ -1,0 +1,21 @@
+VENUE SHOTS at oceania
+  player: a copy of Player_A1 at (54.6, 17.6), 2.49 m tall
+  umpire-new: umpire-chair-umbrella at (56.2, 20.0), 2.05 m across, 3.60 m tall
+  -> 11m-umpire-chair-old-new.png
+  player2: a copy of Player_A1 at (60.6, 26.0), 2.49 m tall
+  towel-palm-ball: beach-towel-palm-ball at (59.7, 27.6), 1.80 m across, 2.61 m tall
+  towel-stripes: beach-towel-stripes at (61.6, 27.6), 1.80 m across, 0.06 m tall
+  -> 11m-towels-old-new.png
+  player3: a copy of Player_A1 at (71.6, 27.8), 2.49 m tall
+  food-stall: thatched-food-stall at (74.6, 28.6), 5.96 m across, 3.20 m tall
+  -> 11m-food-stall-beside-bar.png
+
+VENUE SHOTS at oceania
+  old-towel-1: a copy of tripo_convert_250a9b7e-9be4-4b28-8130-e3d0822ab054 at (27.5, 2.0), 0.80 m tall
+  old-towel-2: a copy of tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674 (3) at (29.3, 2.0), 0.98 m tall
+  new-towel-palm-ball: beach-towel-palm-ball at (31.3, 2.0), 2.61 m across, 0.58 m tall
+  new-towel-stripes: beach-towel-stripes at (33.4, 2.0), 1.80 m across, 0.06 m tall
+  player: a copy of Player_A1 at (30.4, 4.2), 2.49 m tall
+  -> 11m-towels-old-new.png
+  -> 11m-towels-old-new-match.png
+

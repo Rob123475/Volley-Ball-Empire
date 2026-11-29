@@ -153,6 +153,7 @@ Brief: `docs/update-1.2/UNITY-REBUILD-BRIEF.md`. Plan: `docs/update-1.2/PLAYABLE
 
 | Item | State | Proof | Commit |
 |---|---|---|---|
+| 11b-11o The snag list (29 Nov) | Done in all six venues (11g on hold, as Rob said): the clear zone empty, the cameras framed by calculation with the camera pill, the VIP tent at real size, the band at the north end with 21 listeners, Rob's commentary stand (all three fit), the cart alone, nothing through anything, the signs, the Manual badge on one line, warmer cleaner sunsets, beach clothes only, Rob's new models judged (chair, juice bar, towels in), 37 pieces at real size, the mascots | `proof/11b` to `proof/11o`; the real app at four sizes `proof/11c/` | Unity `5ba7f1c3` (pushed), `7dae8433` (local: LFS budget) |
 | 11a Headroom found and spent (29 Nov) | Done: measured in the real app (2560 x 1440, vsync off): demo 4 drew at Mobile quality and was CPU-bound on draws; merged (766 to 243 draws, shadows 733 to 112); WebGL now High (full resolution, 4x MSAA, 4096 shadow, aniso, later LODs) at no cost over Low; Settings Graphics High/Medium/Low; textures near the court 2048, ball and VIP tent 4096; worst 95th 35 to 17.5 ms; Tripo triangle table | `proof/11a/` | Unity `1376035d`, game (this commit) |
 | ai club economy set-up (29 Nov) | Done, PASS: the suite's club signs a free agent while fewer than two can play (Rob's ruling); 22/22 alone, 8 signings in 30 seasons, the manager never sacked | `proof/harness-29nov/ai-club-economy-signs-when-short.log` | game (this commit) |
 | Full harness after 9, 5 and 10 (29 Nov) | Two of three runs: 142/144 on `61fd2a6b`, **143/144** on `bc60e77a`; each failure passed alone (ai club economy failed alone too, then passed in run 2: a gap in its set-up, explained, not changed) | `proof/harness-29nov/` | game (this commit) |
@@ -2376,3 +2377,65 @@ Rob's order: 11a first, then the rest of section 11, then all of section 12, the
 | palms (Rob's two) | 1.9 million each | 29,904 (far: 9,992) | as now | **no gain:** the cut copies already hold the shape; 452 of them |
 | hotels (seaside, luxury) | 17,280 to 17,634 | as sent | 40,000 if they are to be seen close | at 87 m and more they read as boxes; the texture matters more |
 | beach house (Hawaii pack) | 1.4 million (pack) | 89,306 (far: 43,567) | (not Tripo) | |
+
+### 11b to 11o: the snag list, in all six venues
+
+The island's kit is dressed by `VenueDress` and copied to the five continents by `VenueContinents`, so every item below is in all six venues. Two passes run at the end of both, in `ClearZone`: 11b's clear zone and 11h's "nothing through anything".
+
+**11b, the clear zone.** Nothing stands within 6 m of the lines now but the net, its posts, the umpire's chair, the ball racks, the sponsor boards and the stands (`proof/11b/clear-zone.txt` before, `clear-zone-after.txt` after):
+- **Before:** on the island, 19 things inside it: the VIP tent on the sideline, four corner flags on the lines, towels, chairs and an umbrella 2.7 to 5.7 m out.
+- **After: none in any venue.** Each was moved straight out from the court's nearest edge to 6.5 m. The scene's 18 inside are the courtside sponsor boards, which stay.
+
+**11c, the cameras.** Every fixed view is now framed by calculation (`CourtCamera.Framed`): it looks at the court's centre, from its own bearing and height angle, with a longer lens (36 to 40 degrees, was 55 to 60), and stands back exactly as far as the court, its run-off (1.5 m behind each baseline, 1 m beside each sideline) and the antennas need to fit in 92% of the picture at the window's shape. It is worked out again whenever the window changes shape. So the court is in the middle of every fixed view at every size, and as large as the lens allows.
+- **The camera pill** (`CameraPill`, top right under the weather, clear of the score and the boosts): a camera icon, left and right arrows stepping through every view (the TV camera, then the six Game views, round and round), the view's name, and zoom out and in (1x, 2x, 4x). The keys and pad buttons for each are shown under it, for whichever was used last: D-pad left and right step the views, LT / RT (L2 / R2) zoom, V (L3) still switches TV and Game, 1 to 6 still pick a view. The view is remembered by the page as before; the zoom now too. It replaces the 1x / 2x / 4x buttons.
+- Proof in the real app at 1280 x 720, 1920 x 1080, 2560 x 1440 and 2276 x 1424: `proof/11c/`: at each size a played exhibition (person 1 on the keyboard), a picture at the first serve, each fixed view and the TV look (`<size>-{serve,view1..view6,tv}.png`), and the court's log for each (`court-screen.txt`).
+
+**11d, the VIP tent.** A real marquee's size: about 5 m across (6.4 m measured across its box, as it is turned to face the court), 3.9 m to the peak (was 9.5 m across and 7.5 m tall, its deck on the sideline). At the south end, off to the stands' side, **16.1 m from the lines**, facing the court, out of the middle of every fixed view.
+- **Rob's green tent, the same shot** (`proof/11d/11d-vip-white-clear.png`, `11d-vip-green-clear.png`): at 4 m to its peak it is 8.7 m across, a wide low canopy, and its baked shading is blotchy. **The white one is used** (it looks right at the new size and keeps the VIP banner); the green one is on file (`Reduced/vip-tent-green.prefab`).
+
+**11e, the band.** The stage is at the north end, 40 m from the court's centre (was off to the north-east), square to the court: the TV look and the view from behind your baseline both look that way, and it is in the TV look's background (`proof/11e/11e-oceania-tv.png`).
+- **Three rows of the band's audience** in front of it, 21 people with their backs to the court, from the crowd's own people in beach clothes: they clap and cheer while a song plays and stand easy between songs (`Crowd.Listeners`, `BandStage`; the court logs "[Band] 21 people in front of the stage").
+
+**11f, the commentary stand.** Rob's model (a raised timber platform under a pitched roof, steps up the side) in the tent's place, 5 m to the ridge. **The platform is 1.96 m up and 5.1 m across: all three commentators fit at the desk** (`proof/D1/venue-dress.txt`, `proof/11f/11f-commentary-stand.png`). The recoloured lifeguard tower is no longer placed; its files stay. The scaffolding tower stays switched off.
+
+**11g, the food van:** on hold, as Rob said; the old van stays. In 11a's table: **send it at 80,000 triangles**. For when it comes: a cream roof, the stripes on the awning only.
+
+**11h, nothing through anything.** The palm through the ice-cream cart is gone; the cart stands alone (`proof/11f/11h-cart-alone.png`). Every pair of props whose footprints overlap is pulled apart, the smaller moving (deck chairs off umbrella poles, a flag off a chair, the surf rack off a palm). Landforms built from pieces pressed together on purpose (headlands, the sugarloaf, the cove's arms, the pier) and buildings are left as they are.
+
+**11i, the signs** (`proof/11i/11i-signs-before-after.jpg`, the same camera before and after):
+- **The kiosk:** the wordmark on the kiosk's own navy, with a gold edge like its trim and a thin cream line inside it (was a white board, grey in the eave's shade).
+- **The cart:** the cart's cream with a blue edge like its awning's stripes, "Ice Cream" in the cart's red, italic with a white outline, on one line, clear of the cones the model carries.
+- **The signpost:** a wooden arrow among its wooden arrows, sun-faded planks with a painted edge and teal lettering (was a yellow oval in plain red).
+- Each is lit as its object is (only a touch of its own light, was a strong glow) and set flush (8 mm off the fascia, was 25 mm).
+
+**11j, the cut-off label.** The only label on the court that reads "you: name" is the Manual badge ("MANUAL · you: Annika Bauer · Tab: Auto"). Its box was a fixed 430 wide with word wrap on: a long name, or the pad's longer "View / Share", wrapped it out of its 30-high box and cut its first line. It is now one line, its box as wide as its words. Checked at the four sizes in the real app, with every other label on the court (`proof/11c/`).
+
+**11k, sunsets.** The sun 12 degrees up (was 7) in a pale gold (was a deep orange), the ambient light a neutral warm grey (was red-brown from sky, horizon and ground alike). Warm and low, with the lines near white and skin and swimwear readable: `proof/11k/11k-sunset-before-after.jpg`, all six venues, the same shot before and after.
+
+**11l, beach clothes only.** Out of the crowd's people: the 12 business suits and 23 more whose fronts are office or cold-weather wear (dress shirts and ties, blouses and skirts, long sleeves, plaid shirts, jackets, cardigans). Left: 42 people in T-shirts, tops, dresses, shorts and swimwear (`proof/11l/beach-wear.txt`, the sheet of every outfit `crowd-people.png`, the stands after `proof/11e/11e-oceania-crowd.png`). The band (performers) and the commentators keep theirs.
+
+**11m, Rob's new models** (`proof/11m/`, each beside what it would replace and a player at real size), his rule applied:
+| Model | Verdict | Done |
+|---|---|---|
+| commentary stand | Rob's order | in (11f) |
+| green VIP tent | worse: wide, low, blotchy | on file (11d) |
+| umpire's chair with umbrella | **better**: blue and white, a ladder, a "Beach Volleyball" panel (the old one is a plain yellow ladder) | **in**: the old one's renderers off (its keep-out box kept), the umpire moved down 0.58 m to the new seat (2.30 m up) |
+| thatched food stall | **better** than the tiki bar: "Juice Bar" over a counter of juice dispensers | **in as the juice bar** (the tiki bar on file) |
+| towel, blue and orange with a palm and a ball | **better** (the old ones are grey and blotchy); it was sent standing up, so it is laid flat | **in**, turn about with the next |
+| towel, green, white and red stripes | **better** | **in**: the island's 16 old towels replaced |
+- `sign-panel-palm-and-ball.zip` is byte for byte the palm-and-ball towel. **I could not delete it** (deleting a file of Rob's was refused): Rob, it is safe to delete.
+
+**11n, real sizes** (`proof/11n/scale-sheet-before.png` and `-after.png`: every kind of prop and building in the island's kit beside a 1.79 m player, its width and height, what the real thing measures, red where it is more than a third off):
+- **Fixed, 37 of the island's own pieces** placed at the 0.98 m Tripo exports at, or otherwise off: palms (0.98 and 3.93 m, now 7 m like the island's others), surfboards (0.19 to 0.98 m, now 2.1 m), beach flags (1.47 m, now 3 m), deck chairs (0.52 m, now 0.9 m), the old signpost (3.92 m, now 2.6 m), a towel (0.98 m long, now 1.8 m).
+- **The gulls** 0.54 m to 0.35 m standing.
+- **Right as they were:** the kit's own props (the cart 2.2 m, kiosk 3 m, T-shirt shop 2.8 m, VIP tent 3.9 m, stand 5 m, stage 5.1 m, lifeguard tower 4 m, drinks 0.18 to 0.25 m), and the surf rack (2.2 m: it holds boards upright).
+- **For Rob to rule on:** none left more than a third off.
+
+**11o, the mascots, Sunny and Bump** (`proof/11o/mascot-setup.txt`, `proof/11e/11e-oceania-mascots-*.png`):
+- **Both rigs convert to Humanoid** (52 bones mapped each), and both carry animations of their own, which are used where they fit: Sunny's look-around (idle), greet (wave), clap and dance; Bump's relaxed stand (idle), greet (wave), cheer and dance. The shared clips (Citizens Pro's) fill the rest.
+- 2 m tall, full detail (no lighter copy), on the crowd's side of the court outside the clear zone, one near each end.
+- **What they do:** wave through the walk-on, cheer a big point (an ace, a block, a kill) and clap the rest, dance now and then while the band plays, and stand easy between.
+- **Not built:** walking on with the players. They wave them on from their spots.
+- **A mascot is a data line and a folder:** `"mascots": ["sunny", "bump"]` in each venue's line of `venues.json`, and `Resources/Mascots/KEY/` with its prefab (`MascotSetup` makes it from a model).
+
+**Where section 11 is:** the Unity code is pushed (`5ba7f1c3`); the assets (`7dae8433`) and everything after them are committed in the Unity repo but **not pushed: GitHub's LFS budget on Rob's account is used up** (the push is refused for the LFS objects). For the same reason the game repo's commits leave out the rebuilt WebGL build and venue bundles (`public/unity-build/Build/*.data`, `*.wasm`, `StreamingAssets/Venues/*.bundle`), which stay changed in the working copy and in the packages. **Rob: raise the LFS budget (GitHub, Settings, Billing) and both repos push as they are.**
