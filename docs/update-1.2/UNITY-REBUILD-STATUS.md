@@ -153,6 +153,7 @@ Brief: `docs/update-1.2/UNITY-REBUILD-BRIEF.md`. Plan: `docs/update-1.2/PLAYABLE
 
 | Item | State | Proof | Commit |
 |---|---|---|---|
+| Full harness after 11 and 12 (30 Nov) | 143/144 on `4b0fff1c`, twice (run 2 started by mistake and stopped, counted); the one failure both times is one check in ai injuries (an AI club's wage for an injured free agent against her rating after training), which passes alone 16/16 twice; not changed, Rob's call | `proof/harness-30nov/` | none |
 | Frame budget and demo 5 (30 Nov) | Done: 12a's packages ran view 1 at 20 ms; bisected to 11e's band (307,000 skinned vertices on one thread), fixed with a still copy beyond 30 m; demo 5 at 8.7-13.5 ms median, 14.1-16.5 ms 95th in all 24 runs. **1.2.0-demo5 built and installed**: Rob's demo save aside and back byte for byte (220 files); install test 25/26 (the fail: the uninstaller's empty folder); the live save only fingerprinted, unchanged | `proof/demo5/` | Unity `745e1fe0`, `cbea76d5` (local: LFS budget) |
 | 12d The asset report (30 Nov) | Done: 68 assets with pictures, worst first (2 fail, 18 fix, 48 good), triangles sent and drawn, what to push each to, textures, replacements; the frame budget left | `docs/update-1.2/ASSET-REPORT.md`, `proof/12d/` | Unity `6e7ca5cb` (QualitySurvey -pictures, local) |
 | 12e How far the WebGL route goes (29 Nov) | Report only, nothing started: the one-thread limit, ANGLE's cost per draw, no compute; what is left on this route (baked light, reflection probes, better art); the native court's work, risks, download and Steam; a two-day spike recommended | status, 12e | none |
@@ -2563,3 +2564,9 @@ Ranked by how much of the screen each would change. Price, Unity version and ren
   - **the real game's save folder, the two old folders, the Steam install and the uninstall entries byte for byte unchanged.**
 - **The live save was not copied.** The played match ran on a copy of a test save made by the 27 Nov install test (Rob's own demo save has no career yet). The live save was only read for its fingerprint, which is unchanged (`d9965b78...`).
 - Rob's checklist: `docs/update-1.2/DEMO-CHECKLIST.md`.
+
+### Full harness after sections 11 and 12 (30 Nov): 143/144, twice
+
+Three runs were allowed. **Run 1 on `4b0fff1c`: 143 of 144 suites passed** (`proof/harness-30nov/run1-suites.txt`). **Run 2 was started by mistake** (a search picked the whole harness instead of one suite) and stopped after about 10 minutes, with no result; it is counted against the three. **Run 3 on the same commit: 143 of 144 again** (`run3-suites.txt`).
+- **The one failure, both times, is the same single check in `ai injuries`** (section 5, "a long-injured AI senior at renewal is released"): another AI club signed her at $7,492 a month, and the check wanted half her rating's wage, $7,909.50 (rating wage $15,819). The same numbers in both full runs. **Alone the suite passes, 16 of 16, twice** (`ai-injuries-alone-1.txt`, `-2.txt`).
+- **Why, most likely:** the check prices her at her rating after the week's AI training, while the club paid half the wage of her rating before it ($7,492 is exactly half of $14,984). So the check depends on whether that week's training raised her rating. Nothing in sections 11 and 12 touches the game's code or this suite (Unity, the docs and the proof scripts only). **Not changed: Rob's call** whether the check should price her at her rating when she was signed.

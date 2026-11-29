@@ -1,0 +1,145 @@
+  PASS  guard self-test          2.4s
+  PASS  schema drift             1.8s
+  PASS  reference data backfill  1.9s
+  PASS  reference data update    2.9s
+  PASS  reference data new players 3.5s
+  PASS  save folder migration    1.6s
+  PASS  wal checkpoint on shutdown 0.8s
+  PASS  unity match-state payload 1.4s
+  PASS  unity career scoping     1.8s
+  PASS  migration fixtures       20.6s
+  PASS  fresh install            2.7s
+  PASS  fixture transaction      1.0s
+  PASS  career difficulty        2.1s
+  PASS  board review             62.6s
+  PASS  world tour competitors   32.8s
+  PASS  world tour byes          48.5s
+  PASS  all-star removed         2.5s
+  PASS  olympic qualification    13.2s
+  PASS  starting contracts       1.7s
+  PASS  contract renewal         2.1s
+  PASS  empty squad forfeit      13.4s
+  PASS  injuries and fitness     12.3s
+  PASS  season trophies          140.8s
+  PASS  invented content removed 12.1s
+  PASS  dashboard standing       23.1s
+  PASS  career ends              2.6s
+  PASS  olympic tournament       123.7s
+  PASS  academy intake           212.1s
+  PASS  academy cap and wages    96.4s
+  PASS  wizard career economy    4.6s
+  PASS  calendar tick            0.1s
+  PASS  music playlist           0.0s
+  PASS  reference corrections    1.8s
+  PASS  contract terms           7.5s
+  PASS  retirement               44.4s
+  PASS  youth rebirth            957.6s
+  PASS  graduates                47.4s
+  PASS  hall of fame             141.3s
+  PASS  achievement ipc          9.2s
+  PASS  economy                  397.2s
+  PASS  job market               126.3s
+  PASS  season phase             1.8s
+  PASS  club kits                9.4s
+  PASS  pool skin tones          11.3s
+  PASS  watched match            10.2s
+  PASS  staff bonuses            4.6s
+  PASS  staff name sync          1.5s
+  PASS  facility upgrades        3.1s
+  PASS  club picker budget       9.2s
+  PASS  facility names           1.9s
+  PASS  facility benefits        4.4s
+  PASS  match day box            8.0s
+  PASS  currency                 2.4s
+  PASS  next match               22.9s
+  PASS  one set of odds          10.0s
+  PASS  boosts                   1.5s
+  PASS  watched result           9.7s
+  PASS  played match             62.3s
+  PASS  presentation             0.2s
+  PASS  court finish             0.1s
+  PASS  court page               0.0s
+  PASS  pause after match        8.7s
+  PASS  dashboard fresh          8.7s
+  PASS  finances ledger          1.0s
+  PASS  injured match player     7.6s
+  PASS  player market            46.3s
+  PASS  staff slots              1.4s
+  PASS  staff scouting           47.7s
+  PASS  training and youth       7.0s
+  PASS  training days            3.1s
+  PASS  club pages               7.5s
+  PASS  achievements 29          10.7s
+  PASS  manager records          1.0s
+  PASS  manager profile          0.9s
+  PASS  real world dates         1.8s
+  PASS  commentary she           0.1s
+  PASS  clock refresh            0.0s
+  PASS  staff labels             0.1s
+  PASS  market order             0.1s
+  PASS  nationality countries    2.9s
+  PASS  youth market             9.9s
+  PASS  scouting missions        2.4s
+  PASS  transfer fee             1.4s
+  PASS  staff contracts          11.9s
+  PASS  ledger words             4.1s
+  PASS  round numbers            11.3s
+  PASS  sponsor badge            0.0s
+  PASS  achievement progress     0.1s
+  PASS  youth loans              15.1s
+  PASS  ai club economy          1762.2s
+  PASS  money pass               4.1s
+  PASS  runner-up prize          12.1s
+  PASS  youth ratings            9.8s
+  PASS  youth wages              3.8s
+  PASS  youth contract box       1.6s
+  PASS  workload window          0.9s
+  PASS  game dates               0.1s
+  PASS  highest balance          11.3s
+  PASS  staff portraits          0.2s
+  PASS  player pictures          54.9s
+  PASS  ai buyable               50.7s
+  PASS  ai job market            117.6s
+  PASS  staff injuries           235.2s
+  PASS  manager faces            48.0s
+  PASS  ai training              171.6s
+  PASS  salary cap               3.5s
+  PASS  day1 draft               2.7s
+  PASS  ai staff                 69.3s
+  FAIL  ai injuries              15.8s
+  PASS  scouting history         3.8s
+  PASS  preseason camp           69.4s
+  PASS  difficulty               12.9s
+  PASS  settings                 0.2s
+  PASS  staff portrait install   2.8s
+  PASS  injury treatment         3.3s
+  PASS  reconstruction           1.5s
+  PASS  staff roles              3.4s
+  PASS  injured list             1.8s
+  PASS  clubs page               10.4s
+  PASS  transfer window          47.4s
+  PASS  counter offer            4.3s
+  PASS  perks                    2.5s
+  PASS  youth deals              3.0s
+  PASS  calendar rules           1.4s
+  PASS  scouting limit           3.5s
+  PASS  staff budget             9.2s
+  PASS  junior medics            1.7s
+  PASS  season one tiers         17.3s
+  PASS  new seniors              42.9s
+  PASS  trademark renames        1.8s
+  PASS  flags                    0.2s
+  PASS  ai market limits         124.9s
+  PASS  nations cup              132.7s
+  PASS  ceremonies               131.8s
+  PASS  pool names               47.9s
+  PASS  contract rules           7.2s
+  PASS  ai market                223.0s
+  PASS  squad policy             102.1s
+  PASS  store                    2.0s
+  PASS  online scaffold          3.1s
+  PASS  exhibition               1.3s
+  PASS  commentary team          7.3s
+  PASS  gameplay smoke           39.5s
+  PASS  season rollover          2287.3s
+  HARNESS FAILED: ai injuries
