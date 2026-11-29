@@ -1,0 +1,126 @@
+source	where	instances	nearest_m	sent_tris	drawn_tris_by_lod	textures
+Library/unity default resources	scene oceania north_america south_america europe asia africa_middle_east	800	0.0	0	L0:832	BaseMap.jpg,kiosk-sign.png,ice-cream-board.png,sand-and-surf.png
+Assets/my assets/Environment/ball/tripo_convert_12743fa7-8708-4a36-9a84-3f527b047c88.fbx	scene	1	0.4	19370	L0:19370	beachvolleyballball3dmodel_basecolor.JPEG,beachvolleyballball3dmodel_normal.JPEG
+(built in the scene) TextMeshPro Mesh	scene	4	4.4	0	L0:0	LiberationSans SDF.asset
+Assets/IdaFaber/Meshes/Girl/SK_BeachGirl_05.fbx	scene	64	4.4	90476	L0:30378	T_HEAD_F_BaseColor_16_04.png,T_EYES_BaseColor_15.png,T_EYES_Normal_01.png,T_EYES_Gloss.png,T_HAIR_WAVY_Wind.png,T_HAIR_STRAIGHT_wind.png,T_EYES_MaskMap.png,T_Placeholder_01.png,T_Placeholder_02.png,T_EYES_Emissive_02.png,T_EYES_PupilAtlas.png,T_EYES_MatID.png,T_LASHES_BaseColor_01.png,T_HEAD_Normal_01.png,T_HEAD_MetallicSmoothness.png,T_HEAD_F_MaskMap.png,T_HEAD_SSS.png,T_HEAD_Normal_01_aegyosal.png,T_HEAD_Mask_Blood_02.png,T_HEAD_Mask_Dirt_02.png,T_Placeholder_03.png,T_HEAD_MatID.png,T_SKIN_Normal_02.png,T_BG_BIKINI_SET_02_BaseColor_09.png,T_BODY_F_UPD_BaseColor_01.png,WR_SK_BG_BRACELET_02_grey.png,T_BG_ACCESSORIES_Normal.png,WR_SK_BG_EARRINGS_grey.png,T_HAIR_WAVY_alpha_2.png,T_HAIR_WAVY_Normal.png,T_HAIR_WAVY_ambient.png,T_HAIR_WAVY_Root.png,WR_SK_BG_LEG_ACS_01_grey.png,WR_SK_BG_NECKLACE_02_grey.png,WR_SK_BG_SHOES_02_grey.png,T_BG_SHOES_Normal.png
+Assets/IdaFaber/Meshes/Girl/SK_BeachGirl_AllPartsTogether.fbx	scene	64	4.5	249222	L0:11144	WR_SK_BG_HAT_grey.png,T_BG_HAT_Normal.png,WR_SK_BG_SUNGLASSES_grey.png,T_BG_SUNGLASSES_Normal.png,T_BG_SUNGLASSES_Opacity.png,WR_SK_BG_SHOES_01_grey.png,T_BG_SHOES_Normal.png,WR_SK_BG_BRACELET_01_grey.png,T_BG_ACCESSORIES_Normal.png,WR_SK_BG_NECKLACE_01_grey.png,WR_SK_BG_LEG_ACS_02_grey.png,T_HAIR_WAVY_alpha_2.png,T_HAIR_WAVY_Normal.png,T_HAIR_WAVY_ambient.png,T_HAIR_WAVY_Root.png,T_HAIR_WAVY_Wind.png,T_BG_BIKINI_SET_01_BaseColor_03.png,T_BG_BIKINI_SET_01_Normal.png,T_BG_BIKINI_SET_01_MetallicSmoothness.png,T_BG_BIKINI_SET_01_MaskMap.png,T_Placeholder_01.png,T_Placeholder_02.png,T_BG_BIKINI_SET_03_BaseColor_14.png,T_BG_BIKINI_SET_03_Normal.png,T_BG_BIKINI_SET_03_MetallicSmoothness.png,T_BG_BIKINI_SET_03_MaskMap.png,T_BG_SWIMSUIT_01_BaseColor_03.png,T_BG_SWIMSUIT_01_Normal.png,T_BG_SWIMSUIT_01_MetallicSmoothness.png,T_BG_SWIMSUIT_01_MaskMap.png,T_BG_SWIMSUIT_02_BaseColor_02.png,T_BG_SWIMSUIT_02_Normal.png,T_BG_SWIMSUIT_02_MetallicSmoothness.png,T_BG_SWIMSUIT_02_MaskMap.png,T_BG_SWIMSUIT_03_BaseColor_06.png,T_BG_SWIMSUIT_03_Normal.png,T_BG_SWIMSUIT_03_MetallicSmoothness.png,T_BG_SWIMSUIT_03_MaskMap.png
+Assets/Volleyball_Set_1/Mesh/SM_basket_balls_volleyball_2.FBX	scene	1	4.8	72636	L0:72636	
+Assets/Volleyball_Set_1/Mesh/SM_basket_balls_2.FBX	scene	1	4.9	2076	L0:2076	
+Assets/Volleyball_Set_1/Mesh/SM_rack_balls_Volleyball_1.FBX	scene	1	5.3	26052	L0:26052	T_rack_balls_1_OLD_BaseColor.png,T_rack_balls_1_OLD_Normal.png,T_rack_balls_1_OLD_RoughnessMetallic.png,T_rack_balls_1_OLD_Occlusion.png,T_volleyball_ball_1_OLD_BaseColor.png,T_volleyball_ball_1_OLD_Normal.png,T_volleyball_ball_1_OLD_RoughnessMetallic.png,T_volleyball_ball_1_OLD_Occlusion.png,T_volleyball_ball_2_OLD_BaseColor.png,T_volleyball_ball_2_OLD_Normal.png,T_volleyball_ball_2_OLD_RoughnessMetallic.png,T_volleyball_ball_2_OLD_Occlusion.png,T_volleyball_ball_3_OLD_BaseColor.png,T_volleyball_ball_3_OLD_Normal.png,T_volleyball_ball_3_OLD_RoughnessMetallic.png,T_volleyball_ball_3_OLD_Occlusion.png,T_volleyball_ball_4_OLD_BaseColor.png,T_volleyball_ball_4_OLD_Normal.png,T_volleyball_ball_4_OLD_RoughnessMetallic.png,T_volleyball_ball_4_OLD_Occlusion.png
+Assets/Volleyball_Set_1/Mesh/SM_rack_balls_1.FBX	scene	1	5.4	3372	L0:3372	T_rack_balls_1_OLD_BaseColor.png,T_rack_balls_1_OLD_Normal.png,T_rack_balls_1_OLD_RoughnessMetallic.png,T_rack_balls_1_OLD_Occlusion.png
+Assets/my assets/Environment/Banner 1/tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6.fbx	scene	6	5.7	8	L0:8	beachvolleyballbanner3dmodel_basecolor.JPEG,beachvolleyballbanner3dmodel_normal.JPEG
+Assets/my assets/Environment/advertising+banner+3d+model/tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f.fbx	scene	6	5.9	8	L0:8	advertisingbanner3dmodel_basecolor.JPEG,advertisingbanner3dmodel_normal.JPEG
+Assets/my assets/Environment/ref chair2/tripo_convert_09f5a182-4238-42f3-96e5-e68822fb3ecb.fbx	scene	1	6.0	17230	L0:17230	lifeguard_chair_3d_model_basecolor.JPEG,lifeguard_chair_3d_model_normal.JPEG
+Assets/PolyPeople_Swimwear_Lite/Meshes/Swimwear_Female_YoungAdult.fbx	scene	1	6.1	570	L0:570	Swimwear_BaseColorA.png
+Assets/Stadium Crowd Generator/Models/Seat.fbx	scene oceania north_america south_america europe asia africa_middle_east	222	7.6	66	L0:66	
+Assets/Stadium Crowd Generator/Models/Rail.fbx	scene	52	7.7	72	L0:72	
+Assets/Stadium Crowd Generator/Models/Step.fbx	scene	24	7.9	8	L0:8	DarkWood.jpg
+Assets/my assets/Environment/flag+on+beach+3d+model (1)/tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891.fbx	oceania	11	8.7	19100	L0:19100	flag_on_beach_3d_model_basecolor.JPEG,flag_on_beach_3d_model_normal.JPEG
+Assets/my assets/Environment/timex+watch+banner+3d+model/tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7.fbx	scene	6	8.9	8	L0:8	timexwatchbanner3dmodel_basecolor.JPEG,timexwatchbanner3dmodel_normal.JPEG
+Assets/my assets/Environment/beach+chair+3d+model (1)/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235.fbx	oceania	8	9.0	18598	L0:18598	beach_chair_3d_model_basecolor.JPEG,beach_chair_3d_model_normal.JPEG
+Assets/my assets/Environment/towel 1/tripo_convert_250a9b7e-9be4-4b28-8130-e3d0822ab054.fbx	oceania	8	9.8	19173	L0:19173	beach_towel_3d_model_basecolor.JPEG,beach_towel_3d_model_normal.JPEG
+Assets/Stadium Crowd Generator/Models/Beam Set.fbx	scene	28	10.3	8	L0:8	DarkWood.jpg
+Assets/Stadium Crowd Generator/Models/Plank.fbx	scene	12	10.5	12	L0:12	Wood.png
+Assets/my assets/Environment/beach+towel+3d+model (1)/tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674.fbx	oceania	9	12.0	18674	L0:18674	beach_towel_3d_model_basecolor.JPEG,beach_towel_3d_model_normal.JPEG
+Assets/my assets/Props 1.2/vip-tent/vip-tent-squared.asset	oceania north_america south_america europe asia africa_middle_east	6	12.2	61196	L0:61196	30dd4107-743d-4955-b1f0-c88dac6693fd_basecolor.jpg,30dd4107-743d-4955-b1f0-c88dac6693fd_normal.jpg
+Assets/my assets/Props 1.2/vip-tent/tripo_convert_9fb0abe2-62bd-4db3-9040-4b69aa65bd4d.fbx	oceania north_america south_america europe asia africa_middle_east	0	12.2	61196	L1:19666	30dd4107-743d-4955-b1f0-c88dac6693fd_basecolor.jpg,30dd4107-743d-4955-b1f0-c88dac6693fd_normal.jpg
+Assets/BeachyPropsPack_V1/Meshes/SM_Wooden_Beach_Table.fbx	oceania north_america south_america europe asia africa_middle_east	12	14.0	2576	L0:2576	T_Wooden_Beach_Table_BC.png,T_Wooden_Beach_Table_N.png,T_Wooden_Beach_Table_MaskMap.png
+Assets/my assets/Environment/food van/tripo_convert_54222dbd-c0fa-4475-9f26-65f5c97272e7.fbx	oceania north_america south_america europe asia africa_middle_east	6	14.4	16177	L0:16177	beach_vendor_cart_3d_model_basecolor.JPEG,beach_vendor_cart_3d_model_normal.JPEG
+Assets/my assets/Props 1.2/tshirt-shop/tripo_convert_4ab19055-477a-495f-925c-a5667ced95c7.fbx	oceania north_america south_america europe asia africa_middle_east	6	14.8	33622	L0:33622,L1:14896	beach_t-shirt_shop_3d_model_basecolor.jpg,beach_t-shirt_shop_3d_model_normal.jpg
+Assets/my assets/Environment/Reduced/lifeguard-tower_LOD0.asset	oceania north_america south_america europe asia africa_middle_east	6	14.9	19940	L0:19940	commentary-tent_basecolor.png,18ada4e0-8a59-4ac7-8154-cffd4227d48b_normal.jpg
+Assets/my assets/Environment/scaffolding+tower+3d+model/tripo_convert_1d5161d4-eae0-4492-a0df-1c3fe6f45afe.fbx	oceania north_america south_america europe asia africa_middle_east	6	14.9	15714	L0:15714	scaffoldingtower3dmodel_basecolor.JPEG,scaffoldingtower3dmodel_normal.JPEG
+Assets/Beach Pack/Models/Beach_Umbrella.fbx	scene	1	15.5	824	L0:824	Beach_Umbrella_Normal.png,Beach_Umbrella_Metallic.png,Beach_Umbrella_Roughness.png
+Assets/my assets/Environment/umbrella/tripo_convert_1fbd7ae5-f6aa-4b87-b705-f5cd0085339d.fbx	oceania europe	13	16.3	18998	L0:18998	rainbow_beach_umbrella_3d_model_basecolor.JPEG,rainbow_beach_umbrella_3d_model_normal.JPEG
+Assets/my assets/Environment/palm22/tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd.fbx	oceania south_america africa_middle_east	452	18.4	1886199	L0:29904,L1:9992	palm_tree_3d_model_Clone1_basecolor.JPEG,palm_tree_3d_model_Clone1_normal.JPEG
+Assets/my assets/Environment/signpost/tripo_convert_b5df6070-8056-4e38-9e75-bf2ee7ac4dfb.fbx	oceania	1	19.2	18924	L0:18924	beachsignpost3dmodel_basecolor.JPEG,beachsignpost3dmodel_normal.JPEG
+Assets/my assets/Props 1.2/seagull/tripo_convert_d006b522-877f-42bb-b4bc-1517e5ec071a.fbx	oceania north_america south_america europe asia africa_middle_east	36	19.3	8812	L0:8812	bf960c8c-43f9-4088-9771-765b52f89948_basecolor.jpg,bf960c8c-43f9-4088-9771-765b52f89948_normal.jpg
+Assets/my assets/Props 1.2/ice-cream-cart/tripo_convert_38b45732-5d5d-452b-95be-14d98cf40ddd.fbx	oceania north_america south_america europe asia africa_middle_east	6	19.4	32532	L0:32532,L1:9779	feebb31b-c787-482f-ae4b-cccfdb12aeeb_basecolor.jpg,feebb31b-c787-482f-ae4b-cccfdb12aeeb_normal.jpg
+Assets/my assets/Environment/palm1/tripo_convert_2629a417-d0a0-4be5-9804-774838909636.fbx	oceania	13	19.4	1944095	L0:29772,L1:9930	palmtree3dmodel_basecolor.JPEG,palmtree3dmodel_normal.JPEG
+Assets/my assets/Props 1.2/beach-signpost/tripo_convert_82e03cfd-721b-43ee-b1d8-888acd35754b.fbx	oceania north_america south_america europe asia africa_middle_east	6	19.9	18924	L0:18924	beach_signpost_3d_model_basecolor.jpg,beach_signpost_3d_model_normal.jpg
+Assets/my assets/Environment/Reduced/drink-cup_LOD0.asset	oceania north_america south_america europe asia africa_middle_east	18	22.5	1900	L0:1900	drink-cup-hue144.png,82f783e0-ffa5-4702-8b2b-e54082cc071b_normal.jpg
+Assets/my assets/Environment/Reduced/drink-jug_LOD0.asset	oceania north_america south_america europe asia africa_middle_east	18	22.5	1900	L0:1900	drink-jug-hue72.png,b9437cdb-554f-4b8e-abf7-9bc565574fa2_normal.jpg
+Assets/my assets/Environment/Reduced/drink-three_LOD0.asset	oceania north_america south_america europe asia africa_middle_east	18	22.5	1900	L0:1900	drink-three-hue216.png,15203b81-1de3-4aad-8bc1-ce3e5094facf_normal.jpg
+Assets/OlegWER/SceneProps/FBX/fbx.fbx	scene	12	22.7	1132271	L0:5616	
+Assets/my assets/Props 1.2/drink-bottle-pink/tripo_convert_e5d5b085-d05e-429a-ba68-fb9fbafc8323.fbx	oceania north_america south_america europe asia africa_middle_east	24	22.7	8956	L0:1400	778795b0-6513-4675-8d23-c7901ade5fe0_basecolor.jpg,778795b0-6513-4675-8d23-c7901ade5fe0_normal.jpg
+Assets/my assets/Props 1.2/bve-kiosk/tripo_convert_f57be11c-bd35-4fb0-9724-830b88fce11c.fbx	oceania north_america south_america europe asia africa_middle_east	6	23.6	8285	L0:8285	7cf48c3d-e325-45d7-822e-e0ddce3df4dc_basecolor.jpg,7cf48c3d-e325-45d7-822e-e0ddce3df4dc_normal.jpg
+Assets/my assets/Environment/surfboard 2/tripo_convert_3f8c16ef-3311-4b5a-8258-be4a2e4c92e1.fbx	oceania	5	24.4	17948	L0:17948	surfboard_3d_model_basecolor.JPEG,surfboard_3d_model_normal.JPEG
+Assets/my assets/Props 1.2/thatched-bar/tripo_convert_bb72ea72-1791-4ebd-ab8e-ab4501fc35b6.fbx	oceania north_america south_america europe asia africa_middle_east	6	24.9	8520	L0:8520	4881dfe0-df45-4e19-9584-2d402e3953a7_basecolor.jpg,4881dfe0-df45-4e19-9584-2d402e3953a7_normal.jpg
+Assets/my assets/Props 1.2/surfboard-upright-orange/tripo_convert_5a3a5ac6-df12-45a1-aa6d-8bea30960cd4.fbx	oceania north_america south_america europe asia africa_middle_east	6	25.0	17948	L0:17948	surfboard_3d_model_basecolor.jpg,surfboard_3d_model_normal.jpg
+Assets/my assets/Props 1.2/beach-chair/tripo_convert_ada6191e-d4f9-4310-8d89-86f22882ec4d.fbx	oceania north_america south_america europe asia africa_middle_east	30	25.4	17942	L0:17942	beach_chair_3d_model_basecolor.jpg,beach_chair_3d_model_normal.jpg
+Assets/my assets/Props 1.2/surfboard-rack/tripo_convert_81bd2888-1291-4bb5-80b7-5ff886c05505.fbx	oceania north_america south_america europe asia africa_middle_east	6	26.4	8354	L0:8354	8e9abdba-f4da-4598-8474-db4adde15ead_basecolor.jpg,8e9abdba-f4da-4598-8474-db4adde15ead_normal.jpg
+Assets/my assets/Environment/surfboard+3d+model/tripo_convert_1f969517-4466-4c36-9084-6584bf11fa71.fbx	oceania	5	27.0	17533	L0:17533	surfboard_3d_model_basecolor.JPEG,surfboard_3d_model_normal.JPEG
+Assets/my assets/Props 1.2/lifeguard-tower-yellow/tripo_convert_5fc32ce8-818f-4f60-b0ec-23b87ca66f1c.fbx	oceania north_america south_america europe asia africa_middle_east	6	29.4	61958	L0:19940	18ada4e0-8a59-4ac7-8154-cffd4227d48b_basecolor.jpg,18ada4e0-8a59-4ac7-8154-cffd4227d48b_normal.jpg
+Assets/my assets/Props 1.2/surfboard-lying-with-leash/tripo_convert_706fde71-12d2-4efa-a19d-8dc8411b1b04.fbx	oceania north_america south_america europe asia africa_middle_east	6	29.9	18688	L0:18688	surfboard_3d_model_basecolor.jpg,surfboard_3d_model_normal.jpg
+Assets/Models/TropicalIslandMesh.asset	oceania	2	32.4	7120	L0:7120	BaseMap.jpg
+Assets/MusicalInstrumentsPack/ModelsAndTextures/Monitor/Monitor.FBX	oceania north_america south_america europe asia africa_middle_east	12	37.2	612	L0:612	Monitor_D.tga
+Assets/Meshes/IslandRoad_DockToHotelMesh.asset	oceania	1	37.4	240	L0:240	BaseMap.jpg
+Assets/MusicalInstrumentsPack/ModelsAndTextures/Mic/Mic.FBX	oceania north_america south_america europe asia africa_middle_east	6	37.8	356	L0:356	Mic_D.tga
+Assets/MusicalInstrumentsPack/ModelsAndTextures/Stands/MicStand.FBX	oceania north_america south_america europe asia africa_middle_east	6	37.8	792	L0:792	MicrophoneAndMusicStand_D.tga
+Assets/Citizens PRO/Models/People 2.0/Female/casual20_f+/casual20_f.FBX	oceania north_america south_america europe asia africa_middle_east	6	38.2	5356	L0:5356	casual20_f_25.png,casual20_m_20_hair.tga
+Assets/UrsaAssets/MusicalBandAnimPack/Props/SM_Guitar.fbx	oceania north_america south_america europe asia africa_middle_east	12	38.8	4082	L0:4082	
+Assets/UrsaAssets/MusicalBandAnimPack/Props/SM_BassGuitar.fbx	oceania north_america south_america europe asia africa_middle_east	12	38.8	3928	L0:3928	
+Assets/UrsaAssets/MusicalBandAnimPack/Character/Armature.fbx	oceania north_america south_america europe asia africa_middle_east	24	38.9	47884	L0:47884	Armature_Body_AlbedoTransparency.tif,Armature_Body_Normal.tif,Armature_Body_MetallicSmoothness.tif,Armature_Arms_AlbedoTransparency.tif,Armature_Arms_Normal.tif,Armature_Arms_MetallicSmoothness.tif,Armature_Legs_AlbedoTransparency.tif,Armature_Legs_Normal.tif,Armature_Legs_MetallicSmoothness.tif
+Assets/Citizens PRO/Models/People 2.0/Male/casual12_m/casual12_m.FBX	oceania north_america south_america europe asia africa_middle_east	6	39.0	4898	L0:4898	casual12_m_30.png
+Assets/Citizens PRO/Models/People 2.0/Male/casual22_m/casual22_m.FBX	oceania north_america south_america europe asia africa_middle_east	6	39.0	4894	L0:4894	casual22_m_35.png
+Assets/LoafbrrAssets/Modular Stage/fbx/ModularStage.fbx	oceania north_america south_america europe asia africa_middle_east	18	39.5	256542	L0:42290	StageTrim_ORM_2K.png,StageTrim_Diffuse_2K.png,StageTrim_Normal_2K.png
+Assets/UrsaAssets/MusicalBandAnimPack/Props/SKM_DrumSet.fbx	oceania north_america south_america europe asia africa_middle_east	102	39.9	178198	L0:20480	
+Assets/UrsaAssets/MusicalBandAnimPack/Props/SM_Keyboard.fbx	oceania north_america south_america europe asia africa_middle_east	6	40.5	3920	L0:3920	
+Assets/UrsaAssets/MusicalBandAnimPack/Props/SM_DrumStick.fbx	oceania north_america south_america europe asia africa_middle_east	12	40.7	236	L0:236	
+Assets/Citizens PRO/Models/People 2.0/Female/casual09_f/casual09_f.FBX	oceania north_america south_america europe asia africa_middle_east	6	40.9	5618	L0:5618	casual09_f_25.png
+Assets/Citizens PRO/Models/People 2.0/Male/casual18_m/casual18_m.FBX	oceania north_america south_america europe asia africa_middle_east	6	41.0	4958	L0:4958	casual18_m_35.png
+Assets/MusicalInstrumentsPack/ModelsAndTextures/GuitarStack/GuitarStack.FBX	oceania north_america south_america europe asia africa_middle_east	24	41.2	3892	L0:3522	GuitarStack_D.tga
+Assets/Meshes/IslandPath_HotelToCourtMesh.asset	oceania	1	45.9	250	L0:250	BaseMap.jpg
+Assets/Beach - resort/Models/PalmTree.fbx	north_america asia	53	49.9	6088	L0:2152	palm.png
+Assets/Venues/north_america/BeachHouse/02_wood-2_LOD1.asset	north_america	0	63.7	722	L1:722	wood_1_albedo.tif,wood_1_normal.tif,wood_1_metallic.tif,wood_1_roughness.tif
+Assets/Venues/north_america/BeachHouse/02_wood-2_LOD0.asset	north_america	12	63.7	1436	L0:1436	wood_1_albedo.tif,wood_1_normal.tif,wood_1_metallic.tif,wood_1_roughness.tif
+Assets/Venues/north_america/BeachHouse/04_Material-001_LOD1.asset	north_america	0	63.8	526	L1:526	hay_albedo.tif,hay_normal.tif,plastic_normal.tif,plastic_roghness.tif
+Assets/Venues/north_america/BeachHouse/04_Material-001_LOD0.asset	north_america	12	63.8	1052	L0:1052	hay_albedo.tif,hay_normal.tif,plastic_normal.tif,plastic_roghness.tif
+Assets/Venues/north_america/BeachHouse/00_Material-002-Base-Color_LOD0.asset	north_america	12	65.3	76418	L0:76418	Material.001 Base Color.png
+Assets/Venues/north_america/BeachHouse/00_Material-002-Base-Color_LOD1.asset	north_america	0	65.3	37089	L1:37089	Material.001 Base Color.png
+Assets/Venues/north_america/BeachHouse/05_wood-3_LOD0.asset	north_america	12	65.3	680	L0:680	wood_1_albedo.tif,wood_1_normal.tif,wood_1_metallic.tif,wood_1_roughness.tif
+Assets/Venues/north_america/BeachHouse/05_wood-3_LOD1.asset	north_america	0	65.3	340	L1:340	wood_1_albedo.tif,wood_1_normal.tif,wood_1_metallic.tif,wood_1_roughness.tif
+Assets/Venues/north_america/BeachHouse/03_Nails_LOD1.asset	north_america	0	66.0	570	L1:570	wood_1_albedo.tif,wood_1_normal.tif,steel_albedo.tif,wood_1_metallic.tif,steel_normal.tif,steel_roughness.tif
+Assets/my assets/Environment/surfboard 3/tripo_convert_a5a391af-cf00-4c90-81d8-fedae86cd176.fbx	oceania	4	66.7	18688	L0:18688	surfboard_3d_model_basecolor.JPEG,surfboard_3d_model_normal.JPEG
+Assets/Venues/north_america/BeachHouse/01_wood_LOD1.asset	north_america	0	66.7	3950	L1:3950	wood_1_albedo.tif,wood_1_normal.tif,wood_1_metallic.tif,wood_1_roughness.tif
+Assets/Venues/north_america/BeachHouse/03_Nails_LOD0.asset	north_america	12	66.8	1138	L0:1138	wood_1_albedo.tif,wood_1_normal.tif,steel_albedo.tif,wood_1_metallic.tif,steel_normal.tif,steel_roughness.tif
+Assets/Venues/north_america/BeachHouse/01_wood_LOD0.asset	north_america	12	66.8	7936	L0:7936	wood_1_albedo.tif,wood_1_normal.tif,wood_1_metallic.tif,wood_1_roughness.tif
+Assets/Venues/north_america/BeachHouse/07_lamp_LOD0.asset	north_america	12	68.4	204	L0:204	plastic_normal.tif
+Assets/Venues/north_america/BeachHouse/07_lamp_LOD1.asset	north_america	0	68.4	102	L1:102	plastic_normal.tif
+Assets/Venues/north_america/BeachHouse/12_carpet_LOD0.asset	north_america	12	68.5	12	L0:12	carpet_albedo.png,carpet_normal.tif,carpet_roghness.tif
+Assets/Venues/north_america/BeachHouse/12_carpet_LOD1.asset	north_america	0	68.5	12	L1:12	carpet_albedo.png,carpet_normal.tif,carpet_roghness.tif
+Assets/Venues/north_america/BeachHouse/10_plastic-2_LOD1.asset	north_america	0	68.7	12	L1:12	plastic_normal.tif,plastic_roghness.tif
+Assets/Venues/north_america/BeachHouse/06_plastic_LOD0.asset	north_america	12	68.7	342	L0:342	plastic_normal.tif,plastic_roghness.tif
+Assets/Venues/north_america/BeachHouse/06_plastic_LOD1.asset	north_america	0	68.7	206	L1:206	plastic_normal.tif,plastic_roghness.tif
+Assets/Venues/north_america/BeachHouse/08_wood-4_LOD0.asset	north_america	12	68.8	30	L0:30	wood_1_albedo.tif,wood_1_normal.tif,wood_1_metallic.tif,wood_1_roughness.tif
+Assets/Venues/north_america/BeachHouse/08_wood-4_LOD1.asset	north_america	0	68.8	14	L1:14	wood_1_albedo.tif,wood_1_normal.tif,wood_1_metallic.tif,wood_1_roughness.tif
+Assets/Venues/north_america/BeachHouse/11_window_LOD1.asset	north_america	0	68.8	12	L1:12	
+Assets/Venues/north_america/BeachHouse/11_window_LOD0.asset	north_america	12	68.8	16	L0:16	
+Assets/IGBlocks/Pavilion/Models/Pavilion.FBX	europe asia africa_middle_east	36	69.1	11646	L0:11246	Wood_a.png,Wood_b.png,Roof.png,Wood_c.png
+Assets/Venues/north_america/BeachHouse/10_plastic-2_LOD0.asset	north_america	12	69.3	18	L0:18	plastic_normal.tif,plastic_roghness.tif
+Assets/my assets/Environment/palm11/palm tree 2.fbx	oceania south_america asia	524	71.0	1944095	L0:29772,L1:9930	palmtree3dmodel_basecolor.JPEG,palmtree3dmodel_normal.JPEG
+Assets/my assets/Environment/umbrella +chair/tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222.fbx	oceania	7	71.8	17942	L0:17942	beach_chair_3d_model_basecolor.JPEG,beach_chair_3d_model_normal.JPEG
+Assets/Venues/africa_middle_east/block-15x10x6.4_africa_middle_east.asset	africa_middle_east	3	74.5	10	L0:10	windows.png
+Assets/Venues/north_america/BeachHouse/09_cotton_LOD1.asset	north_america	0	74.7	12	L1:12	cotton_albedo.tif,cotton_normal.tif
+Assets/Venues/north_america/BeachHouse/09_cotton_LOD0.asset	north_america	12	74.8	24	L0:24	cotton_albedo.tif,cotton_normal.tif
+Assets/Beach - resort/Models/DeckChair.fbx	north_america	14	74.8	834	L0:834	DeckChair_DeckChair_AlbedoTransparency.png,DeckChair_DeckChair_Normal.png,DeckChair_DeckChair_MetallicSmoothness.png
+Assets/Beach - resort/Models/Umbrella.fbx	north_america	14	75.4	2864	L0:2864	Umbrella_Umbrella_AlbedoTransparency.png,Umbrella_Umbrella_Normal.png,Umbrella_Umbrella_MetallicSmoothness.png
+Assets/Beach - resort/Models/Longboard.fbx	north_america	7	76.1	575	L0:575	LongBoard_Arrow_tex_AlbedoTransparency.png,LongBoard_tex_Normal.png,LongBoard_tex_AlbedoTransparency.png,LongBoard_Vintage_tex_AO.png
+Assets/Venues/africa_middle_east/sail_africa_middle_east.asset	africa_middle_east	6	77.4	2	L0:2	
+Assets/Hawaii Beach House (PBR, HDRP)/Models/sunbed.fbx	asia	10	77.9	2524	L0:2524	cotton_albedo.tif,cotton_normal.tif,wood_1_albedo.tif,wood_1_normal.tif,wood_1_metallic.tif,wood_1_roughness.tif,steel_albedo.tif,steel_normal.tif,steel_roughness.tif
+Assets/Venues/africa_middle_east/block-20x10x9.6_africa_middle_east.asset	africa_middle_east	2	78.9	10	L0:10	windows.png
+Assets/my assets/Environment/luxury+hotel+3d+model (1)/tripo_convert_eb5ff1ae-6ccf-4377-84a3-e6f53708e979.fbx	south_america europe asia	21	87.0	17280	L0:17280	luxury_hotel_3d_model_basecolor.JPEG,luxury_hotel_3d_model_normal.JPEG
+Assets/Venues/europe/promenade_europe.asset	europe	1	88.0	2	L0:2	stone-paving.png
+Assets/Venues/africa_middle_east/block-20x10x6.4_africa_middle_east.asset	africa_middle_east	3	89.2	10	L0:10	windows.png
+Assets/Venues/south_america/promenade_south_america.asset	south_america	1	89.5	2	L0:2	wave-mosaic.png
+Assets/my assets/Environment/seaside+hotel+3d+model 1/tripo_convert_18789716-4b6e-4ef4-ad0f-778a5b76dc78.fbx	oceania south_america	8	89.8	17634	L0:17634	seaside_hotel_3d_model_basecolor.JPEG,seaside_hotel_3d_model_normal.JPEG
+Assets/Beach - resort/Models/Lifeguard.fbx	north_america	4	97.6	2850	L0:2850	Lifeguard_Lifeguard_AlbedoTransparency.png,Lifeguard_Lifeguard_Normal.png,Lifeguard_Lifeguard_MetallicSmoothness.png
+Assets/Venues/africa_middle_east/block-15x10x9.6_africa_middle_east.asset	africa_middle_east	1	105.7	10	L0:10	windows.png
+Assets/Rocks and Boulders 2/Rocks/Source/Models/Rock6A.fbx	south_america europe africa_middle_east	7	132.5	538	L0:538	Rock1.tif
+Assets/Rocks and Boulders 2/Rocks/Source/Models/Rock5A.fbx	south_america europe asia africa_middle_east	13	132.8	975	L0:975	Rock1.tif
+Assets/my assets/Environment/dock/tripo_convert_5fc5e5a6-d595-4cea-b5fd-d5b800a0b523.fbx	oceania	1	146.0	18198	L0:18198	port_dock_3d_model_basecolor.JPEG,port_dock_3d_model_normal.JPEG
+Assets/Venues/north_america/pier-deck_north_america.asset	north_america	1	153.4	2	L0:2	wood_1_albedo.tif
+Assets/Rocks and Boulders 2/Rocks/Source/Models/Rock4A.fbx	south_america europe africa_middle_east	8	159.5	386	L0:386	Rock1.tif
+Assets/Rocks and Boulders 2/Rocks/Source/Models/Rock3.fbx	south_america europe africa_middle_east	7	164.0	552	L0:552	Rock1.tif
+Assets/Rocks and Boulders 2/Rocks/Source/Models/Rock1A.fbx	south_america europe africa_middle_east	10	164.6	577	L0:577	Rock1.tif
+Assets/Rocks and Boulders 2/Rocks/Source/Models/Rock2.fbx	south_america europe africa_middle_east	8	168.8	642	L0:642	Rock1.tif
+Assets/Nokobot/ColonialShip/03_Models/Colonial Ship.FBX	europe	61	180.4	148932	L0:82692	Barrels.png,Boxes+TreasureBoxes.png,Mast_01+Box.png,Cannons+CannonBalls+Windows.png,Fin+Basket+Doors.png,Floor+Wheel.png,Sails_02+Ladders+Foremast.png,Hatches+Stairs.png,Mast_02.png,Sails_Jib+Back.png,Lanterns+sandbags.png,Ship_Body.png,Rail.png,Rig.png,Ropes.png,Sails_01.png,Window_Glasses.png,Staircase.png

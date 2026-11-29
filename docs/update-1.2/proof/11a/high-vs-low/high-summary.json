@@ -1,0 +1,125 @@
+{
+  "app": "C:\\build\\vbe-1.2-11a-test\\win-unpacked\\Beach Volleyball Empire 1.2 Demo.exe",
+  "screen": {
+    "w": 2560,
+    "h": 1440,
+    "dpr": 1,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "seconds": 15,
+  "quality": "high",
+  "runs": [
+    {
+      "venue": "north_america",
+      "time": "night",
+      "look": "game",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1318,
+        "mean": 11.36,
+        "p50": 14.6,
+        "p95": 17.7,
+        "p99": 34.8
+      },
+      "cpu": {
+        "n": 1318,
+        "mean": 10.99,
+        "p50": 15,
+        "p95": 17.3,
+        "p99": 18.8
+      },
+      "gpu": {
+        "n": 1318,
+        "mean": 10.29,
+        "p50": 13.89,
+        "p95": 17.31,
+        "p99": 18.99
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "north_america",
+      "time": "night",
+      "look": "tv",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1747,
+        "mean": 8.57,
+        "p50": 10.4,
+        "p95": 12.6,
+        "p99": 17.7
+      },
+      "cpu": {
+        "n": 1747,
+        "mean": 8.22,
+        "p50": 10,
+        "p95": 12.1,
+        "p99": 17
+      },
+      "gpu": {
+        "n": 1747,
+        "mean": 6.95,
+        "p50": 7.06,
+        "p95": 12.68,
+        "p99": 16.63
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "asia",
+      "time": "night",
+      "look": "game",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1743,
+        "mean": 8.6,
+        "p50": 8.9,
+        "p95": 16.4,
+        "p99": 17.3
+      },
+      "cpu": {
+        "n": 1743,
+        "mean": 8.27,
+        "p50": 8.5,
+        "p95": 16,
+        "p99": 16.8
+      },
+      "gpu": {
+        "n": 1743,
+        "mean": 7.55,
+        "p50": 7.46,
+        "p95": 16.01,
+        "p99": 17.17
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "asia",
+      "time": "night",
+      "look": "tv",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1200,
+        "mean": 12.49,
+        "p50": 11.1,
+        "p95": 16.1,
+        "p99": 17.4
+      },
+      "cpu": {
+        "n": 1200,
+        "mean": 12.09,
+        "p50": 10.7,
+        "p95": 15.7,
+        "p99": 16.6
+      },
+      "gpu": {
+        "n": 1200,
+        "mean": 11.27,
+        "p50": 10.65,
+        "p95": 15.85,
+        "p99": 16.56
+      },
+      "disjoint": 0
+    }
+  ]
+}

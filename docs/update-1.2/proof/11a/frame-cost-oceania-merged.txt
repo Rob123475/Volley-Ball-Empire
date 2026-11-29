@@ -1,0 +1,68 @@
+WHERE A FRAME GOES: V19 in Play mode (batch), a watched match at oceania, midday, a song playing; quality level High
+  venue oceania; time Midday
+
+  TV look, 120 frames, averages per frame:
+    player loop (ms, editor main thread; phases over 0.05 ms):
+      PlayerLoop                                                       0.34
+      PreLateUpdate.DirectorUpdateAnimationBegin                       0.07
+      PostLateUpdate.UpdateAllRenderers                                0.07
+    what the camera sees (Camera_Gameplay_Close, 34 degrees): by owner, renderers, draws, triangles, skinned meshes, vertices skinned, shadow-caster draws, live animators:
+      BeachVolleyballVenue                        19    19  2,835,644    0         0     0    0
+      Player_B1                                   11    12     70,138   11    45,862    12    1
+      VolleyballCourt                              5     5      3,732    0         0    40    0
+      the bystanders                               2     3     10,295    2     6,208     0   24
+      Dressing                                     2     2     70,008    0         0     0   12
+      tripo_convert_18789716-4b6e-4ef4-ad0f-778a5b76dc78     1     1     17,634    0         0     0    0
+      tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (12)     1     1     29,772    0         0     0    0
+      tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222 (6)     1     1     17,942    0         0     0    0
+      tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (8)     1     1     29,904    0         0     0    0
+      tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (1)     1     1          8    0         0     0    0
+      tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7     1     1          8    0         0     0    0
+      tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (2)     1     1          8    0         0     0    0
+      tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674 (8)     1     1     18,674    0         0     0    0
+      tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222 (3)     1     1     17,942    0         0     0    0
+      tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222 (5)     1     1     17,942    0         0     0    0
+      Ocean                                        1     1        200    0         0     0    0
+      Merged                                       0     0          0    0         0     8    0
+      Player_A2                                    0     0          0    0         0    12    1
+      Player_B2                                    0     0          0    0         0    12    1
+      Beach_Umbrella_Yellow                        0     0          0    0         0     1    0
+      SM_basket_balls_2                            0     0          0    0         0     1    0
+      SM_basket_balls_volleyball_2                 0     0          0    0         0     5    0
+      SM_rack_balls_Volleyball_1                   0     0          0    0         0     5    0
+      Sideline reporter the sideline reporter      0     0          0    0         0     0    1
+      Player_A1                                    0     0          0    0         0    12    1
+      total                                       50    52  3,139,851   13    52,070   112   76
+
+  Game view, 120 frames, averages per frame:
+    player loop (ms, editor main thread; phases over 0.05 ms):
+      PlayerLoop                                                       0.33
+      PostLateUpdate.UpdateAllRenderers                                0.07
+      PreLateUpdate.DirectorUpdateAnimationBegin                       0.07
+    what the camera sees (Camera_Gameplay_Close, 34 degrees): by owner, renderers, draws, triangles, skinned meshes, vertices skinned, shadow-caster draws, live animators:
+      BeachVolleyballVenue                        19    19  2,835,644    0         0     0    0
+      Player_B1                                   11    12     70,138   11    45,862    12    1
+      VolleyballCourt                              5     5      3,732    0         0    40    0
+      the bystanders                               2     3     10,295    2     6,208     0   24
+      Dressing                                     2     2     70,008    0         0     0   12
+      tripo_convert_18789716-4b6e-4ef4-ad0f-778a5b76dc78     1     1     17,634    0         0     0    0
+      tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (12)     1     1     29,772    0         0     0    0
+      tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222 (6)     1     1     17,942    0         0     0    0
+      tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (8)     1     1     29,904    0         0     0    0
+      tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (1)     1     1          8    0         0     0    0
+      tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7     1     1          8    0         0     0    0
+      tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (2)     1     1          8    0         0     0    0
+      tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674 (8)     1     1     18,674    0         0     0    0
+      tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222 (3)     1     1     17,942    0         0     0    0
+      tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222 (5)     1     1     17,942    0         0     0    0
+      Ocean                                        1     1        200    0         0     0    0
+      Merged                                       0     0          0    0         0     8    0
+      Player_A2                                    0     0          0    0         0    12    1
+      Player_B2                                    0     0          0    0         0    12    1
+      Beach_Umbrella_Yellow                        0     0          0    0         0     1    0
+      SM_basket_balls_2                            0     0          0    0         0     1    0
+      SM_basket_balls_volleyball_2                 0     0          0    0         0     5    0
+      SM_rack_balls_Volleyball_1                   0     0          0    0         0     5    0
+      Sideline reporter the sideline reporter      0     0          0    0         0     0    1
+      Player_A1                                    0     0          0    0         0    12    1
+      total                                       50    52  3,139,851   13    52,070   112   76

@@ -1,0 +1,158 @@
+MERGING THE PIECES THAT NEVER MOVE (merged): Assets/BeachVolleyball V19.unity
+
+  VolleyballCourt: 5 pieces merge; stay as they are: 344 net, posts, antennas, umpire, 1 switched off
+    draws 5 -> 1; shadow draws 5 -> 0
+      merged-0: 5 pieces, 120 vertices
+
+  VolleyballNet_Visual: 306 pieces merge; stay as they are: none
+    draws 306 -> 4; shadow draws 306 -> 2
+      merged-0: 40 pieces, 960 vertices
+      merged-1: 2 pieces, 48 vertices, casts a shadow
+      merged-2: 180 pieces, 4,320 vertices
+      merged-3: 84 pieces, 2,016 vertices, casts a shadow
+
+  StadiumGrandstand: 160 pieces merge; stay as they are: none
+    draws 160 -> 5; shadow draws 160 -> 4
+      merged-0: 14 pieces, 252 vertices, casts a shadow
+      merged-1: 6 pieces, 144 vertices, casts a shadow
+      merged-2: 12 pieces, 192 vertices
+      merged-3: 102 pieces, 7,140 vertices, casts a shadow
+      merged-4: 26 pieces, 3,744 vertices, casts a shadow
+
+  StadiumGrandstand (1): 160 pieces merge; stay as they are: none
+    draws 160 -> 5; shadow draws 160 -> 4
+      merged-0: 14 pieces, 252 vertices, casts a shadow
+      merged-1: 6 pieces, 144 vertices, casts a shadow
+      merged-2: 12 pieces, 192 vertices
+      merged-3: 102 pieces, 7,140 vertices, casts a shadow
+      merged-4: 26 pieces, 3,744 vertices, casts a shadow
+
+MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/north_america/Venue_north_america.prefab
+
+  Dressing: 5 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off, 6 alone in its material
+    draws 5 -> 1; shadow draws 0 -> 0
+      merged-0: 5 pieces, 74,310 vertices
+
+  Pier: 104 pieces merge; stay as they are: 1 alone in its material
+    draws 104 -> 1; shadow draws 0 -> 0
+      merged-0: 104 pieces, 2,496 vertices
+
+  Lifeguard towers: 4 pieces merge; stay as they are: none
+    draws 4 -> 1; shadow draws 0 -> 0
+      merged-0: 4 pieces, 21,536 vertices
+
+  Beach life: 35 pieces merge; stay as they are: none
+    draws 35 -> 6; shadow draws 0 -> 0
+      merged-0: 5 pieces, 9,030 vertices
+      merged-1: 14 pieces, 18,340 vertices
+      merged-2: 4 pieces, 2,540 vertices
+      merged-3: 5 pieces, 9,030 vertices
+      merged-4: 4 pieces, 7,224 vertices
+      merged-5: 3 pieces, 1,905 vertices
+
+  Palms: 10 pieces merge; stay as they are: none
+    draws 10 -> 1; shadow draws 0 -> 0
+      merged-0: 10 pieces, 13,783 vertices
+
+MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/south_america/Venue_south_america.prefab
+
+  Dressing: 5 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off, 6 alone in its material
+    draws 5 -> 1; shadow draws 0 -> 0
+      merged-0: 5 pieces, 74,310 vertices
+
+  Hotel row: 10 pieces merge; stay as they are: none
+    draws 10 -> 2; shadow draws 0 -> 0
+      merged-0: 7 pieces, 113,855 vertices
+      merged-1: 3 pieces, 40,332 vertices
+
+  Headlands and the sugarloaf: 10 pieces merge; stay as they are: none
+    draws 10 -> 1; shadow draws 0 -> 0
+      merged-0: 10 pieces, 6,208 vertices
+
+MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/europe/Venue_europe.prefab
+
+  Dressing: 5 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off, 6 alone in its material
+    draws 5 -> 1; shadow draws 0 -> 0
+      merged-0: 5 pieces, 74,310 vertices
+
+  Pavilions on the promenade: 3 pieces merge; stay as they are: 6 several materials
+    draws 3 -> 1; shadow draws 0 -> 0
+      merged-0: 3 pieces, 1,929 vertices
+
+  Villas up the hillside: 16 pieces merge; stay as they are: none
+    draws 16 -> 1; shadow draws 0 -> 0
+      merged-0: 16 pieces, 215,104 vertices
+
+  Rocky arms of the cove: 20 pieces merge; stay as they are: none
+    draws 20 -> 1; shadow draws 0 -> 0
+      merged-0: 20 pieces, 11,939 vertices
+
+  The ship: 52 pieces merge; stay as they are: 1 several materials, 8 alone in its material
+    draws 52 -> 10; shadow draws 0 -> 0
+      merged-0: 13 pieces, 7,055 vertices
+      merged-1: 5 pieces, 5,098 vertices
+      merged-2: 2 pieces, 2,760 vertices
+      merged-3: 14 pieces, 14,574 vertices
+      merged-4: 3 pieces, 2,626 vertices
+      merged-5: 3 pieces, 893 vertices
+      merged-6: 3 pieces, 1,670 vertices
+      merged-7: 5 pieces, 2,790 vertices
+      merged-8: 2 pieces, 696 vertices
+      merged-9: 2 pieces, 8,675 vertices
+
+  Umbrellas: 12 pieces merge; stay as they are: none
+    draws 12 -> 1; shadow draws 0 -> 0
+      merged-0: 12 pieces, 149,508 vertices
+
+MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/asia/Venue_asia.prefab
+
+  Dressing: 5 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off, 6 alone in its material
+    draws 5 -> 1; shadow draws 0 -> 0
+      merged-0: 5 pieces, 74,310 vertices
+
+  Limestone islets: 28 pieces merge; stay as they are: none
+    draws 28 -> 2; shadow draws 0 -> 0
+      merged-0: 7 pieces, 6,377 vertices
+      merged-1: 21 pieces, 29,050 vertices
+
+  Resort: 7 pieces merge; stay as they are: 10 several materials
+    draws 7 -> 2; shadow draws 0 -> 0
+      merged-0: 5 pieces, 3,215 vertices
+      merged-1: 2 pieces, 26,888 vertices
+
+  Palms: 22 pieces merge; stay as they are: 22 has a LODGroup
+    draws 22 -> 1; shadow draws 0 -> 0
+      merged-0: 22 pieces, 30,987 vertices
+
+MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/africa_middle_east/Venue_africa_middle_east.prefab
+
+  Dressing: 5 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off, 6 alone in its material
+    draws 5 -> 1; shadow draws 0 -> 0
+      merged-0: 5 pieces, 74,310 vertices
+
+  Sandstone rocks: 16 pieces merge; stay as they are: none
+    draws 16 -> 1; shadow draws 0 -> 0
+      merged-0: 16 pieces, 9,512 vertices
+
+  The white resort: 9 pieces merge; stay as they are: none
+    draws 9 -> 1; shadow draws 0 -> 0
+      merged-0: 9 pieces, 180 vertices
+
+  Shade: 28 pieces merge; stay as they are: 8 several materials
+    draws 28 -> 4; shadow draws 0 -> 0
+      merged-0: 4 pieces, 2,572 vertices
+      merged-1: 18 pieces, 1,584 vertices
+      merged-2: 3 pieces, 18 vertices
+      merged-3: 3 pieces, 18 vertices
+
+MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/oceania/Venue_oceania.prefab
+
+  BeachVolleyballVenue: 300 pieces merge; stay as they are: 1728 has a LODGroup
+    draws 300 -> 2; shadow draws 0 -> 0
+      merged-0: 2 pieces, 7,202 vertices
+      merged-1: 298 pieces, 153,470 vertices
+
+  Dressing: 5 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off, 6 alone in its material
+    draws 5 -> 1; shadow draws 0 -> 0
+      merged-0: 5 pieces, 74,310 vertices
+

@@ -1,0 +1,68 @@
+WHERE A FRAME GOES: V19 in Play mode (batch), a watched match at north_america, midday, a song playing; quality level High
+  venue north_america; time Midday
+
+  TV look, 120 frames, averages per frame:
+    player loop (ms, editor main thread; phases over 0.05 ms):
+      PlayerLoop                                                       0.37
+      PostLateUpdate.UpdateAllRenderers                                0.07
+      PreLateUpdate.DirectorUpdateAnimationBegin                       0.07
+    what the camera sees (Camera_Gameplay_Close, 34 degrees): by owner, renderers, draws, triangles, skinned meshes, vertices skinned, shadow-caster draws, live animators:
+      the crowd's cards                           51    51        102    0         0     0    0
+      VolleyballCourt                             43    43      6,772    0         0    40    0
+      the crowd's real people                     17    23     81,621   17    50,141     0   34
+      Player_B1                                   12    13     70,140   11    45,862    12    1
+      Player_B2                                   12    13     70,140   11    45,862    12    1
+      Player_A2                                   12    13     70,140   11    45,862    12    1
+      Player_A1                                   12    13     70,140   11    45,862    12    1
+      Dressing                                    11    11    263,908    0         0     0   12
+      Merged                                       9     9     17,672    0         0     8    0
+      the bystanders                               6     7     29,901    6    18,389     0   24
+      Beach life                                   6     6     55,797    0         0     0    0
+      SM_basket_balls_volleyball_2                 1     5     72,636    0         0     5    0
+      SM_rack_balls_Volleyball_1                   1     5     26,052    0         0     5    0
+      Banner                                       3     3        162    0         0     0    0
+      Sideline reporter the sideline reporter      2     3      5,577    1     3,291     0    1
+      Pier                                         2     2      1,250    0         0     0    0
+      tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (2)     1     1          8    0         0     0    0
+      tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (1)     1     1          8    0         0     0    0
+      tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (1)     1     1          8    0         0     0    0
+      tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (1)     1     1          8    0         0     0    0
+      Umpire chair                                 1     1     17,230    0         0     1    0
+      Ocean                                        1     1        200    0         0     0    0
+      SM_basket_balls_2                            1     1      2,076    0         0     1    0
+      tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (2)     1     1          8    0         0     0    0
+      Volleyball                                   1     1     19,370    0         0     1    0
+      total                                      223   243    913,341   69   256,643   112   76
+
+  Game view, 120 frames, averages per frame:
+    player loop (ms, editor main thread; phases over 0.05 ms):
+      PlayerLoop                                                       0.39
+      PreLateUpdate.DirectorUpdateAnimationBegin                       0.08
+      PostLateUpdate.UpdateAllRenderers                                0.07
+    what the camera sees (Camera_Gameplay_Close, 60 degrees): by owner, renderers, draws, triangles, skinned meshes, vertices skinned, shadow-caster draws, live animators:
+      the crowd's cards                          133   133        266    0         0     0    0
+      Dressing                                    52   106    606,948   22   241,135     0   12
+      VolleyballCourt                             43    43      6,772    0         0    40    0
+      the crowd's real people                     30    41    146,412   30    89,806     0   34
+      Banner                                      21    21      1,134    0         0     0    0
+      Player_B1                                   12    13     70,140   11    45,862    12    1
+      Player_B2                                   12    13     70,140   11    45,862    12    1
+      Player_A2                                   12    13     70,140   11    45,862    12    1
+      Player_A1                                   12    13     70,140   11    45,862    12    1
+      Merged                                      10    10     17,768    0         0     8    0
+      the bystanders                               7     9     35,115    7    21,622     0   24
+      Beach houses                                 6     6     88,660    0         0     0    0
+      Beach life                                   6     6     55,797    0         0     0    0
+      SM_basket_balls_volleyball_2                 1     5     72,636    0         0     5    0
+      SM_rack_balls_Volleyball_1                   1     5     26,052    0         0     5    0
+      Sideline reporter the sideline reporter      2     3      5,577    1     3,291     0    1
+      Pier                                         2     2      1,250    0         0     0    0
+      Palms                                        1     1     20,216    0         0     0    0
+      tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (2)     1     1          8    0         0     0    0
+      tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (1)     1     1          8    0         0     0    0
+      tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (1)     1     1          8    0         0     0    0
+      tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (1)     1     1          8    0         0     0    0
+      Umpire chair                                 1     1     17,230    0         0     1    0
+      Ocean                                        1     1        200    0         0     0    0
+      SM_basket_balls_2                            1     1      2,076    0         0     1    0
+      total                                      387   467  1,436,502  105   540,676   112   76

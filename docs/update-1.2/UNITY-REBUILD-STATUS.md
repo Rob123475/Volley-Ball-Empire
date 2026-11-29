@@ -153,6 +153,7 @@ Brief: `docs/update-1.2/UNITY-REBUILD-BRIEF.md`. Plan: `docs/update-1.2/PLAYABLE
 
 | Item | State | Proof | Commit |
 |---|---|---|---|
+| 11a Headroom found and spent (29 Nov) | Done: measured in the real app (2560 x 1440, vsync off): demo 4 drew at Mobile quality and was CPU-bound on draws; merged (766 to 243 draws, shadows 733 to 112); WebGL now High (full resolution, 4x MSAA, 4096 shadow, aniso, later LODs) at no cost over Low; Settings Graphics High/Medium/Low; textures near the court 2048, ball and VIP tent 4096; worst 95th 35 to 17.5 ms; Tripo triangle table | `proof/11a/` | Unity `1376035d`, game (this commit) |
 | ai club economy set-up (29 Nov) | Done, PASS: the suite's club signs a free agent while fewer than two can play (Rob's ruling); 22/22 alone, 8 signings in 30 seasons, the manager never sacked | `proof/harness-29nov/ai-club-economy-signs-when-short.log` | game (this commit) |
 | Full harness after 9, 5 and 10 (29 Nov) | Two of three runs: 142/144 on `61fd2a6b`, **143/144** on `bc60e77a`; each failure passed alone (ai club economy failed alone too, then passed in run 2: a gap in its set-up, explained, not changed) | `proof/harness-29nov/` | game (this commit) |
 | 10 The five venues, demo 4 (29 Nov) | Done: north_america, south_america, europe, asia (no bungalow), africa_middle_east built from Rob's packs to D1's looks, each its own bundle (69 to 110 MB) with its own terrain and sea; sections 2, 3, 6 applied; sand ripples (a small gain, no cost); 55.5 to 57.2 fps at every venue and time; missing pieces listed for Tripo. Demo 4 packaged, not installed: 1.2.0-demo4, 808.6 MB | `proof/10/` (sheets, per-venue pictures, packs, sand before/after, `fps/`, `packaged/`), `DEMO-CHECKLIST.md` | Unity `3c83948c`, game (this commit) |
@@ -2283,3 +2284,95 @@ Rob, answering the question in the last report: "yes ai agents sign a free agent
 - **`ai-club-economy.mjs`** calls it every day of its 30-season walk, after renewing contracts, and prints every signing as a set-up line.
 - **Proof** (`proof/harness-29nov/ai-club-economy-signs-when-short.log`), run alone: **22/22.** The manager stayed at his club all 30 seasons, and his club signed a free agent 8 times when it fell short (in seasons 14, 17, 25 and 27). Without it, any of those would have been 46 days unable to field a side and the sacking that failed the two earlier runs.
 - Only this suite uses it; the game is unchanged.
+
+## Section 11: Rob's snag list from demo 4, and section 12 (29 Nov 2026)
+
+Rob's order: 11a first, then the rest of section 11, then all of section 12, then demo 5 built **and installed** (his demo save copied aside first, put back exactly and proven unchanged). Hands off the live save, Steam, `main` and the win rates; full harness capped at 3 runs.
+
+### 11a: the frame's headroom, found and spent
+
+**How it was measured, and why not as before.** The 57 fps reported until now was headless Chrome's own ceiling: it said nothing about what is spare. `scripts/webgl-proof/frametime-11a.mjs` now measures the real app on this PC:
+- the package's own `win-unpacked` exe (the files the installer puts down), started with a throwaway `--user-data-dir` inside a work folder, so its save is made fresh there. **The installed demo and its save folder were never opened** (the folder's timestamp is unchanged, 18:07 today). Nothing installed;
+- fullscreen at the screen's own size, **2560 x 1440 on the RTX 5080**, with Chromium's vsync and frame limit off, so a frame takes as long as it really takes;
+- every frame of Unity's main loop timed for 20 s per run: the whole frame, the CPU's work in it, and the GPU's (WebGL timer queries); 6 venues x midday and night x the TV look and the Game view; and four pictures from fixed views.
+
+**What it found.** In demo 4 the court was not cheap:
+- **the WebGL build drew at Unity's "Mobile" quality**: 0.8 of the window's resolution stretched up, no anti-aliasing, a 1024 hard shadow map. That alone makes it soft and jagged, whatever the triangle counts;
+- the median frame was 5.4 to 19.7 ms, **the 95th percentile 14.7 to 35 ms**: several Game-view runs were already over the 16.7 ms of a 60 Hz frame;
+- **the main thread was the limit, not the GPU** (CPU time tracks frame time). A web build sends every object to the GPU as its own call, on one thread. Per frame the camera drew **766 to 1,044 objects, and 733 more for shadows** (`proof/11a/frame-cost-north_america-before.txt`): the court's net was 306 separate strands, each stand 160 separate seats, rails, beams and steps, North America's pier 104 planks, the island's set 300 pieces. **Triangles were never the problem: pieces were.**
+
+**What changed.**
+1. **Merged what never moves** (`SceneMerge`): one mesh per material instead of one object per piece, the objects themselves (their colliders, their names, their bounds) kept. The net 306 draws to 4, each stand 160 to 5, the pier 104 to 1, the ship 52 to 10, the island's set 300 to 2 (`proof/11a/scene-merge.txt`). Flat pieces no longer cast shadows; standing ones do, merged. North America's TV look: **766 draws to 243, shadow draws 733 to 112** (`frame-cost-north_america-merged.txt`).
+   - **Tried and taken back:** merging the palms' lighter-copy groups by 30 m square. It cut draws, but the island's 452 palms are two shared meshes, and merging stores every copy: its download went from 81 MB to 1.48 GB. Palms stay as they were.
+2. **Three graphics levels** (`QualityLevels`, `GraphicsQuality`), and **WebGL starts at High**:
+
+| | Low (demo 4 as it was) | Medium | High (what Rob sees) |
+|---|---|---|---|
+| resolution | 0.8, stretched | full | full |
+| anti-aliasing | none | 2x MSAA | 4x MSAA |
+| the players' shadow | 1024, hard | 2048, soft | 4096, soft, 40 m |
+| texture filtering at glancing angles | per texture | anisotropic, forced | anisotropic, forced |
+| lighter copies swap in | at 1x | 1.5x later | 2.5x later |
+
+   - **Settings → Display → Graphics: High (default), Medium, Low**, remembered on the PC and sent to the court as it loads (`vbe-graphics`). Proven in the app: the court logs `[Graphics] Low: render scale 0.8, MSAA 1x, player shadow 1024 px` when Low is picked.
+3. **Textures near the court** (`TexturePolicy`, `proof/11a/texture-policy.txt`): Rob's props near the court **1024 to 2048** (40 maps), **the ball's and the VIP tent's colour maps 4096**; everything else held at 2048 (the build's ceiling is now 4096, so nothing else grows). Normal maps of the tents stay at 2048: every venue's download carries its own copy of the kit, so a 4096 map costs six times.
+4. **The web build's own speed:** WebAssembly 2023 (SIMD) and IL2CPP code for speed.
+
+**The frame time after** (the package built from these changes, the same runs, High; ms, median / 95th):
+
+| Venue | Time | Camera | before (demo 4) | after (High) |
+|---|---|---|---|---|
+| oceania | midday | TV | 11.4 / 18.4 | 8.6 / 14.9 |
+| oceania | midday | Game | 5.6 / 20.7 | 7.1 / 17.3 |
+| oceania | night | TV | 12 / 15.3 | 13.5 / 17.5 |
+| oceania | night | Game | 7.8 / 20.1 | 4.5 / 16.5 |
+| north_america | midday | TV | 9.6 / 19.7 | 9.1 / 14.6 |
+| north_america | midday | Game | 19.7 / 23.4 | 5.9 / 16.8 |
+| north_america | night | TV | 10.1 / 17 | 10.8 / 15.6 |
+| north_america | night | Game | 18.1 / 33.4 | 15.6 / 17.2 |
+| south_america | midday | TV | 13.1 / 15 | 5.6 / 14.9 |
+| south_america | midday | Game | 8 / 21.2 | 7.4 / 16.6 |
+| south_america | night | TV | 14.1 / 22.4 | 5.6 / 13.9 |
+| south_america | night | Game | 15.9 / 20.9 | 5.6 / 16.7 |
+| europe | midday | TV | 12.9 / 18.1 | 10.1 / 11.6 |
+| europe | midday | Game | 9.1 / 22.7 | 8.2 / 17 |
+| europe | night | TV | 10.1 / 15.4 | 10.8 / 14 |
+| europe | night | Game | 5.4 / 20.3 | 11.2 / 17.3 |
+| asia | midday | TV | 11.3 / 14.7 | 6.1 / 15.2 |
+| asia | midday | Game | 17.9 / 35 | 9.3 / 16.6 |
+| asia | night | TV | 13.7 / 19.4 | 9.5 / 11.7 |
+| asia | night | Game | 17.8 / 34.4 | 15.5 / 16.9 |
+| africa_middle_east | midday | TV | 9.8 / 18.8 | 7.3 / 14.8 |
+| africa_middle_east | midday | Game | 9.9 / 21 | 15.2 / 16.8 |
+| africa_middle_east | night | TV | 9.6 / 18 | 6.4 / 15.3 |
+| africa_middle_east | night | Game | 5.9 / 20.4 | 8.8 / 16.7 |
+- **Better at High than demo 4 was at its lower quality**: the worst 95th percentile 35 ms to 17.5 ms; the medians mostly lower.
+- **High costs no more than Low on this PC** (`proof/11a/high-vs-low/`): the worst scenes at Low were no faster than at High (North America at night, Game view: 16.3 ms at Low, 14.6 at High). The court is CPU-bound, so full resolution, 4x anti-aliasing and the sharp shadow are free here. The GPU column cannot be separated further in WebGL: the GL commands stream while the main loop runs, so a GPU query cannot end before the CPU's work does.
+- **Not at Rob's 12 ms in the worst runs.** The median of a 20 s run moves with what the director shows (the same scene measured 16.3 ms in one run and 4.4 ms in the next), and the 95th sits at 16.5 to 17.5 ms at High and at Low alike: that is the display's pacing, not the game's work. Where the main thread still goes: about 500,000 vertices skinned on the CPU each frame (WebGL2 has no GPU skinning; the band alone is 241,000, the four players 183,000) and 76 animators. That is the next cut if Rob wants more headroom (a lighter band at distance, fewer real people in the crowd).
+- **The four camera shots, before and after, side by side at full size:** `proof/11a/before-after-oceania-midday-{baseline,net,high-sideline,low-courtside}.jpg` (5120 x 1440).
+
+**Download sizes:** main data 196.5 MB to 210.6 MB; the six venues 492 MB to 794 MB (oceania 143, north_america 128, south_america 116, europe 174, asia 121, africa_middle_east 112). The rise is the sharper textures, carried once per venue.
+
+**Rob's Tripo assets: the triangle counts to send** (survey: `proof/11a/quality-survey-models.tsv`; "used" is what the court draws at its nearest copy). With the draws merged, triangles are cheap; what each one gains is the question.
+
+| Asset | As sent | As used | Send it at | Why |
+|---|---|---|---|---|
+| ball | 19,370 | 19,370 | 30,000 | the one prop in every close-up: a rounder silhouette shows |
+| VIP tent | 61,196 | 61,196 (far: 19,666) | 60,000 (as now) | its weakness is the shape and size (11d), not the count |
+| commentary stand (new, 11f) | 33,042 | 33,042 | 60,000 | its railings, steps and roof edge are thin parts that break up at 33k |
+| T-shirt shop | 33,622 | 33,622 (far: 14,896) | 50,000 | the awning's edge and the racks are jagged |
+| ice-cream cart | 32,532 | 32,532 (far: 9,779) | 50,000 | the wheels and umbrella are faceted up close |
+| food van (new, 11g, on hold) | 4,748,820 | (not used yet) | **80,000** | 4.7 million is a film asset: 80,000 keeps the awning's folds and the van's curves at match distance; Rob exports again at this |
+| umpire's chair with umbrella (new) | 34,078 | | 50,000 | it stands at the net in every shot; the ladder rungs are thin |
+| thatched food stall (new) | 58,184 | | 58,184 (as sent) | enough: its look is the thatch texture |
+| kiosk | 8,285 | 8,285 | 30,000 | the roof edges are visibly polygonal |
+| thatched (tiki) bar | 8,520 | 8,520 | 30,000 | the thatch's outline is blocky at 8k |
+| lifeguard tower (yellow) | 61,958 | 19,940 | 61,958 (as sent); the court draws 40,000 | the 20k copy loses the rails; the cut was too deep |
+| mascots Sunny and Bump (new, 11o) | 62,770 and 61,668 | | as sent | enough for a 2 m character |
+| beach chair, signposts, surfboards, rack | 8,354 to 18,948 | as sent | as now | **no gain:** flat or simple shapes; their weakness is the texture |
+| towels (old and new), banners, flags | 8 to 60,686 | as sent | as now (a towel needs 2 triangles) | **no gain:** flat; the texture is all of it. The new green-white-red towel's 60,686 triangles are wasted |
+| drinks (bottles, cups, jug) | 8,830 to 64,500 | 1,400 to 1,900 | as now | **no gain:** 20 cm objects at 20 m |
+| seagull | 8,812 | 8,812 | as now | **no gain:** small and moving |
+| palms (Rob's two) | 1.9 million each | 29,904 (far: 9,992) | as now | **no gain:** the cut copies already hold the shape; 452 of them |
+| hotels (seaside, luxury) | 17,280 to 17,634 | as sent | 40,000 if they are to be seen close | at 87 m and more they read as boxes; the texture matters more |
+| beach house (Hawaii pack) | 1.4 million (pack) | 89,306 (far: 43,567) | (not Tripo) | |

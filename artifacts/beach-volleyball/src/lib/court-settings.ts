@@ -186,6 +186,24 @@ export function saveCourtBanner(text: string): void {
   try { localStorage.setItem(COURT_BANNER_KEY, text.slice(0, BANNER_MAX)); } catch { /* not remembered */ }
 }
 
+// ── 1.2 section 11a: graphics quality ────────────────────────────────────────
+// Settings > Display, "Graphics": High (the default, what Rob sees on his PC), Medium or Low for a slower PC.
+// Remembered on this PC and sent to the court when it has loaded (pages/court.tsx "vbe-graphics" ->
+// GraphicsQuality.SetQuality, a Unity quality level of the same name).
+export const GRAPHICS_KEY = "vbe-graphics-quality";
+export type GraphicsLevel = "high" | "medium" | "low";
+export const GRAPHICS_LEVELS: Array<{ level: GraphicsLevel; label: string; about: string }> = [
+  { level: "high", label: "High", about: "Full resolution, smooth edges, sharp shadows and textures. For a strong graphics card." },
+  { level: "medium", label: "Medium", about: "Full resolution with lighter edge smoothing and shadows." },
+  { level: "low", label: "Low", about: "Draws at a lower resolution, no edge smoothing. For an older or laptop PC." },
+];
+export function readGraphics(): GraphicsLevel {
+  try { const v = localStorage.getItem(GRAPHICS_KEY); return v === "medium" || v === "low" ? v : "high"; } catch { return "high"; }
+}
+export function saveGraphics(level: GraphicsLevel): void {
+  try { localStorage.setItem(GRAPHICS_KEY, level); } catch { /* not remembered, still used */ }
+}
+
 // ── 1.2 section 5: guest commentators in career matches ──────────────────────
 // Settings > Match presentation, "Guest commentators": on (the default), a celebrity guest joins the two
 // residents in the booth for each career match, Roxy or Kai at random; off, the residents alone. Sent to

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { readControlMode, saveControlMode, courtVolumes, MATCH_VOLUME_EVENT, MATCH_VOLUME_KEY, type ControlMode, readCourtCamera, saveCourtCamera, cameraPrefs, cameraFromCourt, type CourtCamera, readCourtSkips, saveCourtSkips, skipsPrefs, type CourtSkips, readCourtBanner, readCourtGuests } from "@/lib/court-settings";
+import { readControlMode, saveControlMode, courtVolumes, MATCH_VOLUME_EVENT, MATCH_VOLUME_KEY, type ControlMode, readCourtCamera, saveCourtCamera, cameraPrefs, cameraFromCourt, type CourtCamera, readCourtSkips, saveCourtSkips, skipsPrefs, type CourtSkips, readCourtBanner, readCourtGuests, readGraphics } from "@/lib/court-settings";
 import { SoundSettings } from "@/components/sound-settings";
 import { ControlsSettings } from "@/components/controls-settings";
 import { CameraSettings } from "@/components/camera-settings";
@@ -149,6 +149,8 @@ export default function ThreeDCourt() {
         sendMusic();
         // 1.2 D5: the player's own banner for the crowd to hold up.
         iframeRef.current?.contentWindow?.postMessage({ type: "vbe-banner", text: readCourtBanner() }, "*");
+        // 1.2 11a: Settings > Display, Graphics (High, Medium, Low).
+        iframeRef.current?.contentWindow?.postMessage({ type: "vbe-graphics", level: readGraphics() }, "*");
         // Part C: the keyboard goes to the court, so WASD, Tab and the rest work at once.
         iframeRef.current?.focus();
         iframeRef.current?.contentWindow?.focus();

@@ -21,6 +21,7 @@ import { ControlsSettings } from "@/components/controls-settings";
 import { CameraSettings } from "@/components/camera-settings";
 import { SkipSettings } from "@/components/skip-settings";
 import { BannerSetting, GuestsSetting } from "@/components/banner-setting";
+import { GraphicsSetting } from "@/components/graphics-setting";
 import { ExitGame } from "@/components/exit-game";
 import { readControlMode, saveControlMode, readCourtCamera, saveCourtCamera, readCourtSkips, saveCourtSkips, type ControlMode, type CourtCamera, type CourtSkips } from "@/lib/court-settings";
 
@@ -91,6 +92,7 @@ export default function SettingsPage() {
                 </div>
               </>
             )}
+            <GraphicsSetting />
           </CardContent>
         </Card>
 

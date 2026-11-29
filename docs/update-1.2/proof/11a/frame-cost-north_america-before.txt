@@ -1,0 +1,68 @@
+WHERE A FRAME GOES: V19 in Play mode (batch), a watched match at north_america, midday, a song playing; quality level High
+  venue north_america; time Midday
+
+  TV look, 120 frames, averages per frame:
+    player loop (ms, editor main thread; phases over 0.05 ms):
+      PlayerLoop                                                       0.39
+      PostLateUpdate.UpdateAllRenderers                                0.08
+      PreLateUpdate.DirectorUpdateAnimationBegin                       0.08
+    what the camera sees (Camera_Gameplay_Close, 34 degrees): by owner, renderers, draws, triangles, skinned meshes, vertices skinned, shadow-caster draws, live animators:
+      VolleyballCourt                            349   349      6,772    0         0   349    0
+      Dressing                                    45    99    391,250   22   241,135     0   12
+      Pier                                        95    95      1,130    0         0     0    0
+      the crowd's cards                           28    28         56    0         0     0    0
+      Seat(Clone)                                 24    24      1,584    0         0   204    0
+      the crowd's real people                     17    23     81,621   17    50,141     0   34
+      Beach life                                  19    19     31,050    0         0     0    0
+      Beam Set(Clone)                             17    17        136    0         0    28    0
+      Player_A1                                   12    13     70,140   11    45,862    12    1
+      Player_B2                                   12    13     70,140   11    45,862    12    1
+      Player_A2                                   12    13     70,140   11    45,862    12    1
+      Player_B1                                   12    13     70,140   11    45,862    12    1
+      the bystanders                               9    11     44,757    9    27,607     0   24
+      SM_rack_balls_Volleyball_1                   1     5     26,052    0         0     5    0
+      SM_basket_balls_volleyball_2                 1     5     72,636    0         0     5    0
+      Rail(Clone)                                  4     4        288    0         0    52    0
+      Wooden Plank(Clone)                          3     3         36    0         0    12    0
+      Sideline reporter the sideline reporter      2     3      5,577    1     3,291     0    1
+      Banner                                       2     2         82    0         0     0    0
+      Step(Clone)                                  2     2         16    0         0    24    0
+      tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (4)     1     1          8    0         0     0    0
+      tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f     1     1          8    0         0     0    0
+      tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (1)     1     1          8    0         0     0    0
+      SM_rack_balls_1                              1     1      3,372    0         0     1    0
+      tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (1)     1     1          8    0         0     0    0
+      total                                      691   766  1,006,400   94   506,996   733   76
+
+  Game view, 120 frames, averages per frame:
+    player loop (ms, editor main thread; phases over 0.05 ms):
+      PlayerLoop                                                       0.39
+      PreLateUpdate.DirectorUpdateAnimationBegin                       0.08
+      PostLateUpdate.UpdateAllRenderers                                0.07
+    what the camera sees (Camera_Gameplay_Close, 60 degrees): by owner, renderers, draws, triangles, skinned meshes, vertices skinned, shadow-caster draws, live animators:
+      VolleyballCourt                            349   349      6,772    0         0   349    0
+      Seat(Clone)                                139   139      9,174    0         0   204    0
+      the crowd's cards                          133   133        266    0         0     0    0
+      Dressing                                    51   105    517,238   22   241,135     0   12
+      the crowd's real people                     30    41    146,412   30    89,806     0   34
+      Pier                                        39    39        458    0         0     0    0
+      Rail(Clone)                                 32    32      2,304    0         0    52    0
+      Beach life                                  27    27     43,553    0         0     0    0
+      Beam Set(Clone)                             24    24        192    0         0    28    0
+      Banner                                      21    21      1,134    0         0     0    0
+      Step(Clone)                                 17    17        136    0         0    24    0
+      Player_A1                                   12    13     70,140   11    45,862    12    1
+      Player_B2                                   12    13     70,140   11    45,862    12    1
+      Player_A2                                   12    13     70,140   11    45,862    12    1
+      Player_B1                                   12    13     70,140   11    45,862    12    1
+      Wooden Plank(Clone)                         12    12        144    0         0    12    0
+      the bystanders                               7     9     35,115    7    21,622     0   24
+      Beach houses                                 6     6     88,660    0         0     0    0
+      SM_rack_balls_Volleyball_1                   1     5     26,052    0         0     5    0
+      SM_basket_balls_volleyball_2                 1     5     72,636    0         0     5    0
+      Sideline reporter the sideline reporter      2     3      5,577    1     3,291     0    1
+      Lifeguard towers                             2     2      5,700    0         0     0    0
+      tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (4)     1     1          8    0         0     0    0
+      tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f     1     1          8    0         0     0    0
+      tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (1)     1     1          8    0         0     0    0
+      total                                      964  1044  1,302,022  105   540,676   733   76

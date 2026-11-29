@@ -150,6 +150,15 @@
         catch (err) { console.warn(err); }
       });
 
+      // 1.2 11a: the game's Settings > Display, Graphics (high, medium, low), to the court's quality
+      // level of that name (GraphicsQuality.SetQuality).
+      window.addEventListener("message", function (e) {
+        var d = e.data;
+        if (!d || d.type !== "vbe-graphics" || !/^(high|medium|low)$/.test(d.level) || !window.__vbeUnity) return;
+        try { window.__vbeUnity.SendMessage("GraphicsQuality", "SetQuality", d.level); }
+        catch (err) { console.warn(err); }
+      });
+
       // 1.2 6e: whether a song is playing in the game's player, so the band at the venue plays
       // or stands idle (VenueLoader.SetMusicPlaying -> BandStage).
       window.addEventListener("message", function (e) {

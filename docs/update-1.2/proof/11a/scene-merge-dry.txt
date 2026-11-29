@@ -1,0 +1,645 @@
+MERGING THE PIECES THAT NEVER MOVE (dry run): Assets/Venues/north_america/Venue_north_america.prefab
+
+  Dressing: 11 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off
+    draws 11 -> 7; shadow draws 0 -> 0
+      tripo_mat_81bd2888: 1 pieces
+      tripo_mat_5a3a5ac6: 1 pieces
+      tripo_mat_706fde71: 1 pieces
+      tripo_mat_82e03cfd: 1 pieces
+      SandAndSurfPanel: 1 pieces
+      SandAndSurfPanelBack: 1 pieces
+      tripo_mat_ada6191e: 5 pieces
+
+  Feature_foodStand: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_54222dbd: 1 pieces
+
+  Feature_commentaryScaffold: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_1d5161d4: 1 pieces
+
+  Ground: 0 pieces merge; stay as they are: none
+    draws 0 -> 0; shadow draws 0 -> 0
+
+  Beach houses: 0 pieces merge; stay as they are: 312 has a LODGroup
+    draws 0 -> 0; shadow draws 0 -> 0
+
+  Pier: 105 pieces merge; stay as they are: none
+    draws 105 -> 2; shadow draws 0 -> 0
+      pier-deck: 1 pieces
+      pier-beam: 104 pieces
+
+  Lifeguard towers: 4 pieces merge; stay as they are: none
+    draws 4 -> 1; shadow draws 0 -> 0
+      Lifeguard: 4 pieces
+
+  Beach life: 35 pieces merge; stay as they are: none
+    draws 35 -> 6; shadow draws 0 -> 0
+      Umbrella_2: 5 pieces
+      DeckChair: 14 pieces
+      LongBoard_1: 4 pieces
+      Umbrella_3: 5 pieces
+      Umbrella: 4 pieces
+      LongBoard_2: 3 pieces
+
+  Palms: 10 pieces merge; stay as they are: none
+    draws 10 -> 1; shadow draws 0 -> 0
+      M_Palm: 10 pieces
+
+MERGING THE PIECES THAT NEVER MOVE (dry run): Assets/Venues/south_america/Venue_south_america.prefab
+
+  Dressing: 11 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off
+    draws 11 -> 7; shadow draws 0 -> 0
+      tripo_mat_81bd2888: 1 pieces
+      tripo_mat_5a3a5ac6: 1 pieces
+      tripo_mat_706fde71: 1 pieces
+      tripo_mat_82e03cfd: 1 pieces
+      SandAndSurfPanel: 1 pieces
+      SandAndSurfPanelBack: 1 pieces
+      tripo_mat_ada6191e: 5 pieces
+
+  Feature_foodStand: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_54222dbd: 1 pieces
+
+  Feature_commentaryScaffold: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_1d5161d4: 1 pieces
+
+  Ground: 0 pieces merge; stay as they are: none
+    draws 0 -> 0; shadow draws 0 -> 0
+
+  promenade: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      promenade: 1 pieces
+
+  Hotel row: 10 pieces merge; stay as they are: none
+    draws 10 -> 2; shadow draws 0 -> 0
+      tripo_mat_18789716: 7 pieces
+      tripo_mat_eb5ff1ae: 3 pieces
+
+  Palms: 0 pieces merge; stay as they are: 48 has a LODGroup
+    draws 0 -> 0; shadow draws 0 -> 0
+
+  Headlands and the sugarloaf: 10 pieces merge; stay as they are: none
+    draws 10 -> 1; shadow draws 0 -> 0
+      granite: 10 pieces
+
+  Hill trees: 0 pieces merge; stay as they are: 100 has a LODGroup
+    draws 0 -> 0; shadow draws 0 -> 0
+
+MERGING THE PIECES THAT NEVER MOVE (dry run): Assets/Venues/europe/Venue_europe.prefab
+
+  Dressing: 11 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off
+    draws 11 -> 7; shadow draws 0 -> 0
+      tripo_mat_81bd2888: 1 pieces
+      tripo_mat_5a3a5ac6: 1 pieces
+      tripo_mat_706fde71: 1 pieces
+      tripo_mat_82e03cfd: 1 pieces
+      SandAndSurfPanel: 1 pieces
+      SandAndSurfPanelBack: 1 pieces
+      tripo_mat_ada6191e: 5 pieces
+
+  Feature_foodStand: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_54222dbd: 1 pieces
+
+  Feature_commentaryScaffold: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_1d5161d4: 1 pieces
+
+  Ground: 0 pieces merge; stay as they are: none
+    draws 0 -> 0; shadow draws 0 -> 0
+
+  promenade: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      promenade: 1 pieces
+
+  Pavilions on the promenade: 3 pieces merge; stay as they are: 6 several materials
+    draws 3 -> 1; shadow draws 0 -> 0
+      Wood_a: 3 pieces
+
+  Villas up the hillside: 16 pieces merge; stay as they are: none
+    draws 16 -> 1; shadow draws 0 -> 0
+      tripo_mat_eb5ff1ae: 16 pieces
+
+  Rocky arms of the cove: 20 pieces merge; stay as they are: none
+    draws 20 -> 1; shadow draws 0 -> 0
+      cove-rock: 20 pieces
+
+  The ship: 60 pieces merge; stay as they are: 1 several materials
+    draws 60 -> 18; shadow draws 0 -> 0
+      Barrels_Material: 13 pieces
+      Boxes+TreasureChests: 5 pieces
+      Mast_01+Box: 2 pieces
+      Cannons+CannonBalls+Windows: 14 pieces
+      Fin+Basket+Doors: 3 pieces
+      Floor+Wheel: 3 pieces
+      Sails_02+Ladders+Foremast: 3 pieces
+      Hatches+Stairs: 5 pieces
+      Mast_02: 2 pieces
+      Sails_Jib+Back: 1 pieces
+      Sandbags+Lanterns: 2 pieces
+      Rail: 1 pieces
+      Rig: 1 pieces
+      Ropes: 1 pieces
+      Sails_01: 1 pieces
+      Ship_Body: 1 pieces
+      Windows_Glasses: 1 pieces
+      Staircase: 1 pieces
+
+  Umbrellas: 12 pieces merge; stay as they are: none
+    draws 12 -> 1; shadow draws 0 -> 0
+      tripo_mat_1fbd7ae5: 12 pieces
+
+MERGING THE PIECES THAT NEVER MOVE (dry run): Assets/Venues/asia/Venue_asia.prefab
+
+  Dressing: 11 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off
+    draws 11 -> 7; shadow draws 0 -> 0
+      tripo_mat_81bd2888: 1 pieces
+      tripo_mat_5a3a5ac6: 1 pieces
+      tripo_mat_706fde71: 1 pieces
+      tripo_mat_82e03cfd: 1 pieces
+      SandAndSurfPanel: 1 pieces
+      SandAndSurfPanelBack: 1 pieces
+      tripo_mat_ada6191e: 5 pieces
+
+  Feature_foodStand: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_54222dbd: 1 pieces
+
+  Feature_commentaryScaffold: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_1d5161d4: 1 pieces
+
+  Ground: 0 pieces merge; stay as they are: none
+    draws 0 -> 0; shadow draws 0 -> 0
+
+  Limestone islets: 28 pieces merge; stay as they are: none
+    draws 28 -> 2; shadow draws 0 -> 0
+      limestone: 7 pieces
+      M_Palm: 21 pieces
+
+  Resort: 7 pieces merge; stay as they are: 10 several materials
+    draws 7 -> 2; shadow draws 0 -> 0
+      Wood_a: 5 pieces
+      tripo_mat_eb5ff1ae: 2 pieces
+
+  Palms: 22 pieces merge; stay as they are: 22 has a LODGroup
+    draws 22 -> 1; shadow draws 0 -> 0
+      M_Palm: 22 pieces
+
+  Loungers: 0 pieces merge; stay as they are: 10 several materials
+    draws 0 -> 0; shadow draws 0 -> 0
+
+MERGING THE PIECES THAT NEVER MOVE (dry run): Assets/Venues/africa_middle_east/Venue_africa_middle_east.prefab
+
+  Dressing: 11 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off
+    draws 11 -> 7; shadow draws 0 -> 0
+      tripo_mat_81bd2888: 1 pieces
+      tripo_mat_5a3a5ac6: 1 pieces
+      tripo_mat_706fde71: 1 pieces
+      tripo_mat_82e03cfd: 1 pieces
+      SandAndSurfPanel: 1 pieces
+      SandAndSurfPanelBack: 1 pieces
+      tripo_mat_ada6191e: 5 pieces
+
+  Feature_foodStand: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_54222dbd: 1 pieces
+
+  Feature_commentaryScaffold: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_1d5161d4: 1 pieces
+
+  Ground: 0 pieces merge; stay as they are: none
+    draws 0 -> 0; shadow draws 0 -> 0
+
+  Sandstone rocks: 16 pieces merge; stay as they are: none
+    draws 16 -> 1; shadow draws 0 -> 0
+      sandstone: 16 pieces
+
+  The white resort: 9 pieces merge; stay as they are: none
+    draws 9 -> 1; shadow draws 0 -> 0
+      white-render: 9 pieces
+
+  Shade: 28 pieces merge; stay as they are: 8 several materials
+    draws 28 -> 4; shadow draws 0 -> 0
+      Wood_a: 4 pieces
+      sail-pole: 18 pieces
+      sail-sand: 3 pieces
+      sail-white: 3 pieces
+
+  Palms: 0 pieces merge; stay as they are: 28 has a LODGroup
+    draws 0 -> 0; shadow draws 0 -> 0
+
+MERGING THE PIECES THAT NEVER MOVE (dry run): Assets/Venues/oceania/Venue_oceania.prefab
+
+  BeachVolleyballVenue: 300 pieces merge; stay as they are: 1728 has a LODGroup
+    draws 300 -> 2; shadow draws 0 -> 0
+      Sand_Realistic: 2 pieces
+      BasaltRock: 298 pieces
+
+  tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd: 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_dee4a94e: 1 pieces
+      tripo_mat_dee4a94e: 1 pieces
+
+  tripo_convert_2629a417-d0a0-4be5-9804-774838909636: 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_2629a417: 1 pieces
+      tripo_mat_2629a417: 1 pieces
+
+  tripo_convert_1f969517-4466-4c36-9084-6584bf11fa71: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_1f969517: 1 pieces
+
+  tripo_convert_1f969517-4466-4c36-9084-6584bf11fa71 (1): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_1f969517: 1 pieces
+
+  tripo_convert_1f969517-4466-4c36-9084-6584bf11fa71 (2): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_1f969517: 1 pieces
+
+  tripo_convert_1f969517-4466-4c36-9084-6584bf11fa71 (3): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_1f969517: 1 pieces
+
+  tripo_convert_3f8c16ef-3311-4b5a-8258-be4a2e4c92e1: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_3f8c16ef: 1 pieces
+
+  tripo_convert_3f8c16ef-3311-4b5a-8258-be4a2e4c92e1 (1): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_3f8c16ef: 1 pieces
+
+  tripo_convert_3f8c16ef-3311-4b5a-8258-be4a2e4c92e1 (2): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_3f8c16ef: 1 pieces
+
+  tripo_convert_a5a391af-cf00-4c90-81d8-fedae86cd176: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_a5a391af: 1 pieces
+
+  tripo_convert_a5a391af-cf00-4c90-81d8-fedae86cd176 (1): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_a5a391af: 1 pieces
+
+  tripo_convert_a5a391af-cf00-4c90-81d8-fedae86cd176 (2): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_a5a391af: 1 pieces
+
+  tripo_convert_b5df6070-8056-4e38-9e75-bf2ee7ac4dfb: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_b5df6070: 1 pieces
+
+  tripo_convert_062e2141-647c-411f-bfc0-00a25f8acdf4: 0 pieces merge; stay as they are: 1 no mesh
+    draws 0 -> 0; shadow draws 0 -> 0
+
+  tripo_convert_1fbd7ae5-f6aa-4b87-b705-f5cd0085339d: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_1fbd7ae5: 1 pieces
+
+  tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7aab40df: 1 pieces
+
+  tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222 (1): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7aab40df: 1 pieces
+
+  tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222 (2): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7aab40df: 1 pieces
+
+  tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222 (3): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7aab40df: 1 pieces
+
+  tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222 (4): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7aab40df: 1 pieces
+
+  tripo_convert_18789716-4b6e-4ef4-ad0f-778a5b76dc78: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_18789716: 1 pieces
+
+  tripo_convert_5fc5e5a6-d595-4cea-b5fd-d5b800a0b523: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_5fc5e5a6: 1 pieces
+
+  tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222 (5): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7aab40df: 1 pieces
+
+  tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222 (6): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7aab40df: 1 pieces
+
+  tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_a4727f45: 1 pieces
+
+  tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (1): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_a4727f45: 1 pieces
+
+  tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (2): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_a4727f45: 1 pieces
+
+  tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (3): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_a4727f45: 1 pieces
+
+  tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (4): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_a4727f45: 1 pieces
+
+  tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (5): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_a4727f45: 1 pieces
+
+  tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (6): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_a4727f45: 1 pieces
+
+  tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235 (7): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_a4727f45: 1 pieces
+
+  tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7bcd0727: 1 pieces
+
+  tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (1): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7bcd0727: 1 pieces
+
+  tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (2): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7bcd0727: 1 pieces
+
+  tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (3): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7bcd0727: 1 pieces
+
+  tripo_convert_3f8c16ef-3311-4b5a-8258-be4a2e4c92e1 (3): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_3f8c16ef: 1 pieces
+
+  tripo_convert_3f8c16ef-3311-4b5a-8258-be4a2e4c92e1 (4): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_3f8c16ef: 1 pieces
+
+  tripo_convert_a5a391af-cf00-4c90-81d8-fedae86cd176 (3): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_a5a391af: 1 pieces
+
+  tripo_convert_1f969517-4466-4c36-9084-6584bf11fa71 (4): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_1f969517: 1 pieces
+
+  tripo_convert_250a9b7e-9be4-4b28-8130-e3d0822ab054: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_250a9b7e: 1 pieces
+
+  tripo_convert_250a9b7e-9be4-4b28-8130-e3d0822ab054 (1): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_250a9b7e: 1 pieces
+
+  tripo_convert_250a9b7e-9be4-4b28-8130-e3d0822ab054 (2): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_250a9b7e: 1 pieces
+
+  tripo_convert_250a9b7e-9be4-4b28-8130-e3d0822ab054 (3): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_250a9b7e: 1 pieces
+
+  tripo_convert_250a9b7e-9be4-4b28-8130-e3d0822ab054 (4): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_250a9b7e: 1 pieces
+
+  tripo_convert_250a9b7e-9be4-4b28-8130-e3d0822ab054 (5): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_250a9b7e: 1 pieces
+
+  tripo_convert_250a9b7e-9be4-4b28-8130-e3d0822ab054 (6): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_250a9b7e: 1 pieces
+
+  tripo_convert_250a9b7e-9be4-4b28-8130-e3d0822ab054 (7): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_250a9b7e: 1 pieces
+
+  IslandRoad_DockToHotel: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      SandyRoad: 1 pieces
+
+  IslandPath_HotelToCourt: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      LightSandyPath: 1 pieces
+
+  towel1: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_4169123c: 1 pieces
+
+  tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674 (1): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_4169123c: 1 pieces
+
+  tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674 (2): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_4169123c: 1 pieces
+
+  tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674 (3): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_4169123c: 1 pieces
+
+  tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674 (4): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_4169123c: 1 pieces
+
+  tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674 (5): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_4169123c: 1 pieces
+
+  tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674 (6): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_4169123c: 1 pieces
+
+  tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674 (7): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_4169123c: 1 pieces
+
+  tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674 (8): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_4169123c: 1 pieces
+
+  tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (4): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7bcd0727: 1 pieces
+
+  tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (5): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7bcd0727: 1 pieces
+
+  tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (6): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7bcd0727: 1 pieces
+
+  tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (7): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7bcd0727: 1 pieces
+
+  tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (8): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7bcd0727: 1 pieces
+
+  tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (9): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7bcd0727: 1 pieces
+
+  tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891 (10): 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_7bcd0727: 1 pieces
+
+  tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (1): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_dee4a94e: 1 pieces
+      tripo_mat_dee4a94e: 1 pieces
+
+  tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (2): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_dee4a94e: 1 pieces
+      tripo_mat_dee4a94e: 1 pieces
+
+  tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (3): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_dee4a94e: 1 pieces
+      tripo_mat_dee4a94e: 1 pieces
+
+  tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (4): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_dee4a94e: 1 pieces
+      tripo_mat_dee4a94e: 1 pieces
+
+  tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (5): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_dee4a94e: 1 pieces
+      tripo_mat_dee4a94e: 1 pieces
+
+  tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (6): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_dee4a94e: 1 pieces
+      tripo_mat_dee4a94e: 1 pieces
+
+  tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (7): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_dee4a94e: 1 pieces
+      tripo_mat_dee4a94e: 1 pieces
+
+  tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (8): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_dee4a94e: 1 pieces
+      tripo_mat_dee4a94e: 1 pieces
+
+  tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (9): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_dee4a94e: 1 pieces
+      tripo_mat_dee4a94e: 1 pieces
+
+  tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (10): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_dee4a94e: 1 pieces
+      tripo_mat_dee4a94e: 1 pieces
+
+  tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (11): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_dee4a94e: 1 pieces
+      tripo_mat_dee4a94e: 1 pieces
+
+  tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd (12): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_dee4a94e: 1 pieces
+      tripo_mat_dee4a94e: 1 pieces
+
+  tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (1): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_2629a417: 1 pieces
+      tripo_mat_2629a417: 1 pieces
+
+  tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (2): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_2629a417: 1 pieces
+      tripo_mat_2629a417: 1 pieces
+
+  tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (3): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_2629a417: 1 pieces
+      tripo_mat_2629a417: 1 pieces
+
+  tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (4): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_2629a417: 1 pieces
+      tripo_mat_2629a417: 1 pieces
+
+  tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (5): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_2629a417: 1 pieces
+      tripo_mat_2629a417: 1 pieces
+
+  tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (6): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_2629a417: 1 pieces
+      tripo_mat_2629a417: 1 pieces
+
+  tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (7): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_2629a417: 1 pieces
+      tripo_mat_2629a417: 1 pieces
+
+  tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (8): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_2629a417: 1 pieces
+      tripo_mat_2629a417: 1 pieces
+
+  tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (9): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_2629a417: 1 pieces
+      tripo_mat_2629a417: 1 pieces
+
+  tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (10): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_2629a417: 1 pieces
+      tripo_mat_2629a417: 1 pieces
+
+  tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (11): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_2629a417: 1 pieces
+      tripo_mat_2629a417: 1 pieces
+
+  tripo_convert_2629a417-d0a0-4be5-9804-774838909636 (12): 2 pieces merge; stay as they are: none
+    draws 2 -> 2; shadow draws 0 -> 0
+      tripo_mat_2629a417: 1 pieces
+      tripo_mat_2629a417: 1 pieces
+
+  Feature_foodStand: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_54222dbd: 1 pieces
+
+  Feature_commentaryScaffold: 1 pieces merge; stay as they are: none
+    draws 1 -> 1; shadow draws 0 -> 0
+      tripo_mat_1d5161d4: 1 pieces
+
+  Dressing: 11 pieces merge; stay as they are: 40 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off
+    draws 11 -> 7; shadow draws 0 -> 0
+      tripo_mat_81bd2888: 1 pieces
+      tripo_mat_5a3a5ac6: 1 pieces
+      tripo_mat_706fde71: 1 pieces
+      tripo_mat_82e03cfd: 1 pieces
+      SandAndSurfPanel: 1 pieces
+      SandAndSurfPanelBack: 1 pieces
+      tripo_mat_ada6191e: 5 pieces
+
