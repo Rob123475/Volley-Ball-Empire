@@ -43,7 +43,7 @@ import os from "node:os";
 import { DatabaseSync } from "node:sqlite";
 import { requireElectronBinary } from "./electron-binary.mjs";
 import { forkServer, stopServer } from "./server-harness.mjs";
-import { healAllSquads, keepSideFielded, renewExpiringContracts, keepClubSolvent, startCareer, addStandInStaff, turnDownBids } from "./harness-club.mjs";
+import { healAllSquads, keepSideFielded, renewExpiringContracts, keepClubSolvent, startCareer, addStandInStaff, turnDownBids, signWhenShort } from "./harness-club.mjs";
 // Overnight 1 Oct, N-41: Rob's money numbers, read from the one config file (Node strips the types).
 import { MONEY, managerSalaryFor } from "../lib/db/src/schema/money.ts";
 
@@ -296,6 +296,7 @@ try {
     try { d.prepare(`UPDATE board_seasons SET grade = 'met' WHERE career_save_id = ? AND grade = 'failed'`).run(careerSaveId); } finally { d.close(); }
   };
   const moves = [];
+  const shortSignings = [];
   let seasonStart = budgetOf();
   // Update 1, 15 Oct: which clubs held a league place going into each boundary,
   // so a sale's league place is only looked for when the club had one.
@@ -314,6 +315,11 @@ try {
     }
     await keepSideFielded(api);
     await renewExpiringContracts(api);
+    {
+      // Rob, 29 Nov: a club left with fewer than two who can play signs a free agent (see signWhenShort).
+      const short = await signWhenShort(api, dbFile, careerSaveId, myTeam());
+      if (short.signed.length || short.refused) shortSignings.push(`season ${seasons + 1}: ${short.signed.length ? `signed ${short.signed.join(", ")}` : ""}${short.refused ? ` (refused: ${short.refused})` : ""}`);
+    }
     const r = await api("POST", "/calendar/advance", {});
     if (r.status >= 400) { stopped = `advance HTTP ${r.status}`; break; }
     if (r.data?.blocked === "pending_match") {
@@ -361,6 +367,7 @@ try {
     stopped || `${seasons} season(s)`);
   check("(set-up) the player's manager stayed at his club (his job is ai-job-market's subject)", moves.length === 0,
     moves.length ? moves.join(" · ") : `at ${read(`SELECT name AS n FROM teams WHERE id = ?`, myTeam())[0]?.n} all ${seasons} seasons`);
+  console.log(`  (set-up) free agents signed when fewer than two could play: ${shortSignings.length ? shortSignings.join(" · ") : "none needed"}`);
 
   // ── The table ─────────────────────────────────────────────────────────────
   console.log(`\n  EVERY CLUB'S BALANCE, PER SEASON, IN THOUSANDS ($k) — * = sold that season`);

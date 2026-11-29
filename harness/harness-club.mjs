@@ -318,6 +318,38 @@ export async function startCareer(api, body) {
 }
 
 /**
+ * 1.2, 29 Nov 2026 (Rob: "sign a free agent when they drop below 2"). On a long
+ * walk a club whose seniors retire faster than its academy promotes can be left
+ * with fewer than two players able to play, and R-48's abandonment then sacks
+ * its manager, as the game should. A suite whose subject is something else
+ * (ai-club-economy walks thirty seasons for the AI clubs' books) signs the
+ * cheapest free senior as a starter while fewer than two can play: the count is
+ * the board's own (board-confidence.ts ablePlayersTx: active and healthy).
+ * Returns the players signed, and the refusal if the market would not sign one.
+ */
+export async function signWhenShort(api, dbPath, careerSaveId, teamId) {
+  const able = () => {
+    const db = new DatabaseSync(dbPath);
+    try {
+      return db.prepare(`SELECT COUNT(*) AS n FROM career_player_state WHERE career_save_id = ? AND team_id = ?
+        AND is_active = 1 AND is_injured = 0 AND injury_status = 'Healthy'`).get(careerSaveId, teamId).n;
+    } finally { db.close(); }
+  };
+  const signed = [];
+  let refused = null;
+  while (able() < 2 && signed.length < 4) {
+    const fa = ((await api("GET", "/players/free-agents")).data ?? []).filter((x) => x.playerType !== "youth" && !x.teamId)
+      .sort((a, b) => Number(a.salary) - Number(b.salary))[0];
+    if (!fa) { refused = "no free senior"; break; }
+    makeCapRoom(dbPath, teamId);
+    const r = await api("POST", "/contracts", { confirm: true, playerId: fa.id, salary: fa.salary, bonusPerWin: 0, squadRole: "starter", length: "1s" });
+    if (r.status !== 201) { refused = `HTTP ${r.status} ${r.data?.error ?? ""}`; break; }
+    signed.push(fa.name ?? fa.id);
+  }
+  return { signed, refused };
+}
+
+/**
  * Update 1, item 4a: room under the salary cap for a suite that signs seniors
  * to test something else (the market, a transfer fee). Every senior already at
  * `teamId` is put on `wage` a month, in the contracts table and career state,

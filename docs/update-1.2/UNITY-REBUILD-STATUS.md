@@ -153,6 +153,7 @@ Brief: `docs/update-1.2/UNITY-REBUILD-BRIEF.md`. Plan: `docs/update-1.2/PLAYABLE
 
 | Item | State | Proof | Commit |
 |---|---|---|---|
+| ai club economy set-up (29 Nov) | Done, PASS: the suite's club signs a free agent while fewer than two can play (Rob's ruling); 22/22 alone, 8 signings in 30 seasons, the manager never sacked | `proof/harness-29nov/ai-club-economy-signs-when-short.log` | game (this commit) |
 | Full harness after 9, 5 and 10 (29 Nov) | Two of three runs: 142/144 on `61fd2a6b`, **143/144** on `bc60e77a`; each failure passed alone (ai club economy failed alone too, then passed in run 2: a gap in its set-up, explained, not changed) | `proof/harness-29nov/` | game (this commit) |
 | 10 The five venues, demo 4 (29 Nov) | Done: north_america, south_america, europe, asia (no bungalow), africa_middle_east built from Rob's packs to D1's looks, each its own bundle (69 to 110 MB) with its own terrain and sea; sections 2, 3, 6 applied; sand ripples (a small gain, no cost); 55.5 to 57.2 fps at every venue and time; missing pieces listed for Tripo. Demo 4 packaged, not installed: 1.2.0-demo4, 808.6 MB | `proof/10/` (sheets, per-venue pictures, packs, sand before/after, `fps/`, `packaged/`), `DEMO-CHECKLIST.md` | Unity `3c83948c`, game (this commit) |
 | 5 The commentary team (29 Nov) | Done, PASS: Rob's sheet as data (57 lines, a new guest is data only); career: the reporter on, a guest at random, a Settings switch for guests; exhibition: guest and reporter picked; the three in the commentary tent's front deck, Nicole on the sand with a microphone; missing clips skipped in silence; levelling script (-18.5 dBFS). The booth had been on the tent's roof (9e): fixed | `harness/commentary-team.mjs --unity` 26/26, `proof/5/` | Unity `6eac297b`, game (this commit) |
@@ -2273,3 +2274,12 @@ The logs: `proof/harness-29nov/` (`harness-run1.log`, `harness-run2.log`, and ea
   - **Not changed:** a set-up that signs a free agent when the side falls below two would close it. That is a change to the harness, for Rob to say.
 - **ai injuries in run 1:** a chance check on a contract (her club did not renew her; an AI club took her on a wage the check did not expect). It passed alone and in run 2.
 - **youth loans in run 2:** the AI club's youth the suite borrows left its academy between the list and the confirm step ("That youth is no longer in an academy"), and the run stopped on the missing loan. It passed alone and in run 1. No youth or loan code changed.
+
+### The ai club economy suite signs a free agent when its side drops below two (29 Nov 2026, Rob's ruling in chat)
+
+Rob, answering the question in the last report: "yes ai agents sign a free agent when they drop below 2". (Section 11's closing note, written earlier, says not to change it; Rob's later answer in chat is the one followed.)
+
+- **`harness-club.mjs` `signWhenShort`:** while fewer than two of the club's players can play (the board's own count: active and healthy, as `ablePlayersTx` in `board-confidence.ts`), it signs the cheapest free senior as a starter on one season, making room under the cap first as other suites do. It gives up after four signings or a refusal, and says why.
+- **`ai-club-economy.mjs`** calls it every day of its 30-season walk, after renewing contracts, and prints every signing as a set-up line.
+- **Proof** (`proof/harness-29nov/ai-club-economy-signs-when-short.log`), run alone: **22/22.** The manager stayed at his club all 30 seasons, and his club signed a free agent 8 times when it fell short (in seasons 14, 17, 25 and 27). Without it, any of those would have been 46 days unable to field a side and the sacking that failed the two earlier runs.
+- Only this suite uses it; the game is unchanged.
