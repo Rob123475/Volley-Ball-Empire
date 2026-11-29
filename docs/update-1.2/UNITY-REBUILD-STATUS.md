@@ -153,6 +153,8 @@ Brief: `docs/update-1.2/UNITY-REBUILD-BRIEF.md`. Plan: `docs/update-1.2/PLAYABLE
 
 | Item | State | Proof | Commit |
 |---|---|---|---|
+| Frame budget and demo 5 (30 Nov) | Done: 12a's packages ran view 1 at 20 ms; bisected to 11e's band (307,000 skinned vertices on one thread), fixed with a still copy beyond 30 m; demo 5 at 8.7-13.5 ms median, 14.1-16.5 ms 95th in all 24 runs. **1.2.0-demo5 built and installed**: Rob's demo save aside and back byte for byte (220 files); install test 25/26 (the fail: the uninstaller's empty folder); the live save only fingerprinted, unchanged | `proof/demo5/` | Unity `745e1fe0`, `cbea76d5` (local: LFS budget) |
+| 12d The asset report (30 Nov) | Done: 68 assets with pictures, worst first (2 fail, 18 fix, 48 good), triangles sent and drawn, what to push each to, textures, replacements; the frame budget left | `docs/update-1.2/ASSET-REPORT.md`, `proof/12d/` | Unity `6e7ca5cb` (QualitySurvey -pictures, local) |
 | 12e How far the WebGL route goes (29 Nov) | Report only, nothing started: the one-thread limit, ANGLE's cost per draw, no compute; what is left on this route (baked light, reflection probes, better art); the native court's work, risks, download and Steam; a two-day spike recommended | status, 12e | none |
 | 12c The shopping list (29 Nov) | Done, nothing bought: 11 packs ranked by how much they show (stands, crowd takes, people, sand, water, shoreline, skies, sand trails, weather), each with what it replaces, why Rob's falls short, price, Unity version, pipelines; no page states WebGL | status, 12c | none |
 | 12b Every venue a Centre Court arena (29 Nov) | Done in all six, the island first (its side-by-side against the old layout passes): raked stands on three sides, the north end open, boards, flags, the big screen with the score, the band, the VIP deck, the commentary stand on top, the fan village, real people in the first three rows; the old layouts in git. The island's sea is out of sight (Rob's call) | `proof/12b/island-side-by-side/`, `proof/12b/<venue>-arena-*.jpg`, `arena-*.txt` | Unity `ce4335c0`, `531f7eab`, `6e7ca5cb`, `80edd22c` (local: LFS budget) |
@@ -2531,3 +2533,33 @@ Ranked by how much of the screen each would change. Price, Unity version and ren
 - **Steam:** no change to how it ships (one depot, the Electron exe as the launch target, the player beside it). The Steam overlay hooks Direct3D, so it would draw over the native court as it does in any Unity game. Steam Input could be used directly (Steamworks.NET) instead of through the browser's gamepad API. On Steam Deck (Proton) a native Windows Unity build generally runs better than WebGL in Chromium.
 
 **Recommendation:** finish this route first: baked lighting, reflection probes and better art (12c and 12d) give the most for the least. Then decide on the native court with a two-day spike of (2a): the court as its own window for one exhibition match, with its frame time measured against the WebGL court's 11a table on Rob's PC.
+
+### 12d: the asset report
+
+`docs/update-1.2/ASSET-REPORT.md`: every asset seen in a match (68 rows: Rob's Tripo models, his older ones, each pack's pieces), each with a picture, worst first: **2 fail** (the old umpire's chair, already replaced; the desert resort's plain blocks), **18 fix**, **48 good**. For each: why, its triangles as sent and as drawn, what to export it at next time, its texture, and what to replace it with. **The budget left once everything is in:** 3 to 8 ms of a 60 Hz frame at the median, 0.2 to 2.6 ms in the worst frames. Triangles are not the limit; skinned vertices are (about 0.027 ms per 1,000 on this PC). Pictures and survey: `proof/12d/`.
+
+### The frame budget after 11 and 12, and demo 5 (30 Nov)
+
+**12a went over the budget, and section 11 was why.** The 12a package's own table (`proof/12a/frametime/frametime.md`) had the Game view at 17 to 20 ms median and every 95th percentile at 21 to 25 ms (11a: 14 to 17.5). Tracking it down (`proof/demo5/views-before.md`):
+- **A control the same night:** the 11a package's Game view still ran at 7 to 9.6 ms, so the PC was not the cause. The section 11 package (before 12a) was already at 10 to 18 ms.
+- **A per-second timeline** of one match: 20 ms in every rally seen from behind your baseline, 3 to 12 ms in the cutaways between points. **High, Medium and Low** made almost no difference (20.0, 17.7, 18.3 ms), and neither did the size of the picture (640 x 360 cost the same as 2560 x 1440). So it was not pixels, shadows or anti-aliasing.
+- **By view** (rallies only): behind your baseline 21 ms, the far baseline 12, high sideline 14, overhead 6.4.
+- **A diagnostic build** that switched one thing off at a time in that view: **the band alone took it from 19.8 to 11.5 ms.** The screen, the arena, the ground and the rest made no difference (the crowd about 4 ms).
+- **The cause:** 11e moved the stage into the background of the view from behind your baseline and put 21 listeners in front of it. The musicians, the instruments' rigs (each guitar rig 34,600 vertices, the drum kit 36,850) and the listeners are **307,000 skinned vertices**, and the web build skins every one it sees on its one thread, every frame, however far away. (Animating them at half rate did not help: the skinning is the cost, not the animation.)
+- **The fix** (`BandStage`): while the camera is more than 30 m from the stage (every fixed view, most of the TV look) the band shows **a still copy**, baked once from its pose a moment into the song. Nearer, in the director's band shots, the live band comes back playing. Behind your baseline: **20.4 to 12.4 ms** on the island, **20.3 to 12.2** in Europe (`proof/demo5/views.md`).
+- **The stage is 5 m further north** in each arena too: its listeners had stood in the east stand's end.
+
+**Demo 5's frame time, everything in** (2560 x 1440, Rob's RTX 5080, High, vsync off: `proof/demo5/frametime/frametime.md`, the four fixed views pictured): **every venue, time and look at 8.7 to 13.5 ms median and 14.1 to 16.5 ms at the 95th percentile.** That is inside the 16.7 ms of a 60 Hz frame everywhere, and the 95th is better than 11a's 16.5 to 17.5. Rob's own 12 ms is met by about half the medians (the rest are 12.1 to 13.5).
+
+**Download:** the six venues are 979 MB (11a: 794 MB; each venue's terrain layers and the arenas), the installer 1.14 GB.
+
+**Demo 5** (`1.2.0-demo5`): `C:\build\vbe-1.2-demo-2026-11-29\Beach Volleyball Empire 1.2 Demo Setup 1.2.0-demo5.exe`. **Built and installed on this PC.**
+- **Rob's demo save kept safe** (`scripts/webgl-proof/demo-save-guard.mjs`): the demo's folder (`AppData\Roaming\Beach Volleyball Empire 1.2 Demo`, 220 files, 398 MB) was copied aside to `C:\build\vbe-1.2-demo-2026-11-29-rob-demo-save` with every file's SHA-1 checked, then removed. After the test it was put back and checked again: **all 220 files byte for byte as before** (`proof/demo5/save-before.json`, `save-after.json`). What the test left there is in `...-rob-demo-save-left-by-test` and the build folder's `test-saves`.
+- **The old demo uninstalled** (its own uninstaller, silent), then **the full install test** (`proof/demo5/install/`): **25 of 26 checks pass.** The one failure is the set-up check "not installed yet and no folder": the uninstaller had left its own install folder behind, empty, and Windows held it, so it could not be removed. Everything after it passed:
+  - the installer, its own folder and uninstall entry;
+  - the first run on the starter save (title "version 1.2.0-demo5", its own port 4174, Steam off, nothing brought forward);
+  - **a played match on the installed demo's own court**, to its end, the result on the dashboard and its prize on the ledger;
+  - 57 fps in its TV look (vsync on);
+  - **the real game's save folder, the two old folders, the Steam install and the uninstall entries byte for byte unchanged.**
+- **The live save was not copied.** The played match ran on a copy of a test save made by the 27 Nov install test (Rob's own demo save has no career yet). The live save was only read for its fingerprint, which is unchanged (`d9965b78...`).
+- Rob's checklist: `docs/update-1.2/DEMO-CHECKLIST.md`.

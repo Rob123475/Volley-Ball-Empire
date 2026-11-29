@@ -26,7 +26,9 @@
  *  7. The demo's folder (with the copy of the live save in it) is moved to
  *     <buildDir>\test-saves\, so the demo's next start is a first run again.
  *
- * Usage: node scripts/webgl-proof/demo-install-proof.mjs <installer.exe> <outDir> <buildDir> [version]
+ * Usage: node scripts/webgl-proof/demo-install-proof.mjs <installer.exe> <outDir> <buildDir> [version] [--save PATH]
+ *   --save PATH: step 4 copies that save into the demo's folder instead of the live save (demo 5, 30 Nov 2026:
+ *   a copy of Rob's own demo save, so the live save is only read for its fingerprint, never copied).
  */
 import { spawn, spawnSync } from "node:child_process";
 import crypto from "node:crypto";
@@ -44,6 +46,7 @@ const INSTALL_DIR = path.join(LOCAL, "Programs", PRODUCT);
 const EXE = path.join(INSTALL_DIR, `${PRODUCT}.exe`);
 const REAL_SAVE_DIR = path.join(APPDATA, "Beach Volleyball Empire");
 const LIVE_SAVE = path.join(REAL_SAVE_DIR, "volleyball-empire.sqlite");
+const COPY_FROM = process.argv.includes("--save") ? path.resolve(process.argv[process.argv.indexOf("--save") + 1]) : LIVE_SAVE;
 const STEAM_DIR = "C:/Program Files (x86)/Steam/steamapps/common/Beach Volleyball Empire";
 const CDP = 9339, BASE = "http://localhost:4174";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -188,9 +191,10 @@ try {
   fs.rmSync(firstRunAside, { recursive: true, force: true });
   fs.renameSync(DEMO_DIR, firstRunAside);
   fs.mkdirSync(DEMO_DIR, { recursive: true });
-  fs.copyFileSync(LIVE_SAVE, path.join(DEMO_DIR, "volleyball-empire.sqlite"));
-  check("a copy of the live save in the demo's own folder (the first run's folder moved to test-saves/first-run)",
-    sha1(path.join(DEMO_DIR, "volleyball-empire.sqlite")) === out.liveSaveSha1, `${path.join(DEMO_DIR, "volleyball-empire.sqlite")} sha1 ${out.liveSaveSha1}`);
+  fs.copyFileSync(COPY_FROM, path.join(DEMO_DIR, "volleyball-empire.sqlite"));
+  out.copySha1 = sha1(COPY_FROM);
+  check(`a copy of ${COPY_FROM === LIVE_SAVE ? "the live save" : COPY_FROM} in the demo's own folder (the first run's folder moved to test-saves/first-run)`,
+    sha1(path.join(DEMO_DIR, "volleyball-empire.sqlite")) === out.copySha1, `${path.join(DEMO_DIR, "volleyball-empire.sqlite")} sha1 ${out.copySha1}`);
 
   // 5. A played match on the installed demo's own court.
   c = await launch("copy-of-live-save");
@@ -289,7 +293,7 @@ try {
   }
   check("the live save's own SHA-1 unchanged", sha1(LIVE_SAVE) === out.liveSaveSha1, out.liveSaveSha1);
   check("the real game's Uninstall entries unchanged", Object.entries(keysBefore).every(([k, v]) => uninstallKeys()[k] === v));
-  check("the copy in the demo's folder did move on (the match is in it)", sha1(path.join(DEMO_DIR, "volleyball-empire.sqlite")) !== out.liveSaveSha1);
+  check("the copy in the demo's folder did move on (the match is in it)", sha1(path.join(DEMO_DIR, "volleyball-empire.sqlite")) !== out.copySha1);
 
   // 7. The demo's next start is a first run again.
   const copyAside = path.join(testSaves, "copy-of-live-save");

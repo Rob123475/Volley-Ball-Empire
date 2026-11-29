@@ -1,0 +1,44 @@
+{
+  "app": "C:\\build\\vbe-1.2-demo-2026-11-29\\win-unpacked\\Beach Volleyball Empire 1.2 Demo.exe",
+  "screen": {
+    "w": 1384,
+    "h": 861,
+    "dpr": 1,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "seconds": 40,
+  "runs": [
+    {
+      "venue": "oceania",
+      "view": 1,
+      "name": "Behind your baseline",
+      "rallyFrames": 678,
+      "median": 12.4,
+      "p95": 14.2
+    },
+    {
+      "venue": "oceania",
+      "view": 2,
+      "name": "Behind the far baseline",
+      "rallyFrames": 1849,
+      "median": 12.1,
+      "p95": 13.7
+    },
+    {
+      "venue": "europe",
+      "view": 1,
+      "name": "Behind your baseline",
+      "rallyFrames": 1035,
+      "median": 12.2,
+      "p95": 14
+    },
+    {
+      "venue": "europe",
+      "view": 2,
+      "name": "Behind the far baseline",
+      "rallyFrames": 1830,
+      "median": 12,
+      "p95": 13.6
+    }
+  ]
+}

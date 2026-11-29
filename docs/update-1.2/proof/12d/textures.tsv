@@ -1,0 +1,268 @@
+texture	source_px	cap_px	nearest_m	used_by
+Assets/Textures/Sand/sand-marks.png	2048x2731	2048	0.0	unity default resources
+Assets/Resources/CourtsideBanners/board_ba3ddaef_gb.png	1024x249	1024	0.0	unity default resources,merged-3.asset
+Assets/Resources/CourtsideBanners/board_ba3ddaef_bve.png	1024x249	1024	0.0	unity default resources,merged-4.asset
+Assets/my assets/Environment/ball/tripo_convert_12743fa7-8708-4a36-9a84-3f527b047c88.fbm/beachvolleyballball3dmodel_basecolor.JPEG	4096x4096	4096	0.4	tripo_convert_12743fa7-8708-4a36-9a84-3f527b047c88.fbx
+Assets/my assets/Environment/ball/tripo_convert_12743fa7-8708-4a36-9a84-3f527b047c88.fbm/beachvolleyballball3dmodel_normal.JPEG	4096x4096	2048	0.4	tripo_convert_12743fa7-8708-4a36-9a84-3f527b047c88.fbx
+Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset	0x0	0	4.4	(built in the scene) TextMeshPro Mesh
+Assets/IdaFaber/Shaders/ShaderGraph/T_Placeholder_01.png	32x32	32	4.4	SK_BeachGirl_05.fbx,SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Shaders/ShaderGraph/T_Placeholder_02.png	32x32	32	4.4	SK_BeachGirl_05.fbx,SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/Base/T_LASHES_BaseColor_01.png	1024x1024	1024	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_HEAD_F_BaseColor_16_04.png	4096x4096	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_EYES_BaseColor_15.png	2048x2048	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_EYES_Normal_01.png	2048x2048	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_EYES_Gloss.png	2048x2048	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/Wavy/T_HAIR_WAVY_Wind.png	4096x4096	2048	4.4	SK_BeachGirl_05.fbx,SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/Base/Straight/T_HAIR_STRAIGHT_wind.png	4096x4096	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_EYES_MaskMap.png	2048x2048	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_EYES_Emissive_02.png	2048x2048	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_EYES_PupilAtlas.png	512x512	512	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_EYES_MatID.png	2048x2048	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_HEAD_Normal_01.png	4096x4096	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_HEAD_MetallicSmoothness.png	4096x4096	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_HEAD_F_MaskMap.png	4096x4096	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_HEAD_SSS.png	4096x4096	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_HEAD_Normal_01_aegyosal.png	4096x4096	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_HEAD_Mask_Blood_02.png	4096x4096	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_HEAD_Mask_Dirt_02.png	4096x4096	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Shaders/ShaderGraph/T_Placeholder_03.png	32x32	32	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_HEAD_MatID.png	4096x4096	2048	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_SKIN_Normal_02.png	1024x1024	4096	4.4	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/T_BG_BIKINI_SET_02_BaseColor_09.png	4096x4096	2048	4.5	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/T_BODY_F_UPD_BaseColor_01.png	4096x4096	2048	4.5	SK_BeachGirl_05.fbx
+Assets/Materials/Wardrobe/WR_SK_BG_BRACELET_02_grey.png	2048x2048	1024	4.5	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/T_BG_ACCESSORIES_Normal.png	4096x4096	2048	4.5	SK_BeachGirl_05.fbx,SK_BeachGirl_AllPartsTogether.fbx
+Assets/Materials/Wardrobe/WR_SK_BG_EARRINGS_grey.png	2048x2048	1024	4.5	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/Base/Wavy/T_HAIR_WAVY_alpha_2.png	1024x1024	4096	4.5	SK_BeachGirl_05.fbx,SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/Base/Wavy/T_HAIR_WAVY_Normal.png	4096x4096	2048	4.5	SK_BeachGirl_05.fbx,SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/Base/Wavy/T_HAIR_WAVY_ambient.png	4096x4096	2048	4.5	SK_BeachGirl_05.fbx,SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/Base/Wavy/T_HAIR_WAVY_Root.png	4096x4096	2048	4.5	SK_BeachGirl_05.fbx,SK_BeachGirl_AllPartsTogether.fbx
+Assets/Materials/Wardrobe/WR_SK_BG_LEG_ACS_01_grey.png	2048x2048	1024	4.5	SK_BeachGirl_05.fbx
+Assets/Materials/Wardrobe/WR_SK_BG_NECKLACE_02_grey.png	2048x2048	1024	4.5	SK_BeachGirl_05.fbx
+Assets/Materials/Wardrobe/WR_SK_BG_SHOES_02_grey.png	2048x2048	1024	4.5	SK_BeachGirl_05.fbx
+Assets/IdaFaber/Textures/T_BG_SHOES_Normal.png	4096x4096	2048	4.5	SK_BeachGirl_05.fbx,SK_BeachGirl_AllPartsTogether.fbx
+Assets/Materials/Wardrobe/WR_SK_BG_HAT_grey.png	2048x2048	1024	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_HAT_Normal.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/Materials/Wardrobe/WR_SK_BG_SUNGLASSES_grey.png	2048x2048	1024	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_SUNGLASSES_Normal.png	2048x2048	4096	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_SUNGLASSES_Opacity.png	2048x2048	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/Materials/Wardrobe/WR_SK_BG_SHOES_01_grey.png	2048x2048	1024	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/Materials/Wardrobe/WR_SK_BG_BRACELET_01_grey.png	2048x2048	1024	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/Materials/Wardrobe/WR_SK_BG_NECKLACE_01_grey.png	2048x2048	1024	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/Materials/Wardrobe/WR_SK_BG_LEG_ACS_02_grey.png	2048x2048	1024	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_BIKINI_SET_01_BaseColor_03.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_BIKINI_SET_01_Normal.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_BIKINI_SET_01_MetallicSmoothness.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_BIKINI_SET_01_MaskMap.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_BIKINI_SET_03_BaseColor_14.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_BIKINI_SET_03_Normal.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_BIKINI_SET_03_MetallicSmoothness.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_BIKINI_SET_03_MaskMap.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_SWIMSUIT_01_BaseColor_03.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_SWIMSUIT_01_Normal.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_SWIMSUIT_01_MetallicSmoothness.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_SWIMSUIT_01_MaskMap.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_SWIMSUIT_02_BaseColor_02.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_SWIMSUIT_02_Normal.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_SWIMSUIT_02_MetallicSmoothness.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_SWIMSUIT_02_MaskMap.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_SWIMSUIT_03_BaseColor_06.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_SWIMSUIT_03_Normal.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_SWIMSUIT_03_MetallicSmoothness.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/IdaFaber/Textures/T_BG_SWIMSUIT_03_MaskMap.png	4096x4096	2048	4.5	SK_BeachGirl_AllPartsTogether.fbx
+Assets/my assets/Environment/flag+on+beach+3d+model (1)/tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891.fbm/flag_on_beach_3d_model_basecolor.JPEG	4096x4096	2048	5.0	tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891.fbx,merged-2.asset
+Assets/my assets/Environment/flag+on+beach+3d+model (1)/tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891.fbm/flag_on_beach_3d_model_normal.JPEG	4096x4096	2048	5.0	tripo_convert_7bcd0727-5d6b-43d3-a43f-eda8cac69891.fbx,merged-2.asset
+Assets/Volleyball_Set_1/Textures/Decor/T_rack_balls_1_OLD_BaseColor.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX,SM_rack_balls_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_rack_balls_1_OLD_Normal.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX,SM_rack_balls_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_rack_balls_1_OLD_RoughnessMetallic.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX,SM_rack_balls_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_rack_balls_1_OLD_Occlusion.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX,SM_rack_balls_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_1_OLD_BaseColor.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_1_OLD_Normal.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_1_OLD_RoughnessMetallic.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_1_OLD_Occlusion.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_2_OLD_BaseColor.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_2_OLD_Normal.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_2_OLD_RoughnessMetallic.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_2_OLD_Occlusion.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_3_OLD_BaseColor.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_3_OLD_Normal.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_3_OLD_RoughnessMetallic.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_3_OLD_Occlusion.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_4_OLD_BaseColor.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_4_OLD_Normal.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_4_OLD_RoughnessMetallic.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Volleyball_Set_1/Textures/Decor/T_volleyball_ball_4_OLD_Occlusion.png	4096x4096	2048	5.3	SM_rack_balls_Volleyball_1.FBX
+Assets/Venues/europe/stone-paving.png	512x512	512	5.4	west-steps.asset,east-steps.asset,south-steps.asset,unity default resources
+Assets/my assets/Environment/Banner 1/tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6.fbm/beachvolleyballbanner3dmodel_basecolor.JPEG	256x256	1024	5.7	tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6.fbx
+Assets/my assets/Environment/Banner 1/tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6.fbm/beachvolleyballbanner3dmodel_normal.JPEG	256x256	1024	5.7	tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6.fbx
+Assets/my assets/Environment/advertising+banner+3d+model/tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f.fbm/advertisingbanner3dmodel_basecolor.JPEG	256x256	1024	5.9	tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f.fbx
+Assets/my assets/Environment/advertising+banner+3d+model/tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f.fbm/advertisingbanner3dmodel_normal.JPEG	256x256	1024	5.9	tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f.fbx
+Assets/my assets/Environment/ref chair2/tripo_convert_09f5a182-4238-42f3-96e5-e68822fb3ecb.fbm/lifeguard_chair_3d_model_basecolor.JPEG	4096x4096	2048	6.0	tripo_convert_09f5a182-4238-42f3-96e5-e68822fb3ecb.fbx
+Assets/my assets/Environment/ref chair2/tripo_convert_09f5a182-4238-42f3-96e5-e68822fb3ecb.fbm/lifeguard_chair_3d_model_normal.JPEG	4096x4096	2048	6.0	tripo_convert_09f5a182-4238-42f3-96e5-e68822fb3ecb.fbx
+Assets/my assets/Props 1.2/umpire-chair-with-umbrella/tripo_convert_9b70aa97-f0db-4969-96ce-5cebe78f7d30.fbm/67db5aad-ff82-4503-89be-1492d1e4d0f3_basecolor.jpg	4096x4096	2048	6.0	tripo_convert_9b70aa97-f0db-4969-96ce-5cebe78f7d30.fbx
+Assets/my assets/Props 1.2/umpire-chair-with-umbrella/tripo_convert_9b70aa97-f0db-4969-96ce-5cebe78f7d30.fbm/67db5aad-ff82-4503-89be-1492d1e4d0f3_normal.jpg	4096x4096	2048	6.0	tripo_convert_9b70aa97-f0db-4969-96ce-5cebe78f7d30.fbx
+Assets/PolyPeople_Swimwear_Lite/Textures/Swimwear_BaseColorA.png	512x512	512	6.2	Swimwear_Female_YoungAdult.fbx
+Assets/Stadium Crowd Generator/Textures/DarkWood.jpg	1024x1024	2048	7.9	Beam Set.fbx,Step.fbx,merged-0.asset,merged-2.asset
+Assets/my assets/Environment/timex+watch+banner+3d+model/tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7.fbm/timexwatchbanner3dmodel_basecolor.JPEG	256x256	1024	8.9	tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7.fbx
+Assets/my assets/Environment/timex+watch+banner+3d+model/tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7.fbm/timexwatchbanner3dmodel_normal.JPEG	256x256	1024	8.9	tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7.fbx
+Assets/Stadium Crowd Generator/Textures/Wood.png	1024x1024	2048	10.5	Plank.fbx,merged-1.asset
+Assets/Beach Pack/Textures/Beach_Umbrella/Beach_Umbrella_Normal.png	2048x2048	2048	15.5	Beach_Umbrella.fbx
+Assets/Beach Pack/Textures/Beach_Umbrella/Beach_Umbrella_Metallic.png	2048x2048	2048	15.5	Beach_Umbrella.fbx
+Assets/Beach Pack/Textures/Beach_Umbrella/Beach_Umbrella_Roughness.png	2048x2048	2048	15.5	Beach_Umbrella.fbx
+Assets/my assets/Environment/scaffolding+tower+3d+model/tripo_convert_1d5161d4-eae0-4492-a0df-1c3fe6f45afe.fbm/scaffoldingtower3dmodel_basecolor.JPEG	4096x4096	1024	17.3	tripo_convert_1d5161d4-eae0-4492-a0df-1c3fe6f45afe.fbx
+Assets/my assets/Environment/scaffolding+tower+3d+model/tripo_convert_1d5161d4-eae0-4492-a0df-1c3fe6f45afe.fbm/scaffoldingtower3dmodel_normal.JPEG	4096x4096	1024	17.3	tripo_convert_1d5161d4-eae0-4492-a0df-1c3fe6f45afe.fbx
+Assets/my assets/Props 1.2/vip-tent/tripo_convert_9fb0abe2-62bd-4db3-9040-4b69aa65bd4d.fbm/30dd4107-743d-4955-b1f0-c88dac6693fd_basecolor.jpg	4096x4096	4096	18.6	vip-tent-squared.asset,tripo_convert_9fb0abe2-62bd-4db3-9040-4b69aa65bd4d.fbx
+Assets/my assets/Props 1.2/vip-tent/tripo_convert_9fb0abe2-62bd-4db3-9040-4b69aa65bd4d.fbm/30dd4107-743d-4955-b1f0-c88dac6693fd_normal.jpg	4096x4096	2048	18.6	vip-tent-squared.asset,tripo_convert_9fb0abe2-62bd-4db3-9040-4b69aa65bd4d.fbx
+Assets/my assets/Environment/palm22/tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd.fbm/palm_tree_3d_model_Clone1_basecolor.JPEG	4096x4096	1024	18.8	tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd.fbx
+Assets/my assets/Environment/palm22/tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd.fbm/palm_tree_3d_model_Clone1_normal.JPEG	4096x4096	1024	18.8	tripo_convert_dee4a94e-b98e-42b6-9390-3da254d687dd.fbx
+Assets/my assets/Props 1.2/seagull/tripo_convert_d006b522-877f-42bb-b4bc-1517e5ec071a.fbm/bf960c8c-43f9-4088-9771-765b52f89948_basecolor.jpg	4096x4096	2048	19.3	tripo_convert_d006b522-877f-42bb-b4bc-1517e5ec071a.fbx
+Assets/my assets/Props 1.2/seagull/tripo_convert_d006b522-877f-42bb-b4bc-1517e5ec071a.fbm/bf960c8c-43f9-4088-9771-765b52f89948_normal.jpg	4096x4096	2048	19.3	tripo_convert_d006b522-877f-42bb-b4bc-1517e5ec071a.fbx
+Assets/my assets/Environment/palm1/tripo_convert_2629a417-d0a0-4be5-9804-774838909636.fbm/palmtree3dmodel_basecolor.JPEG	4096x4096	1024	19.4	tripo_convert_2629a417-d0a0-4be5-9804-774838909636.fbx
+Assets/my assets/Environment/palm1/tripo_convert_2629a417-d0a0-4be5-9804-774838909636.fbm/palmtree3dmodel_normal.JPEG	4096x4096	1024	19.4	tripo_convert_2629a417-d0a0-4be5-9804-774838909636.fbx
+Assets/BeachyPropsPack_V1/Textures/T_Wooden_Beach_Table_BC.png	2048x2048	2048	21.6	SM_Wooden_Beach_Table.fbx
+Assets/BeachyPropsPack_V1/Textures/T_Wooden_Beach_Table_N.png	2048x2048	2048	21.6	SM_Wooden_Beach_Table.fbx
+Assets/BeachyPropsPack_V1/Textures/T_Wooden_Beach_Table_MaskMap.png	2048x2048	2048	21.6	SM_Wooden_Beach_Table.fbx
+Assets/MusicalInstrumentsPack/ModelsAndTextures/Monitor/Monitor_D.tga	2048x2048	4096	21.7	Monitor.FBX
+Assets/my assets/Props 1.2/commentary-stand/tripo_convert_55290555-3a91-4be4-8553-d47b690a2bd8.fbm/0772d1c6-34c0-42d5-8245-38e2389e7029_basecolor.jpg	4096x4096	2048	22.2	tripo_convert_55290555-3a91-4be4-8553-d47b690a2bd8.fbx
+Assets/my assets/Props 1.2/commentary-stand/tripo_convert_55290555-3a91-4be4-8553-d47b690a2bd8.fbm/0772d1c6-34c0-42d5-8245-38e2389e7029_normal.jpg	4096x4096	2048	22.2	tripo_convert_55290555-3a91-4be4-8553-d47b690a2bd8.fbx
+Assets/MusicalInstrumentsPack/ModelsAndTextures/Mic/Mic_D.tga	2048x2048	2048	22.3	Mic.FBX
+Assets/MusicalInstrumentsPack/ModelsAndTextures/Stands/MicrophoneAndMusicStand_D.tga	2048x2048	2048	22.4	MicStand.FBX
+Assets/my assets/Props 1.2/beach-towel-palm-and-ball/tripo_convert_ff48fc97-c84f-4f98-8c6f-b71f48e55e15.fbm/4ca247e2-579b-4da1-bcd4-c8d8d4bb5eb6_basecolor.jpg	4096x4096	2048	22.6	tripo_convert_ff48fc97-c84f-4f98-8c6f-b71f48e55e15.fbx,merged-6.asset
+Assets/my assets/Props 1.2/beach-towel-palm-and-ball/tripo_convert_ff48fc97-c84f-4f98-8c6f-b71f48e55e15.fbm/4ca247e2-579b-4da1-bcd4-c8d8d4bb5eb6_normal.jpg	4096x4096	2048	22.6	tripo_convert_ff48fc97-c84f-4f98-8c6f-b71f48e55e15.fbx,merged-6.asset
+Assets/Citizens PRO/Models/People 2.0/Female/casual20_f+/casual20_f_25.png	2048x2048	512	22.7	casual20_f.FBX
+Assets/Citizens PRO/Models/People 2.0/Female/casual20_f+/casual20_m_20_hair.tga	512x512	512	22.7	casual20_f.FBX
+Assets/my assets/Props 1.2/beach-towel-green-white-red/tripo_convert_91a4cb50-7db6-46d9-bc66-704712fac91e.fbm/93ba9083-52a8-48c1-9663-8fb7a91a9626_basecolor.jpg	4096x4096	2048	22.9	tripo_convert_91a4cb50-7db6-46d9-bc66-704712fac91e.fbx,merged-7.asset
+Assets/my assets/Props 1.2/beach-towel-green-white-red/tripo_convert_91a4cb50-7db6-46d9-bc66-704712fac91e.fbm/93ba9083-52a8-48c1-9663-8fb7a91a9626_normal.jpg	4096x4096	2048	22.9	tripo_convert_91a4cb50-7db6-46d9-bc66-704712fac91e.fbx,merged-7.asset
+Assets/UrsaAssets/MusicalBandAnimPack/Texture/Armature_Body_AlbedoTransparency.tif	2048x2048	2048	23.6	Armature.fbx
+Assets/UrsaAssets/MusicalBandAnimPack/Texture/Armature_Body_Normal.tif	2048x2048	2048	23.6	Armature.fbx
+Assets/UrsaAssets/MusicalBandAnimPack/Texture/Armature_Body_MetallicSmoothness.tif	2048x2048	2048	23.6	Armature.fbx
+Assets/UrsaAssets/MusicalBandAnimPack/Texture/Armature_Arms_AlbedoTransparency.tif	2048x2048	2048	23.6	Armature.fbx
+Assets/UrsaAssets/MusicalBandAnimPack/Texture/Armature_Arms_Normal.tif	2048x2048	2048	23.6	Armature.fbx
+Assets/UrsaAssets/MusicalBandAnimPack/Texture/Armature_Arms_MetallicSmoothness.tif	2048x2048	2048	23.6	Armature.fbx
+Assets/UrsaAssets/MusicalBandAnimPack/Texture/Armature_Legs_AlbedoTransparency.tif	2048x2048	2048	23.6	Armature.fbx
+Assets/UrsaAssets/MusicalBandAnimPack/Texture/Armature_Legs_Normal.tif	2048x2048	2048	23.6	Armature.fbx
+Assets/UrsaAssets/MusicalBandAnimPack/Texture/Armature_Legs_MetallicSmoothness.tif	2048x2048	2048	23.6	Armature.fbx
+Assets/Citizens PRO/Models/People 2.0/Male/casual12_m/casual12_m_30.png	2048x2048	512	23.6	casual12_m.FBX
+Assets/Citizens PRO/Models/People 2.0/Male/casual22_m/casual22_m_35.png	2048x2048	512	23.6	casual22_m.FBX
+Assets/LoafbrrAssets/Modular Stage/Textures/StageTrim/StageTrim_ORM_2K.png	2048x2048	2048	24.0	ModularStage.fbx
+Assets/LoafbrrAssets/Modular Stage/Textures/StageTrim/StageTrim_Diffuse_2K.png	2048x2048	2048	24.0	ModularStage.fbx
+Assets/LoafbrrAssets/Modular Stage/Textures/StageTrim/StageTrim_Normal_2K.png	2048x2048	2048	24.0	ModularStage.fbx
+Assets/Rocks and Boulders 2/Rocks/Source/Textures/Rock1.tif	2048x2048	2048	25.3	Rock1A.fbx,Rock6A.fbx,Rock2.fbx,Rock3.fbx
+Assets/Citizens PRO/Models/People 2.0/Female/casual09_f/casual09_f_25.png	2048x2048	512	25.5	casual09_f.FBX
+Assets/Citizens PRO/Models/People 2.0/Male/casual18_m/casual18_m_35.png	2048x2048	512	25.6	casual18_m.FBX
+Assets/my assets/Props 1.2/beach-chair/tripo_convert_ada6191e-d4f9-4310-8d89-86f22882ec4d.fbm/beach_chair_3d_model_basecolor.jpg	4096x4096	2048	25.8	tripo_convert_ada6191e-d4f9-4310-8d89-86f22882ec4d.fbx,merged-0.asset,merged-1.asset
+Assets/my assets/Props 1.2/beach-chair/tripo_convert_ada6191e-d4f9-4310-8d89-86f22882ec4d.fbm/beach_chair_3d_model_normal.jpg	4096x4096	2048	25.8	tripo_convert_ada6191e-d4f9-4310-8d89-86f22882ec4d.fbx,merged-0.asset,merged-1.asset
+Assets/MusicalInstrumentsPack/ModelsAndTextures/GuitarStack/GuitarStack_D.tga	4096x4096	2048	25.8	GuitarStack.FBX
+Assets/my assets/Environment/beach+chair+3d+model (1)/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235.fbm/beach_chair_3d_model_basecolor.JPEG	4096x4096	2048	27.3	tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235.fbx
+Assets/my assets/Environment/beach+chair+3d+model (1)/tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235.fbm/beach_chair_3d_model_normal.JPEG	4096x4096	2048	27.3	tripo_convert_a4727f45-9796-4e7b-aa52-c70a0355b235.fbx
+Assets/my assets/Props 1.2/tshirt-shop/tripo_convert_4ab19055-477a-495f-925c-a5667ced95c7.fbm/beach_t-shirt_shop_3d_model_basecolor.jpg	4096x4096	2048	27.6	tripo_convert_4ab19055-477a-495f-925c-a5667ced95c7.fbx
+Assets/my assets/Props 1.2/tshirt-shop/tripo_convert_4ab19055-477a-495f-925c-a5667ced95c7.fbm/beach_t-shirt_shop_3d_model_normal.jpg	4096x4096	2048	27.6	tripo_convert_4ab19055-477a-495f-925c-a5667ced95c7.fbx
+Assets/Textures/Venue/kiosk-sign.png	2048x256	1024	27.8	unity default resources
+Assets/Textures/Venue/Drinks/drink-jug-hue72.png	512x512	512	28.3	drink-jug_LOD0.asset
+Assets/my assets/Props 1.2/drink-bottle-magenta-with-handle/tripo_convert_50799f7f-5934-4940-8dfa-cc714cc7999c.fbm/b9437cdb-554f-4b8e-abf7-9bc565574fa2_normal.jpg	4096x4096	2048	28.3	drink-jug_LOD0.asset
+Assets/Textures/Venue/Drinks/drink-cup-hue144.png	512x512	512	28.4	drink-cup_LOD0.asset
+Assets/my assets/Props 1.2/drink-cup-with-straw-red/tripo_convert_d920caf8-4275-4399-9c01-09f11244f080.fbm/82f783e0-ffa5-4702-8b2b-e54082cc071b_normal.jpg	4096x4096	2048	28.4	drink-cup_LOD0.asset
+Assets/Textures/Venue/Drinks/drink-three-hue216.png	512x512	512	28.5	drink-three_LOD0.asset
+Assets/my assets/Props 1.2/drink-bottles-three-neon/tripo_convert_0d031a64-a809-4724-b7d2-3726f91a71fb.fbm/15203b81-1de3-4aad-8bc1-ce3e5094facf_normal.jpg	4096x4096	2048	28.5	drink-three_LOD0.asset
+Assets/my assets/Props 1.2/drink-bottle-pink/tripo_convert_e5d5b085-d05e-429a-ba68-fb9fbafc8323.fbm/778795b0-6513-4675-8d23-c7901ade5fe0_basecolor.jpg	4096x4096	2048	28.5	tripo_convert_e5d5b085-d05e-429a-ba68-fb9fbafc8323.fbx
+Assets/my assets/Props 1.2/drink-bottle-pink/tripo_convert_e5d5b085-d05e-429a-ba68-fb9fbafc8323.fbm/778795b0-6513-4675-8d23-c7901ade5fe0_normal.jpg	4096x4096	2048	28.5	tripo_convert_e5d5b085-d05e-429a-ba68-fb9fbafc8323.fbx
+Assets/my assets/Environment/food van/tripo_convert_54222dbd-c0fa-4475-9f26-65f5c97272e7.fbm/beach_vendor_cart_3d_model_basecolor.JPEG	4096x4096	2048	28.5	tripo_convert_54222dbd-c0fa-4475-9f26-65f5c97272e7.fbx
+Assets/my assets/Environment/food van/tripo_convert_54222dbd-c0fa-4475-9f26-65f5c97272e7.fbm/beach_vendor_cart_3d_model_normal.JPEG	4096x4096	2048	28.5	tripo_convert_54222dbd-c0fa-4475-9f26-65f5c97272e7.fbx
+Assets/my assets/Props 1.2/bve-kiosk/tripo_convert_f57be11c-bd35-4fb0-9724-830b88fce11c.fbm/7cf48c3d-e325-45d7-822e-e0ddce3df4dc_basecolor.jpg	4096x4096	2048	29.4	tripo_convert_f57be11c-bd35-4fb0-9724-830b88fce11c.fbx
+Assets/my assets/Props 1.2/bve-kiosk/tripo_convert_f57be11c-bd35-4fb0-9724-830b88fce11c.fbm/7cf48c3d-e325-45d7-822e-e0ddce3df4dc_normal.jpg	4096x4096	2048	29.4	tripo_convert_f57be11c-bd35-4fb0-9724-830b88fce11c.fbx
+Assets/my assets/Props 1.2/lifeguard-tower-yellow/tripo_convert_5fc32ce8-818f-4f60-b0ec-23b87ca66f1c.fbm/18ada4e0-8a59-4ac7-8154-cffd4227d48b_basecolor.jpg	4096x4096	2048	29.4	tripo_convert_5fc32ce8-818f-4f60-b0ec-23b87ca66f1c.fbx
+Assets/my assets/Props 1.2/lifeguard-tower-yellow/tripo_convert_5fc32ce8-818f-4f60-b0ec-23b87ca66f1c.fbm/18ada4e0-8a59-4ac7-8154-cffd4227d48b_normal.jpg	4096x4096	2048	29.4	tripo_convert_5fc32ce8-818f-4f60-b0ec-23b87ca66f1c.fbx
+Assets/my assets/Props 1.2/ice-cream-cart/tripo_convert_38b45732-5d5d-452b-95be-14d98cf40ddd.fbm/feebb31b-c787-482f-ae4b-cccfdb12aeeb_basecolor.jpg	4096x4096	2048	31.3	tripo_convert_38b45732-5d5d-452b-95be-14d98cf40ddd.fbx
+Assets/my assets/Props 1.2/ice-cream-cart/tripo_convert_38b45732-5d5d-452b-95be-14d98cf40ddd.fbm/feebb31b-c787-482f-ae4b-cccfdb12aeeb_normal.jpg	4096x4096	2048	31.3	tripo_convert_38b45732-5d5d-452b-95be-14d98cf40ddd.fbx
+Assets/Textures/Venue/ice-cream-board.png	536x256	1024	31.9	unity default resources
+Assets/Materials/Sand_Realistic_Generated Maps/BaseMap.jpg	512x512	2048	32.4	unity default resources,TropicalIslandMesh.asset,merged-0.asset,IslandRoad_DockToHotelMesh.asset
+Assets/YughuesFreeSandMaterials/Textures/T_YFSM_07_n.tga	1024x1024	1024	32.4	unity default resources,TropicalIslandMesh.asset,merged-0.asset
+Assets/my assets/Props 1.2/thatched-food-stall/tripo_convert_346c8dc1-c280-47fd-a48c-142a83a983bc.fbm/11248ca0-9a2a-473e-a419-d616167a1f00_basecolor.jpg	4096x4096	2048	35.9	tripo_convert_346c8dc1-c280-47fd-a48c-142a83a983bc.fbx
+Assets/my assets/Props 1.2/thatched-food-stall/tripo_convert_346c8dc1-c280-47fd-a48c-142a83a983bc.fbm/11248ca0-9a2a-473e-a419-d616167a1f00_normal.jpg	4096x4096	2048	35.9	tripo_convert_346c8dc1-c280-47fd-a48c-142a83a983bc.fbx
+Assets/Beach - resort/Models/Textures/palm.png	2048x1024	8192	49.9	PalmTree.fbx,merged-0.asset,merged-1.asset
+Assets/Materials/Ocean_Realistic_Generated Maps/BaseMap.jpg	512x512	2048	51.2	unity default resources
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/wood_1_albedo.tif	1024x1024	2048	63.7	01_wood_LOD0.asset,01_wood_LOD1.asset,02_wood-2_LOD0.asset,02_wood-2_LOD1.asset
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/wood_1_normal.tif	1024x1024	2048	63.7	01_wood_LOD0.asset,01_wood_LOD1.asset,02_wood-2_LOD0.asset,02_wood-2_LOD1.asset
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/wood_1_metallic.tif	1024x1024	2048	63.7	01_wood_LOD0.asset,01_wood_LOD1.asset,02_wood-2_LOD0.asset,02_wood-2_LOD1.asset
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/wood_1_roughness.tif	1024x1024	2048	63.7	01_wood_LOD0.asset,01_wood_LOD1.asset,02_wood-2_LOD0.asset,02_wood-2_LOD1.asset
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/hay_albedo.tif	1024x1024	2048	63.8	04_Material-001_LOD0.asset,04_Material-001_LOD1.asset
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/hay_normal.tif	1024x1024	2048	63.8	04_Material-001_LOD0.asset,04_Material-001_LOD1.asset
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/plastic_normal.tif	1024x1024	2048	63.8	04_Material-001_LOD0.asset,04_Material-001_LOD1.asset,06_plastic_LOD0.asset,06_plastic_LOD1.asset
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/plastic_roghness.tif	1024x1024	2048	63.8	04_Material-001_LOD0.asset,04_Material-001_LOD1.asset,06_plastic_LOD0.asset,06_plastic_LOD1.asset
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/Material.001 Base Color.png	2048x2048	2048	65.3	00_Material-002-Base-Color_LOD0.asset,00_Material-002-Base-Color_LOD1.asset
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/steel_albedo.tif	1024x1024	2048	66.0	03_Nails_LOD0.asset,03_Nails_LOD1.asset,sunbed.fbx
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/steel_normal.tif	1024x1024	2048	66.0	03_Nails_LOD0.asset,03_Nails_LOD1.asset,sunbed.fbx
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/steel_roughness.tif	1024x1024	2048	66.0	03_Nails_LOD0.asset,03_Nails_LOD1.asset,sunbed.fbx
+Assets/my assets/Environment/surfboard 3/tripo_convert_a5a391af-cf00-4c90-81d8-fedae86cd176.fbm/surfboard_3d_model_basecolor.JPEG	4096x4096	1024	66.7	tripo_convert_a5a391af-cf00-4c90-81d8-fedae86cd176.fbx
+Assets/my assets/Environment/surfboard 3/tripo_convert_a5a391af-cf00-4c90-81d8-fedae86cd176.fbm/surfboard_3d_model_normal.JPEG	4096x4096	1024	66.7	tripo_convert_a5a391af-cf00-4c90-81d8-fedae86cd176.fbx
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/carpet_albedo.png	1024x1024	2048	68.5	12_carpet_LOD0.asset,12_carpet_LOD1.asset
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/carpet_normal.tif	1024x1024	2048	68.5	12_carpet_LOD0.asset,12_carpet_LOD1.asset
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/carpet_roghness.tif	1024x1024	2048	68.5	12_carpet_LOD0.asset,12_carpet_LOD1.asset
+Assets/IGBlocks/Pavilion/Textures/Roof.png	2048x2048	2048	69.1	Pavilion.FBX
+Assets/IGBlocks/Pavilion/Textures/Wood_c.png	2048x2048	2048	69.1	Pavilion.FBX
+Assets/my assets/Environment/palm11/tripo_convert_2629a417-d0a0-4be5-9804-774838909636.fbm/palmtree3dmodel_basecolor.JPEG	4096x4096	1024	71.0	palm tree 2.fbx
+Assets/my assets/Environment/palm11/tripo_convert_2629a417-d0a0-4be5-9804-774838909636.fbm/palmtree3dmodel_normal.JPEG	4096x4096	1024	71.0	palm tree 2.fbx
+Assets/IGBlocks/Pavilion/Textures/Wood_a.png	2048x2048	2048	71.1	Pavilion.FBX,merged-0.asset
+Assets/IGBlocks/Pavilion/Textures/Wood_b.png	1024x1024	2048	71.1	Pavilion.FBX
+Assets/my assets/Environment/surfboard+3d+model/tripo_convert_1f969517-4466-4c36-9084-6584bf11fa71.fbm/surfboard_3d_model_basecolor.JPEG	4096x4096	1024	71.8	tripo_convert_1f969517-4466-4c36-9084-6584bf11fa71.fbx
+Assets/my assets/Environment/surfboard+3d+model/tripo_convert_1f969517-4466-4c36-9084-6584bf11fa71.fbm/surfboard_3d_model_normal.JPEG	4096x4096	1024	71.8	tripo_convert_1f969517-4466-4c36-9084-6584bf11fa71.fbx
+Assets/my assets/Environment/umbrella +chair/tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222.fbm/beach_chair_3d_model_basecolor.JPEG	4096x4096	1024	71.8	tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222.fbx
+Assets/my assets/Environment/umbrella +chair/tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222.fbm/beach_chair_3d_model_normal.JPEG	4096x4096	1024	71.8	tripo_convert_7aab40df-54fb-4cb1-93c5-13afe3afc222.fbx
+Assets/my assets/Environment/surfboard 2/tripo_convert_3f8c16ef-3311-4b5a-8258-be4a2e4c92e1.fbm/surfboard_3d_model_basecolor.JPEG	4096x4096	2048	71.8	tripo_convert_3f8c16ef-3311-4b5a-8258-be4a2e4c92e1.fbx
+Assets/my assets/Environment/surfboard 2/tripo_convert_3f8c16ef-3311-4b5a-8258-be4a2e4c92e1.fbm/surfboard_3d_model_normal.JPEG	4096x4096	2048	71.8	tripo_convert_3f8c16ef-3311-4b5a-8258-be4a2e4c92e1.fbx
+Assets/Beach - resort/Models/Textures/LongBoard_tex_Normal.png	4096x4096	2048	72.3	Longboard.fbx,merged-2.asset,merged-5.asset
+Assets/Beach - resort/Models/Textures/LongBoard_tex_AlbedoTransparency.png	4096x4096	2048	72.3	Longboard.fbx,merged-5.asset
+Assets/Beach - resort/Models/Textures/LongBoard_Vintage_tex_AO.png	4096x4096	2048	72.3	Longboard.fbx,merged-5.asset
+Assets/Beach - resort/Models/Textures/Umbrella/1/Umbrella_Umbrella_AlbedoTransparency.png	1024x1024	2048	72.7	Umbrella.fbx,merged-0.asset
+Assets/Beach - resort/Models/Textures/Umbrella/1/Umbrella_Umbrella_Normal.png	1024x1024	2048	72.7	Umbrella.fbx,merged-0.asset
+Assets/Beach - resort/Models/Textures/Umbrella/1/Umbrella_Umbrella_MetallicSmoothness.png	1024x1024	2048	72.7	Umbrella.fbx,merged-0.asset
+Assets/my assets/Environment/umbrella/tripo_convert_1fbd7ae5-f6aa-4b87-b705-f5cd0085339d.fbm/rainbow_beach_umbrella_3d_model_basecolor.JPEG	4096x4096	2048	74.1	tripo_convert_1fbd7ae5-f6aa-4b87-b705-f5cd0085339d.fbx,merged-0.asset
+Assets/my assets/Environment/umbrella/tripo_convert_1fbd7ae5-f6aa-4b87-b705-f5cd0085339d.fbm/rainbow_beach_umbrella_3d_model_normal.JPEG	4096x4096	2048	74.1	tripo_convert_1fbd7ae5-f6aa-4b87-b705-f5cd0085339d.fbx,merged-0.asset
+Assets/Venues/africa_middle_east/windows.png	256x256	512	74.5	block-20x10x9.6_africa_middle_east.asset,block-15x10x6.4_africa_middle_east.asset,block-20x10x6.4_africa_middle_east.asset,block-15x10x9.6_africa_middle_east.asset
+Assets/Beach - resort/Models/Textures/DeckChair/DeckChair_DeckChair_AlbedoTransparency.png	1024x1024	2048	74.7	DeckChair.fbx,merged-1.asset
+Assets/Beach - resort/Models/Textures/DeckChair/DeckChair_DeckChair_Normal.png	1024x1024	2048	74.7	DeckChair.fbx,merged-1.asset
+Assets/Beach - resort/Models/Textures/DeckChair/DeckChair_DeckChair_MetallicSmoothness.png	1024x1024	2048	74.7	DeckChair.fbx,merged-1.asset
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/cotton_albedo.tif	1024x1024	2048	74.7	09_cotton_LOD0.asset,09_cotton_LOD1.asset,sunbed.fbx
+Assets/Hawaii Beach House (PBR, HDRP)/Textures/cotton_normal.tif	1024x1024	2048	74.7	09_cotton_LOD0.asset,09_cotton_LOD1.asset,sunbed.fbx
+Assets/Beach - resort/Models/Textures/LongBoard_Arrow_tex_AlbedoTransparency.png	4096x4096	2048	76.1	Longboard.fbx,merged-2.asset
+Assets/Beach - resort/Models/Textures/Umbrella/2/Umbrella_Umbrella_AlbedoTransparency.png	1024x1024	2048	76.9	Umbrella.fbx,merged-3.asset
+Assets/Beach - resort/Models/Textures/Umbrella/2/Umbrella_Umbrella_Normal.png	1024x1024	2048	76.9	Umbrella.fbx,merged-3.asset
+Assets/Beach - resort/Models/Textures/Umbrella/2/Umbrella_Umbrella_MetallicSmoothness.png	1024x1024	2048	76.9	Umbrella.fbx,merged-3.asset
+Assets/Beach - resort/Models/Textures/Umbrella/3/Umbrella_Umbrella_AlbedoTransparency.png	1024x1024	2048	77.5	Umbrella.fbx,merged-4.asset
+Assets/Beach - resort/Models/Textures/Umbrella/3/Umbrella_Umbrella_Normal.png	1024x1024	2048	77.5	Umbrella.fbx,merged-4.asset
+Assets/Beach - resort/Models/Textures/Umbrella/3/Umbrella_Umbrella_MetallicSmoothness.png	1024x1024	2048	77.5	Umbrella.fbx,merged-4.asset
+Assets/my assets/Environment/luxury+hotel+3d+model (1)/tripo_convert_eb5ff1ae-6ccf-4377-84a3-e6f53708e979.fbm/luxury_hotel_3d_model_basecolor.JPEG	4096x4096	1024	87.0	tripo_convert_eb5ff1ae-6ccf-4377-84a3-e6f53708e979.fbx,merged-1.asset,merged-0.asset
+Assets/my assets/Environment/luxury+hotel+3d+model (1)/tripo_convert_eb5ff1ae-6ccf-4377-84a3-e6f53708e979.fbm/luxury_hotel_3d_model_normal.JPEG	4096x4096	1024	87.0	tripo_convert_eb5ff1ae-6ccf-4377-84a3-e6f53708e979.fbx,merged-1.asset,merged-0.asset
+Assets/Beach - resort/Models/Textures/Lifeguard/Lifeguard_Lifeguard_AlbedoTransparency.png	1024x1024	2048	87.3	Lifeguard.fbx,merged-0.asset
+Assets/Beach - resort/Models/Textures/Lifeguard/Lifeguard_Lifeguard_Normal.png	1024x1024	2048	87.3	Lifeguard.fbx,merged-0.asset
+Assets/Beach - resort/Models/Textures/Lifeguard/Lifeguard_Lifeguard_MetallicSmoothness.png	1024x1024	2048	87.3	Lifeguard.fbx,merged-0.asset
+Assets/Venues/south_america/wave-mosaic.png	512x512	512	89.5	promenade_south_america.asset
+Assets/my assets/Environment/seaside+hotel+3d+model 1/tripo_convert_18789716-4b6e-4ef4-ad0f-778a5b76dc78.fbm/seaside_hotel_3d_model_basecolor.JPEG	4096x4096	1024	89.8	tripo_convert_18789716-4b6e-4ef4-ad0f-778a5b76dc78.fbx,merged-0.asset
+Assets/my assets/Environment/seaside+hotel+3d+model 1/tripo_convert_18789716-4b6e-4ef4-ad0f-778a5b76dc78.fbm/seaside_hotel_3d_model_normal.JPEG	4096x4096	1024	89.8	tripo_convert_18789716-4b6e-4ef4-ad0f-778a5b76dc78.fbx,merged-0.asset
+Assets/Venues/asia/shore-foam.png	256x256	512	95.0	Shore foam_asia.asset
+Assets/Venues/europe/shore-foam.png	256x256	512	100.0	Shore foam_europe.asset
+Assets/Venues/africa_middle_east/shore-foam.png	256x256	512	100.0	Shore foam_africa_middle_east.asset
+Assets/Venues/north_america/shore-foam.png	256x256	512	105.0	Shore foam_north_america.asset
+Assets/Venues/south_america/shore-foam.png	256x256	512	110.0	Shore foam_south_america.asset
+Assets/my assets/Environment/beach+towel+3d+model (1)/tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674.fbm/beach_towel_3d_model_basecolor.JPEG	4096x4096	2048	124.7	tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674.fbx
+Assets/my assets/Environment/beach+towel+3d+model (1)/tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674.fbm/beach_towel_3d_model_normal.JPEG	4096x4096	2048	124.7	tripo_convert_4169123c-00d7-4b73-9913-a941c60d9674.fbx
+Assets/my assets/Environment/dock/tripo_convert_5fc5e5a6-d595-4cea-b5fd-d5b800a0b523.fbm/port_dock_3d_model_basecolor.JPEG	4096x4096	1024	146.0	tripo_convert_5fc5e5a6-d595-4cea-b5fd-d5b800a0b523.fbx
+Assets/my assets/Environment/dock/tripo_convert_5fc5e5a6-d595-4cea-b5fd-d5b800a0b523.fbm/port_dock_3d_model_normal.JPEG	4096x4096	1024	146.0	tripo_convert_5fc5e5a6-d595-4cea-b5fd-d5b800a0b523.fbx
+Assets/Nokobot/ColonialShip/05_Textures/Barrels.png	2048x2048	2048	180.4	Colonial Ship.FBX,merged-0.asset
+Assets/Nokobot/ColonialShip/05_Textures/Cannons+CannonBalls+Windows.png	2048x2048	2048	185.3	Colonial Ship.FBX,merged-3.asset
+Assets/Nokobot/ColonialShip/05_Textures/Hatches+Stairs.png	2048x2048	2048	188.5	Colonial Ship.FBX,merged-7.asset
+Assets/Nokobot/ColonialShip/05_Textures/Window_Glasses.png	2048x2048	2048	188.9	Colonial Ship.FBX
+Assets/Nokobot/ColonialShip/05_Textures/Floor+Wheel.png	2048x2048	2048	189.8	Colonial Ship.FBX,merged-5.asset
+Assets/Nokobot/ColonialShip/05_Textures/Fin+Basket+Doors.png	2048x2048	2048	190.2	Colonial Ship.FBX,merged-4.asset
+Assets/Nokobot/ColonialShip/05_Textures/Mast_02.png	2048x2048	2048	190.2	Colonial Ship.FBX,merged-8.asset
+Assets/Nokobot/ColonialShip/05_Textures/Ship_Body.png	2048x2048	2048	190.2	Colonial Ship.FBX
+Assets/Nokobot/ColonialShip/05_Textures/Staircase.png	2048x2048	2048	190.7	Colonial Ship.FBX
+Assets/Nokobot/ColonialShip/05_Textures/Lanterns+sandbags.png	2048x2048	2048	192.5	Colonial Ship.FBX,merged-9.asset
+Assets/Nokobot/ColonialShip/05_Textures/Boxes+TreasureBoxes.png	2048x2048	2048	193.2	Colonial Ship.FBX,merged-1.asset
+Assets/Nokobot/ColonialShip/05_Textures/Sails_02+Ladders+Foremast.png	2048x2048	2048	193.9	Colonial Ship.FBX,merged-6.asset
+Assets/Nokobot/ColonialShip/05_Textures/Mast_01+Box.png	2048x2048	2048	194.9	Colonial Ship.FBX,merged-2.asset
+Assets/Nokobot/ColonialShip/05_Textures/Rail.png	2048x2048	2048	195.1	Colonial Ship.FBX
+Assets/Nokobot/ColonialShip/05_Textures/Rig.png	2048x2048	2048	195.6	Colonial Ship.FBX
+Assets/Nokobot/ColonialShip/05_Textures/Sails_Jib+Back.png	2048x2048	2048	198.4	Colonial Ship.FBX
+Assets/Nokobot/ColonialShip/05_Textures/Ropes.png	1024x1024	2048	200.6	Colonial Ship.FBX
+Assets/Nokobot/ColonialShip/05_Textures/Sails_01.png	2048x2048	2048	201.0	Colonial Ship.FBX

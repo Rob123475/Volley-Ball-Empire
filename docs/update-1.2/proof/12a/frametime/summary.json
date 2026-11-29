@@ -1,0 +1,709 @@
+{
+  "app": "C:\\build\\vbe-1.2-12a-test\\win-unpacked\\Beach Volleyball Empire 1.2 Demo.exe",
+  "screen": {
+    "w": 2560,
+    "h": 1440,
+    "dpr": 1,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "seconds": 20,
+  "quality": "high",
+  "runs": [
+    {
+      "venue": "oceania",
+      "time": "midday",
+      "look": "tv",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1961,
+        "mean": 10.19,
+        "p50": 10.5,
+        "p95": 21.8,
+        "p99": 26.9
+      },
+      "cpu": {
+        "n": 1961,
+        "mean": 9.77,
+        "p50": 10.1,
+        "p95": 20.6,
+        "p99": 25.7
+      },
+      "gpu": {
+        "n": 1961,
+        "mean": 9.12,
+        "p50": 9.17,
+        "p95": 20.68,
+        "p99": 25.45
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "oceania",
+      "time": "midday",
+      "look": "game",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1717,
+        "mean": 11.64,
+        "p50": 9.3,
+        "p95": 22.8,
+        "p99": 25.4
+      },
+      "cpu": {
+        "n": 1717,
+        "mean": 11.16,
+        "p50": 8.9,
+        "p95": 22,
+        "p99": 23.5
+      },
+      "gpu": {
+        "n": 1717,
+        "mean": 10.52,
+        "p50": 8.47,
+        "p95": 21.96,
+        "p99": 24.75
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "oceania",
+      "time": "night",
+      "look": "tv",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1363,
+        "mean": 14.67,
+        "p50": 14.4,
+        "p95": 23,
+        "p99": 32.4
+      },
+      "cpu": {
+        "n": 1363,
+        "mean": 14.17,
+        "p50": 14,
+        "p95": 21.4,
+        "p99": 24.3
+      },
+      "gpu": {
+        "n": 1363,
+        "mean": 13.47,
+        "p50": 13.76,
+        "p95": 21.43,
+        "p99": 24.19
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "oceania",
+      "time": "night",
+      "look": "game",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1417,
+        "mean": 14.11,
+        "p50": 19.8,
+        "p95": 23.6,
+        "p99": 34.1
+      },
+      "cpu": {
+        "n": 1417,
+        "mean": 13.57,
+        "p50": 18.9,
+        "p95": 22.5,
+        "p99": 25.1
+      },
+      "gpu": {
+        "n": 1417,
+        "mean": 13.1,
+        "p50": 18.21,
+        "p95": 22.55,
+        "p99": 25.07
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "north_america",
+      "time": "midday",
+      "look": "tv",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1634,
+        "mean": 12.23,
+        "p50": 11.2,
+        "p95": 21.5,
+        "p99": 35
+      },
+      "cpu": {
+        "n": 1634,
+        "mean": 11.77,
+        "p50": 10.8,
+        "p95": 20.4,
+        "p99": 22.4
+      },
+      "gpu": {
+        "n": 1634,
+        "mean": 10.89,
+        "p50": 10.1,
+        "p95": 20.27,
+        "p99": 22.24
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "north_america",
+      "time": "midday",
+      "look": "game",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1030,
+        "mean": 19.41,
+        "p50": 20.4,
+        "p95": 23.8,
+        "p99": 34.6
+      },
+      "cpu": {
+        "n": 1030,
+        "mean": 18.76,
+        "p50": 19.7,
+        "p95": 22.5,
+        "p99": 24.6
+      },
+      "gpu": {
+        "n": 1030,
+        "mean": 18.09,
+        "p50": 19.5,
+        "p95": 22.35,
+        "p99": 24.38
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "north_america",
+      "time": "night",
+      "look": "tv",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 2087,
+        "mean": 9.58,
+        "p50": 9.9,
+        "p95": 15.4,
+        "p99": 19
+      },
+      "cpu": {
+        "n": 2087,
+        "mean": 9.19,
+        "p50": 9.5,
+        "p95": 15,
+        "p99": 17.5
+      },
+      "gpu": {
+        "n": 2087,
+        "mean": 8.39,
+        "p50": 8.48,
+        "p95": 15.18,
+        "p99": 17.61
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "north_america",
+      "time": "night",
+      "look": "game",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1455,
+        "mean": 13.74,
+        "p50": 11.8,
+        "p95": 23.7,
+        "p99": 27.3
+      },
+      "cpu": {
+        "n": 1455,
+        "mean": 13.25,
+        "p50": 11.4,
+        "p95": 22.6,
+        "p99": 25.8
+      },
+      "gpu": {
+        "n": 1455,
+        "mean": 12.66,
+        "p50": 11.05,
+        "p95": 22.45,
+        "p99": 25.33
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "south_america",
+      "time": "midday",
+      "look": "tv",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 2057,
+        "mean": 9.73,
+        "p50": 10.1,
+        "p95": 11.8,
+        "p99": 13.6
+      },
+      "cpu": {
+        "n": 2057,
+        "mean": 9.3,
+        "p50": 9.7,
+        "p95": 11.2,
+        "p99": 12.7
+      },
+      "gpu": {
+        "n": 2057,
+        "mean": 8.6,
+        "p50": 9.2,
+        "p95": 11.53,
+        "p99": 12.6
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "south_america",
+      "time": "midday",
+      "look": "game",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1363,
+        "mean": 14.67,
+        "p50": 12.7,
+        "p95": 23.3,
+        "p99": 26.9
+      },
+      "cpu": {
+        "n": 1363,
+        "mean": 14.14,
+        "p50": 12.3,
+        "p95": 22.3,
+        "p99": 24.6
+      },
+      "gpu": {
+        "n": 1363,
+        "mean": 13.33,
+        "p50": 11.94,
+        "p95": 22.08,
+        "p99": 24.73
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "south_america",
+      "time": "night",
+      "look": "tv",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1694,
+        "mean": 11.8,
+        "p50": 10.7,
+        "p95": 22,
+        "p99": 33.3
+      },
+      "cpu": {
+        "n": 1694,
+        "mean": 11.37,
+        "p50": 10.4,
+        "p95": 20.9,
+        "p99": 22.7
+      },
+      "gpu": {
+        "n": 1694,
+        "mean": 10.43,
+        "p50": 9.57,
+        "p95": 20.6,
+        "p99": 23.29
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "south_america",
+      "time": "night",
+      "look": "game",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1109,
+        "mean": 18.01,
+        "p50": 20.1,
+        "p95": 22.5,
+        "p99": 30.1
+      },
+      "cpu": {
+        "n": 1109,
+        "mean": 17.41,
+        "p50": 19.5,
+        "p95": 21.3,
+        "p99": 22.8
+      },
+      "gpu": {
+        "n": 1109,
+        "mean": 16.78,
+        "p50": 19.12,
+        "p95": 21.17,
+        "p99": 23.36
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "europe",
+      "time": "midday",
+      "look": "tv",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1826,
+        "mean": 10.95,
+        "p50": 10.5,
+        "p95": 17.7,
+        "p99": 21
+      },
+      "cpu": {
+        "n": 1826,
+        "mean": 10.46,
+        "p50": 10,
+        "p95": 17.6,
+        "p99": 19.5
+      },
+      "gpu": {
+        "n": 1826,
+        "mean": 9.73,
+        "p50": 9.56,
+        "p95": 16.24,
+        "p99": 19.42
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "europe",
+      "time": "midday",
+      "look": "game",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1257,
+        "mean": 15.9,
+        "p50": 20.2,
+        "p95": 24.9,
+        "p99": 27.6
+      },
+      "cpu": {
+        "n": 1257,
+        "mean": 15.28,
+        "p50": 19.6,
+        "p95": 23.8,
+        "p99": 26.3
+      },
+      "gpu": {
+        "n": 1257,
+        "mean": 14.61,
+        "p50": 19.1,
+        "p95": 23.84,
+        "p99": 25.82
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "europe",
+      "time": "night",
+      "look": "tv",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1790,
+        "mean": 11.17,
+        "p50": 11.4,
+        "p95": 15.8,
+        "p99": 18.6
+      },
+      "cpu": {
+        "n": 1790,
+        "mean": 10.75,
+        "p50": 10.9,
+        "p95": 15.3,
+        "p99": 17.5
+      },
+      "gpu": {
+        "n": 1790,
+        "mean": 10.09,
+        "p50": 10.62,
+        "p95": 15.4,
+        "p99": 17.7
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "europe",
+      "time": "night",
+      "look": "game",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1217,
+        "mean": 16.41,
+        "p50": 20,
+        "p95": 22.7,
+        "p99": 24.3
+      },
+      "cpu": {
+        "n": 1217,
+        "mean": 15.8,
+        "p50": 19.4,
+        "p95": 21.6,
+        "p99": 23
+      },
+      "gpu": {
+        "n": 1217,
+        "mean": 15.28,
+        "p50": 19.13,
+        "p95": 21.52,
+        "p99": 23.61
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "asia",
+      "time": "midday",
+      "look": "tv",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1484,
+        "mean": 13.46,
+        "p50": 12.7,
+        "p95": 22,
+        "p99": 35.1
+      },
+      "cpu": {
+        "n": 1484,
+        "mean": 13.01,
+        "p50": 12.6,
+        "p95": 20.5,
+        "p99": 22
+      },
+      "gpu": {
+        "n": 1484,
+        "mean": 12.07,
+        "p50": 11.66,
+        "p95": 19.98,
+        "p99": 22.07
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "asia",
+      "time": "midday",
+      "look": "game",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1356,
+        "mean": 14.74,
+        "p50": 17.2,
+        "p95": 23.2,
+        "p99": 34.6
+      },
+      "cpu": {
+        "n": 1356,
+        "mean": 14.23,
+        "p50": 17.1,
+        "p95": 21.5,
+        "p99": 24.1
+      },
+      "gpu": {
+        "n": 1355,
+        "mean": 13.37,
+        "p50": 16.2,
+        "p95": 21.4,
+        "p99": 24.94
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "asia",
+      "time": "night",
+      "look": "tv",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1461,
+        "mean": 13.69,
+        "p50": 13.9,
+        "p95": 22.4,
+        "p99": 33.6
+      },
+      "cpu": {
+        "n": 1461,
+        "mean": 13.24,
+        "p50": 13.8,
+        "p95": 21.2,
+        "p99": 22.5
+      },
+      "gpu": {
+        "n": 1461,
+        "mean": 12.29,
+        "p50": 12.42,
+        "p95": 20.97,
+        "p99": 22.43
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "asia",
+      "time": "night",
+      "look": "game",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1285,
+        "mean": 15.55,
+        "p50": 19.1,
+        "p95": 22.6,
+        "p99": 25.2
+      },
+      "cpu": {
+        "n": 1285,
+        "mean": 15.01,
+        "p50": 19,
+        "p95": 21.5,
+        "p99": 23.3
+      },
+      "gpu": {
+        "n": 1285,
+        "mean": 14.14,
+        "p50": 17.95,
+        "p95": 21.19,
+        "p99": 23.51
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "africa_middle_east",
+      "time": "midday",
+      "look": "tv",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 2027,
+        "mean": 9.87,
+        "p50": 10.2,
+        "p95": 13.9,
+        "p99": 14.9
+      },
+      "cpu": {
+        "n": 2027,
+        "mean": 9.48,
+        "p50": 9.8,
+        "p95": 13.4,
+        "p99": 14.4
+      },
+      "gpu": {
+        "n": 2027,
+        "mean": 8.75,
+        "p50": 9.34,
+        "p95": 13.37,
+        "p99": 14.95
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "africa_middle_east",
+      "time": "midday",
+      "look": "game",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1258,
+        "mean": 15.89,
+        "p50": 19.2,
+        "p95": 23,
+        "p99": 30.4
+      },
+      "cpu": {
+        "n": 1258,
+        "mean": 15.36,
+        "p50": 18.8,
+        "p95": 21.6,
+        "p99": 24.8
+      },
+      "gpu": {
+        "n": 1258,
+        "mean": 14.5,
+        "p50": 17.91,
+        "p95": 21.47,
+        "p99": 23.8
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "africa_middle_east",
+      "time": "night",
+      "look": "tv",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1822,
+        "mean": 10.97,
+        "p50": 10.8,
+        "p95": 15.3,
+        "p99": 16.5
+      },
+      "cpu": {
+        "n": 1822,
+        "mean": 10.59,
+        "p50": 10.4,
+        "p95": 14.9,
+        "p99": 15.8
+      },
+      "gpu": {
+        "n": 1822,
+        "mean": 9.75,
+        "p50": 9.87,
+        "p95": 15.03,
+        "p99": 16.22
+      },
+      "disjoint": 0
+    },
+    {
+      "venue": "africa_middle_east",
+      "time": "night",
+      "look": "game",
+      "graphics": "[Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5\n",
+      "gpuTimer": true,
+      "frame": {
+        "n": 1249,
+        "mean": 16,
+        "p50": 19.7,
+        "p95": 22.7,
+        "p99": 25.5
+      },
+      "cpu": {
+        "n": 1249,
+        "mean": 15.47,
+        "p50": 19.2,
+        "p95": 21.6,
+        "p99": 24.4
+      },
+      "gpu": {
+        "n": 1249,
+        "mean": 14.75,
+        "p50": 18.62,
+        "p95": 21.39,
+        "p99": 24.55
+      },
+      "disjoint": 0
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+WHERE A FRAME GOES: V19 in Play mode (batch), a watched match at europe, midday, a song playing; quality level High
+  venue europe; time Midday
+
+  TV look, 120 frames, averages per frame:
+    player loop (ms, editor main thread; phases over 0.05 ms):
+      PlayerLoop                                                       0.40
+      PostLateUpdate.UpdateAllRenderers                                0.08
+      PreLateUpdate.DirectorUpdateAnimationBegin                       0.07
+      Update.ScriptRunBehaviourUpdate                                  0.05
+    what the camera sees (Camera_Gameplay_Close, 34 degrees): by owner, renderers, draws, triangles, skinned meshes, vertices skinned, shadow-caster draws, live animators:
+      Dressing                                    61   129    409,166   43   306,967     9   33
+      VolleyballCourt                             43    43      6,772    0         0    40    0
+      the crowd's cards                           40    40         80    0         0     0    0
+      Player_B2                                   12    13     70,140   11    45,862    12    1
+      Player_A1                                   12    13     70,140   11    45,862    12    1
+      Player_B1                                   12    13     70,140   11    45,862    12    1
+      Player_A2                                   12    13     70,140   11    45,862    12    1
+      Arena                                        8     8    434,184    0         0     7    0
+      the crowd's real people                      5     8     25,047    5    15,674     0   40
+      SM_rack_balls_Volleyball_1                   1     5     26,052    0         0     5    0
+      SM_basket_balls_volleyball_2                 1     5     72,636    0         0     5    0
+      The ship                                     3     3      5,864    0         0     0    0
+      Still crowd 1 casual07_f_20                  1     1     45,090    0         0     0    0
+      Still crowd 0 casual06_f_20                  1     1     15,030    0         0     0    0
+      Still crowd 1 sportive03_f_30_hair           1     1        308    0         0     0    0
+      Still crowd 1 Girl_33_hair                   1     1      3,900    0         0     0    0
+      tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7     1     1          8    0         0     0    0
+      SM_rack_balls_1                              1     1      3,372    0         0     1    0
+      Still crowd 0 nude01_m_25                    1     1     12,720    0         0     0    0
+      SandMarks                                    1     1          2    0         0     0    0
+      tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (4)     1     1          8    0         0     0    0
+      tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (2)     1     1          8    0         0     0    0
+      Still crowd 1 Girl_11                        1     1     20,424    0         0     0    0
+      Still crowd 0 casual13_f_30                  1     1     15,396    0         0     0    0
+      Still crowd 1 casual02_m_25                  1     1      4,568    0         0     0    0
+      total                                      279   362  2,421,570   92   506,089   122   91
+
+  Game view, 120 frames, averages per frame:
+    player loop (ms, editor main thread; phases over 0.05 ms):
+      PlayerLoop                                                       0.40
+      PostLateUpdate.UpdateAllRenderers                                0.08
+      PreLateUpdate.DirectorUpdateAnimationBegin                       0.07
+      Update.ScriptRunBehaviourUpdate                                  0.05
+    what the camera sees (Camera_Gameplay_Close, 38 degrees): by owner, renderers, draws, triangles, skinned meshes, vertices skinned, shadow-caster draws, live animators:
+      Dressing                                    62   130    470,362   43   306,967     6   33
+      the crowd's cards                           75    75        150    0         0     0    0
+      VolleyballCourt                             43    43      6,772    0         0    40    0
+      the crowd's real people                     14    22     68,827   14    43,090     0   40
+      Player_B2                                   12    13     70,140   11    45,862    12    1
+      Player_A1                                   12    13     70,140   11    45,862    12    1
+      Player_B1                                   12    13     70,140   11    45,862    12    1
+      Player_A2                                   12    13     70,140   11    45,862    12    1
+      Arena                                        8     8    434,184    0         0     7    0
+      SM_rack_balls_Volleyball_1                   1     5     26,052    0         0     5    0
+      SM_basket_balls_volleyball_2                 1     5     72,636    0         0     5    0
+      Banner                                       3     3        162    0         0     0    0
+      The ship                                     3     3      5,864    0         0     0    0
+      Sideline reporter the sideline reporter      2     3      5,691    1     3,330     0    1
+      Still crowd 1 casual07_f_20                  1     1     45,090    0         0     0    0
+      Still crowd 0 casual06_f_20                  1     1     15,030    0         0     0    0
+      Still crowd 1 sportive03_f_30_hair           1     1        308    0         0     0    0
+      Still crowd 1 Girl_33_hair                   1     1      3,900    0         0     0    0
+      Still crowd 0 Girl_11                        1     1     10,212    0         0     0    0
+      tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7     1     1          8    0         0     0    0
+      SM_rack_balls_1                              1     1      3,372    0         0     1    0
+      Still crowd 0 casual24_m_40                  1     1      9,780    0         0     0    0
+      Still crowd 0 nude01_m_25                    1     1     12,720    0         0     0    0
+      SandMarks                                    1     1          2    0         0     0    0
+      tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (4)     1     1          8    0         0     0    0
+      total                                      355   444  2,721,020  102   536,835   119   91
