@@ -1,0 +1,33 @@
+THE CLEAR ZONE: placed things within 6 m of the court's lines
+
+  the match scene: 18 inside the zone
+      0.7 m  VenueGroup/tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6  (0.3 x 1.5 m, 0.4 m tall)
+      0.7 m  VenueGroup/tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (1)  (0.3 x 1.5 m, 0.4 m tall)
+      0.7 m  VenueGroup/tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (2)  (0.3 x 1.5 m, 0.4 m tall)
+      0.7 m  VenueGroup/tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (3)  (0.4 x 1.5 m, 0.5 m tall)
+      0.7 m  VenueGroup/tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (4)  (0.3 x 1.5 m, 0.4 m tall)
+      0.7 m  VenueGroup/tripo_convert_adbc24c3-e8d7-4779-bea4-6dcf0e3974d6 (5)  (0.3 x 1.5 m, 0.4 m tall)
+      0.7 m  VenueGroup/tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7  (1.0 x 0.4 m, 0.4 m tall)
+      0.7 m  VenueGroup/tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (1)  (1.0 x 0.4 m, 0.4 m tall)
+      0.7 m  VenueGroup/tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (2)  (1.0 x 0.4 m, 0.3 m tall)
+      0.9 m  VenueGroup/tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (3)  (1.0 x 0.4 m, 0.3 m tall)
+      0.9 m  VenueGroup/tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (4)  (1.0 x 0.4 m, 0.3 m tall)
+      0.9 m  VenueGroup/tripo_convert_f1a8c817-d12a-43b5-8589-5efd4d9dcbb7 (5)  (1.0 x 0.4 m, 0.3 m tall)
+      1.0 m  VenueGroup/tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f  (0.3 x 1.5 m, 0.3 m tall)
+      1.0 m  VenueGroup/tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (1)  (0.3 x 1.5 m, 0.3 m tall)
+      1.0 m  VenueGroup/tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (2)  (0.3 x 1.5 m, 0.3 m tall)
+      1.0 m  VenueGroup/tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (3)  (0.3 x 1.5 m, 0.3 m tall)
+      1.0 m  VenueGroup/tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (4)  (0.3 x 1.5 m, 0.3 m tall)
+      1.0 m  VenueGroup/tripo_convert_ba3ddaef-4225-498b-b493-60094b22776f (5)  (0.3 x 1.5 m, 0.3 m tall)
+
+  oceania: 0 inside the zone
+
+  north_america: 0 inside the zone
+
+  south_america: 0 inside the zone
+
+  europe: 0 inside the zone
+
+  asia: 0 inside the zone
+
+  africa_middle_east: 0 inside the zone

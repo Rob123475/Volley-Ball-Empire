@@ -1,0 +1,33 @@
+MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/africa_middle_east/Venue_africa_middle_east.prefab
+
+  Dressing: 4 pieces merge; stay as they are: 32 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off
+    draws 4 -> 2; shadow draws 2 -> 1
+      merged-0: 2 pieces, 29,724 vertices
+      merged-1: 2 pieces, 29,724 vertices, casts a shadow
+
+  Sandstone rocks: 16 pieces merge; stay as they are: none
+    draws 16 -> 1; shadow draws 0 -> 0
+      merged-0: 16 pieces, 9,512 vertices
+
+  The white resort: 9 pieces merge; stay as they are: none
+    draws 9 -> 1; shadow draws 0 -> 0
+      merged-0: 9 pieces, 180 vertices
+
+  Shade: 28 pieces merge; stay as they are: 8 several materials
+    draws 28 -> 4; shadow draws 0 -> 0
+      merged-0: 4 pieces, 2,572 vertices
+      merged-1: 18 pieces, 1,584 vertices
+      merged-2: 3 pieces, 18 vertices
+      merged-3: 3 pieces, 18 vertices
+
+  Arena: 67 pieces merge; stay as they are: 1 alone in its material
+    draws 67 -> 8; shadow draws 59 -> 6
+      merged-0: 4 pieces, 744 vertices, casts a shadow
+      merged-1: 3 pieces, 74,970 vertices, casts a shadow
+      merged-2: 19 pieces, 234,574 vertices, casts a shadow
+      merged-3: 15 pieces, 60 vertices, casts a shadow
+      merged-4: 15 pieces, 60 vertices, casts a shadow
+      merged-5: 3 pieces, 72 vertices, casts a shadow
+      merged-6: 4 pieces, 82,612 vertices
+      merged-7: 4 pieces, 140,660 vertices
+

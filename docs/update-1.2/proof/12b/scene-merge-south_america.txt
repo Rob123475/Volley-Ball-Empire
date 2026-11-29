@@ -1,0 +1,27 @@
+MERGING THE PIECES THAT NEVER MOVE (merged): Assets/Venues/south_america/Venue_south_america.prefab
+
+  Dressing: 4 pieces merge; stay as they are: 32 has a VenueFeature, 7 has a LODGroup, 2 has a Animator, 3 several materials, 2 switched off
+    draws 4 -> 2; shadow draws 2 -> 1
+      merged-0: 2 pieces, 29,724 vertices
+      merged-1: 2 pieces, 29,724 vertices, casts a shadow
+
+  Hotel row: 10 pieces merge; stay as they are: none
+    draws 10 -> 2; shadow draws 0 -> 0
+      merged-0: 7 pieces, 113,855 vertices
+      merged-1: 3 pieces, 40,332 vertices
+
+  Headlands and the sugarloaf: 10 pieces merge; stay as they are: none
+    draws 10 -> 1; shadow draws 0 -> 0
+      merged-0: 10 pieces, 6,208 vertices
+
+  Arena: 67 pieces merge; stay as they are: 1 alone in its material
+    draws 67 -> 8; shadow draws 59 -> 6
+      merged-0: 4 pieces, 744 vertices, casts a shadow
+      merged-1: 3 pieces, 74,970 vertices, casts a shadow
+      merged-2: 19 pieces, 234,574 vertices, casts a shadow
+      merged-3: 15 pieces, 60 vertices, casts a shadow
+      merged-4: 15 pieces, 60 vertices, casts a shadow
+      merged-5: 3 pieces, 72 vertices, casts a shadow
+      merged-6: 4 pieces, 82,612 vertices
+      merged-7: 4 pieces, 140,660 vertices
+

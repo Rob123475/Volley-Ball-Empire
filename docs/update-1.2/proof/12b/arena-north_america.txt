@@ -1,0 +1,15 @@
+12b: NORTH_AMERICA REBUILT AS AN ARENA
+  unmerged: the merged meshes taken out, 160 pieces' own renderers back on (merged again once built)
+  cleared: 7 of the venue's things from the arena and the village (the sea, the ground, the landmark and the skyline stay)
+  the west stand: 29.0 m long, 9 rows 0.9 m deep and 0.45 m up (4.05 m at the top), 432 seats, 7 flags along its top
+  the east stand: 29.0 m long, 9 rows 0.9 m deep and 0.45 m up (4.05 m at the top), 432 seats, 7 flags along its top
+  the south stand: 21.0 m long, 9 rows 0.9 m deep and 0.45 m up (4.05 m at the top), 207 seats, 5 flags along its top
+  sponsor boards: 30, 3 m by 0.75 m, all round the clear zone's edge, facing the court (GB Sunglasses and the game's wordmark, turn about)
+  the VIP marquee: on a deck 2 m up in the middle of the closed end's stand, facing the court
+  the big screen: 7 x 4 m, at (38.1, 38.6), a corner of the open end, the score on it (ArenaScreen)
+  the band: its stage at (59.6, 40.6), the open end's other corner, angled to the court; its audience of 21 with it
+  the commentary stand: on a platform 4.05 m up at the top of the main stand, at the halfway line, facing the court (Nicole below it at the clear zone's edge)
+  the fan village behind the main stand: kiosk at (19.5, 9.9); tshirt at (19.5, 19.0); foodStand at (19.5, 27.3); iceCreamCart at (19.5, 34.9); juiceBar at (19.5, 43.1); 8 towels; 10 people; the mascots at its entrance
+  the crowd: 1071 seats; the first 3 rows real people (the 40 of the front row nearest the centre animated, the rest posed still), the cards behind
+  12a: real-time shadows from 100 renderers within 22 m of the lines (standing 0.5 m or more); 513 further out or flat do not cast
+  saved Assets/Venues/north_america/Venue_north_america.prefab

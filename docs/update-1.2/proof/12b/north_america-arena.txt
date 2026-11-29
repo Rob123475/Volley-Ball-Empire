@@ -1,0 +1,29 @@
+A VENUE IN PICTURES (north_america-arena), V19 IN PLAY MODE (batch), A WATCHED MATCH, venue asked: north_america
+  log: [Venue] north_america (Surf City Beach) in after 2.7s, 0.0 MB; features on 8, off 1
+  log: [Arena] Arena: 1071 seats in 3 stands, 3 rows of real people from the front (40 animated), 10 people in the fan village; the scene's old stands put away
+  log: [Camera] keep-out rebuilt for the venue: 110 boxes, 53 of them props
+  log: [Mascots] 2 on the crowd's side: sunny, bump
+  the match's continent: (none sent); venue loaded: north_america (Surf City Beach), 2.7 s
+  features: commentaryStand on, juiceBar on, kiosk on, lifeguardTower on, iceCreamCart on, gulls on, band on, foodStand on, commentaryScaffold off
+  the venue's triangles, every level of every LOD counted: 3,018,900
+  keep-out: 110 boxes, 53 props
+  time of day: Midday (the game sent none); sun 50 degrees up, 2.00; floodlights 0 on
+  log: [Crowd] 40 real people in the front 1 row(s), 317 posed still, 714 cards behind, 10 bystanders; 363 team fans (A #FFFFFF, B #FFFFFF); 41 different people; cards baked in 424 ms
+  log: [Booth] seat 1: Kailey (casual21_f_highpoly); seat 2: empty (no guest); seat 3: Hukum (sportive09_m_highpoly); on the sand: the sideline reporter (casual05_f_highpoly), a microphone in her hand
+  banners: GO BLUE SHARKS! | GO RED GIANTS! | ACE IT! | BLOCK PARTY | DIG DEEP | SET. SPIKE. SCORE. | SUN'S OUT, SPIKES OUT | NO SAND, NO GLORY | SIDE OUT! | BEACH VOLLEYBALL FOREVER
+  -> north_america-arena-tv.png
+  the band: playing; the stage's loudness last sent to the page from the TV camera: 0.49
+  -> north_america-arena-midday-tv.png
+  -> north_america-arena-midday-view1.png
+  -> north_america-arena-midday-view2.png
+  -> north_america-arena-midday-view3.png
+  -> north_america-arena-midday-view4.png
+  -> north_america-arena-midday-view5.png
+  -> north_america-arena-midday-view6.png
+  -> north_america-arena-sunset-tv.png
+  -> north_america-arena-sunset-view1.png
+  -> north_america-arena-sunset-view2.png
+  -> north_america-arena-sunset-view3.png
+  -> north_america-arena-sunset-view4.png
+  -> north_america-arena-sunset-view5.png
+  -> north_america-arena-sunset-view6.png
