@@ -1,11 +1,16 @@
 14: SOUTH_AMERICA, EVERYTHING OUTSIDE THE ARENA REBUILT
-  unmerged (95 pieces' renderers back on), then 8 of the old grounds' groups and pieces taken out: the ground, the sea's tint, the land, the palms, the buildings, the beach things; the arena and the venue's features kept
-  kept clear of plants: the band and its 42 listeners, the big screen, the commentary stand, the mascots, the fan village's stalls (the village from z 3 to 50)
-  the ground: a terrain 760 m square (heights every 1.5 m): flat in the arena, the beach easing down to the waterline 46 m beyond the open end's baseline, the land up to 70 m; dry sand, damp sand by the water, grass under the trees, paths
+  20a: the open end, left to right as view 1 sees it: the big screen, the T-shirt shop at (43.6, 43.6), the band's stage at (52.6, 45.6), Rob's new food van (56,672 triangles) at (61.6, 43.1), the juice bar in the corner by the VIP end, the ice-cream cart at the west corner; the mascots in front of the shop; 27 people at the stalls, queuing and walking (posed still)
+  20a item 16: the VIP box painted white with the game's logo on its front; Rob's new VIP tent (59,968 triangles) on top, 6.4 m wide, its floor 0.55 m above the box, the 8 guests on it; the steps behind it covered by the tent
+  (892 triangles of screen truss, cabinet, VIP railings and tables, in 2 meshes)
+  unmerged (93 pieces' renderers back on), then 8 of the old grounds' groups and pieces taken out: the ground, the sea's tint, the land, the palms, the buildings, the beach things; the arena and the venue's features kept
+  kept clear of plants: the band and its 42 listeners, the big screen, the commentary stand, the mascots, the fan village's stalls (the village from z 3 to 34)
+  the ground: a terrain 760 m square (heights every 1.5 m): flat in the arena, the beach easing down to the waterline 46 m beyond the open end's baseline, the land up to 75 m; dry sand, damp sand by the water, grass under the trees, paths
   the sea (14c): its own, 8,892 points over 2.8 km by 1.5 km carrying the water's depth (BVE/Sea): shallow #4CAD9E to deep #0A4261 by 12 m, foam wherever it is shallower than 0.6 m (the waterline), swells and moving ripples, the sun's glitter; the scene's flat sea put away while the venue is loaded (VenueSea)
-  the fan village on a boardwalk: 7 sections of timber deck, 4 m wide, down the walkway between the stalls and the main stand (46 m), tall palms over it for dappled shade; a sand path from its end round to the beach
-  the tree belt: 30 m deep, from 2 m off the three stands' backs round to the open end's corners: 224 trees (1 of them tall palms over the fan village) and 458 shrubs, thick along the front to hide the stands' backs; beyond it 269 more, scattered over the land out to 150 m; 10 kinds (palm11 241, palm22 142, Jungle_Plant_10 73, Bush_1 55, Jungle_Plant_4 67, Bush_5 58, Jungle_Plant_8 90, Bush_8 73, Jungle_Plant_2 77, Bush_3 75), drawn as copies (Foliage), not merged
-  beach life between the open end and the water: 24 umbrellas, 19 towels, 17 deck chairs, 20 people (posed still: 5 in deck chairs, the rest standing, some at the water's edge), the lifeguard tower at the waterline with a surfboard rack, the gulls over the beach
-  the skyline and the landmark: 12 pieces
-  12a: real-time shadows from 202 renderers within 22 m of the lines (standing 0.5 m or more); 2135 further out or flat do not cast
+  the fan village on a boardwalk: 4 sections of timber deck, 4 m wide, down the walkway between the stalls and the main stand (30 m), tall palms over it for dappled shade; a sand path from its end round to the beach
+  the tree belt: 30 m deep, from 2 m off the three stands' backs round to the open end's corners: 174 trees (5 of them tall palms over the fan village) and 401 shrubs, thick along the front to hide the stands' backs; beyond it 315 more, scattered over the land out to 150 m; 11 kinds (palm22 113, palm11 157, JapaneseLaurel 101, Jungle_Plant_8 73, Bush_5 55, Bush_8 78, Bush_1 66, Bush_3 54, Jungle_Plant_4 61, Jungle_Plant_2 72, Jungle_Plant_10 60), drawn as copies (Foliage), not merged
+  beach life between the open end and the water: 37 umbrellas, 23 towels, 19 deck chairs, 36 people (posed still: 12 in deck chairs, the rest standing, some at the water's edge), the lifeguard tower at the waterline with a surfboard rack, the gulls over the beach
+  20a, what tells this venue apart from its match views: 15 apartment towers along the promenade across the bay and the sugarloaf at its end, in view from the open end; 9 more in a row behind the beach (480 triangles in 5 meshes)
+  20a: this beach's colours (#1A9440, #FFD61A, #F7F7F2) on 37 umbrellas, 42 towels and loungers and 19 flags
+  the skyline and the landmark: 2 pieces
+  12a: real-time shadows from 186 renderers within 22 m of the lines (standing 0.5 m or more); 1248 further out or flat do not cast
   saved Assets/Venues/south_america/Venue_south_america.prefab
