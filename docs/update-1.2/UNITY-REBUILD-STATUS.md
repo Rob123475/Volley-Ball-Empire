@@ -2709,5 +2709,23 @@ Rob's demo save (261 files) was copied aside with every SHA-1 checked, demo 5 un
 - **15h, the hands and the ball:** the server now waits upright (the Stand state, not the dig-ready stance) with the ball against her left palm, placed after her pose each frame: it had been placed before the animation ran, a frame's movement away from her hand (Rob's gap at service); in a played match Auto's serve hold had also been marking the wrong player as holding the ball. At each contact her arms reach for the ball as it comes (HandReach, in Auto and Manual): the forearms under it for a dig, both hands round it for a set, the palm on it for a spike or serve; the ball's flight, the contact times and the results are unchanged. Close-ups at the contact: `proof/20b/15h-*.jpg`. **The serve hold and the dig meet the ball; the set and the spike do not yet** (the setter's arms stop short of a high ball, and the spiker meets it below her raised arm, which looks like the jump's height in the clip, not the reach): on POLISH-LATER with the pictures.
 - **15j, the start of a match:** a loading screen covers the court from its first frame (the venue's name, the two teams, a progress bar: the match's data, the venue's download, the venue built, the crowd) and lifts once the venue and its crowd are in; only then does the walk-on start. In the proof the court came on show after 3.8 s.
 
-### Demo 7: tonight
-Both parts of section 20 are built, so demo 7 is built tonight as section 20 says: the WebGL export and the package at 22:00 (`1.2.0-demo7`, `C:\build\vbe-1.2-demo-2026-11-30b\`), then installed with Rob's demo save guarded (the same install test as demo 6, in a small window), then from 1 am the one frame-time reading per venue at 2560 x 1440 full screen (sections 16 and 19). Results here in the morning.
+### Demo 7: built, installed, tested (1 Dec, 1:20 am)
+**Demo 7 (`1.2.0-demo7`) is installed and ready for Rob to play.** Installer: `C:\build\vbe-1.2-demo-2026-11-30b\Beach Volleyball Empire 1.2 Demo Setup 1.2.0-demo7.exe` (built 22:12, 30 Nov, from Unity `68dc356f`).
+
+- **What went wrong first, and why.** The night chain had been started twice by mistake, so two builds ran side by side. One packaged and installed the demo at 22:09 while the other was still compressing the game's data: the installed `Volleyball_WebGL_Uncompressed_2.data.br` was cut short (166,207,023 bytes; the finished one is 166,469,413), the Unity part never loaded, and the played match never served (`playedServes 0` after 60 minutes). The installer itself was rewritten at 22:12 from the finished files: the package's `.data.br` and `.wasm.br` decompress to the exported build byte for byte. Rob's demo save went aside and came back byte for byte (261 files) that time too. From now on one night chain only.
+- **The install test again, from the good installer (1:10 to 1:18 am), Rob's demo save guarded** (aside to `C:\build\vbe-1.2-demo-2026-12-01-rob-demo-save`, every SHA-1 matched; back after the test, 261 files byte for byte): **25 checks pass.** The one "fail" is the set-up note that the demo was already installed before the test (the broken copy; demo 6's test showed the same). In the copy of the live save, Watch Match opened the court in Manual, the played match ran to its end (lost 0-2, 2-11 1-11, in 5.4 minutes), the result reached the game, Recent Results shows the loss, the runner-up prize paid ($2,833), and the real save, the old folders and the Steam install are byte for byte unchanged. Proof: `proof/demo7/install/` (summary.json, seven pictures, logs), `proof/demo7/save-before.json`, `save-after.json`.
+- **Frame rate in the install test's small window** (1280 x 720, TV look, 60 s): 54.8 fps, 17.6 ms median, 18.4 ms 95th, but 128 frames over 33 ms (demo 6: 58.6 fps, 14 frames over 33 ms). The TV look now sees the landmarks and the open end; listed in POLISH-LATER for stage 5.
+- **One frame-time reading per venue (sections 16 and 19), 2560 x 1440 full screen, 1:18 am**, quality High, view 1, 40 s each, rally frames only (`proof/demo7/frametime/views.md`):
+
+| Venue | Rally frames | Unity's work per frame, ms (median / 95th) |
+|---|---|---|
+| The lagoon (oceania) | 1487 | 17.5 / 19.3 |
+| The pier (north_america) | 1209 | 17.2 / 19.9 |
+| The bay (south_america) | 853 | 17.4 / 19.1 |
+| The cove (europe) | 1265 | 17.2 / 19.3 |
+| The temple (asia) | 1559 | 17.5 / 19.0 |
+| The desert (africa_middle_east) | 969 | 17.2 / 20.0 |
+
+  Every venue holds about 57 frames a second at 2560 x 1440 with the 95th under 20 ms. (A first reading at 1 am, while the second chain crashed at its start, gave 16.1 to 17.1 / 17.9 to 19.5; the table is the clean run.)
+- **The USB copy after demo 7 is not made:** the drive has 11.4 GB free and a copy needs about 27 GB (section 17 says keep two). Rob: a bigger drive, or say if the 30 Nov copy may be replaced.
+- **Next (section 19):** Rob plays demo 7; then the Store (demo 8).

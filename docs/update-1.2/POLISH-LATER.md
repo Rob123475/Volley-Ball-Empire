@@ -15,3 +15,4 @@ fixed when found, not listed here.
 - 20a: the open-end row (screen, shop, stage, van) is the same in every venue, as Rob laid it out; each venue shows itself round and beyond it (sand, umbrellas, landmark).
 - 20b: the hands reach for the ball by a simple two-bone reach after the animation; extreme reaches (a dive, a stretch) can bend an elbow oddly: check in the close-ups and replays.
 - 15h: the setter's hands stop short of a high ball, and the spiker meets the ball below her raised arm (the clip's jump height): `proof/20b/15h-set.jpg`, `15h-hit.jpg`.
+- Demo 7: the TV look in a 1280 x 720 window drops 128 frames in 60 s past 33 ms (demo 6: 14); full screen at 2560 x 1440 view 1 holds 17.2 to 17.5 ms median, 95th under 20 ms in every venue (`proof/demo7/frametime/views.md`).
