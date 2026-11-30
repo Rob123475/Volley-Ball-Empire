@@ -7,7 +7,8 @@
 #     3.1 m), and a slow change of brightness of about 8%: both repeat only every 12.4 m;
 #   - the damp sand (by the water) and the dry scrub (under the trees where there is no grass) the same picture,
 #     darker, as VenueGrounds14 had them.
-# Writes into the Unity project's Assets/Venues/grounds: sand14.png, sand14-normal.png, sand14-wet.png, sand14-scrub.png.
+# Writes into the Unity project's Assets/Venues/grounds: sand14-normal.png, and for each venue sand14-KEY.png,
+# sand14-KEY-wet.png and sand14-KEY-scrub.png (its own colour, below).
 #   py -I scripts/sand-bake-14.py UNITY_PROJECT YUGHUES_SAND_11_TGA
 import os, sys
 import numpy as np
@@ -48,7 +49,20 @@ def save(a, name):
     Image.fromarray((np.clip(a, 0, 1) * 255 + 0.5).astype(np.uint8)).save(os.path.join(out, name), optimize=True)
     print("wrote", name)
 
-save(sand, "sand14.png")
 save(nmt, "sand14-normal.png")
-save(sand * np.array([0.66, 0.61, 0.55], np.float32), "sand14-wet.png")
-save(sand * np.array([0.82, 0.72, 0.56], np.float32), "sand14-scrub.png")
+# 1.2 section 20a item 1 (Rob: the venues looked the same): each venue's own sand colour, so it can be told from the
+# match view: the lagoon's white coral sand, the city beach's grey-beige, the bay's gold, the cove's grey shingle-sand,
+# the jungle bay's pale sand, the desert's orange. Each with its damp copy (by the water) and its scrub copy.
+TINTS = {
+    "oceania":            (1.10, 1.08, 1.04),
+    "north_america":      (0.94, 0.90, 0.84),
+    "south_america":      (1.03, 0.94, 0.78),
+    "europe":             (0.90, 0.87, 0.82),
+    "asia":               (1.04, 1.01, 0.93),
+    "africa_middle_east": (1.06, 0.84, 0.60),
+}
+for key, tint in TINTS.items():
+    t = sand * np.array(tint, np.float32)
+    save(t, f"sand14-{key}.png")
+    save(t * np.array([0.66, 0.61, 0.55], np.float32), f"sand14-{key}-wet.png")
+    save(t * np.array([0.82, 0.72, 0.56], np.float32), f"sand14-{key}-scrub.png")

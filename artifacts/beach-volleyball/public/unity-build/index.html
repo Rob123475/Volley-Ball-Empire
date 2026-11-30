@@ -142,6 +142,16 @@
         catch (err) { console.warn(err); }
       });
 
+      // 1.2 15d: the assists in Manual (Settings > Controls), "pos=1;sw=1;aim=1;spike=1;time=1;serve=1", to the
+      // played match (MatchManager.SetAssists).
+      window.addEventListener("message", function (e) {
+        var d = e.data;
+        if (!d || d.type !== "vbe-assists" || typeof d.prefs !== "string" || !window.__vbeUnity) return;
+        if (!/^pos=[01];sw=[01];aim=[01];spike=[01];time=[01];serve=[01]$/.test(d.prefs)) return;
+        try { window.__vbeUnity.SendMessage("MatchManager", "SetAssists", d.prefs); }
+        catch (err) { console.warn(err); }
+      });
+
       // 1.2 D5: the player's own banner for the crowd (Settings > Match presentation), at most 28 letters.
       window.addEventListener("message", function (e) {
         var d = e.data;

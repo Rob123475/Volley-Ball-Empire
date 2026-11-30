@@ -7,7 +7,10 @@ fixed when found, not listed here.
 - The baked sand (`scripts/sand-bake-14.py`) still shows a faint grid every 3.1 m on wide flat sand seen from high up; from the match views it reads as varied sand.
 - The TV look shows 11 to 12% open beach sand (oceania 11.6%, the desert 11.2%, the cove 12.0%) against 14a's "under a tenth": it is the beach between the open end and the water, which 14a also asks for. Rob to say which rule wins.
 - View 4 (high sideline) is 9 to 11% bare ground in every venue: more planting by the open end's corners would bring it down.
-- The high wide picture shows white soft cloud blobs low over the venue (the scene's clouds seen from above), and in some venues a flat beige strip on the horizon and hard straight edges where the lagoon's colour meets the deep sea. None of these show from the match views.
-- The resort and tower buildings (14g) have plain white walls with no window pattern: a facade texture (window rows) would make them read as hotels from the wide picture.
 - The date palm (14g): Rob's palm22 stands in and does not read as a date palm (on Rob's Tripo list in the status file); the hotel plants set's Canary Island date palm (14h) not yet cut down to a grove's count.
 - The hotel plants set, the fishing boat, the resort (.skp) and the LA beach (.blend) from 14h: not yet tried in Unity.
+- 20a: the cove's Hipernt pines are sparse by design (their needles fill a quarter of the picture): from the wide picture the headlands read thin.
+- 20a: the bay's far-shore towers are small from view 1 (the big screen covers the left of the open end); the TV look and the wide picture show them.
+- 20a: Rob's overwater bungalow model is itself a cluster; four copies read as one mass from the wide picture.
+- 20a: the open-end row (screen, shop, stage, van) is the same in every venue, as Rob laid it out; each venue shows itself round and beyond it (sand, umbrellas, landmark).
+- 20b: the hands reach for the ball by a simple two-bone reach after the animation; extreme reaches (a dive, a stretch) can bend an elbow oddly: check in the close-ups and replays.

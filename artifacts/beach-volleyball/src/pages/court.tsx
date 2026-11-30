@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { readControlMode, saveControlMode, courtVolumes, MATCH_VOLUME_EVENT, MATCH_VOLUME_KEY, type ControlMode, readCourtCamera, saveCourtCamera, cameraPrefs, cameraFromCourt, type CourtCamera, readCourtSkips, saveCourtSkips, skipsPrefs, type CourtSkips, readCourtBanner, readCourtGuests, readGraphics } from "@/lib/court-settings";
+import { readControlMode, saveControlMode, courtVolumes, MATCH_VOLUME_EVENT, MATCH_VOLUME_KEY, type ControlMode, readCourtCamera, saveCourtCamera, cameraPrefs, cameraFromCourt, type CourtCamera, readCourtSkips, saveCourtSkips, skipsPrefs, type CourtSkips, readCourtBanner, readCourtGuests, readGraphics, readCourtAssists, assistsPrefs, type CourtAssists } from "@/lib/court-settings";
 import { SoundSettings } from "@/components/sound-settings";
 import { ControlsSettings } from "@/components/controls-settings";
 import { CameraSettings } from "@/components/camera-settings";
@@ -149,6 +149,7 @@ export default function ThreeDCourt() {
         sendMatchVolume();
         sendCamera();
         sendSkips();
+        sendAssists();
         sendMusic();
         // 1.2 D5: the player's own banner for the crowd to hold up.
         iframeRef.current?.contentWindow?.postMessage({ type: "vbe-banner", text: readCourtBanner() }, "*");
@@ -209,6 +210,10 @@ export default function ThreeDCourt() {
   // 1.2 B5: the skip switches go to the court when it has loaded and when they change here.
   function sendSkips(k: CourtSkips = readCourtSkips()) {
     iframeRef.current?.contentWindow?.postMessage({ type: "vbe-skips", prefs: skipsPrefs(k) }, "*");
+  }
+  // 1.2 15d: the assists go to the court when it has loaded and whenever they change in its settings.
+  function sendAssists(a: CourtAssists = readCourtAssists()) {
+    iframeRef.current?.contentWindow?.postMessage({ type: "vbe-assists", prefs: assistsPrefs(a) }, "*");
   }
   function chooseSkips(k: CourtSkips) {
     setSkips(k);
@@ -401,7 +406,7 @@ export default function ThreeDCourt() {
             <h3 className="text-sm font-bold mb-2">Sound</h3>
             <SoundSettings onCourt />
             <h3 ref={controlsRef} tabIndex={-1} className="text-sm font-bold mt-5 mb-2 outline-none" data-testid="court-settings-controls">Controls</h3>
-            <ControlsSettings mode={mode} onChoose={chooseMode} />
+            <ControlsSettings mode={mode} onChoose={chooseMode} onAssists={sendAssists} />
             <h3 className="text-sm font-bold mt-5 mb-2">Camera</h3>
             <CameraSettings camera={camera} onChange={chooseCamera} />
             <h3 className="text-sm font-bold mt-5 mb-2">Match presentation</h3>

@@ -177,6 +177,52 @@ export const COURT_OTHER_CONTROLS: ReadonlyArray<{ action: string; how: string }
   { action: "Boosts", how: "Auto only: the A and D keys, or click the boost buttons. Each is on for 3 points, then both rest for 5. A Manual match has none" },
 ];
 
+// ── 1.2 15d: assists in Manual, as in motorcycle games ──────────────────────
+// Six aids, each on or off, with three presets on top (Full, Some, Off). A new player starts on Full and winds
+// them off as his timing gets better. Remembered on this PC, sent to the court when it has loaded and whenever
+// they change here (pages/court.tsx "vbe-assists" -> MatchManager.SetAssists); changeable during a match.
+export type CourtAssists = { positioning: boolean; switching: boolean; passAim: boolean; spikeRunUp: boolean; timing: boolean; serve: boolean };
+export type AssistPreset = "full" | "some" | "off";
+export const COURT_ASSISTS_KEY = "vbe-court-assists";
+export const ASSIST_PRESETS: Record<AssistPreset, CourtAssists> = {
+  full: { positioning: true, switching: true, passAim: true, spikeRunUp: true, timing: true, serve: true },
+  some: { positioning: true, switching: true, passAim: true, spikeRunUp: false, timing: false, serve: false },
+  off: { positioning: false, switching: false, passAim: false, spikeRunUp: false, timing: false, serve: false },
+};
+export const ASSISTS: ReadonlyArray<{ key: keyof CourtAssists; label: string; what: string }> = [
+  { key: "positioning", label: "Positioning", what: "The player you control runs to where the ball will come down by herself; you can still steer her." },
+  { key: "switching", label: "Player switching", what: "Control passes to whichever of your pair should play the next ball." },
+  { key: "passAim", label: "Pass aim", what: "A dig goes to your setter and a set to the hitting spot. Off: your stick aims them." },
+  { key: "spikeRunUp", label: "Spike run-up", what: "She makes the approach and the jump herself; you choose the moment and the direction of the hit." },
+  { key: "timing", label: "Timing window", what: "Wider, so a slightly early or late press still makes a good contact." },
+  { key: "serve", label: "Serve", what: "The power bar stops itself in the good zone unless you stop it first." },
+];
+
+export function readCourtAssists(): CourtAssists {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(COURT_ASSISTS_KEY) ?? "null") as Partial<CourtAssists> | null;
+    if (!parsed) return { ...ASSIST_PRESETS.full };
+    const a = { ...ASSIST_PRESETS.full };
+    for (const k of Object.keys(a) as Array<keyof CourtAssists>) if (typeof parsed[k] === "boolean") a[k] = parsed[k] as boolean;
+    return a;
+  } catch { return { ...ASSIST_PRESETS.full }; }
+}
+
+export function saveCourtAssists(a: CourtAssists): void {
+  try { localStorage.setItem(COURT_ASSISTS_KEY, JSON.stringify(a)); } catch { /* not remembered, still used */ }
+}
+
+/** The preset these aids match, or null when they are a mix of his own. */
+export function assistPreset(a: CourtAssists): AssistPreset | null {
+  return (Object.keys(ASSIST_PRESETS) as AssistPreset[]).find((p) => ASSISTS.every(({ key }) => ASSIST_PRESETS[p][key] === a[key])) ?? null;
+}
+
+/** As the court reads them: "pos=1;sw=1;aim=1;spike=1;time=1;serve=1". */
+export function assistsPrefs(a: CourtAssists = readCourtAssists()): string {
+  const b = (v: boolean) => (v ? "1" : "0");
+  return `pos=${b(a.positioning)};sw=${b(a.switching)};aim=${b(a.passAim)};spike=${b(a.spikeRunUp)};time=${b(a.timing)};serve=${b(a.serve)}`;
+}
+
 // ── 1.2 D5: the player's own banner in the crowd ─────────────────────────────
 // Typed in Settings > Match presentation, remembered on this PC, sent to the court when it has
 // loaded (pages/court.tsx "vbe-banner" -> CrowdBanners.SetCustomBanner). Empty: no banner of his.
