@@ -1,0 +1,12 @@
+14: ASIA, EVERYTHING OUTSIDE THE ARENA REBUILT
+  unmerged (132 pieces' renderers back on), then 7 of the old grounds' groups and pieces taken out: the ground, the sea's tint, the land, the palms, the buildings, the beach things; the arena and the venue's features kept
+  kept clear of plants: the band and its 42 listeners, the big screen, the commentary stand, the mascots, the fan village's stalls (the village from z 3 to 50)
+  the ground: a terrain 760 m square (heights every 1.5 m): flat in the arena, the beach easing down to the waterline 46 m beyond the open end's baseline, the land up to 41 m; dry sand, damp sand by the water, grass under the trees, paths
+  the sea (14c): its own, 8,892 points over 2.8 km by 1.5 km carrying the water's depth (BVE/Sea): shallow #52B28F to deep #0D4C52 by 11 m, foam wherever it is shallower than 0.6 m (the waterline), swells and moving ripples, the sun's glitter; the scene's flat sea put away while the venue is loaded (VenueSea)
+  the fan village on a boardwalk: 7 sections of timber deck, 4 m wide, down the walkway between the stalls and the main stand (46 m), tall palms over it for dappled shade; a sand path from its end round to the beach
+  the tree belt: 36 m deep, from 2 m off the three stands' backs round to the open end's corners: 353 trees (6 of them tall palms over the fan village) and 698 shrubs, thick along the front to hide the stands' backs; beyond it 266 more, scattered over the land out to 150 m; 10 kinds (palm22 194, palm11 320, Jungle_Plant_8 128, Bush_8 64, Jungle_Plant_2 104, Jungle_Plant_10 140, Jungle_Plant_4 145, Bush_3 58, Bush_1 85, Bush_5 79), drawn as copies (Foliage), not merged
+  beach life between the open end and the water: 30 umbrellas, 21 towels, 13 deck chairs, 26 people (posed still: 6 in deck chairs, the rest standing, some at the water's edge), the lifeguard tower at the waterline with a surfboard rack, the gulls over the beach
+  the skyline and the landmark: 3 pieces
+  MISSING (for Rob, Tripo): A temple-style roofline for the trees (none of Rob's models): Tripo, "a small Southeast Asian temple pavilion, tiered sweeping red-tiled roof with gold finials, white base, clean flat colours, no baked lighting", about 15,000 triangles.
+  12a: real-time shadows from 202 renderers within 22 m of the lines (standing 0.5 m or more); 2102 further out or flat do not cast
+  saved Assets/Venues/asia/Venue_asia.prefab

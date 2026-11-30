@@ -1,0 +1,12 @@
+14: NORTH_AMERICA, EVERYTHING OUTSIDE THE ARENA REBUILT
+  unmerged (228 pieces' renderers back on), then 8 of the old grounds' groups and pieces taken out: the ground, the sea's tint, the land, the palms, the buildings, the beach things; the arena and the venue's features kept
+  kept clear of plants: the band and its 42 listeners, the big screen, the commentary stand, the mascots, the fan village's stalls (the village from z 3 to 50)
+  the ground: a terrain 760 m square (heights every 1.5 m): flat in the arena, the beach easing down to the waterline 46 m beyond the open end's baseline, the land up to 0 m; dry sand, damp sand by the water, grass under the trees, paths
+  the sea (14c): its own, 8,892 points over 2.8 km by 1.5 km carrying the water's depth (BVE/Sea): shallow #57A8B2 to deep #0D3866 by 14 m, foam wherever it is shallower than 0.6 m (the waterline), swells and moving ripples, the sun's glitter; the scene's flat sea put away while the venue is loaded (VenueSea)
+  the fan village on a boardwalk: 7 sections of timber deck, 4 m wide, down the walkway between the stalls and the main stand (46 m), tall palms over it for dappled shade; a sand path from its end round to the beach
+  the tree belt: 24 m deep, from 2 m off the three stands' backs round to the open end's corners: 98 trees (1 of them tall palms over the fan village) and 201 shrubs, thick along the front to hide the stands' backs; beyond it 320 more, scattered over the land out to 150 m; 5 kinds (palm22 297, Bush_1 52, Mobile_forestpack_foliage_grassPatch_small_2 105, Bush_3 51, Mobile_forestpack_foliage_grassPatch_small_1 114), drawn as copies (Foliage), not merged
+  beach life between the open end and the water: 34 umbrellas, 22 towels, 24 deck chairs, 32 people (posed still: 11 in deck chairs, the rest standing, some at the water's edge), the lifeguard tower at the waterline with a surfboard rack, the gulls over the beach
+  the pier (14i): 9 lengths of Rob's dock out over the water, its deck from 0.37 m (a step above the sand at the land end, 0.19 m from the deck's underside to the sand there) to 1.00 m above the sea; 54 timber piles, each 0.6 m into the sand or the seabed
+  the skyline and the landmark: 23 pieces
+  12a: real-time shadows from 204 renderers within 22 m of the lines (standing 0.5 m or more); 2190 further out or flat do not cast
+  saved Assets/Venues/north_america/Venue_north_america.prefab

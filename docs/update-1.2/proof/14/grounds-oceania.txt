@@ -1,0 +1,11 @@
+14: OCEANIA, EVERYTHING OUTSIDE THE ARENA REBUILT
+  unmerged (375 pieces' renderers back on), then 51 of the old grounds' groups and pieces taken out: the ground, the sea's tint, the land, the palms, the buildings, the beach things; the arena and the venue's features kept
+  kept clear of plants: the band and its 42 listeners, the big screen, the commentary stand, the mascots, the fan village's stalls (the village from z 3 to 50)
+  the ground: a terrain 760 m square (heights every 1.5 m): flat in the arena, the beach easing down to the waterline 46 m beyond the open end's baseline, the land up to 13 m; dry sand, damp sand by the water, grass under the trees, paths
+  the sea (14c): its own, 8,892 points over 2.8 km by 1.5 km carrying the water's depth (BVE/Sea): shallow #5CDBD1 to deep #0A4C7A by 9 m, foam wherever it is shallower than 0.6 m (the waterline and the reef), swells and moving ripples, the sun's glitter; the scene's flat sea put away while the venue is loaded (VenueSea)
+  the fan village on a boardwalk: 7 sections of timber deck, 4 m wide, down the walkway between the stalls and the main stand (46 m), tall palms over it for dappled shade; a sand path from its end round to the beach
+  the tree belt: 32 m deep, from 2 m off the three stands' backs round to the open end's corners: 205 trees (2 of them tall palms over the fan village) and 430 shrubs, thick along the front to hide the stands' backs; beyond it 332 more, scattered over the land out to 150 m; 10 kinds (palm22 210, palm11 193, Bush_1 62, Jungle_Plant_8 80, Jungle_Plant_10 64, Bush_3 79, Jungle_Plant_2 72, Bush_8 68, Bush_5 75, Jungle_Plant_4 64), drawn as copies (Foliage), not merged
+  beach life between the open end and the water: 40 umbrellas, 28 towels, 23 deck chairs, 33 people (posed still: 16 in deck chairs, the rest standing, some at the water's edge), the lifeguard tower at the waterline with a surfboard rack, the gulls over the beach
+  the skyline and the landmark: 17 pieces
+  12a: real-time shadows from 205 renderers within 22 m of the lines (standing 0.5 m or more); 2155 further out or flat do not cast
+  saved Assets/Venues/oceania/Venue_oceania.prefab
