@@ -1,0 +1,7 @@
+13c, 13d, 13g: THE MATCH SCENE'S LEFTOVERS
+  Beach_Umbrella_Yellow at (57.0, 0.00, 32.0): taken out
+  SM_basket_balls_volleyball_2 at (42.4, 0.00, 19.1): taken out
+  SM_basket_balls_2 at (42.4, 0.00, 21.3): taken out
+  the umpire: the swimwear model (its renderer off since 11m) replaced by Girl_66, a Citizens Pro official in a black top and black shorts, facing the court; UmpireController (she watches the ball)
+  Assets/Animations/Umpire/UmpireCitizens.controller: UmpireAnimator with the crowd's seated clip (sitidle_f) for SeatedIdle
+  the umpire seated: UmpireCitizens.controller, her root -0.55 m over the seat (53.24, 1.75, 20.19)

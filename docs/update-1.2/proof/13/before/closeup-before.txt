@@ -1,0 +1,25 @@
+A VENUE IN PICTURES (closeup-before), V19 IN PLAY MODE (batch), A WATCHED MATCH, venue asked: oceania
+  log: [Venue] oceania (Island Beach) in after 2.9s, 0.0 MB; features on 8, off 1
+  log: [Arena] Arena: 1071 seats in 3 stands, 3 rows of real people from the front (40 animated), 10 people in the fan village; the scene's old stands put away
+  log: [Camera] keep-out rebuilt for the venue: 120 boxes, 63 of them props
+  log: [Mascots] 2 on the crowd's side: sunny, bump
+  the match's continent: (none sent); venue loaded: oceania (Island Beach), 2.9 s
+  features: foodStand on, commentaryScaffold off, commentaryStand on, juiceBar on, kiosk on, lifeguardTower on, iceCreamCart on, gulls on, band on
+  the venue's triangles, every level of every LOD counted: 37,276,066
+  keep-out: 120 boxes, 63 props
+  time of day: Midday (the game sent none, the proof asked midday); sun 50 degrees up, 2.00; floodlights 0 on
+  log: [Crowd] 40 real people in the front 1 row(s), 317 posed still, 714 cards behind, 10 bystanders; 363 team fans (A #FFFFFF, B #FFFFFF); 41 different people; cards baked in 1108 ms
+  log: [Booth] seat 1: Kailey (casual21_f_highpoly); seat 2: empty (no guest); seat 3: Hukum (sportive09_m_highpoly); on the sand: the sideline reporter (casual05_f_highpoly), a microphone in her hand
+  banners: GO BLUE SHARKS! | GO RED GIANTS! | ACE IT! | BLOCK PARTY | DIG DEEP | SET. SPIKE. SCORE. | SUN'S OUT, SPIKES OUT | NO SAND, NO GLORY | SIDE OUT! | BEACH VOLLEYBALL FOREVER
+  -> closeup-before-tv.png
+  the band: playing; the stage's loudness last sent to the page from the TV camera: 0.42
+  -> closeup-before-umpire.png
+     the stage from there: 0.67 loud; the band playing
+  -> closeup-before-vip.png
+     the stage from there: 0.59 loud; the band playing
+  -> closeup-before-umbrella.png
+     the stage from there: 0.92 loud; the band playing
+  -> closeup-before-baskets.png
+     the stage from there: 0.55 loud; the band playing
+  -> closeup-before-band.png
+     the stage from there: 0.57 loud; the band playing

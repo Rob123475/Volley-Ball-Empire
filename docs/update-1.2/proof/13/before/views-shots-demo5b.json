@@ -1,0 +1,99 @@
+{
+  "app": "C:\\build\\vbe-1.2-demo-2026-11-29\\win-unpacked\\Beach Volleyball Empire 1.2 Demo.exe",
+  "screen": {
+    "w": 2560,
+    "h": 1440,
+    "dpr": 1,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "time": "midday",
+  "runs": [
+    {
+      "venue": "europe",
+      "shots": [
+        "demo5b-europe-midday-view1.png",
+        "demo5b-europe-midday-view2.png",
+        "demo5b-europe-midday-view3.png",
+        "demo5b-europe-midday-view4.png",
+        "demo5b-europe-midday-view5.png",
+        "demo5b-europe-midday-view6.png",
+        "demo5b-europe-midday-tv.png"
+      ],
+      "camera": [
+        "[Camera] remembered looks from the page: played game:1, watched game:1\n",
+        "[Camera] fixed views framed at 1.84 wide: 1 Behind your baseline 19.1 m, 16 deg up; 2 Behind the far baseline 19.1 m, 16 deg up; 3 Side-on at the net 22.1 m, 10 deg up; 4 High sideline 19.6 m, 26 deg up; 5 Overhead 15.0 m, 89 deg up; 6 Low courtside 18.3 m, 6 deg up\n",
+        "[Camera] Game look, view 1 (Behind your baseline)\n",
+        "[Venue] europe (Mediterranean Cove) in after 3.4s, 196.8 MB; features on 7, off 2\n",
+        "[Arena] Arena: 1071 seats in 3 stands, 3 rows of real people from the front (40 animated), 10 people in the fan village; the scene's old stands put away\n",
+        "[Camera] fixed views framed at 1.84 wide: 1 Behind your baseline 20.8 m, 20 deg up (raised 4 degrees to see past what stood in the way); 2 Behind the far baseline 19.1 m, 16 deg up; 3 Side-on at the net 21.9 m, 18 deg up (raised 8 degrees to see past what stood in the way); 4 High sideline 19.6 m, 26 deg up; 5 Overhead 15.0 m, 89 deg up; 6 Low courtside 18.0 m, 14 deg up (raised 8 degrees to see past what stood in the way)\n",
+        "[Camera] keep-out rebuilt for the venue: 109 boxes, 52 of them props\n",
+        "[Crowd] 40 real people in the front 1 row(s), 317 posed still, 714 cards behind, 10 bystanders; 363 team fans (A #5B2C83, B #00A3AD); 41 different people; cards baked in 258 ms\n",
+        "[Camera] Game look, view 1 (Behind your baseline) (chosen)\n",
+        "[Camera] Game look, view 2 (Behind the far baseline) (chosen)\n",
+        "[Camera] Game look, view 3 (Side-on at the net) (chosen)\n",
+        "[Camera] Game look, view 4 (High sideline) (chosen)\n",
+        "[Camera] Game look, view 5 (Overhead) (chosen)\n",
+        "[Camera] Game look, view 6 (Low courtside) (chosen)\n",
+        "[Camera] TV look (chosen)\n"
+      ]
+    },
+    {
+      "venue": "asia",
+      "shots": [
+        "demo5b-asia-midday-view1.png",
+        "demo5b-asia-midday-view2.png",
+        "demo5b-asia-midday-view3.png",
+        "demo5b-asia-midday-view4.png",
+        "demo5b-asia-midday-view5.png",
+        "demo5b-asia-midday-view6.png",
+        "demo5b-asia-midday-tv.png"
+      ],
+      "camera": [
+        "[Camera] remembered looks from the page: played game:1, watched tv:6\n",
+        "[Camera] fixed views framed at 1.84 wide: 1 Behind your baseline 19.1 m, 16 deg up; 2 Behind the far baseline 19.1 m, 16 deg up; 3 Side-on at the net 22.1 m, 10 deg up; 4 High sideline 19.6 m, 26 deg up; 5 Overhead 15.0 m, 89 deg up; 6 Low courtside 18.3 m, 6 deg up\n",
+        "[Camera] TV look\n",
+        "[Venue] asia (Lagoon Resort) in after 1.5s, 147.0 MB; features on 7, off 2\n",
+        "[Arena] Arena: 1071 seats in 3 stands, 3 rows of real people from the front (40 animated), 10 people in the fan village; the scene's old stands put away\n",
+        "[Camera] fixed views framed at 1.84 wide: 1 Behind your baseline 20.8 m, 20 deg up (raised 4 degrees to see past what stood in the way); 2 Behind the far baseline 19.1 m, 16 deg up; 3 Side-on at the net 21.9 m, 18 deg up (raised 8 degrees to see past what stood in the way); 4 High sideline 19.6 m, 26 deg up; 5 Overhead 15.0 m, 89 deg up; 6 Low courtside 18.0 m, 14 deg up (raised 8 degrees to see past what stood in the way)\n",
+        "[Camera] keep-out rebuilt for the venue: 109 boxes, 52 of them props\n",
+        "[Crowd] 40 real people in the front 1 row(s), 317 posed still, 714 cards behind, 10 bystanders; 363 team fans (A #5B2C83, B #00A3AD); 41 different people; cards baked in 200 ms\n",
+        "[Camera] Game look, view 1 (Behind your baseline) (chosen)\n",
+        "[Camera] Game look, view 2 (Behind the far baseline) (chosen)\n",
+        "[Camera] Game look, view 3 (Side-on at the net) (chosen)\n",
+        "[Camera] Game look, view 4 (High sideline) (chosen)\n",
+        "[Camera] Game look, view 5 (Overhead) (chosen)\n",
+        "[Camera] Game look, view 6 (Low courtside) (chosen)\n",
+        "[Camera] TV look (chosen)\n"
+      ]
+    },
+    {
+      "venue": "africa_middle_east",
+      "shots": [
+        "demo5b-africa_middle_east-midday-view1.png",
+        "demo5b-africa_middle_east-midday-view2.png",
+        "demo5b-africa_middle_east-midday-view3.png",
+        "demo5b-africa_middle_east-midday-view4.png",
+        "demo5b-africa_middle_east-midday-view5.png",
+        "demo5b-africa_middle_east-midday-view6.png",
+        "demo5b-africa_middle_east-midday-tv.png"
+      ],
+      "camera": [
+        "[Camera] remembered looks from the page: played game:1, watched tv:6\n",
+        "[Camera] fixed views framed at 1.84 wide: 1 Behind your baseline 19.1 m, 16 deg up; 2 Behind the far baseline 19.1 m, 16 deg up; 3 Side-on at the net 22.1 m, 10 deg up; 4 High sideline 19.6 m, 26 deg up; 5 Overhead 15.0 m, 89 deg up; 6 Low courtside 18.3 m, 6 deg up\n",
+        "[Camera] TV look\n",
+        "[Venue] africa_middle_east (Desert Coast) in after 1.2s, 137.7 MB; features on 7, off 2\n",
+        "[Arena] Arena: 1071 seats in 3 stands, 3 rows of real people from the front (40 animated), 10 people in the fan village; the scene's old stands put away\n",
+        "[Camera] fixed views framed at 1.84 wide: 1 Behind your baseline 20.8 m, 20 deg up (raised 4 degrees to see past what stood in the way); 2 Behind the far baseline 19.1 m, 16 deg up; 3 Side-on at the net 21.9 m, 18 deg up (raised 8 degrees to see past what stood in the way); 4 High sideline 19.6 m, 26 deg up; 5 Overhead 15.0 m, 89 deg up; 6 Low courtside 18.0 m, 14 deg up (raised 8 degrees to see past what stood in the way)\n",
+        "[Camera] keep-out rebuilt for the venue: 109 boxes, 52 of them props\n",
+        "[Crowd] 40 real people in the front 1 row(s), 317 posed still, 714 cards behind, 10 bystanders; 363 team fans (A #5B2C83, B #00A3AD); 41 different people; cards baked in 202 ms\n",
+        "[Camera] Game look, view 1 (Behind your baseline) (chosen)\n",
+        "[Camera] Game look, view 2 (Behind the far baseline) (chosen)\n",
+        "[Camera] Game look, view 3 (Side-on at the net) (chosen)\n",
+        "[Camera] Game look, view 4 (High sideline) (chosen)\n",
+        "[Camera] Game look, view 5 (Overhead) (chosen)\n",
+        "[Camera] Game look, view 6 (Low courtside) (chosen)\n",
+        "[Camera] TV look (chosen)\n"
+      ]
+    }
+  ]
+}

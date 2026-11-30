@@ -1,0 +1,86 @@
+{
+  "app": "C:\\build\\vbe-1.2-demo-2026-11-30\\win-unpacked\\Beach Volleyball Empire 1.2 Demo.exe",
+  "screen": {
+    "w": 2560,
+    "h": 1440,
+    "dpr": 1,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "venue": "europe",
+  "time": "sunset",
+  "steps": [
+    {
+      "name": "the match starts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13h the ambient light the materials read, in the real app",
+      "ok": true,
+      "detail": "[TimeOfDay] ambient light (the probe the materials read): from above (0.30, 0.31, 0.33), the side (0.27, 0.26, 0.25), below (0.21, 0.19, 0.17)\n"
+    },
+    {
+      "name": "13h the players' fill light",
+      "ok": true,
+      "detail": "[Light] a fill light on the 4 players only (light layer 1), from the camera\n"
+    },
+    {
+      "name": "13a H opens the page's Settings at Controls",
+      "ok": false,
+      "detail": "{\"top\":286,\"focused\":true}"
+    },
+    {
+      "name": "13a Esc closes it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "13a the Attack boost pressed with A (Auto)",
+      "ok": true,
+      "detail": "ATTACK BOOST pressed: 3 points from the next serve\n"
+    },
+    {
+      "name": "13a its summary when it ends",
+      "ok": true,
+      "detail": "[Boost] Attack boost over: 3 of 3 points won\n; no point won by the boost in its 3 (it wins 0.18 a press)"
+    },
+    {
+      "name": "13e the cut to the band at the end of set 1",
+      "ok": true,
+      "detail": "[Match moments] cut to the band: the end of set 1 (playing)\n"
+    },
+    {
+      "name": "13f the pace measured at the end of set 1",
+      "ok": true,
+      "detail": "[Pace] after set 1: ball: pass 55 flights 0.70 s median (0.45-1.03), 6.6 m, 9.4 m/s, rising 3.3 m; serve 16 flights 0.60 s median (0.43-0.65), 16.9 m, 28.7 m/s, rising 1.8 m; set 55 flights 0.85 s median (0.58-1.07), 4.8 m, 5.6 m/s, rising 5.9 m; spike 52 flights 0.18 s median (0.07-0.97), 8.4 m, 48.1 m/s, rising 2.0 m; ball jumps 261. Players running: 17.3 m/s median, 17.7 at the 95th, fastest 17.7; 17% of their rally time faster than the run cycle's full stride (2 m/s); stalls 10, jumps 0. Clock: 169.9 s of game time in 174.4 s (time scale 1.00 to 1.00); 55 frames a second\n"
+    },
+    {
+      "name": "13a the top banner at half its height, pictured",
+      "ok": false,
+      "detail": ""
+    }
+  ],
+  "lines": [
+    "[Camera] remembered looks from the page: played tv:1, watched tv:1\n",
+    "[Umpire] Umpire: humanoid (Girl_66Avatar), UmpireCitizens, seated; her head follows the ball\n",
+    "[Camera] fixed views framed at 1.84 wide: 1 Behind your baseline 19.1 m, 16 deg up; 2 Behind the far baseline 19.1 m, 16 deg up; 3 Side-on at the net 22.1 m, 10 deg up; 4 High sideline 19.6 m, 26 deg up; 5 Overhead 15.0 m, 89 deg up; 6 Low courtside 18.3 m, 6 deg up\n",
+    "[Arena] Arena: 1071 seats in 3 stands, 3 rows of real people from the front (40 animated), 10 people in the fan village, 8 VIP guests (4 seated); the scene's old stands put away\n",
+    "[TimeOfDay] ambient light (the probe the materials read): from above (0.30, 0.31, 0.33), the side (0.27, 0.26, 0.25), below (0.21, 0.19, 0.17)\n",
+    "[TimeOfDay] Midday in Sunny: sun 50 degrees up, intensity 2.00, shadows 1.00; floodlights off\n",
+    "[TimeOfDay] ambient light (the probe the materials read): from above (0.29, 0.27, 0.28), the side (0.25, 0.23, 0.21), below (0.18, 0.16, 0.14)\n",
+    "[TimeOfDay] Sunset in Sunny: sun 12 degrees up, intensity 1.45, shadows 0.75; floodlights off\n",
+    "[Camera] fixed views framed at 1.84 wide: 1 Behind your baseline 23.1 m, 26 deg up (raised 10 degrees to see past what stood in the way); 2 Behind the far baseline 19.1 m, 16 deg up; 3 Side-on at the net 19.7 m, 22 deg up (brought 2.1 m in, in front of the stand's back wall, the lens 41 degrees; raised 12 degrees to see past what stood in the way); 4 High sideline 19.6 m, 26 deg up; 5 Overhead 15.0 m, 89 deg up; 6 Low courtside 20.0 m, 22 deg up (raised 16 degrees to see past what stood in the way)\n",
+    "[Camera] keep-out rebuilt for the venue: 109 boxes, 52 of them props\n",
+    "[Light] a fill light on the 4 players only (light layer 1), from the camera\n",
+    "[Crowd] 40 real people in the front 1 row(s), 325 posed still, 714 cards behind, 10 bystanders, 8 VIP guests; 363 team fans (A #5B2C83, B #00A3AD); 41 different people; cards baked in 242 ms\n",
+    "[Match moments] walk-on took 10.7 s\n",
+    "[Manual] Settings at Controls (keyboard)\n",
+    "ATTACK BOOST pressed: 3 points from the next serve\n",
+    "BOOST ENDED\n",
+    "[Boost] Attack boost over: 3 of 3 points won\n",
+    "[Pace] after set 1: ball: pass 55 flights 0.70 s median (0.45-1.03), 6.6 m, 9.4 m/s, rising 3.3 m; serve 16 flights 0.60 s median (0.43-0.65), 16.9 m, 28.7 m/s, rising 1.8 m; set 55 flights 0.85 s median (0.58-1.07), 4.8 m, 5.6 m/s, rising 5.9 m; spike 52 flights 0.18 s median (0.07-0.97), 8.4 m, 48.1 m/s, rising 2.0 m; ball jumps 261. Players running: 17.3 m/s median, 17.7 at the 95th, fastest 17.7; 17% of their rally time faster than the run cycle's full stride (2 m/s); stalls 10, jumps 0. Clock: 169.9 s of game time in 174.4 s (time scale 1.00 to 1.00); 55 frames a second\n",
+    "[Match moments] cut to the band: the end of set 1 (playing)\n",
+    "[Match moments] drinks break took 10.0 s\n",
+    "[Scoreboard] shown at 50 % of its height (a preview for Rob)\n"
+  ]
+}
