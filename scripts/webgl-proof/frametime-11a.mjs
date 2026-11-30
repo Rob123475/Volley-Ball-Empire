@@ -36,7 +36,7 @@ const SHOTS = args.includes("--shots");
 const QUALITY = opt("--quality", null);
 const SHOT_VIEWS = [[1, "baseline"], [3, "net"], [4, "high-sideline"], [6, "low-courtside"]];
 
-const app = await realApp({ appDir, workDir, outDir, uncapped: true, managerName: "Frame Time" });
+const app = await realApp({ appDir, workDir, outDir, uncapped: true, fullscreen: true, managerName: "Frame Time" });
 const { js, go, shot, lines, waitFor, screen } = app;
 if (QUALITY) await js(`localStorage.setItem("vbe-graphics-quality", ${JSON.stringify(QUALITY)})`);
 

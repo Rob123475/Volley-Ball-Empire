@@ -457,6 +457,15 @@ function createWindow() {
   // Overnight part 8: as the player last set it (a game never set up opens
   // maximised, as it always has).
   mainWindow.once("ready-to-show", () => {
+    // Section 16 (Rob, 30 Nov 2026): a test run (the proofs set VBE_TEST_WINDOW=WIDTHxHEIGHT@LEFT,TOP) opens as a
+    // small window in a corner, behind whatever the player is doing, and never takes the keyboard. Players never set it.
+    const test = /^(\d+)x(\d+)@(-?\d+),(-?\d+)$/.exec(process.env.VBE_TEST_WINDOW || "");
+    if (test) {
+      const [, w, h, x, y] = test.map(Number);
+      mainWindow.setBounds({ x, y, width: w, height: h });
+      mainWindow.showInactive();
+      return;
+    }
     applyWindowSettings(mainWindow, settings, { atLaunch: true });
     mainWindow.show();
   });

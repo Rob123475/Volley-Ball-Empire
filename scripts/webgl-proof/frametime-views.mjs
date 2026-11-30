@@ -26,7 +26,7 @@ const VIEWS = opt("--views", "1,2,4,5").split(",").map(Number);
 const SECONDS = Number(opt("--seconds", "40"));
 const NAMES = ["", "Behind your baseline", "Behind the far baseline", "Side-on at the net", "High sideline", "Overhead", "Low courtside"];
 
-const app = await realApp({ appDir, workDir, outDir, uncapped: true, managerName: "Frame Views" });
+const app = await realApp({ appDir, workDir, outDir, uncapped: true, fullscreen: true, managerName: "Frame Views" });
 const { js, go, waitFor, screen } = app;
 await js(`localStorage.setItem("vbe-graphics-quality", "high")`);
 const runs = [];

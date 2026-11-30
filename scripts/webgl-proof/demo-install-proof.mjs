@@ -31,6 +31,7 @@
  *   a copy of Rob's own demo save, so the live save is only read for its fingerprint, never copied).
  */
 import { spawn, spawnSync } from "node:child_process";
+import { screenCorner, SMALL } from "./real-app.mjs";
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -90,11 +91,14 @@ const compare = (a, b) => {
 };
 
 let app = null, ws = null;
+const corner = await screenCorner();
 const launch = async (label) => {
   const log = fs.openSync(path.join(outDir, `electron-${label}.log`), "w");
   app = spawn(EXE, [`--remote-debugging-port=${CDP}`,
     // The PC is unattended (screen off or locked): keep the window painting and its timers running.
-    "--disable-features=CalculateNativeWinOcclusion", "--disable-backgrounding-occluded-windows", "--disable-renderer-backgrounding", "--disable-background-timer-throttling"], { stdio: ["ignore", log, log] });
+    "--disable-features=CalculateNativeWinOcclusion", "--disable-backgrounding-occluded-windows", "--disable-renderer-backgrounding", "--disable-background-timer-throttling"],
+    // Section 16: a small window in a corner, behind Rob's work, never taking his keyboard (electron/main.js VBE_TEST_WINDOW).
+    { stdio: ["ignore", log, log], env: { ...process.env, VBE_TEST_WINDOW: `${SMALL.width}x${SMALL.height}@${corner.x},${corner.y}` } });
   app.exited = null;
   app.on("exit", (code) => { app.exited = { code, at: Date.now() }; });
   let target;
