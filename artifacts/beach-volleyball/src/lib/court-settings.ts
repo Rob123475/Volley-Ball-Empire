@@ -167,11 +167,12 @@ export const COURT_CONTROLS: ReadonlyArray<{ action: string; keyboard: string; x
   { action: "These controls (Settings)",  keyboard: "H",        xbox: "D-pad down", playstation: "D-pad down" },
 ];
 
-/** In both modes: the camera; in Auto, the boosts. */
+/** In both modes: the camera; in Manual, what the marks on the court mean (1.2 15a); in Auto, the boosts. */
 export const COURT_OTHER_CONTROLS: ReadonlyArray<{ action: string; how: string }> = [
   { action: "Camera look", how: "V (L3 on a pad) switches between TV and Game" },
-  { action: "Game views", how: "1 to 6 pick a view (and the Game look); the D-pad's left and right step through them" },
-  { action: "Zoom", how: "+ and - (and the mouse wheel when watching) move in and out; LT / RT (L2 / R2) on a pad; the - and + on the camera pill" },
+  { action: "Game views", how: "1 to 6 pick a view (and the Game look); on a pad RT / R2 steps to the next view and LT / L2 to the one before, and the D-pad's left and right do the same. A, X, Y and B never move the camera" },
+  { action: "Zoom", how: "+ and - (and the mouse wheel when watching) move in and out; the - and + on the camera pill" },
+  { action: "On the court (Manual)", how: "a ring under the player you control; a cross on the sand where the ball will land; a diamond over your partner when the next touch is hers" },
   { action: "Skip", how: "Enter (R3 on a pad) skips what is playing between points: the close-ups, the replay, the walk-on, the celebration" },
   { action: "Boosts", how: "Auto only: the A and D keys, or click the boost buttons. Each is on for 3 points, then both rest for 5. A Manual match has none" },
 ];
