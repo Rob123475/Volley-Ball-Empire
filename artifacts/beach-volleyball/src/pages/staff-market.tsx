@@ -559,7 +559,7 @@ export default function StaffMarket() {
       {/* Grid */}
       {isLoading ? (
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-          {[...Array(8)].map((_, i) => <Skeleton key={i} className="h-80 w-full rounded-xl" />)}
+          {[...Array(8)].map((_, i) => <Skeleton key={i} className="h-80 w-full rounded-lg" />)}
         </div>
       ) : marketStaff.length === 0 ? (
         <div className="text-center py-20 text-muted-foreground">

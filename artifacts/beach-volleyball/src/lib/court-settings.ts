@@ -152,6 +152,8 @@ export function skipsPrefs(skips: CourtSkips = readCourtSkips()): string {
  * ManualControl.cs, Input System; proved key by key and button by button on 5
  * Oct, docs/STATUS-05OCT.md item C, and listed for Rob's check on 6 Oct). In
  * Auto the AI plays your pair and only the camera and boost keys apply.
+ * 1.2 13a: H / D-pad down opens these settings at Controls (the court's own controls box is gone), in
+ * either mode; the boosts are Auto's only.
  */
 export const COURT_CONTROLS: ReadonlyArray<{ action: string; keyboard: string; xbox: string; playstation: string }> = [
   { action: "Move",                       keyboard: "W A S D",  xbox: "Left stick", playstation: "Left stick" },
@@ -162,16 +164,16 @@ export const COURT_CONTROLS: ReadonlyArray<{ action: string; keyboard: string; x
   { action: "Switch to your partner",     keyboard: "Q",        xbox: "LB",         playstation: "L1" },
   { action: "Auto / Manual",              keyboard: "Tab",      xbox: "View",       playstation: "Share" },
   { action: "Pause",                      keyboard: "Esc",      xbox: "Menu",       playstation: "Options" },
-  { action: "Controls help",              keyboard: "H",        xbox: "D-pad down", playstation: "D-pad down" },
+  { action: "These controls (Settings)",  keyboard: "H",        xbox: "D-pad down", playstation: "D-pad down" },
 ];
 
-/** In both modes: the camera and the boosts. */
+/** In both modes: the camera; in Auto, the boosts. */
 export const COURT_OTHER_CONTROLS: ReadonlyArray<{ action: string; how: string }> = [
   { action: "Camera look", how: "V (L3 on a pad) switches between TV and Game" },
   { action: "Game views", how: "1 to 6 pick a view (and the Game look); the D-pad's left and right step through them" },
-  { action: "Zoom", how: "+ and - (and the mouse wheel when watching) move in and out; the 1x, 2x and 4x buttons on the court" },
+  { action: "Zoom", how: "+ and - (and the mouse wheel when watching) move in and out; LT / RT (L2 / R2) on a pad; the - and + on the camera pill" },
   { action: "Skip", how: "Enter (R3 on a pad) skips what is playing between points: the close-ups, the replay, the walk-on, the celebration" },
-  { action: "Boosts", how: "Auto: the A and D keys. Manual: click the boost buttons with the mouse" },
+  { action: "Boosts", how: "Auto only: the A and D keys, or click the boost buttons. Each is on for 3 points, then both rest for 5. A Manual match has none" },
 ];
 
 // ── 1.2 D5: the player's own banner in the crowd ─────────────────────────────

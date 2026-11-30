@@ -121,7 +121,7 @@ export default function ProfilePicker() {
           <p className="text-sm text-white/40">Pick a profile, or create a new one.</p>
         </div>
 
-        <div className="rounded-2xl border border-white/10 bg-white/3 divide-y divide-white/5 overflow-hidden">
+        <div className="rounded-lg border border-white/10 bg-white/3 divide-y divide-white/5 overflow-hidden">
           {isLoading ? (
             <div className="flex items-center justify-center py-10 gap-3 text-white/40">
               <Loader2 className="h-5 w-5 animate-spin" />
@@ -197,7 +197,7 @@ export default function ProfilePicker() {
         </div>
 
         {creating ? (
-          <div className="rounded-2xl border border-white/10 bg-white/3 p-4 space-y-3">
+          <div className="rounded-lg border border-white/10 bg-white/3 p-4 space-y-3">
             <input
               autoFocus
               value={newName}

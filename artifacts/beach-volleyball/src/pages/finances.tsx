@@ -354,10 +354,10 @@ export default function Finances() {
         </div>
         {activeLoading ? (
           <div className="grid gap-3 md:grid-cols-2">
-            <Skeleton className="h-44 rounded-xl" /><Skeleton className="h-44 rounded-xl" />
+            <Skeleton className="h-44 rounded-lg" /><Skeleton className="h-44 rounded-lg" />
           </div>
         ) : activeContracts.length === 0 ? (
-          <div className="border-2 border-dashed rounded-xl p-8 text-center space-y-2">
+          <div className="border-2 border-dashed rounded-lg p-8 text-center space-y-2">
             <Handshake className="h-10 w-10 mx-auto text-muted-foreground/30" />
             <p className="text-sm font-medium text-muted-foreground">No active sponsorships</p>
             <p className="text-xs text-muted-foreground">Accept an offer below to start earning monthly payments.</p>
@@ -423,10 +423,10 @@ export default function Finances() {
         </div>
         {offersLoading ? (
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {[1, 2, 3, 4, 5, 6].map(i => <Skeleton key={i} className="h-56 rounded-xl" />)}
+            {[1, 2, 3, 4, 5, 6].map(i => <Skeleton key={i} className="h-56 rounded-lg" />)}
           </div>
         ) : filteredOffers.length === 0 ? (
-          <div className="text-center py-8 text-muted-foreground text-sm border-2 border-dashed rounded-xl">
+          <div className="text-center py-8 text-muted-foreground text-sm border-2 border-dashed rounded-lg">
             No offers match the selected filters.
           </div>
         ) : (
@@ -511,7 +511,7 @@ export default function Finances() {
           onClick={() => setTerminateId(null)}
         >
           <div
-            className="bg-card border rounded-2xl p-6 max-w-sm w-full shadow-2xl"
+            className="bg-card border rounded-lg p-6 max-w-sm w-full shadow-2xl"
             onClick={e => e.stopPropagation()}
           >
             <div className="flex items-center gap-2 mb-3">
@@ -1471,7 +1471,7 @@ function SponsorOfferCard({
 
   return (
     <div className={cn(
-      "flex flex-col rounded-xl border-2 bg-card overflow-hidden transition-all",
+      "flex flex-col rounded-lg border-2 bg-card overflow-hidden transition-all",
       slotOccupied ? "border-border opacity-70" : "border-border hover:border-primary/40"
     )}>
       {/* Header band */}
@@ -1570,7 +1570,7 @@ function ActiveContractCard({
     : 0;
 
   return (
-    <div className="rounded-xl border-2 border-primary/20 bg-card overflow-hidden">
+    <div className="rounded-lg border-2 border-primary/20 bg-card overflow-hidden">
       {/* Header band */}
       <div className="flex items-center justify-between px-3 py-2 bg-primary/5 border-b gap-2 flex-wrap">
         <div className="flex items-center gap-1.5">

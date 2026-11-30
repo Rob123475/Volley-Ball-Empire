@@ -45,6 +45,9 @@ export default function ThreeDCourt() {
   const [buildState, setBuildState] = useState<BuildState>("checking");
   const [unityLoaded, setUnityLoaded] = useState(false);
   const iframeRef = useRef<HTMLIFrameElement>(null);
+  // 1.2 13a: H / D-pad down on the court opens Settings here, at Controls (the court's own controls box is gone).
+  const controlsRef = useRef<HTMLHeadingElement>(null);
+  const [toControls, setToControls] = useState(0);
   const [, navigate] = useLocation();
   const queryClient = useQueryClient();
   const [leaving, setLeaving] = useState(false);
@@ -167,6 +170,11 @@ export default function ThreeDCourt() {
         if (next) setCamera(next);
       }
       if (e.data === "unity-paused:1" || e.data === "unity-paused:0") setPaused(e.data === "unity-paused:1");
+      // 1.2 13a: H / D-pad down on the court: Settings, at Controls.
+      if (e.data === "unity-open-settings:controls") {
+        setSettingsOpen(true);
+        setToControls((n) => n + 1);
+      }
       // A Nations Cup match too (1.1.3 rebuild C1: Rob's rule is the dashboard, where the day's other Cup matches have their Watch buttons).
       if (e.data === "unity-match-finished") {
         queryClient.invalidateQueries();
@@ -224,6 +232,13 @@ export default function ThreeDCourt() {
   function togglePause() {
     iframeRef.current?.contentWindow?.postMessage({ type: "vbe-pause", paused: !paused }, "*");
   }
+  // 1.2 13a: once the panel is open, Controls at its top and the keyboard on it (Esc closes it, back to the court).
+  useEffect(() => {
+    if (toControls === 0) return;
+    controlsRef.current?.scrollIntoView({ block: "start" });
+    controlsRef.current?.focus();
+  }, [toControls]);
+
   function closeSettings() {
     setSettingsOpen(false);
     // The keyboard goes back to the court.
@@ -385,7 +400,7 @@ export default function ThreeDCourt() {
             <p className="text-xs text-muted-foreground mb-3">The match carries on. Every change applies at once.</p>
             <h3 className="text-sm font-bold mb-2">Sound</h3>
             <SoundSettings onCourt />
-            <h3 className="text-sm font-bold mt-5 mb-2">Controls</h3>
+            <h3 ref={controlsRef} tabIndex={-1} className="text-sm font-bold mt-5 mb-2 outline-none" data-testid="court-settings-controls">Controls</h3>
             <ControlsSettings mode={mode} onChoose={chooseMode} />
             <h3 className="text-sm font-bold mt-5 mb-2">Camera</h3>
             <CameraSettings camera={camera} onChange={chooseCamera} />

@@ -117,7 +117,7 @@ function SeniorsLadder({ myTeamName }: { myTeamName: string }) {
   return (
     <div>
       <BandLegend />
-      <div className="rounded-md border overflow-hidden">
+      <div className="rounded-lg border overflow-hidden">
         <table className="w-full text-sm">
           <thead>
             <tr className="border-b bg-muted/50">
@@ -204,7 +204,7 @@ function HistoryStandingsTable({
 }) {
   if (rows.length === 0) return null;
   return (
-    <div className="rounded-md border overflow-hidden">
+    <div className="rounded-lg border overflow-hidden">
       <table className="w-full text-sm">
         <thead>
           <tr className="border-b bg-muted/50">
@@ -289,7 +289,7 @@ function SeasonChampionsPodium({ year }: { year: number }) {
     const isFourth = result.includes("4th");
     return (
       <div className={cn(
-        "flex flex-col items-center gap-1 rounded-xl p-4 border",
+        "flex flex-col items-center gap-1 rounded-lg p-4 border",
         isChamp ? "bg-yellow-500/10 border-yellow-500/30" :
         isRunner ? "bg-slate-400/10 border-slate-400/30" :
         isThird  ? "bg-orange-400/10 border-orange-400/30" :
@@ -308,7 +308,7 @@ function SeasonChampionsPodium({ year }: { year: number }) {
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
         {worldBadge(summary.worldResult)}
         {summary.continentalResult && (
-          <div className="flex flex-col items-center gap-1 rounded-xl p-4 border bg-violet-500/10 border-violet-500/30">
+          <div className="flex flex-col items-center gap-1 rounded-lg p-4 border bg-violet-500/10 border-violet-500/30">
             <span className="text-3xl">🌍</span>
             <span className="text-xs font-semibold text-center">{summary.continentalResult}</span>
             <span className="text-xs text-muted-foreground">Continental Championship</span>
@@ -516,7 +516,7 @@ function HistoryManagerSeasons() {
   }
 
   return (
-    <div className="rounded-md border overflow-x-auto">
+    <div className="rounded-lg border overflow-x-auto">
       <table className="w-full text-sm">
         <thead>
           <tr className="border-b bg-muted/50">
@@ -596,7 +596,7 @@ function HistoryHallOfFame() {
           <SectionHeader title="Player Hall of Fame" description="Legendary players who defined the club" />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
             {hof!.players.map((p) => (
-              <div key={p.id} className="rounded-xl border bg-card p-4 space-y-3">
+              <div key={p.id} className="rounded-lg border bg-card p-4 space-y-3">
                 <div className="flex items-start gap-3">
                   <div className="h-10 w-10 rounded-full flex items-center justify-center text-sm font-bold text-white shrink-0"
                     style={kitDot((p as { kitColor?: string | null }).kitColor)}>
@@ -633,7 +633,7 @@ function HistoryHallOfFame() {
           <SectionHeader title="Manager Hall of Fame" description="Greatest managers in club history" />
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {hof!.managerEntries.map((m, i) => (
-              <div key={i} className="rounded-xl border bg-card p-4 space-y-3">
+              <div key={i} className="rounded-lg border bg-card p-4 space-y-3">
                 <div className="flex items-center gap-3">
                   <div className="h-10 w-10 rounded-full bg-primary/10 flex items-center justify-center text-lg shrink-0">
                     👩‍💼

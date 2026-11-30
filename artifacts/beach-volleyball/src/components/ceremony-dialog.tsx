@@ -53,7 +53,7 @@ export function CeremonyDialog() {
           title="Medal ceremony"
           src={src}
           data-testid="ceremony-court"
-          style={{ width: "100%", aspectRatio: "16 / 9", border: 0, borderRadius: 8, background: "black" }}
+          style={{ width: "100%", aspectRatio: "16 / 9", border: 0, borderRadius: 12, background: "black" }}
         />
       </DialogContent>
     </Dialog>

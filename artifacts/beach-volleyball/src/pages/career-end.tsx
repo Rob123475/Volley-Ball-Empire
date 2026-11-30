@@ -41,7 +41,7 @@ export default function CareerEnd() {
 
   return (
     <div className="min-h-screen w-full flex items-center justify-center bg-[#0a0f1e] p-6">
-      <div className={`w-full max-w-lg rounded-2xl border ${amber ? "border-amber-500/25" : "border-rose-500/25"} bg-[#0f1117] p-8 text-center space-y-6`} data-testid="career-end">
+      <div className={`w-full max-w-lg rounded-lg border ${amber ? "border-amber-500/25" : "border-rose-500/25"} bg-[#0f1117] p-8 text-center space-y-6`} data-testid="career-end">
         <div className={`mx-auto h-16 w-16 rounded-2xl ${amber ? "bg-amber-500/15 border-amber-500/25" : "bg-rose-500/15 border-rose-500/25"} border flex items-center justify-center`}>
           <Icon className={`h-8 w-8 ${amber ? "text-amber-400" : "text-rose-400"}`} />
         </div>
@@ -55,7 +55,7 @@ export default function CareerEnd() {
           </p>
         </div>
 
-        <div className="rounded-xl border border-white/8 bg-white/3 p-4 text-xs text-white/40 leading-relaxed">
+        <div className="rounded-lg border border-white/8 bg-white/3 p-4 text-xs text-white/40 leading-relaxed">
           This career has ended and been archived to the Hall of Fame. Your history is preserved — start a
           new career or continue with another save.
         </div>

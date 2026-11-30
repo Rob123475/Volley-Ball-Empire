@@ -79,7 +79,7 @@ function ContinentCard({ continent }: { continent: string }) {
 
   if (isLoading) {
     return (
-      <div className="rounded-xl border bg-card p-4 space-y-3">
+      <div className="rounded-lg border bg-card p-4 space-y-3">
         <Skeleton className="h-5 w-40" />
         <Skeleton className="h-20 w-full" />
       </div>
@@ -95,7 +95,7 @@ function ContinentCard({ continent }: { continent: string }) {
     .sort((a, b) => (a.poolRanking || 99) - (b.poolRanking || 99))[0] ?? null;
 
   return (
-    <div className="rounded-xl border bg-card overflow-hidden">
+    <div className="rounded-lg border bg-card overflow-hidden">
       <div className="px-4 py-3 border-b bg-muted/30 flex items-center justify-between">
         <h3 className="font-semibold text-sm">{continentLabel(continent)}</h3>
         <div className="flex items-center gap-2">

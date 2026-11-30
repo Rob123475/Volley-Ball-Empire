@@ -69,7 +69,7 @@ function StatTile({
   iconColour: string;
 }) {
   return (
-    <div className="rounded-2xl border border-white/10 bg-white/3 p-5 flex flex-col gap-3">
+    <div className="rounded-lg border border-white/10 bg-white/3 p-5 flex flex-col gap-3">
       <div className={cn("h-9 w-9 rounded-xl flex items-center justify-center", iconBg)}>
         <Icon className={cn("h-4 w-4", iconColour)} />
       </div>
@@ -171,14 +171,14 @@ export default function ManagerProfile() {
           <Skeleton className="h-7 w-48 mb-2" />
           <Skeleton className="h-4 w-64" />
         </div>
-        <Skeleton className="h-36 w-full rounded-2xl" />
-        <Skeleton className="h-20 w-full rounded-2xl" />
+        <Skeleton className="h-36 w-full rounded-lg" />
+        <Skeleton className="h-20 w-full rounded-lg" />
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
           {[...Array(4)].map((_, i) => (
-            <Skeleton key={i} className="h-28 rounded-2xl" />
+            <Skeleton key={i} className="h-28 rounded-lg" />
           ))}
         </div>
-        <Skeleton className="h-64 w-full rounded-2xl" />
+        <Skeleton className="h-64 w-full rounded-lg" />
       </div>
     );
   }
@@ -229,13 +229,13 @@ export default function ManagerProfile() {
       </div>
 
       {/* ── Hero card ── */}
-      <div className="rounded-2xl border border-white/10 bg-white/3 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
+      <div className="rounded-lg border border-white/10 bg-white/3 p-6 flex flex-col sm:flex-row sm:items-center gap-5">
         {/* Update 1, item 2 (M-4): the manager's face, and the speciality it brings */}
         {manager?.image ? (
           <img src={manager.image} alt={managerName} data-testid="profile-manager-face"
-            className="h-28 w-[5.25rem] shrink-0 rounded-2xl object-cover object-top border border-white/15" />
+            className="h-28 w-[5.25rem] shrink-0 rounded-lg object-cover object-top border border-white/15" />
         ) : (
-          <div className="h-28 w-[5.25rem] shrink-0 rounded-2xl bg-white/5 border border-white/10" />
+          <div className="h-28 w-[5.25rem] shrink-0 rounded-lg bg-white/5 border border-white/10" />
         )}
 
         {/* Name + rep */}
@@ -267,7 +267,7 @@ export default function ManagerProfile() {
         {/* Right column: rank + retire */}
         <div className="flex flex-col items-end gap-3 shrink-0">
           {worldRanking != null && (
-            <div className="text-center px-5 py-3 rounded-xl bg-amber-500/8 border border-amber-500/20">
+            <div className="text-center px-5 py-3 rounded-lg bg-amber-500/8 border border-amber-500/20">
               <p className="text-[9px] text-white/40 uppercase tracking-widest font-semibold">World Rank</p>
               <p className="text-2xl font-black text-amber-400 tabular-nums">#{worldRanking}</p>
             </div>
@@ -283,7 +283,7 @@ export default function ManagerProfile() {
       </div>
 
       {/* ── Identity strip ── */}
-      <div className="rounded-2xl border border-white/10 bg-white/3 px-6 py-5 grid grid-cols-2 sm:grid-cols-4 gap-x-6 gap-y-5">
+      <div className="rounded-lg border border-white/10 bg-white/3 px-6 py-5 grid grid-cols-2 sm:grid-cols-4 gap-x-6 gap-y-5">
         <IdentityChip
           icon={Globe}
           label="Nationality"
@@ -340,7 +340,7 @@ export default function ManagerProfile() {
       </div>
 
       {/* ── Career highlights ── */}
-      <div className="rounded-2xl border border-white/10 bg-white/3 px-6">
+      <div className="rounded-lg border border-white/10 bg-white/3 px-6">
         <div className="pt-5 pb-1">
           <p className="text-[9px] uppercase tracking-widest text-white/35 font-semibold">
             Career Highlights

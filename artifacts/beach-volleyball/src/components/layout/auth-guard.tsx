@@ -217,7 +217,7 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
   if (teamFailed) {
     return (
       <div className="flex h-screen w-full items-center justify-center bg-background p-8">
-        <div className="max-w-sm w-full rounded-2xl border border-white/10 bg-white/5 p-8 text-center space-y-5">
+        <div className="max-w-sm w-full rounded-lg border border-white/10 bg-white/5 p-8 text-center space-y-5">
           <div className="text-4xl">📡</div>
           <div>
             <h2 className="text-lg font-black text-white">Could not load your career</h2>

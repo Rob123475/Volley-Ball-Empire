@@ -152,7 +152,7 @@ function ContinentCard({
   const round = currentRound(data);
 
   return (
-    <div className="rounded-xl border bg-card overflow-hidden">
+    <div className="rounded-lg border bg-card overflow-hidden">
       {/* Header */}
       <div className="px-4 py-3 border-b bg-muted/30 flex items-center justify-between gap-2">
         <div className="flex items-center gap-2 min-w-0">
@@ -258,7 +258,7 @@ export default function RegionalOverview() {
       {isLoading ? (
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
           {CONTINENTS.map(c => (
-            <div key={c} className="rounded-xl border bg-card p-4 space-y-3">
+            <div key={c} className="rounded-lg border bg-card p-4 space-y-3">
               <Skeleton className="h-5 w-40" />
               {[...Array(6)].map((_, i) => <Skeleton key={i} className="h-7 w-full" />)}
             </div>
@@ -269,7 +269,7 @@ export default function RegionalOverview() {
           {CONTINENTS.map((continent, idx) => {
             const result = results[idx];
             if (!result?.data) return (
-              <div key={continent} className="rounded-xl border bg-card p-6 text-center text-muted-foreground text-sm">
+              <div key={continent} className="rounded-lg border bg-card p-6 text-center text-muted-foreground text-sm">
                 <Globe className="h-6 w-6 mx-auto mb-2 opacity-40" />
                 {continentLabel(continent)} — No active season found
               </div>

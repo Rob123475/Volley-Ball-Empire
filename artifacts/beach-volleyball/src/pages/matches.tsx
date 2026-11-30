@@ -296,7 +296,7 @@ export default function Matches() {
           ) : (
             <div className="space-y-3">
               {/* Season banner */}
-              <div className="flex items-center justify-between p-4 rounded-xl bg-gradient-to-r from-primary/10 via-secondary/5 to-transparent border border-primary/20 mb-6">
+              <div className="flex items-center justify-between p-4 rounded-lg bg-gradient-to-r from-primary/10 via-secondary/5 to-transparent border border-primary/20 mb-6">
                 <div>
                   <div className="text-xs font-bold uppercase tracking-widest text-primary/60">{seasonLabel} World Tour</div>
                   <div className="text-xl font-black">Beach Volleyball Empire World Tour</div>
@@ -485,7 +485,7 @@ export default function Matches() {
 
               {/* Weather conditions strip */}
               {simulationResult.weather && (
-                <div className="flex items-center gap-3 rounded-xl border border-white/10 bg-muted/30 px-4 py-2.5">
+                <div className="flex items-center gap-3 rounded-lg border border-white/10 bg-muted/30 px-4 py-2.5">
                   <span className="text-2xl">{weatherIcons[simulationResult.weather] ?? "☀️"}</span>
                   <div className="flex-1">
                     <div className="flex items-center gap-2">
@@ -507,7 +507,7 @@ export default function Matches() {
                 </div>
               )}
 
-              <div className="bg-primary/5 rounded-xl p-6 border border-primary/10">
+              <div className="bg-primary/5 rounded-lg p-6 border border-primary/10">
                 <h4 className="font-bold mb-4 flex items-center gap-2 text-primary">
                   <CheckCircle2 className="h-5 w-5" /> MATCH HIGHLIGHTS
                 </h4>
@@ -543,7 +543,7 @@ export default function Matches() {
 
               {/* ── Dismissal notice: sacked for abandonment at a forfeit (R-53) ── */}
               {simulationResult.fired && (
-                <div className="rounded-xl border border-rose-500/30 bg-rose-500/8 p-5 space-y-3">
+                <div className="rounded-lg border border-rose-500/30 bg-rose-500/8 p-5 space-y-3">
                   <div className="flex items-start gap-3">
                     <div className="h-9 w-9 shrink-0 rounded-xl bg-rose-500/15 border border-rose-500/25 flex items-center justify-center mt-0.5">
                       <AlertOctagon className="h-5 w-5 text-rose-400" />
@@ -603,7 +603,7 @@ function FixtureRoundCard({ match, isCompleted, isNext, homeWon, onSimulate, isS
   // R-44: a bye is a round the club rests — shown as a round, never as a gap.
   if (match.status === "bye") {
     return (
-      <div className="rounded-xl border border-dashed border-border bg-muted/20" data-testid={`fixture-bye-${match.round}`}>
+      <div className="rounded-lg border border-dashed border-border bg-muted/20" data-testid={`fixture-bye-${match.round}`}>
         <div className="flex items-center gap-4 p-4">
           <div className="flex-shrink-0 h-12 w-12 rounded-full flex flex-col items-center justify-center text-xs font-black bg-muted text-muted-foreground">
             <span className="text-[9px] leading-none">RND</span>
@@ -622,7 +622,7 @@ function FixtureRoundCard({ match, isCompleted, isNext, homeWon, onSimulate, isS
 
   return (
     <div className={cn(
-      "rounded-xl border transition-all",
+      "rounded-lg border transition-all",
       isCompleted && homeWon ? "border-green-500/30 bg-green-500/5" :
       isCompleted && !homeWon ? "border-red-500/30 bg-red-500/5" :
       isNext ? "border-primary shadow-md shadow-primary/10" :
@@ -784,7 +784,7 @@ function WorldFinalsSection({ matches, nextMatchId, worldFinalsUnlocked, onSimul
 
       {/* Lock notice */}
       {!worldFinalsUnlocked && (
-        <div className="rounded-xl border border-yellow-500/30 bg-yellow-500/5 p-4 flex items-center gap-3">
+        <div className="rounded-lg border border-yellow-500/30 bg-yellow-500/5 p-4 flex items-center gap-3">
           <Lock className="h-4 w-4 shrink-0 text-yellow-500/70" />
           <span className="text-sm text-muted-foreground">
             Complete your World Tour season. The top 4 of the standings are seeded into the semi finals.
@@ -869,7 +869,7 @@ function WorldFinalsMatchCard({ label, subtitle, match, locked, isPlayable, onSi
 
   return (
     <div className={cn(
-      "rounded-xl border-2 overflow-hidden transition-all",
+      "rounded-lg border-2 overflow-hidden transition-all",
       isCompleted && homeWon  ? (isFinalMatch ? "border-yellow-500 shadow-lg shadow-yellow-500/20" : "border-green-500/60") :
       isCompleted && !homeWon ? "border-red-500/40" :
       isPlayable              ? "border-yellow-500 shadow-md shadow-yellow-500/20 animate-pulse" :

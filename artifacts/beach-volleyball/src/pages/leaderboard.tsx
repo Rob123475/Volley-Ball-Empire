@@ -116,8 +116,8 @@ export default function Leaderboard() {
   if (isLoading) {
     return (
       <div className="space-y-6">
-        <Skeleton className="h-56 w-full rounded-2xl" />
-        <Skeleton className="h-[400px] w-full rounded-2xl" />
+        <Skeleton className="h-56 w-full rounded-lg" />
+        <Skeleton className="h-[400px] w-full rounded-lg" />
       </div>
     );
   }
@@ -132,7 +132,7 @@ export default function Leaderboard() {
     <div className="space-y-8">
 
       {/* ── Hero banner ─────────────────────────────────────────────── */}
-      <div className="relative rounded-2xl overflow-hidden h-56 md:h-64 shadow-xl">
+      <div className="relative rounded-lg overflow-hidden h-56 md:h-64 shadow-xl">
         <img
           src={CHAMP_IMAGE}
           alt="World Championship Beach Volleyball"
@@ -227,7 +227,7 @@ export default function Leaderboard() {
           it — say so plainly instead of rendering an empty podium and an
           empty table with nothing to explain why. */}
       {top3.length === 0 && (
-        <div className="rounded-2xl border border-border bg-card p-10 text-center space-y-2">
+        <div className="rounded-lg border border-border bg-card p-10 text-center space-y-2">
           <Trophy className="h-8 w-8 mx-auto text-muted-foreground/40" />
           <p className="text-sm font-bold text-foreground">No results yet</p>
           <p className="text-sm text-muted-foreground">
@@ -238,7 +238,7 @@ export default function Leaderboard() {
 
       {/* ── Full rankings table ──────────────────────────────────────── */}
       {top3.length > 0 && (
-      <div className="rounded-2xl border border-border overflow-hidden shadow-md bg-card">
+      <div className="rounded-lg border border-border overflow-hidden shadow-md bg-card">
         {/* coloured header */}
         <div className="px-5 py-3 bg-gradient-to-r from-primary to-sky-700 flex items-center gap-2">
           <TrendingUp className="h-4 w-4 text-white/80" />
@@ -401,7 +401,7 @@ function PodiumCard({
   return (
     <div
       className={cn(
-        "relative rounded-2xl overflow-hidden shadow-lg",
+        "relative rounded-lg overflow-hidden shadow-lg",
         `bg-gradient-to-br ${gradient}`,
         champion && `ring-2 ${ringColor} ring-offset-2 ring-offset-background`,
         order,
@@ -492,7 +492,7 @@ function InfoCard({
   return (
     <div
       className={cn(
-        "rounded-2xl p-5 bg-gradient-to-br shadow-md flex gap-4 items-start",
+        "rounded-lg p-5 bg-gradient-to-br shadow-md flex gap-4 items-start",
         gradient
       )}
     >

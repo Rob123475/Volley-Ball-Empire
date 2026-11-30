@@ -1167,7 +1167,7 @@ export default function TeamRoster() {
               </CardHeader>
               <CardContent className="space-y-4">
                 {/* Overall rating */}
-                <div className="flex items-center gap-4 bg-white/5 rounded-xl px-4 py-3 border border-white/8">
+                <div className="flex items-center gap-4 bg-white/5 rounded-lg px-4 py-3 border border-white/8">
                   <div className="flex-1 min-w-0">
                     <div className="text-[10px] font-black uppercase tracking-widest text-white/40 mb-1.5">Overall Rating</div>
                     <Progress value={teamStrength.overallRating} className="h-2" />
@@ -1251,15 +1251,15 @@ export default function TeamRoster() {
 
       {/* Squad summary strip */}
       <div className="grid gap-3 grid-cols-3">
-        <div className={cn("rounded-xl border-2 p-4 text-center", ROLE_CONFIG.starter.border, ROLE_CONFIG.starter.bg)}>
+        <div className={cn("rounded-lg border-2 p-4 text-center", ROLE_CONFIG.starter.border, ROLE_CONFIG.starter.bg)}>
           <div className={cn("text-3xl font-black", ROLE_CONFIG.starter.color)}>{starters.length}<span className="text-base font-normal text-muted-foreground">/2</span></div>
           <div className="text-xs font-bold uppercase tracking-wider text-muted-foreground mt-0.5">Match Players</div>
         </div>
-        <div className={cn("rounded-xl border-2 p-4 text-center", ROLE_CONFIG.interchange.border, ROLE_CONFIG.interchange.bg)}>
+        <div className={cn("rounded-lg border-2 p-4 text-center", ROLE_CONFIG.interchange.border, ROLE_CONFIG.interchange.bg)}>
           <div className={cn("text-3xl font-black", ROLE_CONFIG.interchange.color)}>{interchanges.length}<span className="text-base font-normal text-muted-foreground">/3</span></div>
           <div className="text-xs font-bold uppercase tracking-wider text-muted-foreground mt-0.5">Interchange</div>
         </div>
-        <div className={cn("rounded-xl border-2 p-4 text-center", ROLE_CONFIG.reserve.border, ROLE_CONFIG.reserve.bg)}>
+        <div className={cn("rounded-lg border-2 p-4 text-center", ROLE_CONFIG.reserve.border, ROLE_CONFIG.reserve.bg)}>
           <div className={cn("text-3xl font-black", ROLE_CONFIG.reserve.color)}>{reserves.length}</div>
           <div className="text-xs font-bold uppercase tracking-wider text-muted-foreground mt-0.5">Youths</div>
         </div>
@@ -1323,7 +1323,7 @@ export default function TeamRoster() {
 
         {/* Youth Academy capacity banner */}
         <div className={cn(
-          "rounded-xl border-2 px-4 py-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2",
+          "rounded-lg border-2 px-4 py-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2",
           youthFull
             ? "border-red-500/40 bg-red-500/5"
             : "border-yellow-500/30 bg-yellow-500/5"

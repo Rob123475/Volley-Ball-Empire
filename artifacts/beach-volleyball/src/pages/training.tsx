@@ -387,7 +387,7 @@ function ProgramGrid({ selected, onSelect }: { selected?: ProgramId; onSelect: (
             type="button"
             onClick={() => onSelect(p.id)}
             className={cn(
-              "text-left rounded-xl border p-3 transition-all hover:shadow-sm focus:outline-none",
+              "text-left rounded-lg border p-3 transition-all hover:shadow-sm focus:outline-none",
               isSelected ? p.activeClass : "border-border hover:border-muted-foreground/40 bg-card"
             )}
           >
@@ -639,7 +639,7 @@ function PhilosophyCard({ currentPhilosophy }: { currentPhilosophy?: string | nu
               onClick={() => handleSelect(p.id)}
               disabled={updateTeam.isPending}
               className={cn(
-                "rounded-xl border p-3 text-left transition-all hover:shadow-sm focus:outline-none text-xs",
+                "rounded-lg border p-3 text-left transition-all hover:shadow-sm focus:outline-none text-xs",
                 isActive ? p.activeClass : "border-border hover:border-muted-foreground/40 bg-card"
               )}
             >
@@ -777,7 +777,7 @@ export default function Training() {
               </div>
             </div>
             {avgFatigue >= 60 && (
-              <p className="text-[11px] text-yellow-600 font-medium bg-yellow-50 dark:bg-yellow-950/30 rounded p-2">
+              <p className="text-[11px] text-yellow-600 font-medium bg-yellow-50 dark:bg-yellow-950/30 rounded-lg p-2">
                 Schedule Recovery Programs to reduce team fatigue.
               </p>
             )}
@@ -806,7 +806,7 @@ export default function Training() {
                 <div
                   key={session.id}
                   data-testid={`session-row-${session.id}`}
-                  className="flex items-center justify-between p-3 rounded-xl border border-border hover:bg-muted/30 transition-colors"
+                  className="flex items-center justify-between p-3 rounded-lg border border-border hover:bg-muted/30 transition-colors"
                 >
                   <div className="flex items-center gap-3">
                     <div className="relative">

@@ -107,7 +107,7 @@ function ContinentGroup({
 
 
   return (
-    <div className="rounded-xl border border-white/8 overflow-hidden">
+    <div className="rounded-lg border border-white/8 overflow-hidden">
       <button
         type="button"
         onClick={() => setOpen(o => !o)}
@@ -316,7 +316,7 @@ export default function NewCareer() {
   if (slot === "unknown") {
     return (
       <div className="min-h-screen bg-slate-950 flex items-center justify-center p-8">
-        <div className="max-w-sm w-full rounded-2xl border border-white/10 bg-white/3 p-8 text-center space-y-5">
+        <div className="max-w-sm w-full rounded-lg border border-white/10 bg-white/3 p-8 text-center space-y-5">
           <div className="text-4xl">📡</div>
           <div>
             <h2 className="text-lg font-black text-white">Could not check your save slots</h2>
@@ -351,7 +351,7 @@ export default function NewCareer() {
   if (team) {
     return (
       <div className="min-h-screen bg-slate-950 flex items-center justify-center p-8">
-        <div className="max-w-sm w-full rounded-2xl border border-white/10 bg-white/3 p-8 text-center space-y-5">
+        <div className="max-w-sm w-full rounded-lg border border-white/10 bg-white/3 p-8 text-center space-y-5">
           <div className="text-4xl">🏖️</div>
           <div>
             <h2 className="text-lg font-black text-white">Career Already Active</h2>
@@ -410,7 +410,7 @@ export default function NewCareer() {
                 <p className="text-sm text-white/40 mt-1">Enter your details to begin your career.</p>
               </div>
 
-              <div className="space-y-5 rounded-2xl border border-white/10 bg-white/3 p-6">
+              <div className="space-y-5 rounded-lg border border-white/10 bg-white/3 p-6">
                 {/* Manager name */}
                 <div className="space-y-1.5">
                   <label className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-white/40">
@@ -505,7 +505,7 @@ export default function NewCareer() {
               </div>
 
               {selectedClub && (
-                <div className="rounded-xl border border-secondary/25 bg-secondary/8 px-4 py-3 flex items-center gap-3">
+                <div className="rounded-lg border border-secondary/25 bg-secondary/8 px-4 py-3 flex items-center gap-3">
                   <ClubCrest name={selectedClub.name} primaryColor={selectedClub.primaryColor} secondaryColor={selectedClub.secondaryColor} size={32} />
                   <div className="flex-1 min-w-0">
                     <div className="text-sm font-black text-white">{selectedClub.name}</div>
@@ -599,7 +599,7 @@ export default function NewCareer() {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {/* Left: inputs */}
-                <div className="space-y-5 rounded-2xl border border-white/10 bg-white/3 p-5">
+                <div className="space-y-5 rounded-lg border border-white/10 bg-white/3 p-5">
                   {/* Club name */}
                   <div className="space-y-1.5">
                     <label className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-white/40">
@@ -626,7 +626,7 @@ export default function NewCareer() {
                 </div>
 
                 {/* Right: preview */}
-                <div className="flex flex-col items-center justify-center gap-4 rounded-2xl border border-white/10 bg-white/3 p-8">
+                <div className="flex flex-col items-center justify-center gap-4 rounded-lg border border-white/10 bg-white/3 p-8">
                   <ClubCrest
                     name={customClubName.trim() || selectedClub.name}
                     primaryColor={primaryColor}

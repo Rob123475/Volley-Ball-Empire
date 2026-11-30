@@ -192,7 +192,7 @@ function ProspectCard({
 
   return (
     <div className={cn(
-      "rounded-xl border bg-card p-4 flex flex-col gap-3",
+      "rounded-lg border bg-card p-4 flex flex-col gap-3",
       eliteCfg ? eliteCfg.cardClass : "border-border shadow-sm",
     )}>
       {/* Elite event banner */}
@@ -329,7 +329,7 @@ function RegionCard({
   return (
     <div
       className={cn(
-        "rounded-xl border bg-gradient-to-br p-4 flex flex-col gap-3",
+        "rounded-lg border bg-gradient-to-br p-4 flex flex-col gap-3",
         gradient,
       )}
     >
@@ -364,7 +364,7 @@ function RegionCard({
           <>
             <div className="grid grid-cols-3 gap-1 text-center">
               {DURATION_OPTIONS.map((opt) => (
-                <div key={opt.months} className="rounded bg-muted/20 px-1 py-1.5">
+                <div key={opt.months} className="rounded-lg bg-muted/20 px-1 py-1.5">
                   <div className="text-[10px] font-bold text-foreground/80">{opt.label}</div>
                   <div className="text-[10px] text-muted-foreground">{inK(missionCost(region, opt.months))}</div>
                 </div>
@@ -620,7 +620,7 @@ export default function ContinentalScouting() {
 
       {/* No-scout warning */}
       {!hasScout && staff !== undefined && (
-        <div className="rounded-xl border border-amber-500/30 bg-amber-500/5 p-4 flex items-start gap-3">
+        <div className="rounded-lg border border-amber-500/30 bg-amber-500/5 p-4 flex items-start gap-3">
           <AlertCircle className="h-5 w-5 text-amber-400 shrink-0 mt-0.5" />
           <div className="flex-1 min-w-0">
             <p className="text-sm font-semibold text-amber-400">No Scout hired</p>
@@ -633,7 +633,7 @@ export default function ContinentalScouting() {
       {regionsLoading ? (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {Array.from({ length: 6 }).map((_, i) => (
-            <Skeleton key={i} className="h-52 rounded-xl" />
+            <Skeleton key={i} className="h-52 rounded-lg" />
           ))}
         </div>
       ) : (
@@ -672,10 +672,10 @@ export default function ContinentalScouting() {
 
         {prospectsLoading ? (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {Array.from({ length: 3 }).map((_, i) => <Skeleton key={i} className="h-64 rounded-xl" />)}
+            {Array.from({ length: 3 }).map((_, i) => <Skeleton key={i} className="h-64 rounded-lg" />)}
           </div>
         ) : prospectCount === 0 ? (
-          <div className="rounded-xl border border-dashed border-border bg-muted/10 p-8 text-center">
+          <div className="rounded-lg border border-dashed border-border bg-muted/10 p-8 text-center">
             <Globe className="h-10 w-10 text-muted-foreground/30 mx-auto mb-3" />
             <p className="text-sm font-medium text-muted-foreground">No prospects yet</p>
             <p className="text-xs text-muted-foreground/60 mt-1">

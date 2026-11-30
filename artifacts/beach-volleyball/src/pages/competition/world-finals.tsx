@@ -171,7 +171,7 @@ export default function WorldFinals() {
           </div>
 
           {data.champion && (
-            <div className="rounded-xl border border-yellow-500/40 bg-yellow-500/10 p-4 flex items-center gap-3 max-w-xl">
+            <div className="rounded-lg border border-yellow-500/40 bg-yellow-500/10 p-4 flex items-center gap-3 max-w-xl">
               <Crown className="h-6 w-6 text-yellow-500" />
               <div>
                 <p className="text-xs uppercase tracking-wider text-muted-foreground">World Champion {data.seasonYear}</p>
@@ -180,7 +180,7 @@ export default function WorldFinals() {
             </div>
           )}
           {data.bronze && (
-            <div className="rounded-xl border border-amber-700/40 bg-amber-700/10 p-3 flex items-center gap-3 max-w-xl" data-testid="world-finals-bronze">
+            <div className="rounded-lg border border-amber-700/40 bg-amber-700/10 p-3 flex items-center gap-3 max-w-xl" data-testid="world-finals-bronze">
               <Medal className="h-5 w-5 text-amber-600" />
               <div>
                 <p className="text-xs uppercase tracking-wider text-muted-foreground">Bronze {data.seasonYear}</p>
@@ -210,7 +210,7 @@ export default function WorldFinals() {
           </div>
 
           {!data.seeded && provisionalTop4.length > 0 && (
-            <div className="rounded-xl border bg-card overflow-hidden max-w-md">
+            <div className="rounded-lg border bg-card overflow-hidden max-w-md">
               <div className="px-4 py-3 border-b bg-muted/30">
                 <p className="text-sm font-semibold">Current top 4 (not yet seeded)</p>
               </div>

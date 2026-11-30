@@ -74,7 +74,7 @@ export default function YouthLoans() {
     } finally { setBusy(false); }
   };
 
-  if (isLoading || !data) return <Skeleton className="h-64 w-full rounded-xl" />;
+  if (isLoading || !data) return <Skeleton className="h-64 w-full rounded-lg" />;
   const team = data.academy.filter((a) => a.academyRole === "youth_team");
   const reserves = data.academy.filter((a) => a.academyRole === "reserve");
   const share = Math.round(data.reserveShare * 100);
@@ -91,7 +91,7 @@ export default function YouthLoans() {
       </div>
 
       {/* The academy */}
-      <section className="rounded-xl border border-border bg-card p-4 space-y-3">
+      <section className="rounded-lg border border-border bg-card p-4 space-y-3">
         <div className="flex items-center justify-between">
           <h3 className="font-semibold flex items-center gap-2"><Users className="h-4 w-4" /> Your academy</h3>
           <span className="text-sm text-muted-foreground" data-testid="academy-count">{data.academySize} of {data.cap} places (your youths out on loan included)</span>
@@ -155,7 +155,7 @@ export default function YouthLoans() {
       {/* Loans out and in */}
       <div className="grid gap-4 md:grid-cols-2">
         {([["On loan to other clubs", data.out, "to"], ["On loan to you", data.in, "from"]] as const).map(([label, rows, word]) => (
-          <section key={label} className="rounded-xl border border-border bg-card p-4 space-y-2" data-testid={word === "to" ? "loans-out" : "loans-in"}>
+          <section key={label} className="rounded-lg border border-border bg-card p-4 space-y-2" data-testid={word === "to" ? "loans-out" : "loans-in"}>
             <h3 className="font-semibold flex items-center gap-2"><CalendarClock className="h-4 w-4" /> {label}</h3>
             {rows.length === 0 && <p className="text-sm text-muted-foreground">None.</p>}
             {rows.map((l) => (
@@ -169,7 +169,7 @@ export default function YouthLoans() {
       </div>
 
       {/* Other clubs' listed youths */}
-      <section className="rounded-xl border border-border bg-card p-4 space-y-3" data-testid="loans-available">
+      <section className="rounded-lg border border-border bg-card p-4 space-y-3" data-testid="loans-available">
         <h3 className="font-semibold flex items-center gap-2"><Handshake className="h-4 w-4" /> Listed by other clubs</h3>
         {data.available.length === 0 && <p className="text-sm text-muted-foreground">No club has a youth listed right now.</p>}
         <div className="grid gap-2 md:grid-cols-2">

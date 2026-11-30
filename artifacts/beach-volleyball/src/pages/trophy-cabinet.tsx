@@ -248,15 +248,15 @@ export default function TrophyCabinet() {
           <p className="text-muted-foreground mt-1">Your career legacy — every title, medal, and milestone.</p>
         </div>
         <div className="flex items-center gap-3">
-          <div className="text-center px-4 py-2 rounded-xl border bg-card">
+          <div className="text-center px-4 py-2 rounded-lg border bg-card">
             <div className="text-2xl font-black text-primary">{totalClubHonours}</div>
             <div className="text-[10px] text-muted-foreground uppercase tracking-wider font-medium">Club Honours</div>
           </div>
-          <div className="text-center px-4 py-2 rounded-xl border bg-card">
+          <div className="text-center px-4 py-2 rounded-lg border bg-card">
             <div className="text-2xl font-black text-yellow-500">{olympicMedals.gold + olympicMedals.silver + olympicMedals.bronze}</div>
             <div className="text-[10px] text-muted-foreground uppercase tracking-wider font-medium">Nations Cup Medals</div>
           </div>
-          <div className="text-center px-4 py-2 rounded-xl border bg-card">
+          <div className="text-center px-4 py-2 rounded-lg border bg-card">
             <div className="text-2xl font-black text-purple-500">{unlockedCount}<span className="text-base font-normal text-muted-foreground">/{totalCount}</span></div>
             <div className="text-[10px] text-muted-foreground uppercase tracking-wider font-medium">Achievements</div>
           </div>
@@ -318,7 +318,7 @@ export default function TrophyCabinet() {
                 <CardContent>
                   <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
                     {continentEntries.map(([continent, wins]) => (
-                      <div key={continent} className="text-center p-3 rounded-xl border bg-muted/20">
+                      <div key={continent} className="text-center p-3 rounded-lg border bg-muted/20">
                         <div className="text-2xl font-black text-blue-500">{wins}</div>
                         <div className="text-[11px] font-medium text-muted-foreground mt-0.5">{continent}</div>
                       </div>

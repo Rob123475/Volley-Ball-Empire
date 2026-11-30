@@ -42,7 +42,7 @@ export class ErrorBoundary extends Component<Props, State> {
 
     return (
       <div className="flex min-h-screen w-full items-center justify-center bg-slate-950 p-8">
-        <div className="w-full max-w-lg space-y-5 rounded-2xl border border-white/10 bg-white/5 p-8 text-center">
+        <div className="w-full max-w-lg space-y-5 rounded-lg border border-white/10 bg-white/5 p-8 text-center">
           <div className="text-4xl">🏐</div>
           <div>
             <h1 className="text-lg font-black text-white">Something went wrong</h1>
@@ -52,7 +52,7 @@ export class ErrorBoundary extends Component<Props, State> {
             </p>
           </div>
 
-          <pre className="max-h-64 overflow-auto whitespace-pre-wrap break-words rounded-xl bg-black/40 p-3 text-left text-[11px] leading-relaxed text-white/40">
+          <pre className="max-h-64 overflow-auto whitespace-pre-wrap break-words rounded-lg bg-black/40 p-3 text-left text-[11px] leading-relaxed text-white/40">
             {detail}
           </pre>
 

@@ -151,7 +151,7 @@ function ClubCard({
       type="button"
       onClick={onSelect}
       className={cn(
-        "w-full text-left rounded-xl border p-3.5 transition-all focus:outline-none",
+        "w-full text-left rounded-lg border p-3.5 transition-all focus:outline-none",
         selected
           ? `${meta.bg} ${meta.border} ring-2 ${meta.ring}`
           : "border-white/8 bg-white/3 hover:bg-white/6 hover:border-white/15",
@@ -217,7 +217,7 @@ function ContinentGroup({
   const hasSelection = clubs.some(c => c.id === selectedId);
 
   return (
-    <div className="rounded-xl border border-white/8 overflow-hidden">
+    <div className="rounded-lg border border-white/8 overflow-hidden">
       <button
         type="button"
         onClick={() => setOpen(v => !v)}
@@ -394,7 +394,7 @@ function NewCareerModal({ slotNumber, onClose, onSave, isSaving }: NewCareerModa
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm p-4">
-      <div className="w-full max-w-2xl rounded-2xl border border-white/10 bg-slate-900 shadow-2xl flex flex-col max-h-[90vh]">
+      <div className="w-full max-w-2xl rounded-lg border border-white/10 bg-slate-900 shadow-2xl flex flex-col max-h-[90vh]">
 
         {/* Header */}
         <div className="px-6 pt-6 pb-4 border-b border-white/8 shrink-0">
@@ -497,7 +497,7 @@ function NewCareerModal({ slotNumber, onClose, onSave, isSaving }: NewCareerModa
               ) : (
                 <>
                   {selectedClub && (
-                    <div className="rounded-xl border border-emerald-500/25 bg-emerald-500/8 px-4 py-3 flex items-center gap-3 mb-1">
+                    <div className="rounded-lg border border-emerald-500/25 bg-emerald-500/8 px-4 py-3 flex items-center gap-3 mb-1">
                       <CheckCircle2 className="h-4 w-4 text-emerald-400 shrink-0" />
                       <div className="flex-1 min-w-0">
                         <div className="text-sm font-black text-white truncate">{selectedClub.name}</div>
@@ -563,7 +563,7 @@ function NewCareerModal({ slotNumber, onClose, onSave, isSaving }: NewCareerModa
             <div className="p-6 space-y-5">
 
               {/* Selected club summary */}
-              <div className="rounded-xl border border-white/8 bg-white/4 px-4 py-3 flex items-center gap-3">
+              <div className="rounded-lg border border-white/8 bg-white/4 px-4 py-3 flex items-center gap-3">
                 <div className="text-2xl leading-none">{styleFor(selectedClub.continent).emoji}</div>
                 <div className="flex-1 min-w-0">
                   <div className="text-sm font-black text-white truncate">{selectedClub.name}</div>
@@ -589,7 +589,7 @@ function NewCareerModal({ slotNumber, onClose, onSave, isSaving }: NewCareerModa
               {/* Keep / customise toggle hint */}
               <div className="space-y-2">
                 {isCustomised ? (
-                  <div className="rounded-xl border border-violet-500/20 bg-violet-500/8 px-4 py-3 space-y-1">
+                  <div className="rounded-lg border border-violet-500/20 bg-violet-500/8 px-4 py-3 space-y-1">
                     <div className="text-[11px] font-bold text-violet-300">Custom name set</div>
                     <div className="text-xs text-white/40">
                       Your club will be known as <span className="font-black text-white">{customClubName.trim()}</span>.
@@ -604,7 +604,7 @@ function NewCareerModal({ slotNumber, onClose, onSave, isSaving }: NewCareerModa
                     </button>
                   </div>
                 ) : (
-                  <div className="rounded-xl border border-white/8 bg-white/3 px-4 py-3">
+                  <div className="rounded-lg border border-white/8 bg-white/3 px-4 py-3">
                     <div className="text-xs text-white/40">
                       You can rename your club to anything you like — e.g. <span className="font-semibold text-white/60">Rob's AI's</span>.
                       Leave unchanged to keep the original name.
@@ -627,7 +627,7 @@ function NewCareerModal({ slotNumber, onClose, onSave, isSaving }: NewCareerModa
                     onChange={setShapeIndex}
                   />
                 </div>
-                <div className="flex flex-col items-center justify-center gap-2 rounded-xl border border-white/8 bg-white/3 p-4">
+                <div className="flex flex-col items-center justify-center gap-2 rounded-lg border border-white/8 bg-white/3 p-4">
                   <ClubCrest
                     name={displayClubName}
                     primaryColor={primaryColor}
@@ -715,7 +715,7 @@ interface DeleteConfirmProps {
 function DeleteConfirmModal({ save, onClose, onConfirm, isDeleting }: DeleteConfirmProps) {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm p-4">
-      <div className="w-full max-w-sm rounded-2xl border border-red-500/20 bg-slate-900 shadow-2xl overflow-hidden">
+      <div className="w-full max-w-sm rounded-lg border border-red-500/20 bg-slate-900 shadow-2xl overflow-hidden">
         <div className="p-6 space-y-4">
           <div className="flex items-center gap-3">
             <div className="h-10 w-10 rounded-xl bg-red-500/15 border border-red-500/25 flex items-center justify-center">
@@ -727,7 +727,7 @@ function DeleteConfirmModal({ save, onClose, onConfirm, isDeleting }: DeleteConf
             </div>
           </div>
 
-          <div className="rounded-xl border border-white/8 bg-white/4 px-4 py-3">
+          <div className="rounded-lg border border-white/8 bg-white/4 px-4 py-3">
             <div className="text-sm font-bold text-white">{save.managerName}</div>
             <div className="text-xs text-white/45 mt-0.5">{save.clubName} · {save.season}</div>
           </div>
@@ -772,7 +772,7 @@ interface FilledCardProps {
 function FilledSlotCard({ save, isActive, onLoad, onDelete, onEndCareer }: FilledCardProps) {
   return (
     <div className={cn(
-      "relative overflow-hidden rounded-2xl border bg-gradient-to-br shadow-lg group transition-all",
+      "relative overflow-hidden rounded-lg border bg-gradient-to-br shadow-lg group transition-all",
       isActive
         ? "border-emerald-500/40 from-emerald-950/60 to-slate-900 hover:border-emerald-500/60"
         : "border-white/10 from-slate-800/80 to-slate-900 hover:border-white/20",
@@ -827,7 +827,7 @@ function FilledSlotCard({ save, isActive, onLoad, onDelete, onEndCareer }: Fille
 
         {/* Stats grid */}
         <div className="grid grid-cols-2 gap-2">
-          <div className="rounded-xl border border-white/8 bg-white/4 px-3 py-2.5 space-y-1">
+          <div className="rounded-lg border border-white/8 bg-white/4 px-3 py-2.5 space-y-1">
             <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide text-white/35">
               <CalendarDays className="h-3 w-3" />
               Season
@@ -835,7 +835,7 @@ function FilledSlotCard({ save, isActive, onLoad, onDelete, onEndCareer }: Fille
             <div className="text-sm font-black text-white truncate">{save.season}</div>
           </div>
 
-          <div className="rounded-xl border border-white/8 bg-white/4 px-3 py-2.5 space-y-1">
+          <div className="rounded-lg border border-white/8 bg-white/4 px-3 py-2.5 space-y-1">
             <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide text-white/35">
               <Globe className="h-3 w-3" />
               Ranking
@@ -845,7 +845,7 @@ function FilledSlotCard({ save, isActive, onLoad, onDelete, onEndCareer }: Fille
             </div>
           </div>
 
-          <div className="rounded-xl border border-white/8 bg-white/4 px-3 py-2.5 space-y-1">
+          <div className="rounded-lg border border-white/8 bg-white/4 px-3 py-2.5 space-y-1">
             <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide text-white/35">
               <DollarSign className="h-3 w-3" />
               Budget
@@ -855,7 +855,7 @@ function FilledSlotCard({ save, isActive, onLoad, onDelete, onEndCareer }: Fille
             </div>
           </div>
 
-          <div className="rounded-xl border border-white/8 bg-white/4 px-3 py-2.5 space-y-1">
+          <div className="rounded-lg border border-white/8 bg-white/4 px-3 py-2.5 space-y-1">
             <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wide text-white/35">
               <CalendarDays className="h-3 w-3" />
               Last Played
@@ -908,7 +908,7 @@ function EmptySlotCard({ slotNumber, onCreate }: EmptyCardProps) {
   return (
     <div
       onClick={onCreate}
-      className="relative overflow-hidden rounded-2xl border border-dashed border-white/15 bg-transparent cursor-pointer group hover:border-violet-500/40 hover:bg-violet-500/5 transition-all"
+      className="relative overflow-hidden rounded-lg border border-dashed border-white/15 bg-transparent cursor-pointer group hover:border-violet-500/40 hover:bg-violet-500/5 transition-all"
     >
       <div className="absolute top-3.5 right-3.5 h-6 w-6 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-[10px] font-black text-white/30">
         {slotNumber}
@@ -1049,7 +1049,7 @@ export default function CareerManagement() {
       </div>
 
       {/* Info banner */}
-      <div className="rounded-xl border border-sky-500/15 bg-sky-500/8 px-4 py-3 flex items-start gap-3">
+      <div className="rounded-lg border border-sky-500/15 bg-sky-500/8 px-4 py-3 flex items-start gap-3">
         <div className="text-sky-400 mt-0.5 shrink-0">ℹ️</div>
         <p className="text-sm text-white/55">
           You can maintain up to <span className="font-bold text-white/80">3 separate careers</span> simultaneously.

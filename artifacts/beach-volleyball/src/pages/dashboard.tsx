@@ -118,7 +118,7 @@ function HeroStat({
   accent?: string;
 }) {
   return (
-    <div className="flex flex-col gap-1 bg-white/5 hover:bg-white/10 transition-colors backdrop-blur-sm rounded-xl px-4 py-3 border border-white/10">
+    <div className="flex flex-col gap-1 bg-white/5 hover:bg-white/10 transition-colors backdrop-blur-sm rounded-lg px-4 py-3 border border-white/10">
       <div className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-white/40">
         {icon}
         {label}
@@ -189,7 +189,7 @@ function CollapsiblePanel({
     <div>
       <button
         onClick={onToggle}
-        className="w-full flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-slate-900/60 px-4 py-3 hover:bg-white/5 transition-colors"
+        className="w-full flex items-center justify-between gap-3 rounded-lg border border-white/10 bg-slate-900/60 px-4 py-3 hover:bg-white/5 transition-colors"
       >
         <div className="flex items-center gap-2.5">
           <div className="h-7 w-7 rounded-lg bg-white/8 flex items-center justify-center shrink-0">
@@ -336,7 +336,7 @@ export default function Dashboard() {
   if (dashLoading || seasonLoading) {
     return (
       <div className="space-y-5">
-        <Skeleton className="h-[340px] w-full rounded-2xl" />
+        <Skeleton className="h-[340px] w-full rounded-lg" />
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-7">
           <Skeleton className="lg:col-span-4 h-64 w-full" />
           <Skeleton className="lg:col-span-3 h-64 w-full" />
@@ -479,7 +479,7 @@ export default function Dashboard() {
       {/* R-58: the club's tier this season and where it stands against the
           board — both exactly as the server states them. */}
       {(dashboard?.ranking || confidence?.standing) && (
-        <div className="flex flex-wrap items-center gap-3 rounded-2xl border border-white/10 bg-white/3 px-5 py-3">
+        <div className="flex flex-wrap items-center gap-3 rounded-lg border border-white/10 bg-white/3 px-5 py-3">
           {dashboard?.ranking && (
             <span
               data-testid="tier-badge"
@@ -508,7 +508,7 @@ export default function Dashboard() {
           CLUB HERO BANNER
       ══════════════════════════════════════════════════════════════ */}
       <div
-        className="relative overflow-hidden rounded-2xl shadow-2xl"
+        className="relative overflow-hidden rounded-lg shadow-2xl"
         style={{
           backgroundColor: "#0a0f1e",
           backgroundImage: [
@@ -672,7 +672,7 @@ export default function Dashboard() {
             {/* Club Rating Panel */}
             {clubRating && (
               <div
-                className={cn("shrink-0 rounded-2xl p-5 border backdrop-blur-md min-w-[220px] max-w-[260px] w-full lg:w-auto self-start", ratingBorder)}
+                className={cn("shrink-0 rounded-lg p-5 border backdrop-blur-md min-w-[220px] max-w-[260px] w-full lg:w-auto self-start", ratingBorder)}
                 style={{ background: "rgba(0,0,0,0.50)" }}
               >
                 <div className="text-[10px] font-black uppercase tracking-widest text-white/40 mb-2 flex items-center gap-1.5">
@@ -709,7 +709,7 @@ export default function Dashboard() {
           <div className="px-6 md:px-8 pb-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
 
             {/* World Ranking */}
-            <div className="flex flex-col gap-1 rounded-xl px-4 py-3.5 border border-white/10 bg-black/40 backdrop-blur-sm">
+            <div className="flex flex-col gap-1 rounded-lg px-4 py-3.5 border border-white/10 bg-black/40 backdrop-blur-sm">
               <div className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-white/40">
                 <Award className="h-2.5 w-2.5" /> World Rank
               </div>
@@ -725,7 +725,7 @@ export default function Dashboard() {
             </div>
 
             {/* Season Record */}
-            <div className="flex flex-col gap-1 rounded-xl px-4 py-3.5 border border-white/10 bg-black/40 backdrop-blur-sm">
+            <div className="flex flex-col gap-1 rounded-lg px-4 py-3.5 border border-white/10 bg-black/40 backdrop-blur-sm">
               <div className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-white/40">
                 <Swords className="h-2.5 w-2.5" /> Season Record
               </div>
@@ -738,7 +738,7 @@ export default function Dashboard() {
             </div>
 
             {/* Budget */}
-            <div className="flex flex-col gap-1 rounded-xl px-4 py-3.5 border border-white/10 bg-black/40 backdrop-blur-sm">
+            <div className="flex flex-col gap-1 rounded-lg px-4 py-3.5 border border-white/10 bg-black/40 backdrop-blur-sm">
               <div className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-white/40">
                 <DollarSign className="h-2.5 w-2.5" /> Budget
               </div>
@@ -751,7 +751,7 @@ export default function Dashboard() {
             </div>
 
             {/* Team Morale */}
-            <div className="flex flex-col gap-1 rounded-xl px-4 py-3.5 border border-white/10 bg-black/40 backdrop-blur-sm">
+            <div className="flex flex-col gap-1 rounded-lg px-4 py-3.5 border border-white/10 bg-black/40 backdrop-blur-sm">
               <div className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-white/40">
                 <HeartPulse className="h-2.5 w-2.5" /> Team Morale
               </div>
@@ -769,7 +769,7 @@ export default function Dashboard() {
             </div>
 
             {/* Fitness */}
-            <div className="flex flex-col gap-1 rounded-xl px-4 py-3.5 border border-white/10 bg-black/40 backdrop-blur-sm">
+            <div className="flex flex-col gap-1 rounded-lg px-4 py-3.5 border border-white/10 bg-black/40 backdrop-blur-sm">
               <div className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-white/40">
                 <Shield className="h-2.5 w-2.5" /> Fitness
               </div>
@@ -784,7 +784,7 @@ export default function Dashboard() {
             </div>
 
             {/* Next Match */}
-            <div className="flex flex-col gap-1 rounded-xl px-4 py-3.5 border border-white/10 bg-black/40 backdrop-blur-sm">
+            <div className="flex flex-col gap-1 rounded-lg px-4 py-3.5 border border-white/10 bg-black/40 backdrop-blur-sm">
               <div className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest text-white/40">
                 <Calendar className="h-2.5 w-2.5" /> Next Match
               </div>
@@ -1060,7 +1060,7 @@ export default function Dashboard() {
               <button
                 key={label}
                 onClick={() => setShowCareerOptions(true)}
-                className={`flex flex-col items-start gap-2 rounded-xl border border-white/8 bg-white/3 p-3.5 text-left transition-all ${bg}`}
+                className={`flex flex-col items-start gap-2 rounded-lg border border-white/8 bg-white/3 p-3.5 text-left transition-all ${bg}`}
               >
                 <Icon className={`h-4 w-4 ${colour}`} />
                 <div>
@@ -1137,7 +1137,7 @@ function TrophyCabinetPreview({ cabinet }: { cabinet: import("@workspace/api-cli
   };
 
   return (
-    <div className="relative overflow-hidden rounded-2xl border border-yellow-500/20 bg-gradient-to-br from-slate-900 via-slate-900 to-yellow-950/30 shadow-xl">
+    <div className="relative overflow-hidden rounded-lg border border-yellow-500/20 bg-gradient-to-br from-slate-900 via-slate-900 to-yellow-950/30 shadow-xl">
       {/* Background shimmer */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_rgba(234,179,8,0.08),_transparent_60%)] pointer-events-none" />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,_rgba(139,92,246,0.06),_transparent_60%)] pointer-events-none" />
@@ -1172,7 +1172,7 @@ function TrophyCabinetPreview({ cabinet }: { cabinet: import("@workspace/api-cli
             <div
               key={t.label}
               className={cn(
-                "flex flex-col items-center text-center rounded-xl bg-white/5 border border-white/8 px-2 py-3 gap-1 transition-all",
+                "flex flex-col items-center text-center rounded-lg bg-white/5 border border-white/8 px-2 py-3 gap-1 transition-all",
                 t.count > 0 && `shadow-lg ${t.glow}`
               )}
             >
@@ -1328,7 +1328,7 @@ function UpcomingEventsWidget({ items }: { items: UpcomingEventItem[] }) {
         key={evt.id}
         onClick={() => nav && navigate(nav)}
         className={cn(
-          "rounded-xl border p-3.5 flex gap-3 items-start transition-all",
+          "rounded-lg border p-3.5 flex gap-3 items-start transition-all",
           meta.bg, meta.border,
           nav && "cursor-pointer hover:brightness-110",
         )}
@@ -1392,7 +1392,7 @@ function UpcomingEventsWidget({ items }: { items: UpcomingEventItem[] }) {
   };
 
   return (
-    <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800/80 shadow-xl">
+    <div className="relative overflow-hidden rounded-lg border border-white/10 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800/80 shadow-xl">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,_rgba(139,92,246,0.07),_transparent_55%)] pointer-events-none" />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_right,_rgba(16,185,129,0.05),_transparent_55%)] pointer-events-none" />
 
@@ -1476,7 +1476,7 @@ function ClubNewsFeed({ items }: { items: import("@workspace/api-client-react").
 
   return (
     <div
-      className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800/80 shadow-xl"
+      className="relative overflow-hidden rounded-lg border border-white/10 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800/80 shadow-xl"
       data-testid="club-news"
     >
       <div className="relative z-10">
@@ -1569,7 +1569,7 @@ function TeamStrengthOverview({ strength }: { strength: import("@workspace/api-c
   const maxRating = Math.max(...POSITION_ORDER.map(p => positions[p]?.rating ?? 0), 1);
 
   return (
-    <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800 shadow-xl">
+    <div className="relative overflow-hidden rounded-lg border border-white/10 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800 shadow-xl">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,_rgba(56,189,248,0.07),_transparent_55%)] pointer-events-none" />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_right,_rgba(244,63,94,0.06),_transparent_55%)] pointer-events-none" />
 
@@ -1598,7 +1598,7 @@ function TeamStrengthOverview({ strength }: { strength: import("@workspace/api-c
         </div>
 
         {/* Overall rating hero */}
-        <div className="flex items-center gap-4 bg-white/5 rounded-xl px-4 py-3 border border-white/8">
+        <div className="flex items-center gap-4 bg-white/5 rounded-lg px-4 py-3 border border-white/8">
           <div className="flex-1 min-w-0">
             <div className="text-[10px] font-black uppercase tracking-widest text-white/40 mb-1">Overall Team Rating</div>
             <div className="h-2 rounded-full bg-white/10 overflow-hidden">
@@ -1618,7 +1618,7 @@ function TeamStrengthOverview({ strength }: { strength: import("@workspace/api-c
         {(strength.strongestPosition || strength.weakestPosition) && (
           <div className="grid grid-cols-2 gap-2">
             {strength.strongestPosition && (
-              <div className="flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/20 rounded-xl px-3 py-2">
+              <div className="flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/20 rounded-lg px-3 py-2">
                 <span className="text-base">{POSITION_META[strength.strongestPosition]?.emoji ?? "⭐"}</span>
                 <div>
                   <div className="text-[9px] font-black uppercase tracking-widest text-emerald-400">Strongest</div>
@@ -1628,7 +1628,7 @@ function TeamStrengthOverview({ strength }: { strength: import("@workspace/api-c
               </div>
             )}
             {strength.weakestPosition && (
-              <div className="flex items-center gap-2 bg-red-500/10 border border-red-500/20 rounded-xl px-3 py-2">
+              <div className="flex items-center gap-2 bg-red-500/10 border border-red-500/20 rounded-lg px-3 py-2">
                 <span className={cn("text-base", positions[strength.weakestPosition]?.playerCount === 0 && "grayscale opacity-40")}>
                   {POSITION_META[strength.weakestPosition]?.emoji ?? "⚠️"}
                 </span>
@@ -1822,7 +1822,7 @@ function FacilitiesSnapshot({
                 key={fac.key}
                 onClick={() => navigate(fac.navigateTo)}
                 className={cn(
-                  "group relative flex flex-col items-center text-center rounded-xl border p-3 transition-all hover:shadow-md",
+                  "group relative flex flex-col items-center text-center rounded-lg border p-3 transition-all hover:shadow-md",
                   canUpgrade
                     ? "border-amber-400/60 bg-amber-50/50 dark:bg-amber-950/10 hover:border-amber-400 hover:bg-amber-50 dark:hover:bg-amber-950/20"
                     : isMax

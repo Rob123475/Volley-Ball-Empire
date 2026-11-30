@@ -225,7 +225,7 @@ export default function ExhibitionPage() {
           </div>
           <Button size="lg" onClick={play} disabled={starting} data-testid="exhibition-play"><Play className="mr-2 h-5 w-5" />Play</Button>
         </div>
-        {error && <div className="rounded-md border border-destructive/50 bg-destructive/10 p-3 text-sm">{error}</div>}
+        {error && <div className="rounded-lg border border-destructive/50 bg-destructive/10 p-3 text-sm">{error}</div>}
         <Card>
           <CardContent className="grid grid-cols-2 gap-3 pt-6 sm:grid-cols-4">
             {pick("Venue", venue, setVenue, o.venues.map((v) => v.key), (k) => o.venues.find((v) => v.key === k)?.label ?? k)}

@@ -121,7 +121,7 @@ export function MusicBar({
             role="listbox"
             aria-label="Songs"
             data-testid="music-song-list"
-            className="absolute bottom-full left-0 right-0 z-50 mb-1 max-h-72 overflow-y-auto rounded-md border border-border bg-popover p-1 text-popover-foreground shadow-lg"
+            className="absolute bottom-full left-0 right-0 z-50 mb-1 max-h-72 overflow-y-auto rounded-lg border border-border bg-popover p-1 text-popover-foreground shadow-lg"
           >
             {tracks.map((t, i) => (
               <li key={t.file}>

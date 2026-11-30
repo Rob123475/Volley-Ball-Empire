@@ -95,7 +95,7 @@ function ActionButton({
     <button
       onClick={onClick}
       className={cn(
-        "w-full flex items-center gap-4 px-5 py-4 rounded-xl border text-left transition-all",
+        "w-full flex items-center gap-4 px-5 py-4 rounded-lg border text-left transition-all",
         "hover:bg-white/5 active:scale-[0.99]",
         variant === "destructive"
           ? "border-rose-500/20 bg-rose-500/5 hover:bg-rose-500/10"
@@ -184,10 +184,10 @@ export default function ManagerContract() {
           <Skeleton className="h-7 w-48 mb-2" />
           <Skeleton className="h-4 w-64" />
         </div>
-        <Skeleton className="h-24 w-full rounded-2xl" />
-        <Skeleton className="h-56 w-full rounded-2xl" />
-        <Skeleton className="h-40 w-full rounded-2xl" />
-        <Skeleton className="h-48 w-full rounded-2xl" />
+        <Skeleton className="h-24 w-full rounded-lg" />
+        <Skeleton className="h-56 w-full rounded-lg" />
+        <Skeleton className="h-40 w-full rounded-lg" />
+        <Skeleton className="h-48 w-full rounded-lg" />
       </div>
     );
   }
@@ -203,7 +203,7 @@ export default function ManagerContract() {
         </div>
 
         {/* ── Status banner ── */}
-        <div className="rounded-2xl border border-white/10 bg-white/3 p-5 flex flex-col sm:flex-row sm:items-center gap-4">
+        <div className="rounded-lg border border-white/10 bg-white/3 p-5 flex flex-col sm:flex-row sm:items-center gap-4">
           <div className="h-14 w-14 shrink-0 rounded-2xl bg-emerald-500/15 border border-emerald-500/20 flex items-center justify-center">
             <FileText className="h-7 w-7 text-emerald-400" />
           </div>
@@ -220,7 +220,7 @@ export default function ManagerContract() {
         </div>
 
         {/* ── Contract terms ── */}
-        <div className="rounded-2xl border border-white/10 bg-white/3 px-6">
+        <div className="rounded-lg border border-white/10 bg-white/3 px-6">
           <div className="pt-5 pb-1">
             <p className="text-[9px] uppercase tracking-widest text-white/35 font-semibold">Contract Terms</p>
           </div>
@@ -271,7 +271,7 @@ export default function ManagerContract() {
               </DialogHeader>
 
               <div className="space-y-3 mt-1">
-                <div className="rounded-xl border border-amber-500/20 bg-amber-500/8 p-4">
+                <div className="rounded-lg border border-amber-500/20 bg-amber-500/8 p-4">
                   <p className="text-sm text-amber-200 font-semibold leading-relaxed" data-testid="resign-ends-career">
                     You can leave once your season is over: you go at the start of the next season, to a club you agree on the Job Market, or the best open club that will have you. Your career goes on.
                   </p>
@@ -279,13 +279,13 @@ export default function ManagerContract() {
                     You receive no compensation.
                   </p>
                 </div>
-                <div className="rounded-xl border border-white/8 bg-white/3 p-4 space-y-2 text-sm text-white/55">
+                <div className="rounded-lg border border-white/8 bg-white/3 p-4 space-y-2 text-sm text-white/55">
                   <div className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-white/30 shrink-0" /> The career is finished, as a sacking would finish it, and archived to the Hall of Fame</div>
                   <div className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-white/30 shrink-0" /> Your resignation is recorded in your manager history</div>
                   <div className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-white/30 shrink-0" /> To play on, start a new career or load another save</div>
                 </div>
                 {actionError && (
-                  <div className="flex items-center gap-2 rounded-xl border border-rose-500/20 bg-rose-500/8 px-4 py-3 text-sm text-rose-400">
+                  <div className="flex items-center gap-2 rounded-lg border border-rose-500/20 bg-rose-500/8 px-4 py-3 text-sm text-rose-400">
                     <AlertOctagon className="h-4 w-4 shrink-0" />
                     {actionError}
                   </div>
@@ -327,7 +327,7 @@ export default function ManagerContract() {
 
               <div className="space-y-3 mt-1">
                 {/* Fee callout */}
-                <div className="rounded-xl border border-rose-500/20 bg-rose-500/8 p-4">
+                <div className="rounded-lg border border-rose-500/20 bg-rose-500/8 p-4">
                   <p className="text-[9px] uppercase tracking-widest text-rose-400/60 font-semibold mb-2">Release Clause</p>
                   <p className="text-3xl font-black text-rose-300">{fmtFee(releaseFee)}</p>
                   <p className="text-xs text-rose-300/60 mt-1">
@@ -335,18 +335,18 @@ export default function ManagerContract() {
                     <span className="font-bold text-rose-300">{clubName}</span>'s budget immediately.
                   </p>
                 </div>
-                <div className="rounded-xl border border-rose-500/20 bg-rose-500/8 p-4">
+                <div className="rounded-lg border border-rose-500/20 bg-rose-500/8 p-4">
                   <p className="text-sm text-rose-200 font-semibold leading-relaxed" data-testid="break-ends-career">
                     You can leave once your season is over: you go at the start of the next season, to a club you agree on the Job Market, or the best open club that will have you. Your career goes on.
                   </p>
                 </div>
-                <div className="rounded-xl border border-white/8 bg-white/3 p-4 space-y-2 text-sm text-white/55">
+                <div className="rounded-lg border border-white/8 bg-white/3 p-4 space-y-2 text-sm text-white/55">
                   <div className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-white/30 shrink-0" /> The career is finished, as a sacking would finish it, and archived to the Hall of Fame</div>
                   <div className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-white/30 shrink-0" /> The broken contract is recorded in your manager history</div>
                   <div className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-white/30 shrink-0" /> To play on, start a new career or load another save</div>
                 </div>
                 {actionError && (
-                  <div className="flex items-center gap-2 rounded-xl border border-rose-500/20 bg-rose-500/8 px-4 py-3 text-sm text-rose-400">
+                  <div className="flex items-center gap-2 rounded-lg border border-rose-500/20 bg-rose-500/8 px-4 py-3 text-sm text-rose-400">
                     <AlertOctagon className="h-4 w-4 shrink-0" />
                     {actionError}
                   </div>

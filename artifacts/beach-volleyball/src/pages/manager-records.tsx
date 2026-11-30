@@ -39,7 +39,7 @@ export default function ManagerRecords() {
     queryKey: ["manager-records"],
     queryFn: () => fetch("/api/history/records").then((res) => res.json()),
   });
-  if (isLoading || !r) return <Skeleton className="h-96 w-full rounded-2xl" />;
+  if (isLoading || !r) return <Skeleton className="h-96 w-full rounded-lg" />;
   return (
     <div className="space-y-5" data-testid="manager-records">
       <div>

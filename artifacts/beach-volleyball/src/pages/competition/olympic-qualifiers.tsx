@@ -51,7 +51,7 @@ export default function OlympicQualifiers() {
   if (isLoading) {
     return (
       <div className="space-y-4">
-        {[1, 2, 3].map(i => <Skeleton key={i} className="h-16 w-full rounded-xl" />)}
+        {[1, 2, 3].map(i => <Skeleton key={i} className="h-16 w-full rounded-lg" />)}
       </div>
     );
   }
@@ -92,11 +92,11 @@ export default function OlympicQualifiers() {
       </div>
 
       {data.countries.length === 0 ? (
-        <div className="rounded-xl border bg-card p-8 text-center text-sm text-muted-foreground">
+        <div className="rounded-lg border bg-card p-8 text-center text-sm text-muted-foreground">
           No World Tour ranking points have been earned this season yet. Qualifying starts with the first World Tour match.
         </div>
       ) : (
-        <div className="rounded-xl border bg-card overflow-hidden divide-y" data-testid="olympic-qualifying-table">
+        <div className="rounded-lg border bg-card overflow-hidden divide-y" data-testid="olympic-qualifying-table">
           {data.countries.map(c => (
             <Fragment key={c.country}>
               {c.rank === data.totalSpots + 1 && (

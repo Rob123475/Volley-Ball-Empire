@@ -99,7 +99,7 @@ function Podium({ medals }: { medals: NonNullable<Cup["medals"]> }) {
   return (
     <div className="grid gap-3 sm:grid-cols-3" data-testid="olympic-medals">
       {place.map(({ key, label, entry, tone }) => (
-        <div key={key} className={cn("rounded-xl border p-4", tone)}>
+        <div key={key} className={cn("rounded-lg border p-4", tone)}>
           <div className="text-[10px] font-black uppercase tracking-widest">{label}</div>
           <div className="mt-1 flex items-center gap-2 text-lg font-bold"><Flag nation={entry.nation} size={18} />{entry.nation}</div>
           <div className="text-xs text-muted-foreground">{entry.pair.map((p) => `${p.name} (${p.club})`).join(" · ")}</div>
@@ -118,7 +118,7 @@ export default function OlympicSchedule() {
   });
 
   if (isLoading) {
-    return <div className="space-y-4">{[1, 2, 3].map((i) => <Skeleton key={i} className="h-48 w-full rounded-xl" />)}</div>;
+    return <div className="space-y-4">{[1, 2, 3].map((i) => <Skeleton key={i} className="h-48 w-full rounded-lg" />)}</div>;
   }
   if (!data) return null;
 
@@ -126,7 +126,7 @@ export default function OlympicSchedule() {
   if (!cup) {
     const d = data.days;
     return (
-      <div className="rounded-xl border bg-card p-8 text-center space-y-3" data-testid="olympic-not-played">
+      <div className="rounded-lg border bg-card p-8 text-center space-y-3" data-testid="olympic-not-played">
         <CalendarDays className="h-8 w-8 text-muted-foreground mx-auto" />
         <h2 className="text-lg font-bold">Empire Nations Cup {data.olympicsYear}</h2>
         <p className="text-sm text-muted-foreground">
@@ -166,7 +166,7 @@ export default function OlympicSchedule() {
         </h3>
         <div className="space-y-4">
           {cup.schedule.map((d) => (
-            <div key={d.date} className={cn("rounded-xl border bg-card overflow-hidden", d.date === data.today && "border-emerald-500/50")} data-testid="cup-day">
+            <div key={d.date} className={cn("rounded-lg border bg-card overflow-hidden", d.date === data.today && "border-emerald-500/50")} data-testid="cup-day">
               <div className="px-4 py-2.5 border-b bg-muted/30 flex items-center justify-between gap-2">
                 <span className="font-black text-sm">{d.label}</span>
                 <span className="text-xs text-muted-foreground">{gameDateText(d.date)}{d.date === data.today ? " · today" : ""}</span>
@@ -187,7 +187,7 @@ export default function OlympicSchedule() {
         </h3>
         <div className="grid gap-4 md:grid-cols-2">
           {cup.groups.map((g) => (
-            <div key={g.name} className="rounded-xl border bg-card overflow-hidden">
+            <div key={g.name} className="rounded-lg border bg-card overflow-hidden">
               <div className="px-4 py-2.5 border-b bg-muted/30 font-black text-sm">Group {g.name}</div>
               <div className="px-3 pt-2 pb-2">
                 <div className="grid grid-cols-[1fr_auto_auto_auto] gap-x-3 text-[10px] font-black uppercase tracking-wide text-muted-foreground/60 px-1 mb-1">

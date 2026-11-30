@@ -177,7 +177,7 @@ function TimelineSkeleton() {
 
 function EmptyState() {
   return (
-    <div className="rounded-2xl border border-white/10 bg-white/3 p-14 flex flex-col items-center justify-center text-center gap-4">
+    <div className="rounded-lg border border-white/10 bg-white/3 p-14 flex flex-col items-center justify-center text-center gap-4">
       <div className="h-16 w-16 rounded-2xl bg-blue-500/15 border border-blue-500/20 flex items-center justify-center">
         <CalendarDays className="h-8 w-8 text-blue-400" />
       </div>
@@ -287,7 +287,7 @@ export default function CareerHistory() {
 
                     {/* Card */}
                     <div className={cn(
-                      "flex-1 rounded-2xl bg-white/3 border px-4 py-3.5 transition-colors hover:bg-white/5",
+                      "flex-1 rounded-lg bg-white/3 border px-4 py-3.5 transition-colors hover:bg-white/5",
                       cfg.cardBorder,
                     )}>
 

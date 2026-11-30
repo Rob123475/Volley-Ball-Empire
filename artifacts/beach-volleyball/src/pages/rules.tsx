@@ -347,7 +347,7 @@ export default function Rules() {
         </CardHeader>
         <CardContent className="pt-0 grid gap-3 sm:grid-cols-2">
           {UPDATE1_RULES.map((r) => (
-            <div key={r.title} className="rounded-xl border border-white/10 bg-black/20 p-3.5">
+            <div key={r.title} className="rounded-lg border border-white/10 bg-black/20 p-3.5">
               <div className="text-sm font-bold text-white/90 mb-1">{r.title}</div>
               <ul className="space-y-1">
                 {r.points.map((pt) => (
@@ -373,7 +373,7 @@ export default function Rules() {
             {SPORT_RULES.map((rule) => (
               <div
                 key={rule.title}
-                className="flex items-start gap-3 rounded-xl border border-white/10 bg-black/20 p-3.5"
+                className="flex items-start gap-3 rounded-lg border border-white/10 bg-black/20 p-3.5"
               >
                 <div className="h-8 w-8 shrink-0 rounded-lg bg-white/8 flex items-center justify-center">
                   <rule.icon className="h-4 w-4 text-white/70" />
@@ -399,7 +399,7 @@ export default function Rules() {
         </CardHeader>
         <CardContent className="pt-0 space-y-3">
           {COMP_TIERS.map((tier, i) => (
-            <div key={tier.title} className={`rounded-xl border p-4 ${tier.bg} ${tier.border}`}>
+            <div key={tier.title} className={`rounded-lg border p-4 ${tier.bg} ${tier.border}`}>
               <div className="flex items-center justify-between gap-2 mb-2">
                 <div className="flex items-center gap-2">
                   <span className={`text-sm font-black ${tier.color}`}>
@@ -436,7 +436,7 @@ export default function Rules() {
             {CAMERA_KEYS.map((c) => (
               <div
                 key={c.key}
-                className="flex items-center gap-2.5 rounded-xl border border-white/10 bg-black/20 px-3.5 py-2.5"
+                className="flex items-center gap-2.5 rounded-lg border border-white/10 bg-black/20 px-3.5 py-2.5"
               >
                 <div className="h-8 w-8 rounded-lg border border-white/20 bg-white/5 flex items-center justify-center font-black text-sm text-white/80">
                   {c.key}

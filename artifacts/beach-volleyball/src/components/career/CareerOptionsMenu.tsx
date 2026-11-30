@@ -80,7 +80,7 @@ export function CareerOptionsMenu({ isOpen, onClose }: Props) {
       {/* Menu panel */}
       {isOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 pointer-events-none">
-          <div className="pointer-events-auto w-full max-w-xs rounded-2xl border border-white/10 bg-slate-900/97 shadow-2xl backdrop-blur-xl overflow-hidden">
+          <div className="pointer-events-auto w-full max-w-xs rounded-lg border border-white/10 bg-slate-900/97 shadow-2xl backdrop-blur-xl overflow-hidden">
 
             {/* Header */}
             <div className="flex items-center justify-between px-5 py-4 border-b border-white/8">

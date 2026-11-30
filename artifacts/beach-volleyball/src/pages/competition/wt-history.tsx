@@ -8,7 +8,7 @@ function SeasonRow({ seasonId, year }: { seasonId: number; year: number }) {
   const top3 = standings?.seniors?.slice(0, 3) ?? [];
 
   return (
-    <div className="rounded-xl border bg-card overflow-hidden">
+    <div className="rounded-lg border bg-card overflow-hidden">
       <div className="px-4 py-3 border-b bg-muted/30 flex items-center justify-between">
         <div className="flex items-center gap-2">
           <Trophy className="h-4 w-4 text-yellow-500" />
@@ -57,7 +57,7 @@ export default function WtHistory() {
 
       {isLoading && (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {[...Array(4)].map((_, i) => <Skeleton key={i} className="h-36 w-full rounded-xl" />)}
+          {[...Array(4)].map((_, i) => <Skeleton key={i} className="h-36 w-full rounded-lg" />)}
         </div>
       )}
 

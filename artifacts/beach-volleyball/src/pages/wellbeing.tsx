@@ -278,7 +278,7 @@ export default function WellbeingCamps() {
 
                 {/* Facility boost note */}
                 {hasFacBoost && (
-                  <div className="text-xs text-primary/70 border border-primary/15 bg-primary/5 rounded px-2 py-1.5">
+                  <div className="text-xs text-primary/70 border border-primary/15 bg-primary/5 rounded-lg px-2 py-1.5">
                     ✦ {camp.facilityNote} (Level {facLevel})
                   </div>
                 )}
@@ -354,7 +354,7 @@ export default function WellbeingCamps() {
             </div>
 
             {confirming?.facilityNote && facilityLevel(confirming.facilityType) > 1 && (
-              <div className="text-xs text-primary/80 border border-primary/20 bg-primary/5 rounded px-2 py-1.5">
+              <div className="text-xs text-primary/80 border border-primary/20 bg-primary/5 rounded-lg px-2 py-1.5">
                 ✦ {confirming.facilityNote} (Level {facilityLevel(confirming.facilityType)}) will enhance this camp
               </div>
             )}

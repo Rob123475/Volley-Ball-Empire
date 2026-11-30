@@ -95,7 +95,7 @@ export function YouthPlayerCard({ player, width = 340 }: Props) {
           width: "100%",
           height: "100%",
           objectFit: "fill",
-          borderRadius: "4%",
+          borderRadius: 12,
         }}
         draggable={false}
       />

@@ -118,7 +118,7 @@ export function TransfersPanel() {
         <CardContent className="space-y-2">
           {data.offers.length === 0 && <p className="text-sm text-muted-foreground">No bids waiting.</p>}
           {data.offers.map((d) => (
-            <div key={d.id} className="rounded-md border p-3 space-y-1" data-testid={`offer-${d.id}`}>
+            <div key={d.id} className="rounded-lg border p-3 space-y-1" data-testid={`offer-${d.id}`}>
               <p className="text-sm"><span className="font-semibold">{d.to}</span> bids {money(d.fee)} for <span className="font-semibold">{d.player?.n}</span>: {terms(d)}.</p>
               <p className="text-xs text-muted-foreground">Answer by {dateText(d.answerBy)}. If she goes, she leaves on {dateText(d.arrivesOn)}.</p>
               <div className="flex gap-2">

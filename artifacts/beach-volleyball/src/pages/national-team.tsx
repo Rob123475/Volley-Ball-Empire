@@ -58,7 +58,7 @@ export default function NationalTeam() {
     onError: (e: Error) => toast({ title: "Not chosen", description: e.message, variant: "destructive" }),
   });
 
-  if (isLoading) return <div className="space-y-4">{[1, 2].map((i) => <Skeleton key={i} className="h-40 w-full rounded-xl" />)}</div>;
+  if (isLoading) return <div className="space-y-4">{[1, 2].map((i) => <Skeleton key={i} className="h-40 w-full rounded-lg" />)}</div>;
   if (error || !data) return <Card><CardContent className="p-6 text-muted-foreground">{(error as Error)?.message ?? "You don't coach a nation."}</CardContent></Card>;
 
   const saved = data.pair?.map(key) ?? [];

@@ -229,7 +229,7 @@ export function NationalityPicker({
       </button>
 
       {open && (
-        <div className="absolute left-0 right-0 top-full mt-1 z-20 rounded-xl border border-white/10 bg-slate-900 shadow-2xl overflow-hidden">
+        <div className="absolute left-0 right-0 top-full mt-1 z-20 rounded-lg border border-white/10 bg-slate-900 shadow-2xl overflow-hidden">
           <div className="p-2 border-b border-white/8">
             <input
               autoFocus
@@ -314,7 +314,7 @@ export function DifficultyPicker({
             type="button"
             onClick={() => onChange(opt.value)}
             className={cn(
-              "text-left rounded-xl border p-4 transition-all hover:bg-white/8",
+              "text-left rounded-lg border p-4 transition-all hover:bg-white/8",
               selected ? accentClassName : "border-white/10 bg-white/5",
             )}
           >
@@ -357,7 +357,7 @@ export function GameDifficultyPicker({
             onClick={() => onChange(key)}
             data-testid={`game-difficulty-${key}`}
             className={cn(
-              "text-left rounded-xl border p-3 transition-all hover:bg-white/8",
+              "text-left rounded-lg border p-3 transition-all hover:bg-white/8",
               selected ? accentClassName : "border-white/10 bg-white/5",
             )}
           >
@@ -427,7 +427,7 @@ export function ManagerFacePicker({
               onClick={() => onChange(f.id)}
               data-testid={`manager-face-${f.id}`}
               className={cn(
-                "relative text-left rounded-xl border overflow-hidden transition-all hover:bg-white/8",
+                "relative text-left rounded-lg border overflow-hidden transition-all hover:bg-white/8",
                 selected ? accentClassName : "border-white/10 bg-white/5",
               )}
             >

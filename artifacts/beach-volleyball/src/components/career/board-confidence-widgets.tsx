@@ -31,7 +31,7 @@ export function BoardStatusCard({ board }: { board: BoardConfidence }) {
     board.confidence > 20 ? "bg-orange-500" : "bg-rose-500";
 
   return (
-    <div className="rounded-2xl border border-white/10 bg-white/3 p-5 space-y-4" data-testid="board-status">
+    <div className="rounded-lg border border-white/10 bg-white/3 p-5 space-y-4" data-testid="board-status">
       <div className="flex items-center justify-between gap-3">
         <div className="flex items-center gap-2">
           <Users className="h-4 w-4 text-white/40" />
@@ -79,7 +79,7 @@ export function BoardStatusCard({ board }: { board: BoardConfidence }) {
 /** How the board judges a manager, in plain words (the contract page). */
 export function BoardRulesExplainer() {
   return (
-    <div className="rounded-2xl border border-white/10 bg-white/3 p-5 space-y-2 text-xs text-white/50 leading-relaxed">
+    <div className="rounded-lg border border-white/10 bg-white/3 p-5 space-y-2 text-xs text-white/50 leading-relaxed">
       <p className="text-[9px] uppercase tracking-widest text-white/35 font-semibold">How the board judges you</p>
       <p>When the World Tour field is drawn, the board ranks your best pair against it. Finishing within 3 places of that rank meets expectations; 4 to 7 places below is below expectations; 8 or more below is a failed season. With the strongest pair in the field that means: top 4 met, 5th to 8th below, 9th or worse failed.</p>
       <p>Results never cost you your job mid-season. A month into the World Tour, and every month after, the board checks the standings: a poor projection brings a warning or freezes new signings, hires and upgrades.</p>

@@ -310,7 +310,7 @@ export default function FacilitiesPage() {
     return (
       <div className="space-y-6">
         <Skeleton className="h-10 w-64" />
-        <Skeleton className="h-32 w-full rounded-2xl" />
+        <Skeleton className="h-32 w-full rounded-lg" />
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {[...Array(9)].map((_, i) => <Skeleton key={i} className="h-72 w-full" />)}
         </div>
@@ -349,9 +349,9 @@ export default function FacilitiesPage() {
 
       {/* ── Club Rating Banner ── */}
       {ratingLoading ? (
-        <Skeleton className="h-40 w-full rounded-2xl" />
+        <Skeleton className="h-40 w-full rounded-lg" />
       ) : clubRating && (
-        <div className={cn("rounded-2xl bg-gradient-to-br p-5 text-white shadow-lg", ratingGradient)}>
+        <div className={cn("rounded-lg bg-gradient-to-br p-5 text-white shadow-lg", ratingGradient)}>
           <div className="flex items-center justify-between gap-4 flex-wrap">
             <div>
               <div className="text-xs font-black uppercase tracking-widest text-white/60 mb-1">Club Rating</div>
@@ -373,7 +373,7 @@ export default function FacilitiesPage() {
                 facilities: "Facilities", youthAcademy: "Youth",
               };
               return (
-                <div key={key} className="bg-white/10 rounded-xl p-3 backdrop-blur-sm">
+                <div key={key} className="bg-white/10 rounded-lg p-3 backdrop-blur-sm">
                   <div className="text-[10px] font-black uppercase tracking-widest text-white/60 mb-1">{labels[key]}</div>
                   <div className="text-lg font-black">{comp.score}</div>
                   <div className="text-[10px] text-white/50">{comp.weight}% weight</div>

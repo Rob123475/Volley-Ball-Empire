@@ -59,7 +59,7 @@ export default function RegionalHistory() {
 
       {isLoading && (
         <div className="space-y-4">
-          {[...Array(6)].map((_, i) => <Skeleton key={i} className="h-32 w-full rounded-xl" />)}
+          {[...Array(6)].map((_, i) => <Skeleton key={i} className="h-32 w-full rounded-lg" />)}
         </div>
       )}
 
@@ -93,13 +93,13 @@ export default function RegionalHistory() {
               {CONTINENTS.map(continent => {
                 const quals = byContinent.get(continent) ?? [];
                 if (quals.length === 0) return (
-                  <div key={continent} className="rounded-xl border bg-card p-4">
+                  <div key={continent} className="rounded-lg border bg-card p-4">
                     <h3 className="font-semibold text-sm mb-3">{continentLabel(continent)}</h3>
                     <p className="text-sm text-muted-foreground italic">No qualifiers yet</p>
                   </div>
                 );
                 return (
-                  <div key={continent} className="rounded-xl border bg-card overflow-hidden">
+                  <div key={continent} className="rounded-lg border bg-card overflow-hidden">
                     <div className="px-4 py-3 border-b bg-muted/30 flex items-center justify-between">
                       <h3 className="font-semibold text-sm">{continentLabel(continent)}</h3>
                       <Badge variant="secondary">{quals.length} qualifier{quals.length !== 1 ? "s" : ""}</Badge>

@@ -68,7 +68,7 @@ function ContinentLadder({ continent, data }: { continent: string; data: Regiona
   // The ladder is final once its 10 rounds are played (or its season is closed).
   const final = !!previous || round >= 10 || data.season.status === "completed";
   return (
-    <div className="rounded-xl border bg-card overflow-hidden">
+    <div className="rounded-lg border bg-card overflow-hidden">
       <div className="px-4 py-3 border-b bg-muted/30 flex items-center justify-between">
         <div className="flex items-center gap-2">
           <BarChart2 className="h-4 w-4 text-primary" />
@@ -203,7 +203,7 @@ export default function RegionalLadders() {
       {isLoading ? (
         <div className="space-y-6">
           {CONTINENTS.map(c => (
-            <div key={c} className="rounded-xl border bg-card p-4 space-y-2">
+            <div key={c} className="rounded-lg border bg-card p-4 space-y-2">
               <Skeleton className="h-5 w-40" />
               {[...Array(6)].map((_, i) => <Skeleton key={i} className="h-9 w-full" />)}
             </div>
@@ -214,7 +214,7 @@ export default function RegionalLadders() {
           {CONTINENTS.map((continent, idx) => {
             const r = results[idx];
             if (!r?.data) return (
-              <div key={continent} className="rounded-xl border bg-card p-6 text-center text-muted-foreground text-sm">
+              <div key={continent} className="rounded-lg border bg-card p-6 text-center text-muted-foreground text-sm">
                 {continentLabel(continent)} — No active season data
               </div>
             );

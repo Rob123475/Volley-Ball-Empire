@@ -52,12 +52,12 @@ export default function NationalSquads() {
 
       {data && (
         <div className="grid grid-cols-2 gap-4">
-          <div className="rounded-xl border bg-card p-4 text-center">
+          <div className="rounded-lg border bg-card p-4 text-center">
             <CheckCircle2 className="h-5 w-5 mx-auto mb-1 text-emerald-400" />
             <div className="text-2xl font-bold text-emerald-400">{data.canField}</div>
             <div className="text-xs text-muted-foreground mt-0.5">Can field a pair</div>
           </div>
-          <div className="rounded-xl border bg-card p-4 text-center">
+          <div className="rounded-lg border bg-card p-4 text-center">
             <AlertCircle className="h-5 w-5 mx-auto mb-1 text-red-400" />
             <div className="text-2xl font-bold text-red-400">{data.cannotField}</div>
             <div className="text-xs text-muted-foreground mt-0.5">Fewer than two players</div>

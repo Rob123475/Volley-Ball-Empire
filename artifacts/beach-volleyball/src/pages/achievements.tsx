@@ -58,7 +58,7 @@ function AchievementCard({ a }: { a: AchievementStatus }) {
   return (
     <div
       className={cn(
-        "rounded-xl border p-4 transition-all",
+        "rounded-lg border p-4 transition-all",
         a.unlocked
           ? "bg-card border-border shadow-sm"
           : "bg-muted/30 border-border/40 opacity-70",
@@ -161,7 +161,7 @@ export default function Achievements() {
       </div>
 
       {/* Summary bar */}
-      <div className="rounded-xl border bg-card p-4 flex items-center gap-4">
+      <div className="rounded-lg border bg-card p-4 flex items-center gap-4">
         <div className="flex-1">
           <div className="flex justify-between items-center mb-1.5">
             <span className="text-sm font-medium">Overall Progress</span>
@@ -215,7 +215,7 @@ export default function Achievements() {
       {isLoading ? (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
           {Array.from({ length: 6 }).map((_, i) => (
-            <div key={i} className="rounded-xl border bg-muted/30 h-24 animate-pulse" />
+            <div key={i} className="rounded-lg border bg-muted/30 h-24 animate-pulse" />
           ))}
         </div>
       ) : filtered.length === 0 ? (

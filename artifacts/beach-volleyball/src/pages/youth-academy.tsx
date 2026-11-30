@@ -244,11 +244,11 @@ export default function YouthAcademy() {
 
         {regionsLoading ? (
           <div className="grid gap-3 grid-cols-1 sm:grid-cols-2">
-            <Skeleton className="h-20 rounded-xl" />
-            <Skeleton className="h-20 rounded-xl" />
+            <Skeleton className="h-20 rounded-lg" />
+            <Skeleton className="h-20 rounded-lg" />
           </div>
         ) : activeMissions.length === 0 && completedMissions.length === 0 ? (
-          <div className="rounded-xl border border-dashed border-border bg-muted/10 p-8 text-center">
+          <div className="rounded-lg border border-dashed border-border bg-muted/10 p-8 text-center">
             <Radar className="h-10 w-10 text-muted-foreground/30 mx-auto mb-3" />
             <p className="text-sm font-medium text-muted-foreground">No scouts deployed</p>
             <p className="text-xs text-muted-foreground/60 mt-1 mb-4">
@@ -267,7 +267,7 @@ export default function YouthAcademy() {
               const accent = REGION_ACCENT[r.id] ?? "text-primary";
               const emoji  = REGION_EMOJI[r.id]  ?? "🌍";
               return (
-                <div key={r.id} className="rounded-xl border border-emerald-500/30 bg-emerald-950/15 p-4 flex items-center justify-between gap-4 flex-wrap">
+                <div key={r.id} className="rounded-lg border border-emerald-500/30 bg-emerald-950/15 p-4 flex items-center justify-between gap-4 flex-wrap">
                   <div className="flex items-center gap-3">
                     <Radar className="h-4 w-4 text-emerald-400 animate-pulse" />
                     <div>
@@ -301,7 +301,7 @@ export default function YouthAcademy() {
               const accent = REGION_ACCENT[r.id] ?? "text-primary";
               const emoji  = REGION_EMOJI[r.id]  ?? "🌍";
               return (
-                <div key={r.id} className="rounded-xl border border-amber-500/30 bg-amber-950/15 p-4 flex items-center justify-between gap-4 flex-wrap">
+                <div key={r.id} className="rounded-lg border border-amber-500/30 bg-amber-950/15 p-4 flex items-center justify-between gap-4 flex-wrap">
                   <div className="flex items-center gap-3">
                     <Sparkles className="h-4 w-4 text-amber-400" />
                     <div>
@@ -346,7 +346,7 @@ export default function YouthAcademy() {
 
           {allLoading ? (
             <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
-              {[...Array(3)].map((_, i) => <Skeleton key={i} className="h-52 rounded-xl" />)}
+              {[...Array(3)].map((_, i) => <Skeleton key={i} className="h-52 rounded-lg" />)}
             </div>
           ) : (
             <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
@@ -368,7 +368,7 @@ export default function YouthAcademy() {
                   <div
                     key={p.id}
                     className={cn(
-                      "rounded-xl border bg-card p-4 flex flex-col gap-3",
+                      "rounded-lg border bg-card p-4 flex flex-col gap-3",
                       eliteCfg ? eliteCfg.cardClass : "border-border shadow-sm",
                     )}
                   >
@@ -418,7 +418,7 @@ export default function YouthAcademy() {
                     )}
 
                     {(p as any).scoutingReportText && (
-                      <div className="rounded-md bg-muted/20 border border-border/40 px-2.5 py-2">
+                      <div className="rounded-lg bg-muted/20 border border-border/40 px-2.5 py-2">
                         {/* N-44: the whole report, not cut with "...". */}
                         <p className="text-[10px] text-muted-foreground leading-relaxed italic whitespace-pre-line">
                           "{(p as any).scoutingReportText}"
@@ -487,7 +487,7 @@ export default function YouthAcademy() {
         </div>
 
         {youthLoading ? (
-          <Skeleton className="h-24 w-full rounded-xl" />
+          <Skeleton className="h-24 w-full rounded-lg" />
         ) : filteredPlayers.length === 0 ? (
           <p className="text-sm text-muted-foreground text-center py-8">No players match your search.</p>
         ) : (
@@ -500,7 +500,7 @@ export default function YouthAcademy() {
                 <button
                   key={p.id}
                   onClick={() => setCardPlayer(p)}
-                  className="flex items-center gap-3 rounded-xl border border-border bg-card px-4 py-3 text-left hover:border-primary/50 hover:bg-muted/40 transition-colors group"
+                  className="flex items-center gap-3 rounded-lg border border-border bg-card px-4 py-3 text-left hover:border-primary/50 hover:bg-muted/40 transition-colors group"
                 >
                   <div className="flex-1 min-w-0">
                     <p className="font-semibold text-sm leading-tight truncate group-hover:text-primary transition-colors">

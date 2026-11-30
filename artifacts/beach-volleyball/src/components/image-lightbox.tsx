@@ -336,7 +336,7 @@ function LightboxModal({ src, alt, onClose, closeRef }: ModalProps) {
           transform: `translate(${offset.x}px, ${offset.y}px) scale(${scale})`,
           transformOrigin: "center center",
           transition: dragging ? "none" : "transform 0.12s ease-out",
-          borderRadius: scale <= 1 ? 6 : 0,
+          borderRadius: scale <= 1 ? 12 : 0,
           boxShadow: scale <= 1 ? "0 32px 80px rgba(0,0,0,0.9)" : "none",
           willChange: "transform",
         }}

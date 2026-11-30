@@ -630,7 +630,7 @@ export default function StaffManagement() {
       <div className="space-y-8">
         <Skeleton className="h-10 w-56" />
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-          {[...Array(4)].map((_, i) => <Skeleton key={i} className="h-80 w-full rounded-xl" />)}
+          {[...Array(4)].map((_, i) => <Skeleton key={i} className="h-80 w-full rounded-lg" />)}
         </div>
       </div>
     );
