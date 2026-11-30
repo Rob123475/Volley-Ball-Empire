@@ -14,3 +14,4 @@ fixed when found, not listed here.
 - 20a: Rob's overwater bungalow model is itself a cluster; four copies read as one mass from the wide picture.
 - 20a: the open-end row (screen, shop, stage, van) is the same in every venue, as Rob laid it out; each venue shows itself round and beyond it (sand, umbrellas, landmark).
 - 20b: the hands reach for the ball by a simple two-bone reach after the animation; extreme reaches (a dive, a stretch) can bend an elbow oddly: check in the close-ups and replays.
+- 15h: the setter's hands stop short of a high ball, and the spiker meets the ball below her raised arm (the clip's jump height): `proof/20b/15h-set.jpg`, `15h-hit.jpg`.
