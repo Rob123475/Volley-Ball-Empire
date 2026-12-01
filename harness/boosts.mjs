@@ -12,11 +12,12 @@
  * for, and never lowers it; using the boosts every time they are ready wins
  * noticeably more often than Sim Result.
  *
- * Overnight brief 30 Sep, item 31 (Rob, Q-7: boosts should matter more): used
- * every time they are ready, an even match goes from ~52% to about 65%, and a
- * pair 10 rating points weaker from ~40% to about 52% (they turned it only to
- * ~49%). Asserted within 3 points of each target, for Attack, Defence and the
- * two in turn. The measured numbers are printed for the status file; Rob tunes after.
+ * 1.2 section 22e (Rob, 1 Dec): while a boost runs his pair wins at least 80% of
+ * the points (Attack), the other pair no more than 20% (Defence); 2 points on,
+ * 6 points' rest, so the two cover about a quarter of a match. Asserted: the
+ * floor, the length, and that used every time they are ready each boost wins an
+ * even match far more often than none, and still helps a weaker and a stronger pair.
+ * The measured numbers are printed for the status file; Rob picks the length.
  *
  * Usage: node harness/boosts.mjs
  */
@@ -52,10 +53,10 @@ const run = spawnSync("dotnet", ["run", "-c", "Release", "--", "boosts", String(
 let out = null;
 try { out = JSON.parse(run.stdout.trim().split("\n").pop()); } catch { /* reported below */ }
 check("the Unity project's BoostClock.cs and PointModel.cs compile and run", run.status === 0 && out != null,
-  run.status === 0 ? `on ${out?.activePoints} points, cooldown ${out?.cooldownPoints}; Attack +${out?.attackShift}, Defence +${out?.defenceShift} per point` : (run.stderr || run.stdout).slice(-400));
+  run.status === 0 ? `on ${out?.activePoints} points, cooldown ${out?.cooldownPoints}; while on, his pair's chance of each point at least ${out?.boostedChance}` : (run.stderr || run.stdout).slice(-400));
 
-check("each boost adds to the player's chance of a point, never takes away", out?.attackShift > 0 && out?.defenceShift > 0);
-check("boosts last 3 points and cool down for 5 (the brief's suggestion)", out?.activePoints === 3 && out?.cooldownPoints === 5);
+check("22e: while a boost runs his pair's chance of a point is at least 80% (Attack), the other pair's at most 20% (Defence)", out?.boostedChance === 0.8);
+check("22e: boosts last 2 points and rest for 6 (about a quarter of a match)", out?.activePoints === 2 && out?.cooldownPoints === 6);
 
 const rate = (k, pol) => (out?.results?.[k]?.[pol] ?? NaN) / N * 100;
 console.log(`\n  REPORT  match win rate, ${N} matches per cell (best of 3 to 11):`);
@@ -67,10 +68,10 @@ console.log("");
 
 const even = 0, weak = 1, strong = 2;
 for (const pol of ["attack", "defence", "alternate"]) {
-  check(`even match: ${pol} every time it is ready goes from ~52% to about 65%`,
-    Math.abs(rate(even, "none") - 52) <= 3 && Math.abs(rate(even, pol) - 65) <= 3, `${rate(even, "none").toFixed(1)}% -> ${rate(even, pol).toFixed(1)}%`);
-  check(`10 points weaker: ${pol} every time goes from ~40% to about 52%`,
-    Math.abs(rate(weak, "none") - 40) <= 3 && Math.abs(rate(weak, pol) - 52) <= 3, `${rate(weak, "none").toFixed(1)}% -> ${rate(weak, pol).toFixed(1)}%`);
+  check(`even match: ${pol} every time it is ready wins far more often (25 points or more up)`,
+    rate(even, pol) >= rate(even, "none") + 25, `${rate(even, "none").toFixed(1)}% -> ${rate(even, pol).toFixed(1)}%`);
+  check(`10 points weaker: ${pol} every time wins far more often (25 points or more up)`,
+    rate(weak, pol) >= rate(weak, "none") + 25, `${rate(weak, "none").toFixed(1)}% -> ${rate(weak, pol).toFixed(1)}%`);
   check(`10 points stronger: ${pol} still helps`, rate(strong, pol) > rate(strong, "none"),
     `${rate(strong, "none").toFixed(1)}% -> ${rate(strong, pol).toFixed(1)}%`);
 }

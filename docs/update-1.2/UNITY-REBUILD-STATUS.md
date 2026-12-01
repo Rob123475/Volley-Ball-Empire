@@ -2732,3 +2732,78 @@ Rob's demo save (261 files) was copied aside with every SHA-1 checked, demo 5 un
 
 ### The Unity push (section 17, item 6): through, 1 Dec 11:07 am
 The one try after the monthly reset (11:05 am, just past midnight UTC) never reached GitHub: the pre-push key check read the 19 unpushed commits' changes into memory at once, over 1 GB of text (the Unity scenes and ground assets), and stopped. The check now writes them to a temporary file and searches it in pieces, still every tracked file and every unpushed commit (game commit `64b1ea5b`; a test with tiny pieces found the key at all 60 positions, across the boundaries). The push then went through: Unity `5ba7f1c3..68dc356f` on `update-1.2`, 147 LFS objects (471 MB). No billing setting touched. GitHub warned that four merged ground files sit in plain git at 50.7 to 69.1 MB (`Assets/Merged/Venue_*/Grounds/merged-*.asset`): over its 50 MB recommendation, under its 100 MB limit; a future venue rebuild that grows one past 100 MB would be refused, so they belong in LFS (Rob's call, it uses the LFS allowance).
+
+## Section 21 (Rob, 1 Dec): the USB backup replaced, and "hert" removed
+
+**21a, the USB copy after demo 7: done and checked.** With everything in the Unity repo committed (`e0827b3a`, section 22's first fixes) and Unity closed, the 30 Nov copy `D:\volleyball-unity-backup-2026-11-30-1647` was deleted (1:42 to 2:20 pm) and the new copy started at once into `D:\volleyball-unity-backup-2026-12-01-1342` (the same folders left out as on 30 Nov: Library, Temp, Logs, obj, Build, Builds, UserSettings), finished 4:10 pm; no other work ran until its checks passed (5:30 pm). Checks on the copy: its HEAD is `e0827b3a`, the same as the project; `git fsck` passes (three dangling blobs, normal) and `git lfs fsck` passes; 23,477 files and 26.79 GB, the same as the source, none missing, extra or of a different size. Nothing else on the drive was touched (its other folders and files are as they were). The drive has 12 GB free beside this copy, so the next swap (after demo 7b) is done the same way: this copy deleted, then the new one made at once.
+
+**21b, "hert": removed.** `C:\build\vbe-1.2-demo-2026-11-30\test-saves\first-run` (209 files, 90 MB: the save with the manager "hert") was deleted, and nothing else: `test-saves` now holds only `copy-of-live-save`, and Rob's demo save (manager "ret") in the demo's folder is untouched.
+
+## Section 22 (Rob's play-test of demo 7, 1 Dec): what was found, fixed and built
+
+All the proof is in `proof/22/`. "Before" is demo 7's code (the two runtime files from before Unity `e0827b3a`, swapped in for those runs only); "after" is today's.
+
+### 22a and the faults in 22d: the touches (items 2, 11, 12)
+
+The test player is a first-time player: no stick, each press 150 ms off on average (sd), no serve tap, Easy. For Off a second test player was needed, one who also walks to the ball: the one without the stick never reached a serve (20 aces of 23 points before and after), so Off measured nothing with her. "Never presses Set" is item 11's case: does her partner set anyway? This morning's Some and Off counts are not used: the preset was lost entering Play, so they ran as Full (the "first-time player" line in each said so). These reran tonight with the preset held.
+
+| Preset, test player | Item 11: his first touches followed by the partner's set | Item 2: spikes with the full move | Item 12: dig press to her clip at the ball | Item 12: Set press to her clip at the ball |
+|---|---|---|---|---|
+| Full, presses Set (this morning) | 38 of 38 after | 37 of 85, 54 of 92 -> 61 of 63, 81 of 84 | 1.39-1.46 s -> 0.08-0.09 s | 2.0-2.33 s -> 0.09-0.12 s |
+| Full, never presses Set (this morning) | 0 of 21 -> 38 of 38 | | | |
+| Some, presses Set | 62 of 64 -> 58 of 59 | 60 of 138 -> 87 of 133 | 1.45 s -> 0.12 s | 2.33 s -> 0.12 s |
+| Some, never presses Set | 0 of 21 -> 73 of 74 | 1 of 1 -> 84 of 151 | 1.39 s -> 0.10 s | (no presses) |
+| Off, walks to the ball, presses Set | 33 of 33 -> 50 of 52 | 37 of 63 -> 71 of 96 | 1.36 s -> 0.10 s | 2.42 s -> 0.08 s |
+| Off, walks to the ball, never presses Set | 19 of 35 -> 9 of 26 | 18 of 39 -> 11 of 17 | 1.38 s -> 0.10 s | 2.43 s -> 0.06 s |
+
+- **Item 11:** fixed under Full and Some: the partner sets after his dig whether or not he presses Set (Some, never pressing Set: from 1 point won in 23 to 29 in 58). **Under Off it is not:** with Off, the partner is his to play (switching off), so with no Set press there is often no set; the last row is that. Whether Off should set for him is Rob's call (Off means no help).
+- **Item 12:** the delay was her clip reaching the ball 1.25 s (dig) and 2.33 s (set) after the contact; it now lands on the contact (0.00 s) under every preset; press to contact is 0.06 to 0.12 s, the button's own lead.
+- **Item 2:** no spike now blends clips or swings off the contact (both were 50 to 80 a match); the rest of the "not the full move" are spikes from the ground (a set too low to jump for).
+
+- **Open (item 11 under Off):** with no Set presses the partner set fewer of his first touches after than before (9 of 26 against 19 of 35; both runs short, 26 and 40 points). Under Off he plays one player and her partner is the AI: when the partner digs, the set is his to press, so some of these are his. Not yet split by who dug; looked at next.
+
+### 22a item 1: the crowd band
+Done in Unity `e0827b3a` (the picture cards behind the real people lit and shaded like them). View 1 and view 3, before and after: `proof/22/before/` and `proof/22/after/`.
+
+### 22a item 3 and 22d item 19: nothing blocks a fixed view
+- **The VIP tent and the stand-top flags** (Rob's view 1 at the end of a match: "the VIP roof and a flag") are kept out of every view's picture by how far it may zoom out, not by raising the view: a first try raised the views over them (view 1 from 20 to 30 degrees, views 3, 4 and 6 to 40, the sea lost from view 1) and was taken back; the views now stand at demo 7's angles in all six venues (1: 20, 2: 16, 3: 26, 4: 26, 5: 89, 6: 22 degrees). The camera's log now names what made a view rise (view 1: the VIP tent itself, behind its baseline).
+- **The cost:** view 1 can no longer zoom out (the tent stands right behind its camera: 0.0 m, it was up to 10 m); zooming in is as it was. Rob may want a little zoom-out back with the tent's roof at the foot of the picture: his call.
+- **Item 19 (side-on at the net):** the view now looks from the side away from the umpire's chair, so his umbrella stands behind the net, not across it; the big screen is left out of it.
+- **Proof:** each venue's six views, the TV look and view 1 zoomed all the way out, at midday, sunset and night: `proof/22/venues/<venue>/new-<time>-<view>.png`.
+
+### 22b: the open end, every venue (the lagoon first)
+Rebuilt in all six venues: no jetty (item 4); the bungalows in colour, white walls, turquoise and coral (5, the lagoon); the stage square to the baseline (6); the people in front of it 42 -> 84 (7); a 5.0 x 1.3 m banner on its top rigging, the logo and LIVE (8); the shop, the stage and the van moved left (9); the lifeguard tower where the surfboard rack was, the rack behind the stage (10). Old beside new, view 1 and the TV look at midday, each venue: `proof/22/compare/<venue>-view1-old-new.jpg` and `<venue>-tv-old-new.jpg`.
+
+### 22c: the ball in her hand at the serve, and the speed
+- **The serve:** her left forearm comes up in front of her at her waist, the palm turned up, and the ball rests on it (blended in over 0.2 s, out as the ball leaves her hand). `proof/22/serve/15h-serve-hold.png`. Why demo 7 showed the ball by her hip: the old hold put it on the palm wherever the animation left her hand (on her thigh).
+- **A proof fault found on the way:** the close-ups in a batch run (no window) were taken with the clip's pose written back over HandReach's (the Animators cull when nothing draws them), so no close-up ever showed an arm reaching, at the serve or at a dig. The proof now animates and skins the four players every frame, as the game does on screen. The game itself draws after HandReach.
+- **Speed:** tonight, one frame-time reading per venue from the installed demo 7b (2560 x 1440, view 1), against demo 7's 17.2 to 17.5 ms. The in-editor breakdown of where a frame goes did not run: its watched match stopped at its first serve in Auto (the rally not set up) and threw every frame, a 4.3 GB log; both throws are now guarded (`MatchManager.RecordServeSnapshot`, `NeonEdge`), and the match stopping is looked at with the breakdown tomorrow. The shadows' reach (item 13) is the likeliest new cost.
+
+### 22d: the faults (13) and the changes (14 to 20)
+- **13, the shadows:** the picture cards in the stands now take light and shade like the real people (`e0827b3a`), and the shadows reach 90 m from the camera, not 40 (all four render pipeline assets), so the VIP tent at the far end is shaded with the rest at sunset. In the proof's oceania sunset the court is not in shade the way it was in Rob's game, so the seam itself is not reproduced; the left stand, the VIP tent and the umpire's chair at sunset, before and after: `proof/22/compare/item13-oceania-sunset-*-old-new.jpg`.
+- **14, the MANUAL pill:** on the camera pill's line, just right of the commentary box, one line as wide as its words; in a narrow window its words shrink so it never covers the box. Not yet pictured (the proofs hide the screen's boxes); seen in demo 7b.
+- **15, the woman on the sand: she was Nicole Dupont, the sideline reporter.** In a venue with stands of its own she no longer stands on the sand and a mascot stands where she did; her lines are still heard, with no cutaway to her. She is not put anywhere else: Rob's word.
+- **16, the juice bar:** square to the court, facing up it, 5 m further back from the corner. From view 2 its roof and sign show; the side stand's crowd still covers part of its front.
+- **17, the flags:** 19 flags in each beach's own bright colours, waving with the match's wind.
+- **18, the ice-cream bike:** in front of the big screen, 4.5 m of sand between its truss and the boards.
+- **20, the second mascot:** in the far corner at the VIP end.
+
+### 22e: the boosts (Rob's 80% and 20%)
+Built: while a boost runs his pair's chance of each point is at least 80% (Attack: his pair wins 80% or more; Defence: the other pair 20% or less); 2 points on, 6 points' rest. What is seen is 13a's: the banner and the commentary line at the press, BOOST POINT when it alone won the point, its summary at the end; under Attack the spikes are faster, under Defence more points end on a stuff block.
+
+**The four facts:**
+1. **Length:** it was 3 points on, 5 points' rest; it is now 2 on, 6 rest. A boost pressed mid-rally starts at the next serve.
+2. **Points in a match:** about 47 on average, so pressed whenever ready the two boosts cover about 27% of a match's points (it was 40% at 3 on, 5 rest).
+3. **The AI's teams never boost.** So both sides boosting at once cannot happen.
+4. **Difficulty does not change Auto's odds** (Easy, Medium and Hard play the same points in Auto), so one column covers all three. An even match, both boosts pressed whenever ready:
+
+| Boosts | Points under a boost | His pair wins the match |
+|---|---|---|
+| None | 0% | 50% (51.8% in the harness's own count) |
+| Demo 7's: +6 in 100, 3 on, 5 rest | 40% | 62.9% |
+| Rob's 80%, 3 on, 5 rest (the length it had) | 40% | 96.4% |
+| Rob's 80%, 2 on, 5 rest | 30% | 91.1% |
+| Rob's 80%, 1 on, 5 rest | 18% | 78.3% |
+| **Rob's 80%, 2 on, 6 rest (built)** | **27%** | **88.2% (88.8% in the harness)** |
+
+The harness (`harness/boosts.mjs`, the Unity project's own `BoostClock.cs`, 20,000 matches a cell) passes 12 of 12: even match 51.8% -> 88.8% with Attack whenever ready, 88.4% Defence, 88.8% the two in turn; 10 rating points weaker 39.8% -> 83.6%; 10 stronger 63.9% -> 92.4%. Claude's note, once: both boosts move the result by the same amount, so the difference between them is what is seen; and at this length an Auto match where he boosts whenever ready is won about 9 times in 10. Rob picks the length from the table.

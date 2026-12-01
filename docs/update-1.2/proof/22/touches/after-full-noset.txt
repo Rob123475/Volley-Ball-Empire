@@ -1,0 +1,41 @@
+=== 1.2 A3 PLAYED MATCH PROOF (V19, no api-server; difficulty easy; seed 20261125) ===
+  played match running after 11.5 s; you control Player_A1
+  CHECK Dig fires from the keyboard (J) and the gamepad (A): PASS  keyboard 1, gamepad 1
+  CHECK Set fires from the keyboard (K) and the gamepad (X): PASS  keyboard 1, gamepad 1
+  CHECK Soft fires from the keyboard (I) and the gamepad (RightShoulder): PASS  keyboard 1, gamepad 1
+  CHECK Dive fires from the keyboard (Space) and the gamepad (Circle): PASS  keyboard 1, gamepad 1
+  CHECK Switch fires from the keyboard (Q) and the gamepad (LeftShoulder): PASS  keyboard 1, gamepad 1
+  CHECK Cheer fires from the keyboard (C) and the gamepad (D-pad up): PASS  keyboard 1, gamepad 1
+  CHECK Move fires from WASD and the left stick: PASS  keyboard frames 178, gamepad frames 173
+  CHECK Settings still fires from H and DpadDown (ManualControl), and leaves the match in Manual, unpaused: PASS  keyboard 1, gamepad 1, mode Manual, paused False
+  CHECK Pause still fires from Escape and Start (ManualControl), and leaves the match in Manual, unpaused: PASS  keyboard 1, gamepad 1, mode Manual, paused False
+  CHECK Toggle still fires from Tab and Select (ManualControl), and leaves the match in Manual, unpaused: PASS  keyboard 1, gamepad 1, mode Manual, paused False
+  device checks done after 4.9 s; the autopilot takes the seat
+  picture: C:/Users/rbonn/Documents/Volley-Ball-Empire/docs/update-1.2/proof\22/touches\a3-serve-meter.png
+  15h close-up: C:/Users/rbonn/Documents/Volley-Ball-Empire/docs/update-1.2/proof\22/touches\15h-serve-hold.png
+  15h close-up: C:/Users/rbonn/Documents/Volley-Ball-Empire/docs/update-1.2/proof\22/touches\15h-dig.png
+  15h close-up: C:/Users/rbonn/Documents/Volley-Ball-Empire/docs/update-1.2/proof\22/touches\15h-set.png
+  15h close-up: C:/Users/rbonn/Documents/Volley-Ball-Empire/docs/update-1.2/proof\22/touches\15h-hit.png
+  picture: C:/Users/rbonn/Documents/Volley-Ball-Empire/docs/update-1.2/proof\22/touches\a3-spike-meter.png
+  picture: C:/Users/rbonn/Documents/Volley-Ball-Empire/docs/update-1.2/proof\22/touches\a3-ring-incoming.png
+  a first-time player (no stick, presses sd 150 ms off, no serve tap, never presses Set), assists Full (positioning on, switching on, pass aim on, spike run-up on, timing window on, serve on), Easy
+  22a item 2: spikes (all four players) 84; the full move (a whole clip, her swing within 0.15 s of the contact, in the air) 81; blended clips 0, swing off the contact 0, on the ground 3
+  22d item 12: Dig: press to moving 0.00 s (median of 72); press to the contact 0.08 s (median of 72); press to her clip at the ball 0.08 s (median of 72); her clip at the ball after the contact by 0.00 s (median of 72)
+  22d item 12: Set: press to moving 0.00 s (median of 89); press to the contact 0.09 s (median of 89); press to her clip at the ball 0.09 s (median of 89); her clip at the ball after the contact by 0.00 s (median of 89)
+  22d item 12: Spike: press to moving 0.00 s (median of 84); press to the contact 0.46 s (median of 84); press to her clip at the ball 0.43 s (median of 84); her clip at the ball after the contact by -0.03 s (median of 84)
+  22d item 11: team A (his): first touches 38, followed by her partner's touch (the set) 38
+  22d item 11: team B: first touches 34, followed by her partner's touch (the set) 34
+  points: 35 played, 22 won; ways: Kill 29, Ace 3, Dropped 3
+  touches a rally: mean 7.1; rallies of 3 or more touches 31 of 35
+  his Serves: 22: Good 22; mean quality 0.67
+  his Digs: 38: Perfect 33, Good 5; mean quality 0.76
+  his Sets: 44: Perfect 44; mean quality 0.79
+  his Spikes: 44: Perfect 33, Good 10, Late 1; mean quality 0.74
+  15c: his Perfect digs: 33, landing 0.45 m from the setter's spot on average (0 shanked)
+  15c: his Good digs: 5, landing 0.68 m from the setter's spot on average (0 shanked)
+  15b: frames with the ball coming to the player he has and her more than 1 m from where she plays it: 78232; standing still in 0
+  CHECK 15b: the player he has never stands still while the ball comes to her (with Positioning on): PASS  0.0% of 78232 frames
+  CHECK 15g: with these assists a first-time player has real rallies: PASS  31 of 35 rallies of 3+ touches
+  CHECK 15g: and wins points: PASS  22 of 35
+  CHECK the match ended on the score, every set legal: PASS
+RESULT: PASS (14 passed, 0 failed)

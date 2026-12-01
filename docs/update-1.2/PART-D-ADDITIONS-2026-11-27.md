@@ -404,3 +404,1233 @@ Baldinoboy, BitGem, RetroStyle Games, Mixall, Falcon3DStudios and 3D Everything.
   `C:\build\vbe-1.2-demo-2026-11-28b\`, under the same no-install rule as section 8.
 - The full harness after this section counts toward the same cap of 3 runs.
 
+
+## 11. Snag list from Rob playing demo 4 (Sun 29 Nov; Rob's rulings at 7 pm). Build this.
+Rob played demo 4 and ruled on every item below. His summary: "I dumbed down the poly count and it shows:
+the game runs seamlessly but looks haggard. I want the best I can get without losing performance. I don't
+want it super fast but looking like shit." Do 11a first: it sets the budget for everything after it.
+
+**11a. Sharpen the graphics: find the headroom and spend it.**
+- **Measure the real headroom.** The 57 fps you report is the test browser's ceiling, so it says nothing about
+  how much is spare. Measure the GPU and CPU time per frame on the beast in the installed app (not headless),
+  at every venue, in the Game view and the TV look, and say how many milliseconds of the 16.7 are used.
+- **Then raise quality until the worst case sits at about 12 ms,** leaving a margin, in this order of what the
+  eye notices: texture size on everything near the court (the caps are 1024 now: try 2048, and 4096 on the
+  players' own props and the tents), the distance at which the lighter copies swap in (later), anti-aliasing,
+  texture filtering at glancing angles (anisotropic), shadow resolution on the players, the number of real
+  3D people in the crowd, and the full-detail models of Rob's props in place of the reduced ones.
+- **Rob will regenerate any asset at a higher poly count if it helps.** Give him a table of every Tripo asset
+  in the game: its triangles as sent, as used, and the count you want him to export it at, with a one-line
+  reason. Say which would gain nothing from more triangles (their weakness is the texture or the shape).
+- A quality setting in Settings (High, Medium, Low) so slower PCs can step down. High is what Rob sees.
+- Proof: the same four camera shots before and after, side by side at full size, and the frame-time table.
+
+**11b. A clear zone round the court.** Rob: yes. Nothing stands within 6 m of the court's lines except the
+net, posts, umpire's chair, ball racks, sponsor boards, the players' chairs and drinks, and the crowd stands
+where they are now. Everything else (tents, stalls, carts, towels, bystanders) is outside it, in all six venues.
+
+**11c. Cameras.** Rob: "ensure that in every camera angle the court is in the middle of the screen. This
+doesn't include the roving camera, just the fixed camera positions. Pan out if need be."
+- Every fixed view frames the whole court centred in the picture, at 16:9 and at the window sizes in 11j,
+  pulling back as far as it needs to.
+- **The camera pill** (Rob's request): a small pill on the court screen by the speed buttons: a camera icon,
+  a left and a right arrow that step through every view the player may choose, the current view's name, and
+  **zoom in and zoom out** on the same pill (Rob: "we have a zoom option, maybe add with the camera icon").
+  It wraps round, the view and zoom are remembered, V still works, and it has controller buttons with their
+  hints shown. It must not cover the score or the boost buttons.
+
+**11d. The VIP tent: too big and too close.** It was built 9.5 m across and 7.5 m tall with its deck on the
+sideline. Make it a real marquee's size: about 5 m across, about 4 m to the peak. Put it at one END of the
+venue, 15 m or more from the court's lines, out of the middle of every fixed view. All six venues.
+- Rob also sent a **green VIP tent** (`vip-tent-green.zip`, 33,522 triangles) "just in case you can't make
+  the white one work". Show Rob both in the venue, the same shot. Use the white one unless it still looks
+  wrong at the new size; say which you used and why. The other stays on file.
+
+**11e. The band: Rob could not see it.** Put the band stage at the OPPOSITE end of the venue from the VIP
+tent, scaled to suit, set back further than now, and facing the court so the TV look and the Game view both
+show it. In front of the stage, **three rows of people standing and watching the band, their backs to the
+court**: they are the band's audience, not the volleyball crowd. They sway or clap while a song plays and
+stand easy between songs. Citizens Pro people in beach clothes. All six venues.
+
+**11f. The commentary stand.** Rob sent a new model: `commentary-stand.zip` (33,042 triangles): a raised
+timber platform with a pitched roof, blue and white stripes, and steps up the side. Use it as the commentary
+stand in all six venues, with the desk, the three seated commentators and the "commentary booth" shot. If
+three do not fit at the desk, say how many do and show it; do not cram them in.
+- **The lifeguard tower is for the lifeguard only** (Rob). Remove the blue recoloured copy from the venues.
+  Its files stay on file. The scaffolding tower stays switched off.
+
+**11g. The food van: ON HOLD (Rob, 29 Nov, 7:36 pm: "don't worry about the food van until we get the
+counts").** Do not build it this pass. The old food van stays in every venue.
+- Rob has made a new van with an awning, but it exported at 4,748,820 triangles (a 163 MB FBX). He will
+  export it again once your table in 11a says what count to aim for, so **put the food van in that table**
+  with the count you want.
+- For when it comes: the roof of the van is to be painted cream, and the blue and white stripes belong on the
+  awning only.
+
+**11h. The ice-cream cart.** Remove the palm tree so the cart stands alone (Rob). Check every prop in all
+six venues: nothing may pass through anything else.
+
+**11i. The signs.** Rob: "fix the signs so they are seamless and don't look like obvious patches." That is
+the kiosk's grey board and the cart's yellow card. Each cover becomes part of the object: its own colours,
+its own material and lighting, set flush into the fascia with a frame, the lettering in a style that suits
+it. From any camera it must read as the object's own sign. The signpost's "SAND & SURF" cover too.
+
+**11j. The court screen's labels.** Fix the cut-off label (Rob). In his screenshot the label top left reads
+"ou: Annika Bauer" for "You: Annika Bauer". Nothing on the court screen may be cut off at any window size:
+check at 1280 x 720, 1920 x 1080 and 2560 x 1440, and at Rob's own window (his screenshot is 2276 x 1424).
+
+**11k. Sunsets.** Rob: "fix sunsets, too hard on the eyes." The whole scene goes a deep red-brown. Sunset
+should be warm and low with the court lines still near white and skin and swimwear colours still readable.
+Before and after at every venue.
+
+**11l. Bystanders' clothes.** Remove the business suits or replace them with surf wear (Rob). Beach clothes
+only in every venue. The seated commentators may wear smart casual.
+
+**11m. More new models from Rob, 29 Nov** (all in `1.2 props`, FBX + 4096 textures, 1 m as modelled).
+Rob's rule for all of them: **"if the new assets look better, replace; if not, file away for later
+retrieval."** Claude named these from their shapes and textures without Rob saying what each is: if a name
+is wrong, go by the model.
+
+| Zip | What it appears to be | Triangles | Replaces, if better |
+|---|---|---|---|
+| `commentary-stand.zip` | the commentary stand (11f) | 33,042 | the recoloured lifeguard tower: Rob's order, not a comparison |
+| `vip-tent-green.zip` | a green marquee with a logo | 33,522 | the white VIP tent, only as 11d says |
+| `umpire-chair-with-umbrella.zip` | a tall umpire's chair with a ladder, under a sun umbrella, blue and white | 34,078 | the scene's umpire's chair |
+| `thatched-food-stall.zip` | a stall with a thatched roof and a counter with food on it | 58,184 | nothing: a new stall (a venue feature, by data flag) unless it beats the juice bar or kiosk |
+| `beach-towel-palm-and-ball.zip` | **a beach towel (Rob, 29 Nov: "#4 is a towel, not a sign")**, blue and orange with a palm tree and a ball | 34,934 | the towels on the sand. `sign-panel-palm-and-ball.zip` in the same folder is the same file under Claude's wrong name: delete that copy |
+| `beach-towel-green-white-red.zip` | a flat striped beach towel | 60,686 | the towels on the sand |
+
+For each: a picture of the new one beside the one it would replace, at real size beside a player; your
+verdict; Rob's rule applied. Nothing is deleted either way.
+
+**11n. Scale check of every prop, against a 1.75 m player.** Rob says some assets are out of scale. One
+sheet: every prop and building in the venue kit beside a player, with its height and width in metres and
+what the real thing measures. Fix the wrong ones, say which you changed, and Rob rules on the rest.
+
+**11o. The mascots: Sunny and Bump** (Rob, 29 Nov, 7:30 pm). In `1.2 props`:
+
+| Zip | Who | Triangles |
+|---|---|---|
+| `mascot-sunny.zip` | **Sunny**: a character with a sun for a head (rays all round), shorts, in a T-pose, yellow and blue | 62,770 |
+| `mascot-bump.zip` | **Bump**: a character with a volleyball for a head, sunglasses, in a T-pose, blue, white and yellow | 61,668 |
+
+- Both FBX files carry a skeleton and skinning (bone nodes and a skin deformer are in the files) and at least
+  one animation take. Check whether each rig converts to Humanoid. If it does, give them life from the
+  animations already owned: an idle, a wave, a clap and a cheer when a point is won, a little dance while the
+  band plays. If a rig does not convert, say so and stand them in a relaxed pose, never the T-pose.
+- Size: a person in a mascot suit, about 2 m tall. Keep full detail when a camera is close.
+- Where: outside the clear zone (11b), on the crowd's side of the court, one near each end, where the TV
+  look and the Game view catch them. They walk on with the players and react with the crowd.
+- Each is a venue feature by data flag, in all six venues. Rob may send more mascots: adding one is a data
+  line and a folder.
+- Proof: each beside a player, close and at match distance, and a short clip or picture sequence of each
+  animation.
+
+**Proof for the whole list:** before and after pictures per item from the same camera, the frame-time table
+from 11a after everything is in, and then demo 5: `1.2.0-demo5` to `C:\build\vbe-1.2-demo-2026-11-29\`.
+**Build it AND install it** (Rob, 29 Nov, 7:47 pm: "get Claude to also build and install"; he is working on
+assets, not playing). Section 8's no-install rule is lifted for demo 5. Before installing, copy the demo's
+save folder (`AppData\Roaming\Beach Volleyball Empire 1.2 Demo`) aside; run the full install test; then put
+Rob's demo save back exactly as it was and prove it is unchanged. Never the live save. Full harness capped
+at 3 runs.
+- **The harness fix you asked Rob about** (`ai club economy`: the suite's club runs out of players): Rob has
+  not ruled. Do not change it. Report it again if it fails.
+
+## 12. The look: Rob's order to stop patching and rebuild the scene (Sun 29 Nov, 7:47 pm)
+Rob, in his words: "When I said I wanted to rebuild it, I mean totally rebuild so it seems seamless and
+meant to be. This meant rebuilding the whole scene completely different if need be. We are still working to
+the same layout as the present Unity game: same court size, tents and assets in the same position. Make it
+look 1000% better. If that means changing the shape or configuration of assets, so be it. If it's more
+visually appealing to have the stands at either end, I'm not fussed. I want ours to look more visually
+appealing and have more playability than Volleyball Unbound. Don't be held to any constraints. Build what
+you think, or at least show me what you think would look best." His aim is a game good enough to be put up
+for Steam's awards.
+
+**You are released from the old scene's layout.** The positions of the stands, tents and props inherited
+from the V19 scene are no longer a constraint. Section 11's fixes still stand, but where 11 says where to put
+something in the old layout (11d, 11e, 11f, 11m, 11o), put it where 12b says in the concept venue.
+
+**What does NOT change:** the court is a real 16 x 8 m court and the played engine, its timings and the win
+rates are untouched (they are measured in real metres; a different court would undo Part A). The live save,
+Steam and main stay off limits. Rob's music is never altered.
+
+**12a. Why it looks haggard now (Claude's reading of your own status file; correct it if a line is wrong).**
+It is not mainly the triangle counts.
+- Nothing in the venue casts a shadow: only the players and the ball do (your decision 40). Tents, stands,
+  stalls and bystanders sit on the sand with no contact shadow, so they read as pasted on.
+- The status file records no post-processing at all: no anti-aliasing, no ambient occlusion, no tone mapping,
+  no colour grading, no bloom.
+- The sand is one flat colour over a huge empty plane, and the sea shows its grid.
+- The props are in three or four different art styles, and the Tripo textures carry baked blotchy shading.
+- The cameras sit far back, so the players are small on screen and their detail is thrown away.
+**Do, inside the frame budget 11a measures:** soft shadows from everything near the court (real-time for the
+near props and stands, cheap blob or baked contact shadows further out); ambient occlusion; anti-aliasing;
+tone mapping and a colour grade for each time of day; sand with real surface detail, footprints near the
+court and darker damp sand at the waterline; shore foam; a sky that matches the sun. Then the camera: bring
+the fixed views closer and lower with a longer lens so a player fills far more of the picture.
+
+**12b. Rebuild every venue as a "Centre Court" arena.** Rob saw the plan on 29 Nov and said: "I like your
+setout better already" and "let's let Claude Code rebuild everything." Build the island venue first and
+prove it; then rebuild the other five the same way, each with its own landmark, sea colour and ground.
+The old layouts stay in git and on file so they can be brought back; they are no longer in the game.
+- **An arena, not a beach with things scattered on it.** Raked stands, 8 to 10 rows, close in on three sides:
+  both long sides and one end. Their front rows start at the edge of the 6 m clear zone. From every fixed
+  camera the background is then crowd, sky and a slice of sea, never empty sand.
+- **The fourth end is open to the sea.** That is the signature view, and where each venue's landmark shows
+  (the pier, the sugarloaf, the ship, the islets).
+- A ring of sponsor boards at the edge of the clear zone all the way round. Flags along the top of the
+  stands. A big screen at one corner of the open end showing the score.
+- **The band stage at the other corner of the open end,** angled to the court, its three rows of audience in
+  front of it, without blocking the sea view.
+- **The VIP marquee on a raised deck in the middle of the closed end stand,** at 11d's size.
+- **The commentary stand** on top of the main side stand at the halfway line, where a real broadcast booth
+  sits. Nicole stands at the edge of the clear zone below it.
+- The umpire's chair, the players' benches under umbrellas with their drinks, and the ball racks inside the
+  clear zone, as now.
+- **A fan village behind the main stand:** the T-shirt shop, food van, ice-cream cart, juice bar, kiosk and
+  food stall in a row with towels and sunbathers between them and the mascots at its entrance. It is seen
+  in the walk-on and by the roving camera, and it no longer clutters the court.
+- The crowd: real 3D people in the first three rows on every side, the cards behind.
+- One style: where a prop's style fights the rest, leave it out of the concept and list it.
+- **Proof:** for the island, the same exhibition match in the old layout and the new, side by side from
+  every fixed view at all four times of day, at full size. For each of the other five, every fixed view at
+  two times of day. The frame-time table for all six. All six in demo 5.
+- **Do not stop after the island.** Carry on through all six. If the island's arena fails its own proof
+  (frame time, or it plainly looks worse than the old venue in the side-by-side), stop there and tell Rob why.
+
+**12c. What Rob should buy or make.** Rob, 29 Nov, 7:49 pm: "If you need bought assets to improve then I will
+buy them. I just want a game people go 'yeah damn, that looks good' and is fun to play." He had said he was
+buying nothing more; that no longer holds where it lifts the look.
+- Build the concept from what he owns first. Then give him a short shopping list: each asset or pack that
+  would lift the look most, what it replaces, why what he owns falls short, its price, its Unity version and
+  whether it draws in URP and in a WebGL build. Rank it by how much it shows on screen.
+- Likely candidates to assess, not to assume: a stadium or grandstand kit in a realistic style, a sand and
+  beach material set with footprints, a water and shoreline shader that runs in WebGL, a sky set, and a
+  spectator pack with more seated animations.
+- Buy nothing yourself and assume nothing is coming. Mark clearly what the concept would gain from each.
+
+**12d. The asset report, at the end** (Rob: "can he make a list at the end and let me know what assets are
+good and what fail, what poly count I can push it to and what needs replacing"). One table, every asset in
+the game that is seen in a match: Rob's Tripo models, his older models, and each bought pack's pieces.
+
+| Column | What goes in it |
+|---|---|
+| Asset | its name and a small picture |
+| Verdict | **good** (fits the look as it is), **fix** (usable after a named fix), or **fail** (replace it) |
+| Why | one line: the shape, the texture, the style, or the lettering |
+| Triangles | as sent, and as used near and far |
+| Push it to | the triangle count Rob should export it at next time, from 11a's measured budget, or "no gain" |
+| Texture | its size now, and whether a sharper one would show |
+| Replace with | for a fail: remake in Tripo (say what to ask for), or a bought asset from 12c's list |
+
+Sort it worst first, so Rob works down it. Say plainly how much of the frame budget is left once everything
+is in, in triangles and in milliseconds.
+
+**12e. "AAA+ graphics if possible": say honestly how far this engine route goes.** The court is a Unity WebGL
+build running inside the Electron app. Report, with your reasons, what that route cannot do that a native
+Windows Unity build could (lighting and shadow quality, post-processing, memory, texture sizes, frame
+pacing), how close to the ceiling 12a gets, and what it would take to run the court as a native Unity
+window inside the game: the work, the risks, and what it would do to the download and to Steam. A report
+only. Do not start it.
+
+
+## 13. Polish list from Rob playing demo 5 (Mon 30 Nov, 9:40 am)
+Rob: "I'm super happy with the court so far. Well done to the both of you, it looks good. Just a few
+polishes and check controls and I think we're ready to move to online play." He also reports **no lag at
+all** on the beast. Items marked (Claude) are what Claude saw in Rob's nine screenshots; Rob has not ruled
+on those.
+
+**First: push the Unity repo.** Its `update-1.2` is ahead of origin (local `745e1fe0`, origin `5ba7f1c3`,
+unchanged since Sunday 10:21 pm). The arenas exist only on this PC. Push, and say why it was not pushed.
+
+**13a. The court screen.**
+- **Remove the controls box at the bottom left** (the big "MANUAL CONTROLS" panel drawn over the court). The
+  Settings panel now lists every control, so it is not needed. H and D-pad down open Settings at Controls.
+- **Round the corners** of the main score box (the bar with both teams and the points), the tag above it
+  ("ATTACK ERROR"), the commentary line's box, and the big score banner at the top. Then **every square-edged
+  box on every screen of the game**, not just the court: one corner radius throughout, the one the Settings
+  panel already uses. List each box you changed, by screen.
+  - Rob, 30 Nov, 11:05 am, with a screenshot of the end of a match: "square boxes need rounding". On that
+    screen: the result panel ("... WIN", the set scores), the **Continue** button, the **Controls** button
+    bottom left, and the label strip top left ("MANUAL · View / Share: Auto").
+- **Move the camera pill to the bottom left corner, on the same line as the boost buttons.** Its hint line
+  stays with it.
+- **The boosts: Rob's ruling, 30 Nov, 10:37 am.** "Let's lose boost on Manual, leave only for Auto, and
+  measure boost. There needs to be a noticeable difference or there is no point having them. But I like that
+  it gives you 'a little' control in the AI-played matches."
+  - Remove the two boost buttons, and their keys, from Manual. Keep them in Auto.
+  - Measure what an attack boost and a defence boost each change in an Auto match: what the code changes,
+    for how long, and what it does to the chance of winning the next point and the match, over enough matches
+    to be sure (as A6 was measured).
+  - **If the difference is not noticeable, do not retune it yourself:** the win rates are off limits. Give Rob
+    the numbers and two or three proposed strengths, each with what it would do to a point and to a match,
+    and let him pick. Rob wants "a little" control: enough to see and feel, not enough to decide a match.
+  - Whatever the strength, the player must be able to SEE it work: a clear cue on the court and in the
+    commentary line when a boost is used and when it helps win the point.
+- (Claude) The top score banner covers the arena's own big screen and the weather box overlaps it (Rob's
+  first and third screenshots). The score now shows three times: the banner, the bar at the bottom and the
+  arena screen. Show Rob one picture with the top banner at half its height; change nothing until he rules.
+
+**13b. Nothing may block a fixed view.** In "Side-on at the net" a flag on its pole fills a third of the
+picture (Rob's third screenshot). Move, lower or remove whatever blocks any fixed view, in all six venues,
+and check every fixed view at every venue.
+- (Claude) In the same shot the crowd in the foreground is blurred picture cards a few metres from the
+  camera. Any crowd within about 8 m of a camera must be the 3D people, or the camera sits above them.
+
+**13c. The maroon umbrella.** There is a dark red umbrella right of centre that seems to float and is only
+seen from one angle (Rob's fourth screenshot shows it between the band and the east stand). Find what it
+belongs to. Stand it on the ground with its pole and base, or take it out. All six venues.
+
+**13d. Remove the two white wire ball baskets at the top of the court** (the square cages of grey balls by
+the net posts). The ball racks by the umpire's chair stay.
+
+**13e. The band.** It feels detached from the court.
+- Move the stage a little to the left as the TV look sees it, and a little closer to the court. Not much.
+- **Twice as many people watching the band** (42, from 21), inside the frame budget: the still copy beyond
+  30 m as now.
+- **The director cuts to the band at the end of each set and at the end of the match:** a few seconds of the
+  live band playing, then back.
+
+**13f. The ball's speed and the players' movement in Auto.** Rob has only watched Auto so far: "the ball
+flight is quick and player movement is jinky." **Investigate before changing anything**: the engine's timing
+and the win rates are still off limits.
+- Measure, in the installed demo, an Auto match's ball flight times and the players' run speeds, and set them
+  beside A1's real-world numbers and beside demo 4's. Check the court is playing at real time (not at a
+  faster time scale since 11a's web build changes), and check whether the players' animation or position is
+  updated at less than the frame rate, snaps between positions, or slides.
+- If something changed by accident since demo 4, fix that and show before and after. If the numbers are
+  right and it only looks quick from the higher, wider views, say so and show Rob a clip from a lower view.
+- Either way give Rob the numbers. Do not retune.
+
+**13g. People in the umpire's chair and the VIP tent.** One umpire seated in the chair, in an official's
+polo and shorts, watching the play. Six to eight guests in the VIP marquee, seated and standing, smart
+casual. Citizens Pro people. All six venues.
+
+**13h. (Claude) The scene is still too dark and brown.** In all nine of Rob's screenshots the sand is a
+dark red-brown and the players are nearly silhouettes in the close-ups (the weather box says "Sunny, 28 C").
+11k was meant to fix this. Find which time of day and light Rob's career match was using, and why the
+installed demo looks darker than your own proof pictures of the same venue. Show his shot and yours side by
+side, then fix it so skin, swimwear and the white lines read cleanly at every time of day, with a soft fill
+light on the players in close-ups.
+
+**The background** (the trees and shrubs, the blank sand, the beach and the sea) is section 14 and follows
+this list.
+
+**Proof:** before and after per item from the same camera in the installed app, the frame-time table after
+it all, then demo 6 (`1.2.0-demo6`, `C:\build\vbe-1.2-demo-2026-11-30\`), built and installed with Rob's
+demo save guarded as for demo 5. Full harness capped at 3 runs.
+
+## 14. Rebuild the background of every venue (Rob's go-ahead, Mon 30 Nov, 10:37 am). After sections 13 and 15.
+Rob: "There is a lot of blank sand. Can we move the trees and shrubs closer? Even in the desert the event
+would be held near trees; in more jungly parts of the world, duplicate trees and fill the area. It feels
+disjointed. You're still working to the original island's size and shape: rebuild completely different. I'm
+super happy with the court so far but it feels out of place with the background. I can't see the beach. It
+is beach volleyball."
+
+**The court and the arena stay exactly as they are** (section 12b, with 13's polish). Everything outside
+the stands is rebuilt from nothing in all six venues. The old grounds stay in git; none stays in the game.
+
+**14a. The rules for every venue.**
+- **The arena stands on a beach.** Its open end faces the sea, with the waterline 45 to 60 m beyond that
+  baseline: dry sand, then the damp band, then foam and moving water. From every view that looks toward
+  the open end, the sea fills the top of the picture.
+- **Where the player can choose, the default view looks toward the sea.** If "behind your baseline" faces
+  the closed end for one side, say so and show Rob both.
+- **No empty sand.** In every direction the view ends in sea, trees or buildings within about 80 m of the
+  court. The test: in each fixed view and in the TV look, bare ground outside the arena fills less than a
+  tenth of the picture.
+- **A thick belt of trees and shrubs hard up behind the three stands**, starting within 5 m of their backs,
+  20 to 40 m deep, in each venue's own planting. Duplicate freely: 12d found triangles are not the limit.
+  Use Rob's palms and the lighter copies; do not merge them into one mesh (11a: that took the island's
+  download from 81 MB to 1.48 GB).
+- **The fan village sits inside the tree belt** behind the main stand, on a boardwalk or a path, in dappled
+  shade, not on open sand.
+- **Beach life between the open end and the water:** towels, umbrellas, deck chairs, the lifeguard tower at
+  the waterline, surfboards in a rack, seagulls. People there only as still, posed figures (12d: animated
+  people are the budget).
+- **A skyline behind the trees** that says where in the world this is, 80 to 200 m out, and each venue's
+  landmark placed where the open end shows it.
+- **Ground that changes:** dry sand, damp sand, the boardwalk, a path, grass or scrub under the trees. No
+  single texture running to the horizon.
+
+**14b. Each venue's character.** Rename the island venue's look: there is no round island any more.
+
+| Venue | The beach | Trees and planting | Skyline and landmark |
+|---|---|---|---|
+| Oceania (was the island) | a lagoon beach, turquoise shallows, a reef line offshore | coconut palms, thick tropical shrubs | a low resort hotel in the palms; small islands on the horizon |
+| North America | a wide city beach with a boardwalk | tall thin palms in rows, beach grass | the pier out over the water; beach houses and low buildings behind the boardwalk |
+| South America | a curved bay | broad palms, dense green | apartment towers behind the promenade; the sugarloaf across the bay |
+| Europe | a Mediterranean cove | pines and shrubs on rocky ground, some palms on the promenade | villas up a hillside; the sailing ship at anchor |
+| Asia | a jungle-backed bay, green water | thick jungle to the sand's edge: palms, broad leaves, layered | limestone islets offshore; a temple-style roofline in the trees if Rob owns one |
+| Africa and the Middle East | a desert shore | a date-palm grove, an oasis, hard up to the arena; dunes behind it | a white resort beyond the palms; dunes to the horizon |
+
+Build each from what Rob owns and the packs already imported or in the Asset Store cache (36 publishers).
+Where a venue lacks a piece, build the rest and list the piece for Rob with the Tripo wording to ask for,
+always ending "clean flat colours, no baked lighting" (12d's finding), and the triangle count to export at.
+The desert resort's white blocks failed in 12d: do not use them near the camera.
+
+**14c. The sea.** Make the most of what the web build allows: colour by depth (pale at the shore, deep
+further out), a moving surface, foam at the waterline on every venue (the old island had none), and the
+sun's glitter at midday and sunset. If a bought shader from 12c's list (ranks 7 and 8) would lift it
+further, say which and by how much: Rob has said he will buy what clearly helps. Do not wait on a purchase.
+
+**14d. The budget.** The frame time stays inside demo 5's: every venue, time and look at or under 13.5 ms
+median and 16.7 ms at the 95th percentile on the beast, measured the same way. Report each venue's download
+size beside its size now (the six total 979 MB). If a venue must grow, say by how much and why before
+shipping it in a demo.
+
+**14e. Order and proof.** Oceania first: the same match from every fixed view and the TV look, old ground
+beside new, at midday and sunset, and one high wide picture of the whole venue. It must plainly look better
+and pass 14a's tests and 14d's budget; if it does not, stop and tell Rob. Then the other five, each with
+the same set of pictures and its own wide picture. Then demo 7 (`1.2.0-demo7`,
+`C:\build\vbe-1.2-demo-2026-11-30b\`), built and installed with Rob's demo save guarded. Update the asset
+report for anything added. Full harness capped at 3 runs.
+
+
+**14f. Free packs Rob collected for this job (Mon 30 Nov, 12:45 pm).** Rob's words: "the sand looks weird
+at the moment". He added the packs below to his Unity account today (all free; his account now lists 141
+items, so there are more than these). He has been asked to download them only, so look in the Asset Store
+cache (`AppData\Roaming\Unity\Asset Store-5.x`) and import only what you use. Names are as his account
+page shows them; some are cut short there.
+
+- **Ground and sand:** Outdoor Ground Textures (A Dog's Life Software); World Materials Free (Avionx);
+  Nature Materials vol.2 (Mosaicoo Studio); Stylized Grass Texture (LowlyPoly); Grass Flowers Pack Free
+  (Objective Environment); Yughues Free Nature Materials, Rock Materials, Cobble Materials, Pavement
+  Materials, Concrete Materials, Wooden Floor Materials, Bark Materials, Architectural Materials, Manmade
+  Materials, Metal Materials, Fabric Materials, Fur Materials, Precious Metals, Grids & Nets, Normal maps.
+- **Terrain blending:** MicroSplat (Jason Booth).
+- **Sea:** Simple Water Shader URP (IgniteCoders); WebGpu interactive water (AbstractOcclusion).
+- **Sky:** ColorSkies (Pulsar Bytes); Skybox Series Free (Avionx).
+- **Plants and rocks:** Yughues Free Bushes; Free Rocks (Triplebrick); Lemon Trees (Numena); Japanese
+  Garden Pack (Waldemarst).
+- **Buildings and dressing:** Urban Architect Standard (Ricky's Software); Parking Garage - Complete
+  (255 Pixel Studios); Wood Set Pieces (Eternal Echoes); Old Rowboat (Gabro Media); Plastic Trash Bins
+  (Spacezeta); Guitar And Amp (Sakari Games); Mini Cargo Truck (Macrobian Games); Ice Cream Car Low_Poly
+  (Sidra Max).
+- **Probably no use here, leave unless you see a need:** Earth Rendering Free, Rain Maker, Industrial
+  Storage Tanks, Fork Loader Lowpoly, Gardening Tools Pack, STC7 and STC8 shaders, MS Advanced Camera
+  Controller, UMotion Community, Mocapless.
+
+What to do with them:
+
+1. **The sand first, on every venue.** The court and beach sand reads as one texture with a repeating
+   footprint pattern. Fix it with these: no visible repeat from any fixed view or the TV look, dry sand up
+   the beach, darker damp sand at the waterline, grain that shows close up. The court stays 16 x 8 m and
+   its lines stay sharp. Show old sand beside new from the same views.
+2. Use the ground, timber, paving, concrete and rock materials for 14a and 14b: boardwalk, promenade,
+   paths, ground under the trees, the cove's rock, and the plain stands that 12d called first to replace.
+3. Check every pack before relying on it and report a table: pack, does it work in URP on the web build,
+   is it seamless, used or not, and why. Several are old and built for the Built-in pipeline, so expect to
+   convert materials. Confirm for yourself: whether MicroSplat's free core works in URP without a paid
+   module (do not ask Rob to buy one without the numbers), whether the WebGpu water runs in our WebGL
+   build at all, and whether Skybox Series Free is space skies rather than beach skies.
+4. Nothing here changes the rules: frame time inside 14d, download size reported, and anything that looks
+   worse than what it replaces is filed, not used.
+5. Still not covered, as far as Rob's screenshots show: date palms, a white desert resort, villas, pines.
+   Keep those on the list for Rob as 14b says.
+
+
+**14g. More free packs, and the buildings (Rob, Mon 30 Nov, 1:04 pm).** Rob: "i think i found pine trees,
+but villas and resorts are big money". He will not buy buildings for the background.
+
+- Added to his account since 14f: Realistic Pine Tree Pack (Hipernt); Foliage Pack Free (Jake Sullivan);
+  Essential Nature Pack (Polyeler); Big Poplar Tree FREE (Objective Environment); 3D Stylized Palm Trees
+  (Sara Bellio); Fabric Material Pack (Sillet 3D Art). Check them the same way as 14f item 3. The pines
+  are for the Mediterranean cove.
+- He has been pointed at three more free packs and may add them: Modular House Pack 1, Palm Tree Pack
+  Free, Yughues Free Palm Trees. Use them if they are in the cache; do not wait for them.
+- **Villas, apartment towers and the desert resort are background pieces, 60 m or more from the court.**
+  Do not ask Rob to buy any. Build them from what is free: Urban Architect Standard, Modular House Pack 1
+  if present, and plain block shapes dressed with the Yughues architecture, concrete and pavement
+  materials: white or cream walls, terracotta or flat roofs, balconies, rows of windows, awnings. Judge
+  them only from the match views and the high wide picture, never close up. If a building still looks
+  wrong from those views, list it for Rob with the Tripo wording and the triangle count, as 14b says.
+- Date palms: use the closest palm Rob owns for the oasis and say plainly in the report whether it reads
+  as a date palm. If not, it goes on Rob's Tripo list.
+
+
+**14h. Free CGTrader models, for testing only (Rob, Mon 30 Nov, 1:56 pm).** Rob downloaded some free
+models from CGTrader and asked for them to be tested for use in the Unity game. They are filed at
+`C:\Users\rbonn\Game_Dev\VolleyBall Empire\1.2 props\cgtrader-assets\`. Read `NOTES.md` in that
+folder first: it has each model's triangle count and what came with it. More may be added there.
+
+- Test each one in Unity and add it to the pack table from 14f item 3: does it import, does it look right
+  in URP on the web build, used or not, and why.
+- Motel (62,281 triangles, no textures): a candidate background building. It needs materials.
+- Fishing boat (330,440 triangles): too heavy as it is. Use it offshore only if you can cut it to a
+  sensible count for a distant boat without wrecking it; otherwise file it.
+- Resort (SketchUp .skp, no FBX in the download): test whether this Unity version imports it. The 14
+  photos beside it show the scene. If it imports, it may give villas, bungalows and a pool for 14g.
+- LA beach (.blend): Unity needs Blender on the beast to import it. Do not install Blender without
+  asking Rob.
+- Added at 2:01 and 2:07 pm (Rob has now finished collecting):
+  - Two modern houses (28,376 and 49,146 triangles, textures included): the villa candidates for 14g.
+  - Hotels (23,401 triangles) and two curved hotel blocks (98,282 triangles): candidates for the resort
+    hotel and the bay's towers. Neither came with its textures; use Rob's free materials.
+  - A tall building (129,122 triangles): tower candidate. Its textures are named after textures.com, which
+    normally does not allow passing them on: use Rob's free materials instead and do not ship those files.
+  - A hotel plants set (3,290,892 triangles in total, built for still renders). It includes a Canary
+    Island date palm, the one tree 14g has no source for, plus royal palm, areca palms, bird of paradise,
+    ferns and grasses. Use the date palm and any others only if you can cut each to a count the 14d budget
+    can carry across a whole grove; say what count you reached and show it beside the palms Rob owns.
+- `flat-plan-not-3d`: every point is at one height, so it is an outline, not a model. Probably no use.
+- **Coconut palm: do not ship it.** The texture paths inside the file point to SpeedTree's paid tree
+  library, so the uploader may have had no right to give it away. It is also 223,564 triangles for one
+  tree. Leave it filed until Rob decides.
+- Nothing from this folder goes into a demo unless it passes 14d's budget and looks better than what it
+  replaces from the match views.
+
+
+**14i. The pier sits too high (Rob, Mon 30 Nov, 2:11 pm).** Rob, playing demo 5: "a new jetty or pier, it
+sits too high above the sand". The pier is kept in the rebuild (North America, 14b), so fix it there: its
+landward end meets the boardwalk or the sand at walking height with no gap under it, its legs go into the
+sand and the water with none floating, and its deck is a believable height above the sea. The same rule
+goes for every structure in every venue (jetties, decks, stairs, stalls, towers, buildings): nothing
+hovers, nothing is sunk, everything meets the ground. Check each venue from the high wide picture and
+from a low view along the sand, and show the pier before and after.
+
+
+## 15. Manual play: Rob's first session on a real pad (Mon 30 Nov, 11 am). Do this after demo 6 and BEFORE section 14.
+Rob played Manual on demo 5 with a controller. Music and commentary are fine. Dig and set respond. He has
+not judged the spike yet "because the set-up is chaotic". His findings, in his words where quoted:
+
+**15a. The two circles.** "There are two circles around your players, a white and a yellow. That's
+confusing." Say in the status file what each one means now. Then make it readable at a glance: one ring
+under the player you control, a different shape (not another ring) for where the ball will land, and a
+small mark on your partner only when the next touch is hers. A short legend in Settings under Controls.
+
+**15b. The receiver does not move.** "When white circle received she didn't move, so was open to a short
+soft shot. No way to counter." Find out what happened: was she the controlled player waiting for Rob's
+stick, or the partner standing still? Then fix it under 15d's assists so a short ball can be reached.
+
+- **Seen again, 11:21 am, with more detail:** "Once again they served, I received and dug the ball. The
+  player on the left with the white circle was frozen in place." So after Rob's own dig, the other player
+  of his pair (the one in the white circle) did not move to the ball to set it. Reproduce exactly that: the
+  opponents serve, the human digs, and log what the partner is told to do and why she stays put. Whether
+  control was meant to pass to her (waiting for Rob's stick) or she was meant to act by herself, she must
+  never stand frozen while the ball is in play on her side: with Positioning on (15d) she goes to the ball
+  herself; with it off, the screen must make it unmistakable that she is now Rob's to move.
+
+**15c. The first pass goes nowhere useful.** "Dig doesn't seem powerful enough. When returning serve, the
+first dig only puts the ball close to the digger, not the setter." A well-timed dig must send the ball to
+the setter's spot near the net, as a real pass does. Poor timing sends it short or off line, as A3's
+grades already decide. Show where the ball lands for each timing grade, before and after.
+
+**15d. Assists, as in motorcycle games (Rob's request).** "Can we add AI assistance like you find in
+motorcycle games, and as you get better and your timing gets better you can wind it off: things like
+positioning."
+- **Separate aids, each On or Off, with three presets on top: Full, Some, Off.** A new player starts on
+  Full. The presets and the aids live in Settings under Controls, changeable during a match.
+
+| Aid | What it does when On |
+|---|---|
+| Positioning | the player you control runs to where the ball will come down by herself; you can still steer her |
+| Player switching | control passes to whichever of your pair should play the next ball |
+| Pass aim | a dig goes to your setter, a set goes to the hitting spot; Off, your stick aims it |
+| Spike run-up | she makes the approach and the jump herself; you choose the moment and the direction of the hit |
+| Timing window | wider, so a slightly early or late press still makes a good contact |
+| Serve | the power bar stops itself in the good zone unless you stop it first |
+
+- **With every aid on, a newcomer can rally by pressing one button at roughly the right time.** With every
+  aid off it is the Manual of today, with 15c's pass fixed.
+- **Skill must still pay.** With aids off, a perfectly timed touch should do a little more than the
+  assisted one (a faster pass, a harder spike). Propose how much, with numbers. **Do not set it yourself:**
+  it moves the player's win rate, and the win rates are Rob's. Measure the played-match win rate at each
+  preset on Easy, Medium and Hard (as A6 was measured) and put the table in front of him.
+- The Auto/Manual switch, the engine's timings and the match length do not change.
+- Proof: a played match at each preset in the installed app with a pad's inputs, the landing spots for
+  15c, and the win-rate table. Then it goes into the next demo.
+
+**15e. The guests and the sideline reporter.** Rob is "still waiting to hear from the guest speaker". They
+are silent because none of the 57 team lines is recorded yet (section 5). His request: "at the start of the
+match, introduce our celebrity guest speaker and our sideline commentator." The lines for that are already
+in the sheet (`A_guest_roxy_1`, `A_guest_kai_1`, `A_tosideline_2`, the guests' `C_intro_*` and `D_intro_*`,
+Nicole's `S_walkon_*`). Make the walk-on always run in this order once the clips exist: Kailey welcomes
+the guest, the guest answers, Kailey hands to Nicole, Nicole speaks. Until a clip exists, show that line's
+words in the commentary box with the speaker's name, so Rob can see the team is there. Change nothing else.
+
+**15f. "The result could not be sent."** Rob's Manual match on the installed demo 5 ended with the result
+panel saying: **"The result could not be sent; the game will finish this match from the last score."**
+(30 Nov, about 11:05 am, a career match, Berlin Sand Queens 0-2 Barcelona Playa Elites, sets 1-11 and 1-11,
+Manual.) Find out why from the demo's own logs for that match (its save folder; read only, do not change
+Rob's save). Say whether the played result was lost and what the game recorded in its place. Check first
+whether your own work on this PC at that time stopped or blocked the demo's local server or its port
+(4174); if it did, say so plainly and make sure nothing you run can do that to an installed game. If it was
+a fault in the game, fix it and prove a Manual match's result reaches the dashboard and the ledger.
+
+**15g. Rob lost both sets 1-11 in Manual.** That is the measure of how hard Manual is without aids for a
+first-time player. Use it as the starting point for 15d: with the Full preset, a first-time player should
+be able to win points and have real rallies on Easy.
+
+
+**15h. The ball does not meet the hands.** Rob, 30 Nov, 11:11 am, with a close-up from the TV camera:
+"There are gaps between ball and hands, especially at service, noticeable close up." **His picture is a
+player about to serve** (Rob: "she's about to serve"): she is bent forward with her forearms together, as
+if to dig, and the ball hangs about a ball's width in front of her hands, touching nothing. So two faults
+show in it: the ball is not in her hand, and the pose before a serve is a dig stance, not a server holding
+the ball. Before a serve she stands upright behind the baseline with the ball held in one hand (or
+bounced), then tosses it. He also says the spike looks good: a jump with a visible overhead swing.
+- At every contact the drawn ball must touch the part of the body that plays it: the forearms for a dig,
+  the fingertips of both hands for a set, the open palm for a spike and a serve, and the holding hand
+  while she waits to serve (9c put the ball in her hand; Rob still sees a gap at service, so check 9c in
+  the installed demo, in both Auto and Manual).
+- Do it by bringing the arms and hands to the ball at the moment of contact (reach the hands to the ball's
+  position), not by moving the ball. **The ball's flight, the contact times and the results do not change.**
+- Check it where it shows: the TV camera's close-ups and the replays, for each kind of touch, from two
+  angles, for players of the shortest and tallest heights in the game.
+- Proof: a close-up still at the contact frame for each kind of touch, before and after.
+
+**15i. The face buttons must never move the camera.** Rob, 30 Nov, 11:14 am: "What's fucking me up is the
+buttons on the controller, A X Y B, are changing the camera angle when not playing the point. Can we change
+that to a different button, a bumper or a trigger?"
+- **How it happens, in Rob's words (11:17 am):** "When I play a point, win or loss, I press one of the
+  buttons in anticipation and it changes the camera angle as they serve the next point, disorientating me
+  and hampering me winning."
+- **So the rule for the serve:** every point in Manual starts from the view Rob chose, and it is on screen
+  and still before the server begins her motion, with at least a second to read it. No button press, cutaway
+  or replay may leave him in a different view when the ball is served. If a cutaway is still playing when
+  the serve is due, the cutaway ends early; the serve never starts under it.
+- Find out what A, X, Y and B do between points now (stepping the view, skipping the cutaway so the picture
+  jumps, or something else) and say so in the status file.
+- **In Manual, A, X, Y and B (Cross, Square, Triangle, Circle) do nothing but play the ball,** at any moment
+  of the match: in a rally, between points, during replays, close-ups and the walk-on. A player hammering a
+  button to be ready for the next ball must never change what he sees.
+- **Camera on the triggers:** the right trigger (RT / R2) steps to the next view, the left trigger
+  (LT / L2) to the previous one. The D-pad's left and right may stay as a second way. L3 keeps switching
+  between TV and Game. Skipping what plays between points stays on R3 only.
+- Check nothing else is doubled up: list every pad button and what it does in a rally and between points,
+  in Manual and in Auto, in one table, and fix any button that does two unrelated things.
+- Update the Controls list in Settings and the camera pill's hint line to match.
+- Proof: a played match in the installed app with a pad's inputs: A, X, Y and B pressed repeatedly between
+  points with the view logged as unchanged; the triggers stepping the views.
+
+**15j. The start of a match.** Rob, 30 Nov, 11:27 am: "Before the match starts, I thought they walk on to
+court. They are just starting on court with no sand, so it loads later, it populates properly." So the
+players are shown standing on the court before the venue's ground has arrived, the venue fills in
+afterwards, and Rob saw no walk-on. **This is a loading-order fault, not a background fault: do not leave
+it for section 14 to cure.**
+- Nothing of the match is shown until the venue is completely loaded: its ground, arena, crowd and sky.
+  Until then show a proper loading screen (the venue's name, the two teams, a progress bar), not a
+  half-built court.
+- Then the walk-on plays: the players walk out to the court, with the team's introductions (section 5's
+  order, 15e). Find out why Rob saw none: was it skipped by a button press (15i), switched off, or never
+  played in a career match? It can be skipped only with R3 or Enter.
+- Time it in the installed app on the beast and on a cold start (the first match after opening the game):
+  how long from pressing Play to the venue being complete, and what the player sees in that time.
+- Proof: a recording or a picture every half second from pressing Play to the first serve, cold and warm,
+  showing no frame with players and no ground.
+
+
+## 16. Standing rule: tests run in a small window, not full screen (Rob, Mon 30 Nov, 1:22 and 1:23 pm)
+
+Rob: "can you stop claude code from launching full screen tests, its popping up and covering all my work"
+and then "i dont care that hes testing but can he do it in a minimise box instead of full screen".
+He works on the beast all day while you build. Testing in the daytime is fine. From now on, every section:
+
+- Every test, capture and measurement window (the game, the demo, the harness, anything Unity launches)
+  opens as a small window in a corner of the screen, about a quarter of the screen or less. Never full
+  screen, never maximised, and it must not jump in front of Rob's windows or take his keyboard or mouse.
+- Small, not minimised to the taskbar: a truly minimised browser window stops drawing, so the test would
+  prove nothing. If a small window in a corner changes a result, say which and why.
+- Proof pictures can be captured from the small window only if they come out at the same size and quality
+  as before. If they do not, treat them like the next item.
+- Frame-time measurements are the exception. They are judged at 2560 x 1440 full screen, and a small
+  window draws far fewer pixels, so its numbers would flatter the game. Save those up and run them in one
+  batch overnight. Do not skip or shorten them; hold the demo's sign-off on speed until that batch has
+  run and say so in the status file. If you need the full screen in the daytime, ask Rob and wait.
+- This changes how tests are shown, not what is tested. The budgets, the proof pictures and the cap of 3
+  full harness runs all stand.
+
+
+## 17. USB backup of the Unity project (Rob, Mon 30 Nov, 3:12 pm)
+
+The Unity repo cannot be pushed: GitHub's free large-file storage (10 GB a month, shared by both repos)
+is used up, and Rob has chosen not to pay for more for now. His words: "it might be better to use usb for
+the moment". He will plug a USB drive into the beast. When he tells you it is in:
+
+1. Find the USB drive and report its letter, name and free space. If it is not obviously the USB drive
+   (removable, just plugged in), stop and ask Rob which drive to use. Never write to an internal drive
+   for this, and never delete or overwrite anything already on the USB.
+2. At a clean point (everything committed in the Unity repo, no build or import running), copy
+   `C:\Users\rbonn\Game_Dev\VolleyBall Empire\volleyball` to a new folder on the USB named
+   `volleyball-unity-backup-YYYY-MM-DD-HHMM`. Include the `.git` folder (with its `lfs` folder) so the
+   whole history and every large file is in the copy. Leave out what Unity rebuilds by itself:
+   `Library`, `Temp`, `Logs`, `obj`, `Build`, `Builds`, `UserSettings`.
+3. If the drive is too small, do not copy part of it. Tell Rob the size needed.
+4. Verify the copy before calling it done: the HEAD commit hash read from the copy matches the working
+   repo, `git fsck` and `git lfs fsck` pass on the copy, and the file count and total size match the
+   source for the folders copied. Report the folder, size, commit hash and the checks.
+5. Repeat at the end of each demo (6, 6b, 7) as a new dated folder while the USB is plugged in, keeping
+   the two most recent folders and telling Rob before removing an older one.
+6. Still try `git push` for the Unity repo once after 1 December, when the monthly allowance resets, and
+   report whether it went through. Do not change any GitHub billing setting.
+
+This does not change the order of work or pause the build.
+
+
+## 18. Standing rule: no full harness while the court is being built (Rob, Mon 30 Nov, 3:20 pm)
+
+Rob: "why is it always doing the 30 year harness run. i thought we were going to rebuild as an exhibition,
+fine tune, then when happy put into the main game, then do all the testing and fine tuning. its time
+consuming... how much does it change". He is right, and the earlier lines in this file that end a section
+with "full harness capped at 3 runs" caused it. **This section replaces every one of those lines.**
+
+- The full harness (all 100 suites, the 30-season runs included) is **not** run after a section or before
+  a demo while the work is on the court, the venues, the look, the controls or the demo app. Its last two
+  full runs gave the same answer (143 of 144, the same one check), and this work does not touch the
+  career engine.
+- If a full run is in progress when you read this, let it finish and record it. It is the last one until
+  the point below.
+- For each section, run only what the change can break: the court proofs, and the quick suites for the
+  code you touched (match, exhibition, court screen, settings, demo save). Name them in the status file
+  with their time. This should take minutes.
+- If a change does touch code the career relies on (the match engine, the result hand-back, the save or
+  the database), run the suites that cover that code, not all 100, and say which.
+- The full harness comes back once, at the point Rob set from the start: when he is happy with the court
+  in Exhibition and it goes into the main game. Then it runs overnight, capped at 3 runs as before.
+- A demo's sign-off no longer waits on the full harness. It waits on the section's own proofs and, for
+  speed, on section 16's overnight frame-time batch.
+
+
+## 19. BUILD FIRST. Rob's order of work from here (Mon 30 Nov, 3:24 pm). This overrides the order and the proof lists in every section above.
+
+Rob: "it just feels like i only do a hours work each day. i want to rebuild unity scene, do store
+integration next then build online multiplayer then and only then when everything is built do i want to
+start testing and polishing, lets just build the fucking thing first".
+
+He set the same rule on 14 Oct for Update 1 (no builds or test runs between items, one build and test at
+the end). The brief drifted from it by asking for proof sets, measurements and harness runs after every
+section. From now on:
+
+**The order.**
+
+1. **Now:** commit what is already done (section 13, the 15a, 15f and 15i fixes), install demo 6 as it
+   is, and move on. Do not wait for the frame-time batch or a harness run to install it.
+2. **The scene (section 14, including 14f to 14i).** All six venues. This is the next job and the main
+   job. Demo 7 at the end of it.
+3. **The Store.** It is already built: D4, 28 Nov, wallet and page done and shipped closed behind one
+   switch. So this stage is short. Open the Store in the demo app only (the switch stays closed in
+   anything headed for Steam) so Rob can see and use it; check it against his 23 Nov rulings in
+   `UNITY-REBUILD-BRIEF.md` (accessories off the models and sold for in-game cash, hat colours, crowd
+   banners with 10 slogans and a custom one, the prints) and build whatever is missing or was added to
+   the game since (the 23 swatches, tinted lenses, the new hats). List what you added in two or three
+   lines. It gets its own demo (demo 8) after Rob has played demo 7.
+4. **Online play** (`ONLINE-SCAFFOLD.md`). Two people playing each other is Manual play, so section 15's
+   faults are built here, first, because online cannot work without them: the frozen partner (15b), the
+   dig that does not reach the setter (15c), the result that could not be sent (15f), the face buttons
+   moving the camera (15i), the match starting before the venue has loaded (15j), and the assists (15d)
+   as a feature. Then the network, the lobby, the tournaments and the chat.
+
+   **Rob's ruling on the network (3:28 pm): Steam, and no ongoing cost.** "id be using steam, enquire on
+   pricing before build, if its a ongoing cost we might drop the online play and just create a mini
+   tournament in exhibition instead."
+   - Build online play on Steam's own services only, player to player: Steam's lobbies for finding each
+     other and for the chat, Steam's relay for the match traffic, Steam's leaderboards if a ladder is
+     wanted. No rented server, no paid relay, no outside account, no monthly bill of any kind.
+   - Claude (the checker) looked this up on 30 Nov: Valve's Steamworks pages describe lobbies that live
+     on Steam's servers and work like a chat room, and a relay network open to Steam partners through
+     the Steamworks SDK; other developers' write-ups call these free for games on Steam. Confirm it
+     yourself from the Steamworks partner documentation before writing any network code, and give Rob
+     one short page: what is free, what is not, and anything that would cost money later (for example at
+     high player numbers). **If any part needs an ongoing payment, stop and tell Rob before building it.**
+   - Design the tournaments so they need no server: a live knockout among the players in a lobby, with
+     the host's PC running the bracket. A tournament that runs over days with players coming and going
+     needs somewhere online to keep the bracket; if that cannot be done on Steam's free services, do not
+     build it, and say so on the page.
+   - Online play will only work for people who own the game on Steam, and the first two-house test will
+     need a private test branch and a key for Rob's friend. That touches the "no Steam uploads" rule, so
+     ask Rob at that point; do not upload anything without his yes.
+   - **The fallback if online is dropped:** a mini tournament inside Exhibition on one PC (up to four
+     people, the AI filling the other seats, a knockout bracket). Do not build it unless Rob says so.
+5. **Only then: testing and polishing.** Everything in the list below waits for this stage.
+
+**What "build" means until stage 5.** Build the thing, make sure it runs, and move on:
+
+- It compiles, the game starts, and one match plays from start to finish in the part you changed. That
+  is the whole check. Minutes, not hours.
+- One picture per item so Rob can see it exists. Not every venue from every view at every time of day.
+- Commit and push the game repo as you go. Write two or three lines per item in the status file, not a
+  report.
+- If something you built does not work, fix it then: a broken build is not "polish". If something works
+  but could be better, write one line in a list called `POLISH-LATER.md` in this folder and keep going.
+
+**What waits for stage 5** (do none of these before then, whatever an earlier section says):
+
+- the full harness and every 30-season run (section 18);
+- the frame-time tables and the overnight measurement batches, with one exception below;
+- before-and-after proof sets across every venue and view;
+- win-rate tables, boost-strength measurements, assist tuning and skill-bonus numbers;
+- the asset report rewrite, the pack table beyond one line per pack (used or not), download-size tables;
+- rounding, spacing, wording and other finish on screens, unless the screen is being built anyway.
+
+**The one measurement that stays.** While building the scene, take one frame-time reading per venue in
+the overnight batch (section 16) and compare it with 14d's budget. A background that is too heavy has to
+be rebuilt, so that is cheaper to learn now than at the end. One reading per venue, nothing more.
+
+**Rules that do not change:** hands off the live save, Steam, `main` and the win rates; never alter
+Rob's songs; tests in a small window (section 16); the USB backup (section 17); never say something is
+done unless you ran it.
+
+**Demos, and Rob's own testing (Rob, 3:25 pm: "i am willing to test between rebuilding scene and shop and
+then testing after shop integration but no full runs").** One installed demo at the end of each stage,
+built overnight, Rob's demo save guarded: demo 7 when the scene is done, demo 8 when the Store is open,
+then the online build. Rob plays each one himself and sends his findings; that is the test between
+stages. What he finds that is broken gets fixed before the next stage starts; what is finish goes in
+`POLISH-LATER.md`. No full harness runs at any of these points. No demos in between unless Rob asks.
+
+
+## 20. Before demo 7: the backgrounds' gaps, then the controls (Rob, Mon 30 Nov, 5:02 pm)
+
+Rob, on your order question: "hold tonights build until controls are built properly with ai assistance.
+Fix those before I play again or I'll just get shitty and feel nothing has been done. But lets look at
+backgrounds first."
+
+**This changes one thing in section 19:** all of section 15 (15a to 15j, the assists included) is built
+now and goes into demo 7. It does not wait for the online stage. Demo 7 is not built tonight unless both
+parts below are finished; build it the night they are. Everything else in section 19 stands (build
+first, no full harness, small test windows, the Store after demo 7, then online).
+
+**20a. The backgrounds first.** Claude (the checker) looked at the six `proof/14/*-view1-wide.jpg`
+pictures. The sea, the waterline, the umbrellas and the tree belt are in and the blotchy sand is gone:
+that is the step forward Rob asked for. These are gaps against 14b, not polish, so they are fixed now:
+
+1. **From the match view the six venues look almost the same.** Same sand, same sea, same umbrellas; only
+   one far object differs (the ship, the rocks, two islands). North America and Africa and the Middle
+   East cannot be told apart. 14b gave each venue its own shore, trees and far view. Each venue must be
+   recognisable from fixed view 1 and from the TV look without reading its name.
+2. **The buildings cannot be seen from where the match is watched.** No villas, towers, resort, pier or
+   boardwalk appears in any view 1. Put each venue's landmark where the open end and the gaps beside the
+   stands show it: the pier running out into the sea in North America, the towers along the bay and the
+   sugarloaf across it in South America, the villas up the headland in Europe, a resort roofline in the
+   palms in Oceania, the white resort and dunes in Africa and the Middle East, the jungle and a temple
+   roofline in Asia.
+3. **South America's towers** show in the wide picture as grey faceted lumps. Find out why (missing
+   material, wrong mesh, a broken import) and fix or replace them.
+4. **Europe's headlands** are bare brown mounds with nothing on them. They need rock, scrub and pines,
+   and the villas.
+5. **Africa and the Middle East does not read as a desert shore.** It is the same palm beach as the
+   others. It needs dunes behind, the oasis grove close in, drier ground, and the resort.
+6. **Edges that show from above:** the tree belt stands on a dark rectangle of ground with straight
+   sides (worst in Europe), the lagoon's colour ends in a straight line, and South America has a flat
+   yellow strip on the horizon. The roving camera and replays look from above, so break these up: ragged
+   planting, a ground that blends out, a shoreline with a curve.
+7. **The clouds** read as flat white discs from above. Lift or soften them so the roving camera does not
+   show them that way.
+
+8. **A dark band across the stands, half way up (Rob, 5:09 pm).** "theres also a dark shadow on our
+   stadiums half way up. I dont care if its a cloud moving overhead but if its not it needs fixing."
+   It is not a cloud. Claude checked: the upper rows of every stand are darker than the lower rows, with
+   a straight line between them, in every venue and every view, and it is in the old pictures from
+   before section 14 too (`proof/14/oceania-old/old-midday-view3.jpg`), so the new palms did not cause
+   it. Find the cause (the far rows' still copies being lit or coloured differently from the near rows,
+   a shadow cut-off, or the stand's own shading) and fix it so a stand reads as one crowd from top to
+   bottom. A real shadow that moves or has a soft, natural edge is fine.
+9. **Rob's props cannot be seen from the fixed views (Rob, 5:09 and 5:10 pm).** "take some images from
+   other camera angles to see if we can see any of the other assets... otherwise we can move either
+   food van or tshirt shop in the gap between big screen and band." Claude looked at views 2 to 6 and
+   the TV look in all six venues: only the band stage, a thatched stall, the tower behind the main
+   stand and the commentary desk show. The T-shirt shop, ice-cream cart, kiosk, tiki bar, mascots,
+   surfboards, towels and the rest are hidden behind the stands and trees. Do as Rob says: stand the
+   T-shirt shop in the gap between the big screen and the band (the food van is still on hold; use the
+   thatched food stall or the ice-cream cart if a second piece fits), and bring more of his props to
+   where the open end and the corners beside the stands show them. Nothing may block the court, the
+   sea or the big screen from any fixed view (13b's rule).
+10. **The VIP deck** shows in views 3 and 6 as a plain brown box with steps. It needs to read as a VIP
+    area: the VIP tent or a shade, railings, tables and its guests.
+11. **Views 2 to 6 are the same picture in every venue:** stands with palm trunks behind. Whatever makes
+    each venue its own (item 1) must show from these views too, above and beside the stands: the cove's
+    pines and headland, the bay's towers, the desert's dunes, the jungle.
+
+12. **Umbrella colours per venue (Rob, 5:11 pm).** "change the colour on the umbrellas when youre at a
+    different beach, you only used red and blue, we want each event to look different enough." Give
+    each venue its own set of beach-umbrella colours and patterns, and carry that set through the
+    venue's towels, sun loungers, flags and bunting so the whole beach reads as that event: for example
+    turquoise and coral for the lagoon, red, white and blue stripes for the city beach, green and yellow
+    for the bay, white and navy for the cove, orange and jade for the jungle bay, sand, white and
+    terracotta for the desert shore. These are examples; pick sets that look good against each sea and
+    sky. The umpire's umbrella keeps its own colours (13c). No real brands or logos.
+
+13. **The trees are all one height (Rob, 5:15 pm).** "all the trees are the same height, surely there
+    were some different sized trees in all my packs, it looks weird." Mix them: several species and
+    sizes per venue from the packs Rob owns, with each tree's height, lean and turn varied (some young
+    and low, some tall above the stands), in clumps with gaps, not an even grid. No two neighbours the
+    same.
+14. **The big screen looks 2D in a 3D world (Rob, 5:15 pm).** "can we put colour changing neon lights
+    around big screen." Give it depth: a proper cabinet and frame, legs or a truss it stands on, and a
+    strip of colour-changing neon light round its edge that cycles slowly (and glows at sunset and
+    night). The neon must not flash hard or pull the eye off the ball in play.
+15. **The open end, laid out by Rob (5:15 pm).** "across the end where the sea is, have from left to
+    right: big screen, tshirt shop, stage, food van, and crowd all through that area, the crowd in front
+    of the band and people walking to van and shop." Build the open end in that order, left to right as
+    fixed view 1 sees it. People throughout: the band's listeners in front of the stage (13e), and
+    people walking to and from the shop and the van, queuing, carrying food and bags. This replaces
+    item 9's "T-shirt shop in the gap".
+    - The food van: Rob sent a new one at 5:30 pm (item 16). Use it here.
+    - Rob (5:21 pm): "i think we'll be right with walling off sea, i think you'll still be able to see
+      it ok." So build his row as he set it out and do not stop to ask. Keep gaps between the four
+      pieces so the waterline shows between them, and include fixed view 1 and the TV look of the
+      finished row in the proof so Rob can judge it.
+    - The walkers count against the skinned-vertex budget (section 12): use the cheap far copies where
+      they are far from the camera.
+
+16. **Two new models from Rob, and the VIP end (5:30 pm).** "new van at about 65000 poly and new vip tent
+    to put on top of brown box. Also paint brown box white and put beach volleyball logo on the front.
+    Id like to fit the juice store in but i think were shit out of luck." Both are filed in
+    `C:\Users\rbonn\Game_Dev\VolleyBall Empire\1.2 props\`; Claude measured them:
+    - `food-van-57k.zip`: the new food van, 56,672 triangles, one 4096 texture set. It has a serving
+      hatch with an awning and a sign on the roof. **This ends the hold on the food van (11g):** use it
+      at the open end in item 15's row in place of the thatched stall. Check Rob's earlier ruling against
+      it (cream roof, blue and white stripes on the awning only) and say if the model differs.
+    - `vip-tent-for-deck-60k.zip`: a new VIP tent, 59,968 triangles, one 4096 texture set. A peaked tent
+      on its own deck with a potted palm at each front corner and steps at the front. **It stands on top
+      of the brown box** in the end stand, sized to the box, with the VIP guests (13g) under it.
+    - **The brown box is painted white, with the Beach Volleyball Empire logo on its front face.** Use
+      the game's own logo art, sharp and centred, not a stretched texture.
+    - The bare grey steps behind the box need seats and people, or planting, so the VIP tent does not
+      sit in an empty patch of concrete.
+    - This replaces item 10. Rob's earlier VIP tents (`vip-tent.zip`, `vip-tent-green.zip`) stay on file.
+    - **The juice bar** (6d: the tiki bar dressed with the drinks) is hidden behind the main stand. Rob
+      would like it in view and thinks there is no room. Try two places and show him one picture of
+      each: at the open end beyond the food van, and in a corner beside the stands at the VIP end. If
+      neither works without crowding the row or blocking a view, leave it where it is and say so.
+
+Proof for 20a: for each venue, fixed view 1, the TV look and the high wide picture, old (today's) beside
+new. Three pictures a venue, no more. Then the one overnight frame-time reading per venue.
+
+**20b. Then the controls: all of section 15.** As written there. Rob's test is simple: when he picks up
+the pad again his partner moves, the dig reaches the setter, the buttons never move the camera, the match
+does not start before the venue has loaded, and the assists are there with the Full, Some and Off
+presets. The win-rate tables and tuning numbers still wait for stage 5; the assists themselves do not.
+
+**The manager "hert" in the demo folder:** Rob (5:09 pm) says it might have been him typing a random
+profile. Treat it as his. Do not delete it.
+
+
+## 21. Rob's two answers after demo 7 (Tue 1 Dec, 10:04 am)
+
+Rob: "replace the backup on the usb. dont worry about hert, it can be deleted."
+
+**21a. The USB backup: one copy, replaced each time.** This changes section 17 item 5 (which said keep
+two). The drive only has room for one.
+
+1. Make sure everything in the Unity repo is committed and no build or import is running.
+2. Delete only your own earlier folder, `D:\volleyball-unity-backup-2026-11-30-1647`. Nothing else on
+   the drive is touched.
+3. Copy the project to a new dated folder and verify it exactly as section 17 item 4 says (HEAD hash,
+   `git fsck`, `git lfs fsck`, file count and size).
+4. Between steps 2 and 3 the USB holds no backup, so do them back to back with nothing else in between,
+   and do not start other work until the new copy has passed its checks. If the copy or a check fails,
+   stop and tell Rob at once.
+5. Do the demo 7 copy now, then the same after each later demo.
+
+**21b. "hert" can go.** Delete the kept copy of the manager "hert" (the folder you set aside at
+`C:\build\vbe-1.2-demo-2026-11-30\test-saves\first-run`). Delete that and nothing else: Rob's demo
+save ("ret"), the live save and every other folder stay exactly as they are. Say in the status file
+what was removed.
+
+
+## 22. Rob's play-test of demo 7 (Tue 1 Dec, 10:48 and 11:17 am). Fix these before the Store.
+
+Rob played demo 7 in Exhibition, Manual, with the assists on, at the lagoon (Oceania). He lost 1-11,
+8-11. His verdict on the controls: "assists are working great, players moving to where the ball is, dig
+set and spike work fine... as you can see the aids are working because i was more competitive, almost
+winning." The big screen "looks good". The food van "looks good". Holding Y fills the spike meter with
+the run-up assist on, and the hit is visibly harder.
+
+His screenshot of the end-of-match screen (view "Behind your baseline") is what the items below refer to.
+
+**22a. Faults (fix first).**
+
+1. **The band on the crowd is still there.** Rob: "still got shadow band on the crowd." In his
+   screenshot the upper rows of every stand are a different crowd from the lower rows: flatter, brighter,
+   more saturated shirts above a clear line, the real people below. Lifting the cards' light (20a item 8)
+   moved it from too dark to too bright; it did not make the two match. Make the far rows and the near
+   rows read as one crowd: the same mix of clothes, the same colour and contrast, the same light, and no
+   straight line where one becomes the other (stagger the change row by row or blend it). Show a stand
+   from view 1 and view 3 at full size, before and after.
+2. **The spike is not reliable.** Rob: "70% of the time she will jump high with the overhand arm movement
+   to spike, 30% its a tiny jump and her arm doesnt move, need to tighten up animations to make more
+   reliable." Find what decides which one plays (the timing of his press against the clip, the run-up
+   assist's jump, a state that is skipped when the ball arrives early or late, the charge time) and make
+   every spike the full jump with the arm swing, timed so her hand meets the ball. A soft tap is still a
+   softer hit, but it is still a jump and a swing. Count it: 50 spikes in a played match, how many are
+   the full move, before and after. The same goes for any other touch that sometimes plays no animation.
+3. **Something large blocks the bottom of "Behind your baseline"** (Claude, from Rob's screenshot). A
+   wide beige roof and a big pink flag fill the bottom centre of the picture, over the near baseline:
+   it looks like the new VIP tent's roof and a flag on it, standing in front of the camera. 13b's rule
+   stands: nothing blocks a fixed view. Lower or move the camera's start, or lower the tent and move the
+   flags, and check all six fixed views and the TV look at both ends in every venue.
+
+**22b. The open end, as Rob wants it now.**
+
+4. **Remove the long jetty** (the timber walkway running out to the overwater bungalows at the lagoon).
+5. **The overwater resort has no colour.** Rob: "does the floating resort have colour in it." It shows as
+   a grey-brown mass. Give it colour and life: warm thatch, timber decks, white trim, coloured awnings or
+   doors, lit windows at sunset and night. (POLISH-LATER already notes that four copies read as one
+   mass: space them or vary them so they read as separate bungalows.)
+6. **Square the stage up:** its front parallel with the baseline. Do not move it to do this.
+7. **Double the people in front of the stage** (42 becomes 84 or so). They are posed still, as now, so
+   they do not add to the skinned-vertex cost.
+8. **A banner on the top rigging of the stage.** Rob: "can we make a banner to put on the top rigging of
+   stage." Use the game's own art (the Beach Volleyball Empire logo and "LIVE" or the tour's name), wide
+   and readable from view 1. No real band names or brands. Rob can change the wording.
+9. **Shuffle the row to the left.** Rob: "shuffle juice bar a little bit closer to the screen, square up
+   the stage and move the same distance to the left that the juice bar does, then we can move food van
+   over more to left and make it more visible." (The stall beside the big screen is the T-shirt shop; Rob
+   called it the juice bar. The move is the same either way: the stall next to the screen.) So: that
+   stall a little closer to the screen; the stage the same distance to the left; then the food van
+   further left until all of it shows clear of the right-hand stand from view 1 and the TV look.
+10. **The lifeguard tower** moves to where the surfboard rack is now. **The surfboard rack** moves so it
+    is still on the beach but behind the stage.
+
+Items 6 to 10 apply to every venue, since the open-end row is the same in all six; items 4 and 5 are the
+lagoon's. Proof: view 1 and the TV look of the open end in each venue, old beside new. Then one new
+installed demo (`1.2.0-demo7b`) so Rob can play it; build it overnight if it is not ready by evening.
+
+**22c. Still open from Claude's check of demo 7 (do with 22a):**
+
+- **The ball at the serve is not in her hand.** In `proof/20b/15h-serve-hold.jpg` the ball floats beside
+  her left hip while her hand rests on her thigh. The status file calls this fixed; it is not. Her hand
+  must be under or round the ball, held in front of her, as a server holds it.
+- **Speed.** Every venue reads 17.2 to 17.5 ms a frame at 2560 x 1440, against 14d's 13.5 ms, and the TV
+  look in a small window dropped 128 frames in a minute (demo 6: 14). Rob has not complained of lag, so
+  this is not a stop, but do not let 22b make it worse: take the one reading per venue again after 22b
+  and say what the biggest costs are, so Rob can choose what to trade if it has to come down.
+
+
+**22d. Rob's second look, from the other end (11:58 am).** He played again at sunset and sent three
+screenshots: the walk-on from "Behind your baseline", the VIP end during play, and a close-up of the
+courtside.
+
+**Faults (do these with 22a):**
+
+11. **The set does not work well.** Rob: "set doesnt seem to work well, ai partner is not setting or
+    controls are not going over to her." After his dig, either control is not passing to his setter or,
+    when it does not pass, she is not setting the ball herself. Play it through with each assist preset
+    (Full, Some, Off) and with Player switching on and off: after every dig the ball must be set, by him
+    if control passes and by her if it does not, and the screen must make plain which of the two it is.
+    Count it: 50 digs in a played match, how many were followed by a set, before and after. This is the
+    same family as 15b (the partner who froze); check that fix did not move the problem from the dig to
+    the set.
+12. **There is a delay on the dig button.** Rob: "there is delay when pressing the dig button." Measure
+    the time from his press to the first frame her arms move, and to the contact, for the dig, the set
+    and the spike. Find where the wait is (the input being read late, the animation's wind-up, the
+    touch waiting for its timing window, the hand-reach step added in 15h, the slower frames in demo 7)
+    and take it out: she must start moving on the frame after the press. Report the three times before
+    and after.
+13. **The shadows do not agree with each other.** Rob: "still issues with shadowing. On the left there is
+    shadow band on lower. If the whole court has a shadow cast over it then the whole lhs stand should
+    be in shadow, correct. Plus shadow on vip tent and on umpires umbrella is weird." In his sunset
+    screenshot the lower rows of the left stand are in dark shadow and the rows above them are bright,
+    with a hard line between. This is the same seam as item 1 seen the other way: the real people take
+    the scene's shadows and the far rows' picture cards do not. One rule for everything: if the sun is
+    low and the court is in shade, the whole stand on that side is in shade, top to bottom, cards and
+    people alike, and the VIP tent, the umpire's umbrella and the players are shaded the same way with
+    soft, believable edges. Check midday, sunset and night in one venue, then the rest. Show the left
+    stand, the VIP tent and the umpire's chair at sunset, before and after.
+
+**Changes:**
+
+14. **Move the "MANUAL" pill.** Rob: "can we put the pill that says manual on the opposite side of
+    commentary box to camera controls? On the same line as camera controls, just on the rhs of
+    commentary box." So the bottom line reads, left to right: the camera controls, the commentary box,
+    the Manual pill (MANUAL, you: the player's name, Tab: Auto, H: controls). It leaves the upper left,
+    where it sits over the picture now. Same height and rounded corners as the camera pill; it must not
+    cover the commentary box at any window size.
+15. **The woman standing on the sand by the boards.** Rob: "why is that woman there? Replace her with a
+    mascot." (A woman in a blue dress and boots, standing courtside in front of the sponsor boards, in
+    his third screenshot.) Say in the status file who she was meant to be. Take her off the sand and
+    stand one of the mascots (Sunny or Bump) there, outside the clear zone. If she was meant to be Nicole
+    the sideline reporter, tell Rob so; do not put her anywhere else without his word.
+16. **The juice bar in the corner (Rob, 12:00 pm).** "whats that in the corner? the juice bar? if so
+    square up the building and move it back, that way we'll see more of the building." It is the juice
+    bar (its sign shows), wedged at an angle in the corner between the side stand and the VIP end, with
+    the stand's crowd and the palms covering most of it. Turn it square to the court, facing in, and
+    move it back from the corner until its whole front, roof and sign show from view 2 and from the
+    view looking at the VIP end; clear any palm fronds hanging over it. Proof: that view, old beside new.
+17. **The flags (Rob, 12:03 pm).** "flags are dull, make them brighter colours. Can we make them move?
+    Then it would show if its windy." The flags on the VIP tent and along the stands are pale grey, pink
+    and teal. Give them bright, clean colours (each venue's own set from 20a item 12 is a good source),
+    and make them fly: they ripple and stream with the match's wind, the same wind the weather box shows
+    (still and hanging in a calm, lively at 8 km/h, straining in a strong wind), all pointing the same
+    way. Do it the cheap way (a wave in the flag's shader or a few bones), not a cloth simulation, so it
+    costs almost nothing per frame. Bunting and the banners on the stands can take the same wind.
+18. **The ice-cream bike (Rob, 12:03 pm).** "move ice cream bike under big screen, you cant see it where
+    it is." It sits behind the screen's truss now. Rob (12:05 pm, with a screenshot): "you can see there
+    is room in front of the big screen for ice cream." Stand it on the open sand in front of the big
+    screen, between the truss and the courtside boards, where view 1 and the TV look see it, with someone serving or a small queue. It must not hide the screen's score.
+19. **The umpire's umbrella in "Side-on at the net"** (Claude, from Rob's screenshot). From that view the
+    umbrella and chair stand in the middle of the picture and cover the net and the centre of the court.
+    13b's rule: nothing blocks a fixed view. Raise or shift that view's camera so the play at the net is
+    clear over the umbrella, and bring the whole big screen into the picture or leave it out; it is cut
+    in half at the right edge now.
+20. **The second mascot (Rob, 12:11 pm).** "put the other mascot in this corner." The corner is the one in
+    his screenshot `09-corner-for-second-mascot.png`: on the far side from the umpire, where the side
+    stand's boards meet the next run of boards and there is a gap between the two stands. Whichever
+    mascot is not used for item 15 stands there, outside the clear zone, doing what the mascots do.
+
+**22e. The boosts do not make a noticeable difference (Rob, 12:11 pm). His ruling.**
+
+Rob: "attack and defense buttons dont really make a difference. Ive seen it twice, both times my team won
+3-2, so its not really working. How about to make it noticeable: if when attack is pressed they win at
+least 80% of points in the allotted time, and defense would be the opponents score 20% of the allotted
+time."
+
+This is Rob's number, so it is built as he says (the win rates are his to set, and he has set this one):
+
+- **Attack boost:** while it is running, Rob's pair wins at least 80% of the points played.
+- **Defence boost:** while it is running, the opponents win no more than 20% of the points played.
+- This replaces 13a's "6 points in 100 for the next 3 points". Boosts stay Auto only (13a).
+- What is seen must match: under Attack the serves and spikes are plainly faster and land; under Defence
+  the pair covers more ground and blocks more. Keep the visible cue from 13a so the player knows a boost
+  is running and when it ends.
+
+Build it as above, and with it give Rob four facts in a short note (minutes of work, no harness; do not
+wait for his answer before building):
+
+1. How long a boost runs now (the "allotted time": how many points or seconds) and how long it rests.
+2. How many points a match has on average, so how much of a match can be played under a boost if the
+   player presses each one as soon as it is ready.
+3. Whether the AI's teams use boosts too. If they do, say what happens when both sides boost at once.
+4. A small table: the player's chance of winning a match between equal teams on Easy, Medium and Hard,
+   with no boosts and with both boosts pressed whenever ready, at Rob's 80% and 20%. Work it out from
+   the engine's own odds or a quick simulation of match scores, not a 30-season run.
+
+Claude's note for Rob, said once: with these numbers both boosts move the score by the same amount (80
+points in 100 either way), so the difference between them is in what you see, not in the result; and if
+a boost can cover most of a match, Auto matches in the career become near-certain wins. The four facts
+above are there so Rob can set the length and the rest time with that in view.
+
+**Rob (12:13 pm): "shorten boost time if need be."** So the 80% and 20% stay as he set them, and the
+length is what gives way:
+
+- In the table (fact 4), show three boost lengths side by side: the length it has now, a shorter one and
+  a shorter one again, each with its rest time and the player's chance of winning an even match on Easy,
+  Medium and Hard when both boosts are pressed whenever ready.
+- Build it at the length where a boost is plainly felt (a run of points goes the player's way) but the
+  two boosts together cover no more than about a quarter of a match's points. That quarter is Claude's
+  starting point, not Rob's number: say which length you built and why, and Rob picks from the table.
+- A boost is counted in points, not seconds, so a long rally does not use it up.
+
+**22f. The Exhibition set-up screen (Rob, 12:20 pm).**
+
+21. **Remove the Shoes choice.** Rob: "remove the shoes pill, we dont need them." Take the "Shoes" drop-down
+    (none, Sandals, Beach shoes) off each player's accessories on the Exhibition set-up screen, and close
+    up the gap so the remaining choices sit in even rows (Hat, Sunglasses, Bracelet, Earrings, Necklace,
+    Leg piece). Players are barefoot on the sand. Keep the two shoe models on file; do not delete them.
+22. **The team colour pickers stay as they are.** Rob: "i love the colour match."
+
+**Rob's screenshots for this section** are in `C:\Users\rbonn\Game_Dev\VolleyBall Empire\1.2 props\rob-screenshots\2026-12-01\` (outside both
+repos, so they do not use the LFS allowance), numbered and
+named for what each shows. Use them to find the exact spot or fault each item means.
+
+Claude's note from the second screenshot: the VIP end (white box, logo, tent, guests) and the juice bar in
+its corner are in and show from that view. Rob has not commented on them yet.
+
+
+## 23. For the Store stage (stage 3 of section 19): how accessories are unlocked (Rob, Tue 1 Dec, 12:20 pm)
+
+Do not build this now. It is Rob's direction for when the Store is opened after demo 7b.
+
+Rob: "at the moment you have accessible accessories available, good for testing now, but i think default
+will be empty, maybe only 2 to start, then purchase from store in game. That keeps them playing because
+players like to collect everything, open every door to say the least. No need to charge for a DLC, just
+make the gamer work to collect."
+
+- **Now, for testing:** every accessory stays open on the Exhibition set-up screen, as it is.
+- **The finished game:** a player starts with almost nothing: an empty set, or about 2 items. Everything
+  else is bought in the in-game Store with money earned by playing.
+- **No paid DLC for accessories.** They are earned, not sold for real money. Collecting them all is the
+  reason to keep playing.
+- This changes Rob's 23 Nov ruling that Exhibition has everything open at no cost. The Store and its
+  wallet stay outside the career's finances, as he ruled then.
+
+For Rob to settle when the Store stage starts (give him one short page with a proposal for each; do not
+choose for him):
+
+1. Which items are free at the start (none, or which 2).
+2. How the money is earned before online play exists: for example a payout for each Exhibition match
+   (more for a win, more on a harder difficulty), so there is something to work towards on one PC.
+3. Rough prices, so the full set takes a satisfying amount of play to collect: say how many matches the
+   whole collection would take at the proposed payouts and prices.
+4. Whether the swimwear prints, hats, sunglasses tints and crowd banners are all part of the collection,
+   or only some.
+5. A switch that opens everything, for testing, which never ships switched on.
+
+
+## 24. The shape of the game's three modes, and the online competition (Rob, Tue 1 Dec, 12:32 pm). Not built yet.
+
+Do not build this now. It is Rob's direction for the Store and online stages, written down so it is not
+lost. The design below it is Claude's first sketch for Rob to react to; nothing in the sketch is decided.
+
+Rob: "yes earn all the way, but include an auto save option so players dont lose the goods they bought
+between games. Im thinking of online multiplayer: as its no cost from steam, we wont build weekend comps
+needing servers, lets just build a 3 tier comp just for multiplayer contained within the game. So we have
+our main game where we're swapping out unity section and maybe fine tune again with ai and win/loss and
+hiring; exhibition is a one off game, but can be played online with a friend; then we have our
+multiplayer online game, where it can set up 3 comps and you earn the goods. Im not sure how to go about
+that, i have ideas but not sure how to form them."
+
+**What Rob has decided:**
+
+- **Three modes.** (1) The main game, the career, which gets the new Unity match in place of the old one
+  and may be fine-tuned again later (the AI, win and loss, hiring). (2) Exhibition: a one-off match,
+  playable on one PC or online with a friend. (3) An online multiplayer competition inside the game.
+- **The online competition has three tiers** and lives inside the game. No weekend competitions or
+  anything else that needs a rented server. Steam's free services only (section 19).
+- **Everything in the Store is earned by playing** (section 23). Answer to section 23's question 2: yes,
+  earn all the way.
+- **Auto-save.** What a player has earned and bought is saved by the game itself, so nothing is lost
+  between matches or sessions.
+
+**Claude's first sketch, for Rob to change (none of it is decided):**
+
+- **Three leagues, one ladder.** Every online player starts in the bottom league. A win adds ladder
+  points and a loss takes a few away; enough points promotes you to the next league. The ladder is kept
+  on Steam's leaderboards, which are free, kept on Steam's servers, and can be made by the game itself.
+- **Finding a match.** Press Play Online: the game looks in Steam's lobbies for someone in your league.
+  If nobody is waiting after a short time, you play one of the AI's pairs at your league's strength for
+  a smaller reward, so there is always a match. A small game will often have nobody else online.
+- **Seasons with no server.** The ladder restarts each month by the calendar: the game simply uses a new
+  leaderboard named for the month. Finish a season in the top league and you keep a badge or a special
+  item.
+- **Earning.** Coins for every online match (more for a win, more in a higher league), a little for an
+  Exhibition match, and a few items that cannot be bought at all, only won by reaching a league.
+- **Auto-save.** Coins and items are written to the player's save after every match and every purchase,
+  and that save is copied to Steam Cloud (free) so it follows the player to another PC or a reinstall.
+- **A cup, later.** When four or eight players are in one lobby, one of their PCs runs a knockout on the
+  spot. No server needed. This can wait until the leagues work.
+- **Said once:** with no server of our own, a determined cheat could edit their coins or ladder score.
+  For hats and bikinis that is a small risk; it would matter if real money were ever involved, and it
+  is not.
+
+Open for Rob: the names of the three leagues; whether a loss costs coins or only ladder points; whether
+Exhibition online with a friend earns anything; what the unbuyable league rewards are.
+
+**Rob's answers (12:38 pm):** "like a relegation system, start at the bottom and earn your way. I like all
+your ideas. I want to add 2 players can play on one team, so you and a mate can be a team rather than 2
+separate teams. Im unsure of seasons without a server, id like to do that but can we?"
+
+So the sketch above is now Rob's direction, with these added:
+
+- **Promotion and relegation.** Everyone starts in the bottom league and earns their way up; a player who
+  falls far enough goes back down.
+- **Two people on one team.** You and a mate can each play one of the two players in the same pair,
+  against another pair or against the AI's pair. This is on top of one person playing a whole pair.
+- **Seasons: yes, Rob wants them, if they can be done with no server.** Claude checked Steam's own
+  documentation on 1 Dec and they can:
+  - The game can find a leaderboard by name and Steam makes it if it does not exist, so each month's
+    ladder is a new board named for the month and the league (three leagues times twelve months is 36
+    boards a year; Steam allows 10,000 per game).
+  - Steam gives the game its own server clock, so the month cannot be changed by setting the PC's clock.
+  - Last month's boards stay on Steam, so when a player next opens the game it reads where they finished,
+    moves them up or down a league, and hands out the season's reward. Nothing has to run while the
+    player is away.
+  - What a server would add and this cannot: stopping a cheat from writing a false score, sending a
+    message to a player who is offline, and anything that must happen at one moment for everyone.
+- **Build order inside the online stage (Claude's advice, said once):** one person against one person
+  first, each playing a whole pair, since that needs two PCs in a match; then two people on one team,
+  which puts up to four PCs in one match and is the harder job. The leagues, coins and seasons sit on
+  top of either.
+- A match played as a team of two credits both players' own ladder places and coins; Steam's ladder holds
+  one entry per player, not per team.

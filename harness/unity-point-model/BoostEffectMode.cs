@@ -24,8 +24,7 @@ public static class BoostEffectMode
         StringBuilder sb = new StringBuilder();
         sb.Append("{\"activePoints\":").Append(BoostClock.ActivePoints)
           .Append(",\"cooldownPoints\":").Append(BoostClock.CooldownPoints)
-          .Append(",\"attackShift\":").Append(BoostClock.AttackShift.ToString("R", CultureInfo.InvariantCulture))
-          .Append(",\"defenceShift\":").Append(BoostClock.DefenceShift.ToString("R", CultureInfo.InvariantCulture))
+          .Append(",\"boostedChance\":").Append(BoostClock.BoostedChance.ToString("R", CultureInfo.InvariantCulture))
           .Append(",\"matches\":").Append(n)
           .Append(",\"results\":[");
         bool firstRow = true;

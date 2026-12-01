@@ -1,0 +1,19 @@
+14: NORTH_AMERICA, EVERYTHING OUTSIDE THE ARENA REBUILT
+  22b item 7: the people in front of the stage 42 -> 84 (posed still)
+  20a, 22b: the open end, left to right as view 1 sees it: the big screen, the T-shirt shop at (42.1, 43.6), the band's stage at (51.1, 45.6), its front square to the baseline, a banner on its top rigging, Rob's new food van (56,672 triangles) at (58.6, 43.1), the juice bar by the VIP end's corner, square to the court, facing up it, the ice-cream bike in front of the big screen (4.5 m of sand between its truss and the boards); the mascots at the boards below the commentary stand (its side found) and in the far corner at the VIP end; 29 people at the stalls, queuing and walking (posed still)
+  20a item 16: the VIP box painted white with the game's logo on its front; Rob's new VIP tent (59,968 triangles) on top, 6.4 m wide, its floor 0.55 m above the box, the 8 guests on it; the steps behind it covered by the tent
+  22b item 8: the stage's banner, 5.0 m x 1.3 m, on its top rigging, 5.1 m up
+  (892 triangles of screen truss, cabinet, VIP railings and tables, in 2 meshes)
+  unmerged (226 pieces' renderers back on), then 8 of the old grounds' groups and pieces taken out: the ground, the sea's tint, the land, the palms, the buildings, the beach things; the arena and the venue's features kept
+  kept clear of plants: the band and its 84 listeners, the big screen, the commentary stand, the mascots, the fan village's stalls (the village from z 3 to 34)
+  the ground: a terrain 760 m square (heights every 1.5 m): flat in the arena, the beach easing down to the waterline 46 m beyond the open end's baseline, the land up to 0 m; dry sand, damp sand by the water, grass under the trees, paths
+  the sea (14c): its own, 8,892 points over 2.8 km by 1.5 km carrying the water's depth (BVE/Sea): shallow #478F99 to deep #0A294F by 14 m, foam wherever it is shallower than 0.6 m (the waterline), swells and moving ripples, the sun's glitter; the scene's flat sea put away while the venue is loaded (VenueSea)
+  the fan village on a boardwalk: 4 sections of timber deck, 4 m wide, down the walkway between the stalls and the main stand (30 m), tall palms over it for dappled shade; a sand path from its end round to the beach
+  the tree belt: 24 m deep, from 2 m off the three stands' backs round to the open end's corners: 69 trees (0 of them tall palms over the fan village) and 156 shrubs, thick along the front to hide the stands' backs; beyond it 362 more, scattered over the land out to 150 m; 5 kinds (palm22 284, Mobile_forestpack_foliage_grassPatch_small_2 98, Bush_1 55, Mobile_forestpack_foliage_grassPatch_small_1 93, Bush_3 57), drawn as copies (Foliage), not merged
+  beach life between the open end and the water: 32 umbrellas, 23 towels, 20 deck chairs, 27 people (posed still: 7 in deck chairs, the rest standing, some at the water's edge), the lifeguard tower at the waterline with a surfboard rack, the gulls over the beach
+  the pier (14i): 9 lengths of Rob's dock out over the water, its deck from 0.37 m (a step above the sand at the land end, 0.19 m from the deck's underside to the sand there) to 1.00 m above the sea; 54 timber piles, each 0.6 m into the sand or the seabed
+  20a, what tells this venue apart from its match views: a Ferris wheel 40 m across on the pier, out over the sea where the open end looks (1,160 triangles in 3 meshes)
+  20a: this beach's colours (#D11F26, #F7F7F7, #1A2973) on 32 umbrellas, 43 towels and loungers; 22d item 17: 19 flags in #D11F26, #1A2973, flying with the wind
+  the skyline and the landmark: 24 pieces
+  12a: real-time shadows from 188 renderers within 22 m of the lines (standing 0.5 m or more); 1317 further out or flat do not cast
+  saved Assets/Venues/north_america/Venue_north_america.prefab

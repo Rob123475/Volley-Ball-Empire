@@ -17,8 +17,7 @@ public static class BoostsMode
         StringBuilder sb = new StringBuilder();
         sb.Append("{\"activePoints\":").Append(BoostClock.ActivePoints)
           .Append(",\"cooldownPoints\":").Append(BoostClock.CooldownPoints)
-          .Append(",\"attackShift\":").Append(BoostClock.AttackShift.ToString("R", CultureInfo.InvariantCulture))
-          .Append(",\"defenceShift\":").Append(BoostClock.DefenceShift.ToString("R", CultureInfo.InvariantCulture))
+          .Append(",\"boostedChance\":").Append(BoostClock.BoostedChance.ToString("R", CultureInfo.InvariantCulture))
           .Append(",\"results\":[");
         for (int a = 3; a < args.Length; a++)
         {
@@ -44,7 +43,7 @@ public static class BoostsMode
                             if (clock.TryActivate(use)) nextAttack = !nextAttack;
                         }
                         clock.OnServe();   // the serve: a pressed boost is in effect from here (item 19)
-                        m.AddPoint(PointModel.HomeWinsPoint(chance, clock.CurrentShift, rng.NextDouble()));
+                        m.AddPoint(PointModel.HomeWinsPoint(chance, clock.ShiftFor(chance), rng.NextDouble()));
                         clock.OnPointPlayed();
                     }
                     if (m.HomeWon) wins++;

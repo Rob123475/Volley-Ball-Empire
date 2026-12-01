@@ -1,0 +1,73 @@
+A VENUE IN PICTURES (new), V19 IN PLAY MODE (batch), A WATCHED MATCH, venue asked: asia
+  log: [Venue] asia (Lagoon Resort) in after 2.9s, 0.0 MB; features on 7, off 2
+  log: [Arena] Arena: 1071 seats in 3 stands, 3 rows of real people from the front (40 animated), 29 people in the fan village, 8 VIP guests (4 seated), 37 people on the beach; the scene's old stands put away
+  log: [Camera] keep-out rebuilt for the venue: 121 boxes, 63 of them props
+  log: [Mascots] 2 on the crowd's side: sunny, bump
+  log: [Venue] Venue_asia: its own sea; the scene's sea put away
+  the match's continent: (none sent); venue loaded: asia (Lagoon Resort), 2.9 s
+  features: commentaryStand on, juiceBar on, kiosk on, lifeguardTower off, iceCreamCart on, gulls on, band on, foodStand on, commentaryScaffold off
+  the venue's triangles, every level of every LOD counted: 2,567,568
+  keep-out: 121 boxes, 63 props
+  time of day: Midday (the game sent none); sun 50 degrees up, 2.00; floodlights 0 on
+  log: [Crowd] 40 real people in the front 1 row(s), 362 posed still, 714 cards behind, 29 bystanders, 8 VIP guests; 375 team fans (A #FFFFFF, B #FFFFFF); 42 different people; cards baked in 658 ms
+  log: [Booth] seat 1: Kailey (casual21_f_highpoly); seat 2: empty (no guest); seat 3: Hukum (sportive09_m_highpoly)
+  banners: GO BLUE SHARKS! | GO RED GIANTS! | ACE IT! | BLOCK PARTY | DIG DEEP | SET. SPIKE. SCORE. | SUN'S OUT, SPIKES OUT | NO SAND, NO GLORY | SIDE OUT! | BEACH VOLLEYBALL FOREVER
+  -> new-tv.png
+  the band: playing; the stage's loudness last sent to the page from the TV camera: 0.56
+  -> new-wide.png
+     the stage from there: 0.12 loud; the band playing
+  -> new-midday-tv.png
+     midday tv: bare ground outside the arena 5.4% of the picture
+  -> new-midday-view1.png
+     view1 (Behind your baseline): the nearest card in the picture 31.5 m, the nearest 3D person 26.2 m; the camera at 7.7 m
+     midday view1: bare ground outside the arena 3.8% of the picture
+  -> new-midday-view2.png
+     view2 (Behind the far baseline): the nearest card in the picture 31.1 m, the nearest 3D person 26.3 m; the camera at 6.3 m
+     midday view2: bare ground outside the arena 2.5% of the picture
+  -> new-midday-view3.png
+     view3 (Side-on at the net): the nearest card in the picture 31.8 m, the nearest 3D person 10.4 m; the camera at 9.5 m
+     midday view3: bare ground outside the arena 5.4% of the picture
+  -> new-midday-view4.png
+     view4 (High sideline): the nearest card in the picture 12.5 m, the nearest 3D person 11.5 m; the camera at 10.1 m
+     midday view4: bare ground outside the arena 5.0% of the picture
+  -> new-midday-view5.png
+     view5 (Overhead): the nearest card in the picture none, the nearest 3D person none; the camera at 21.5 m
+     midday view5: bare ground outside the arena 0.0% of the picture
+  -> new-midday-view6.png
+     view6 (Low courtside): the nearest card in the picture 10.4 m, the nearest 3D person 11.0 m; the camera at 9.1 m
+     midday view6: bare ground outside the arena 1.2% of the picture
+     view 1 zoomed all the way out: 0.0 m back
+  -> new-midday-view1-zoomed-out.png
+     midday view1-zoomed-out: bare ground outside the arena 3.8% of the picture
+  -> new-sunset-tv.png
+     sunset tv: bare ground outside the arena 2.2% of the picture
+  -> new-sunset-view1.png
+     sunset view1: bare ground outside the arena 3.8% of the picture
+  -> new-sunset-view2.png
+     sunset view2: bare ground outside the arena 2.5% of the picture
+  -> new-sunset-view3.png
+     sunset view3: bare ground outside the arena 5.4% of the picture
+  -> new-sunset-view4.png
+     sunset view4: bare ground outside the arena 4.9% of the picture
+  -> new-sunset-view5.png
+     sunset view5: bare ground outside the arena 0.0% of the picture
+  -> new-sunset-view6.png
+     sunset view6: bare ground outside the arena 1.2% of the picture
+  -> new-sunset-view1-zoomed-out.png
+     sunset view1-zoomed-out: bare ground outside the arena 3.9% of the picture
+  -> new-night-tv.png
+     night tv: bare ground outside the arena 1.9% of the picture
+  -> new-night-view1.png
+     night view1: bare ground outside the arena 3.8% of the picture
+  -> new-night-view2.png
+     night view2: bare ground outside the arena 2.2% of the picture
+  -> new-night-view3.png
+     night view3: bare ground outside the arena 5.1% of the picture
+  -> new-night-view4.png
+     night view4: bare ground outside the arena 5.0% of the picture
+  -> new-night-view5.png
+     night view5: bare ground outside the arena 0.0% of the picture
+  -> new-night-view6.png
+     night view6: bare ground outside the arena 1.2% of the picture
+  -> new-night-view1-zoomed-out.png
+     night view1-zoomed-out: bare ground outside the arena 3.8% of the picture

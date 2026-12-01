@@ -1,0 +1,50 @@
+A VENUE IN PICTURES (after), V19 IN PLAY MODE (batch), A WATCHED MATCH, venue asked: oceania
+  log: [Venue] oceania (Island Beach) in after 2.9s, 0.0 MB; features on 8, off 1
+  log: [Arena] Arena: 1071 seats in 3 stands, 3 rows of real people from the front (40 animated), 27 people in the fan village, 8 VIP guests (4 seated), 24 people on the beach; the scene's old stands put away
+  log: [Camera] keep-out rebuilt for the venue: 117 boxes, 59 of them props
+  log: [Mascots] 2 on the crowd's side: sunny, bump
+  log: [Venue] Venue_oceania: its own sea; the scene's sea put away
+  the match's continent: (none sent); venue loaded: oceania (Island Beach), 2.9 s
+  features: foodStand on, commentaryScaffold off, commentaryStand on, juiceBar on, kiosk on, lifeguardTower on, iceCreamCart on, gulls on, band on
+  the venue's triangles, every level of every LOD counted: 4,151,685
+  keep-out: 117 boxes, 59 props
+  time of day: Midday (the game sent none); sun 50 degrees up, 2.00; floodlights 0 on
+  log: [Crowd] 40 real people in the front 1 row(s), 349 posed still, 714 cards behind, 27 bystanders, 8 VIP guests; 375 team fans (A #FFFFFF, B #FFFFFF); 42 different people; cards baked in 657 ms
+  log: [Booth] seat 1: Kailey (casual21_f_highpoly); seat 2: empty (no guest); seat 3: Hukum (sportive09_m_highpoly); on the sand: the sideline reporter (casual05_f_highpoly), a microphone in her hand
+  banners: GO BLUE SHARKS! | GO RED GIANTS! | ACE IT! | BLOCK PARTY | DIG DEEP | SET. SPIKE. SCORE. | SUN'S OUT, SPIKES OUT | NO SAND, NO GLORY | SIDE OUT! | BEACH VOLLEYBALL FOREVER
+  -> after-tv.png
+  the band: playing; the stage's loudness last sent to the page from the TV camera: 0.46
+  -> after-midday-tv.png
+     midday tv: bare ground outside the arena 1.9% of the picture
+  -> after-midday-view1.png
+     view1 (Behind your baseline): the nearest card in the picture 31.5 m, the nearest 3D person 26.2 m; the camera at 7.7 m
+     midday view1: bare ground outside the arena 5.4% of the picture
+  -> after-midday-view2.png
+     view2 (Behind the far baseline): the nearest card in the picture 31.1 m, the nearest 3D person 26.3 m; the camera at 6.3 m
+     midday view2: bare ground outside the arena 1.0% of the picture
+  -> after-midday-view3.png
+     view3 (Side-on at the net): the nearest card in the picture 31.4 m, the nearest 3D person 10.4 m; the camera at 9.5 m
+     midday view3: bare ground outside the arena 5.3% of the picture
+  -> after-midday-view4.png
+     view4 (High sideline): the nearest card in the picture 12.5 m, the nearest 3D person 11.5 m; the camera at 10.1 m
+     midday view4: bare ground outside the arena 6.3% of the picture
+  -> after-midday-view5.png
+     view5 (Overhead): the nearest card in the picture none, the nearest 3D person none; the camera at 21.5 m
+     midday view5: bare ground outside the arena 0.0% of the picture
+  -> after-midday-view6.png
+     view6 (Low courtside): the nearest card in the picture 10.4 m, the nearest 3D person 11.0 m; the camera at 9.1 m
+     midday view6: bare ground outside the arena 1.6% of the picture
+  -> after-sunset-tv.png
+     sunset tv: bare ground outside the arena 1.8% of the picture
+  -> after-sunset-view1.png
+     sunset view1: bare ground outside the arena 5.4% of the picture
+  -> after-sunset-view2.png
+     sunset view2: bare ground outside the arena 1.0% of the picture
+  -> after-sunset-view3.png
+     sunset view3: bare ground outside the arena 5.2% of the picture
+  -> after-sunset-view4.png
+     sunset view4: bare ground outside the arena 6.3% of the picture
+  -> after-sunset-view5.png
+     sunset view5: bare ground outside the arena 0.0% of the picture
+  -> after-sunset-view6.png
+     sunset view6: bare ground outside the arena 1.6% of the picture

@@ -16,14 +16,14 @@
 const base = require("./package.json").build;
 
 const PRODUCT = "Beach Volleyball Empire 1.2 Demo";
-const VERSION = "1.2.0-demo7";
+const VERSION = "1.2.0-demo7b";
 
 module.exports = {
   ...base,
   appId: "com.volleyballempire.desktop.demo-1-2",
   productName: PRODUCT,
   extraMetadata: { version: VERSION, vbeEdition: "demo" },
-  directories: { output: "C:\\build\\vbe-1.2-demo-2026-11-30b" },
+  directories: { output: "C:\\build\\vbe-1.2-demo-2026-12-01" },
   nsis: {
     ...base.nsis,
     artifactName: "Beach Volleyball Empire 1.2 Demo Setup ${version}.${ext}",
