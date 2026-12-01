@@ -39,8 +39,20 @@ for (const f of files) {
 let range = "";
 try { range = git("rev-parse", "--abbrev-ref", "--symbolic-full-name", "@{u}").toString().trim(); } catch { /* no upstream */ }
 if (range) {
-  const log = git("log", "-p", "--no-ext-diff", `${range}..HEAD`);
-  if (log.indexOf(needle) >= 0) found.push(`commits ${range}..HEAD`);
+  // Written to a file and searched in pieces: a Unity repo's unpushed commits can be over 1 GB of text (1 Dec).
+  const out = path.join(os.tmpdir(), `key-check-${process.pid}.log`);
+  try {
+    git("log", "-p", "--no-ext-diff", `--output=${out}`, `${range}..HEAD`);
+    const fd = fs.openSync(out, "r");
+    const chunk = Buffer.alloc(64 * 1024 * 1024);
+    let carry = Buffer.alloc(0), n;
+    while ((n = fs.readSync(fd, chunk, 0, chunk.length, null)) > 0) {
+      const piece = Buffer.concat([carry, chunk.subarray(0, n)]);
+      if (piece.indexOf(needle) >= 0) { found.push(`commits ${range}..HEAD`); break; }
+      carry = piece.subarray(Math.max(0, piece.length - needle.length + 1));
+    }
+    fs.closeSync(fd);
+  } finally { fs.rmSync(out, { force: true }); }
 }
 
 if (found.length) {
