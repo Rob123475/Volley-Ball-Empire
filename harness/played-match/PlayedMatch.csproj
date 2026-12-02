@@ -17,5 +17,7 @@
     <Compile Include="$(UnityRepo)\Assets\Scripts\PointModel.cs" Link="PointModel.cs" />
     <Compile Include="$(UnityRepo)\Assets\Editor\PlayedMatchChecks.cs" Link="PlayedMatchChecks.cs" />
     <Compile Include="$(UnityRepo)\Assets\Editor\PlayedMatchSims.cs" Link="PlayedMatchSims.cs" Condition="Exists('$(UnityRepo)\Assets\Editor\PlayedMatchSims.cs')" />
+    <!-- 1.2 section 27 step 3: the online match's lockstep between two houses ("lockstep") -->
+    <Compile Include="$(UnityRepo)\Assets\Editor\LockstepChecks.cs" Link="LockstepChecks.cs" Condition="Exists('$(UnityRepo)\Assets\Editor\LockstepChecks.cs')" />
   </ItemGroup>
 </Project>

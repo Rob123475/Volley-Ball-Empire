@@ -7,6 +7,7 @@ using Played;
 //        dotnet run -c Release -- sim <matches> <difficulty> <ratingA> <ratingB>   (AI v AI, for looking)
 //        dotnet run -c Release -- record <file> <seed>   (1.2 D6: an AI v AI match, its inputs saved; prints every point)
 //        dotnet run -c Release -- replay <file>          (1.2 D6: the match played again from the file by four remote seats; prints every point)
+//        dotnet run -c Release -- lockstep [<matches> [<delay>]]   (1.2 section 27 step 3: the online match's lockstep)
 // Exit code 0 only when every check in every section asked for passed.
 public static class Program
 {
@@ -17,6 +18,11 @@ public static class Program
         if (args.Length > 0 && args[0] == "tune") return Tune(args);
         if (args.Length > 0 && args[0] == "record") return Record(args);
         if (args.Length > 0 && args[0] == "replay") return Replay(args);
+        if (args.Length > 0 && args[0] == "lockstep")   // 1.2 section 27 step 3: two houses in lockstep over a slow line (Editor/LockstepChecks.cs)
+        {
+            if (args.Length > 2) LockstepChecks.Delay = int.Parse(args[2]);
+            return LockstepChecks.Run(Console.WriteLine, args.Length > 1 ? int.Parse(args[1]) : 4) ? 0 : 1;
+        }
         if (args.Length == 0) args = new[] { "A1" };
         int failed = 0, passed = 0;
         foreach (string section in args)
