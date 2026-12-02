@@ -49,7 +49,7 @@
     {
       "label": "Play goes to the court with the game, as a played Exhibition from the competition",
       "pass": true,
-      "detail": "/exhibition/competition -> /exhibition/court?exhibitionId=a84bedf0-5472-43fd-a193-6ab8a09f302e&played=1&comp=1"
+      "detail": "/exhibition/competition -> /exhibition/court?exhibitionId=d382a240-0f51-4cfe-a255-dc9ee4b2e817&played=1&comp=1"
     },
     {
       "label": "the court's game is his match; its result pays $400 (a Medium win) with the court's line",

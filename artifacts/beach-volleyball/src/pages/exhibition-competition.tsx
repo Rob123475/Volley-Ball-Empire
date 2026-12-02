@@ -264,7 +264,9 @@ export default function ExhibitionCompetitionPage() {
             </CardContent>
           </Card>
         )}
-        <div className="grid gap-4 lg:grid-cols-2">
+        {/* the squads and the table down the left, the rounds down the right: no half of the page left empty */}
+        <div className="grid items-start gap-4 lg:grid-cols-2">
+          <div className="space-y-4">
           {people.map((t) => (
             <Card key={t.index} data-testid={`comp-squad-${t.person}`}>
               <CardHeader className="pb-2"><CardTitle className="text-lg">{c.mode === "each" ? `Person ${t.person! + 1}: ` : ""}{t.name}</CardTitle>
@@ -286,8 +288,6 @@ export default function ExhibitionCompetitionPage() {
               </CardContent>
             </Card>
           ))}
-        </div>
-        <div className="grid gap-4 lg:grid-cols-2">
           <Card data-testid="comp-table">
             <CardHeader className="pb-2"><CardTitle className="text-lg">The table</CardTitle><CardDescription>The top two after round {c.rounds} play the final.</CardDescription></CardHeader>
             <CardContent>
@@ -301,6 +301,7 @@ export default function ExhibitionCompetitionPage() {
               </table>
             </CardContent>
           </Card>
+          </div>
           <div className="space-y-4">
             {c.final && <Card data-testid="comp-final"><CardHeader className="pb-2"><CardTitle className="text-lg">The final</CardTitle></CardHeader><CardContent><Score f={c.final} teams={c.teams} /></CardContent></Card>}
             {[...shown].reverse().map((r) => (
