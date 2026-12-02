@@ -31,7 +31,7 @@ const CHROME = ["C:/Program Files/Google/Chrome/Application/chrome.exe", "C:/Pro
 const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".png": "image/png", ".webp": "image/webp", ".svg": "image/svg+xml", ".json": "application/json", ".mp3": "audio/mpeg", ".woff2": "font/woff2", ".jpg": "image/jpeg", ".wasm": "application/wasm" };
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function builtGame({ outDir, ports, width = 1600, height = 1000, managerName = "Page Proof", production = false, packaged = null }) {
+export async function builtGame({ outDir, ports, width = 1600, height = 1000, managerName = "Page Proof", production = false, packaged = null, chromeFlags = [] }) {
   if (packaged) production = true;
   const server = packaged ? path.join(packaged, "resources", "server", "dist", "index.mjs") : SERVER;
   const pages = packaged ? path.join(packaged, "resources", "public") : path.join(REPO, "artifacts", "api-server", "dist", "public");
@@ -78,34 +78,46 @@ export async function builtGame({ outDir, ports, width = 1600, height = 1000, ma
 
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), "built-game-chrome-"));
   const chrome = spawn(CHROME, ["--headless=new", `--remote-debugging-port=${ports.cdp}`, `--user-data-dir=${profile}`, `--window-size=${width},${height}`, "--no-first-run",
-    "--autoplay-policy=no-user-gesture-required", "--enable-gpu", "--use-angle=d3d11", "--ignore-gpu-blocklist", "about:blank"], { stdio: "ignore" });
+    "--autoplay-policy=no-user-gesture-required", "--enable-gpu", "--use-angle=d3d11", "--ignore-gpu-blocklist", ...chromeFlags, "about:blank"], { stdio: "ignore" });
   let wsUrl = null;
   for (let i = 0; i < 60 && !wsUrl; i++) { try { wsUrl = (await (await fetch(`http://127.0.0.1:${ports.cdp}/json/list`)).json()).find((t) => t.type === "page")?.webSocketDebuggerUrl; } catch { /* up soon */ } if (!wsUrl) await sleep(500); }
-  const ws = new WebSocket(wsUrl);
-  await new Promise((res, rej) => { ws.onopen = res; ws.onerror = rej; });
-  let id = 1; const pending = new Map(); const lines = []; const t0 = Date.now();
-  ws.onmessage = (ev) => {
-    const m = JSON.parse(ev.data);
-    if (m.id && pending.has(m.id)) { pending.get(m.id)(m); pending.delete(m.id); return; }
-    if (m.method === "Runtime.consoleAPICalled") {
-      const l = { at: Date.now(), text: (m.params.args ?? []).map((a) => a.value ?? a.description ?? "").join(" ") };
-      lines.push(l);
-      fs.appendFileSync(path.join(outDir, "console.log"), `${((l.at - t0) / 1000).toFixed(1)}s ${l.text.split("\n")[0]}\n`);
-    }
+  // one page of Chrome over its DevTools protocol (1.2 section 27 step 3: openTab, for a second page in the same browser)
+  const t0 = Date.now();
+  async function connect(url, log) {
+    const ws = new WebSocket(url);
+    await new Promise((res, rej) => { ws.onopen = res; ws.onerror = rej; });
+    let id = 1; const pending = new Map(); const lines = [];
+    ws.onmessage = (ev) => {
+      const m = JSON.parse(ev.data);
+      if (m.id && pending.has(m.id)) { pending.get(m.id)(m); pending.delete(m.id); return; }
+      if (m.method === "Runtime.consoleAPICalled") {
+        const l = { at: Date.now(), text: (m.params.args ?? []).map((a) => a.value ?? a.description ?? "").join(" ") };
+        lines.push(l);
+        fs.appendFileSync(path.join(outDir, log), `${((l.at - t0) / 1000).toFixed(1)}s ${l.text.split("\n")[0]}\n`);
+      }
+    };
+    const send = (method, params = {}, ms = 20000) => { const i = id++; ws.send(JSON.stringify({ id: i, method, params }));
+      return new Promise((r) => { const t = setTimeout(() => { pending.delete(i); r({}); }, ms); pending.set(i, (m) => { clearTimeout(t); r(m); }); }); };
+    const js = async (e) => (await send("Runtime.evaluate", { expression: e, returnByValue: true, awaitPromise: true })).result?.result?.value;
+    const shot = async (name, why) => { const s = await send("Page.captureScreenshot", { format: "png" }); if (s.result) { fs.writeFileSync(path.join(outDir, name), Buffer.from(s.result.data, "base64")); summary.shots.push({ name, why }); } };
+    const go = async (p, wait = 3000) => { await send("Page.navigate", { url: BASE + p }); await sleep(wait); };
+    /** The first console line from `from` on that matches, within ms (or null). */
+    const waitFor = async (re, ms, from = 0) => { const t = Date.now(); while (Date.now() - t < ms) { const l = lines.find((x) => x.at >= from && re.test(x.text)); if (l) return l; await sleep(250); } return null; };
+    await send("Runtime.enable"); await send("Page.enable"); await send("Network.enable");
+    const [cn, cv] = cookie.split("="); await send("Network.setCookie", { name: cn, value: cv, url: BASE });
+    await send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: 1, mobile: false });
+  
+  
+  return { send, js, shot, go, lines, waitFor };
+  }
+  const { send, js, shot, go, lines, waitFor } = await connect(wsUrl, "console.log");
+  /** A second page in the same browser (its own console log): the same profile and cookie, the same size. */
+  const openTab = async (log = "console-2.log") => {
+    const t = await (await fetch(`http://127.0.0.1:${ports.cdp}/json/new?about:blank`, { method: "PUT" })).json();
+    return connect(t.webSocketDebuggerUrl, log);
   };
-  const send = (method, params = {}, ms = 20000) => { const i = id++; ws.send(JSON.stringify({ id: i, method, params }));
-    return new Promise((r) => { const t = setTimeout(() => { pending.delete(i); r({}); }, ms); pending.set(i, (m) => { clearTimeout(t); r(m); }); }); };
-  const js = async (e) => (await send("Runtime.evaluate", { expression: e, returnByValue: true, awaitPromise: true })).result?.result?.value;
-  const shot = async (name, why) => { const s = await send("Page.captureScreenshot", { format: "png" }); if (s.result) { fs.writeFileSync(path.join(outDir, name), Buffer.from(s.result.data, "base64")); summary.shots.push({ name, why }); } };
-  const go = async (p, wait = 3000) => { await send("Page.navigate", { url: BASE + p }); await sleep(wait); };
-  /** The first console line from `from` on that matches, within ms (or null). */
-  const waitFor = async (re, ms, from = 0) => { const t = Date.now(); while (Date.now() - t < ms) { const l = lines.find((x) => x.at >= from && re.test(x.text)); if (l) return l; await sleep(250); } return null; };
-  await send("Runtime.enable"); await send("Page.enable"); await send("Network.enable");
-  const [cn, cv] = cookie.split("="); await send("Network.setCookie", { name: cn, value: cv, url: BASE });
-  await send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: 1, mobile: false });
-
   return {
-    BASE, db, call, send, js, shot, go, lines, waitFor, check, summary,
+    BASE, db, call, send, js, shot, go, lines, waitFor, check, summary, openTab,
     get ok() { return ok; }, fail(e) { ok = false; summary.error = String(e?.stack ?? e); console.error(e); },
     /** The title screen's CONTINUE (every fresh session shows it until pressed). */
     async continueTitle() {

@@ -2964,3 +2964,37 @@ Rob said "say 12 rounds down to a final".
 3. **Steam online:** step 3's network code goes ahead on the free lobbies and relay only. If any ongoing cost appears it stops and Rob is told. No upload to a private beta branch without his yes.
 4. **The leftover folder: deleted** (3 Dec, 9 am), `C:\build\vbe-1.2-demo-2026-12-02\test-saves-run1` only. Checked first: Rob's demo save is 342 files, every one the same as the copy taken before demo 8's install; the live save is where it should be, last written 26 Nov, its SHA-1 `d9965b78...` the same as demo 8's install proof read. Nothing else in the folder was touched (demo 7b's installer, its `test-saves`, `win-unpacked` and `frametime-work` are still there).
 5. **Speed: left as it is.** On `POLISH-LATER.md` with the figures, for step 6 or after.
+
+## Section 27, steps 3 to 5, and section 30 (3 Dec): what was done
+Game repo `7de3b08c` and after. The Unity side of steps 3 and 4 and section 30's pictures are written and wait for the USB copy to finish (the Unity repo is not touched while it runs); they are listed under "Still to do" below.
+
+### Step 3: online with a mate (network code)
+- **How it works.** Both PCs run the same match engine. Only each person's button presses travel between them, a few hundredths of a second ahead of when they count (50 ms on a good line, up to 150 ms on a slow one, measured before the match). A step is played only when both people's presses for it are in. Every second the two games compare a fingerprint of the whole match, so if they ever drift apart it is seen at once. Nothing is rented: Steam's friends-only lobby of two and its relayed sends, both free (`ONLINE-STEAM-COST.md`).
+- **On the screen.** The Exhibition set-up screen has "Play a friend online". The host presses Host a game and invites his friend (Steam's friends list, "Join Game"; or the Steam overlay's invite). Each picks his own pair; the host picks the venue, time, weather and difficulty; both press Ready; the host presses Start. The host plays Home and the friend Away, from his own end of the court. If the friend leaves or his line goes quiet for 20 seconds, the AI plays his pair and the match carries on.
+- **Proved so far:** the lockstep in the harness (two houses on a slow line, 4 matches the same in both; a broken start caught; a friend leaving), and the pages type-checked. **Still to do:** the court's part in Unity, the court proof as host and as guest, and the one-PC test in two browser pages (`scripts/webgl-proof/online-27-3.mjs`) on demo 9's court.
+- **Needs Rob, later:** the two-house test (his yes for a private Steam test branch, and a friend). Not asked yet: it is asked when demo 9 has passed the one-PC test.
+
+### Step 4: two players on one PC (28b)
+- **The Exhibition set-up screen** has one-click choices: Just me; Two of us, same team; Two of us, a team each; Watch the AI. Each still sets the "Who plays her" boxes, which can be changed by hand. Proved on the built game (`proof/28c/28b-who-plays.png`).
+- **The controllers.** With a pad for each person, person 1 has pad 1 (and the keyboard) and person 2 pad 2. With one pad fewer than people, person 1 has the keyboard and the others a pad each, as before.
+- **Each person's own indicator:** a ring in his colour under his player (person 1 white, 2 orange, 3 green, 4 pink), and the serve and spike meters show for whichever person's player is serving or charging.
+- **Fixed on the way:** after a game with two people, person 1's pads stayed shut off for the next game alone. Now, alone again, he has the keyboard and every pad.
+- **Still to do:** the court's part in Unity and its proof (`TwoPlayerProof`, both ways, with two pads plugged in).
+
+### Step 5: the competition (28c)
+Done and proved. From the Exhibition screen's "Competition" button.
+- **Twelve teams** (a setting): each plays the other eleven once, then the top two of the table play the final. The AI's teams are the game's clubs. Where and when: one venue, or somewhere new each round; one time of day, or each in turn.
+- **Who plays:** just me; two of us on one team; or two of us with a team each (both are two of the twelve; they meet once in the rounds, and again if both reach the final).
+- **The squad:** two players and a reserve, picked at the start. "Rest her" puts the reserve in. An injured player misses the rounds her injury lasts (a week is a round, the career's own odds and kinds); the reserve takes her place.
+- **Money:** each match pays, Medium $400 a win and $40 a loss (Easy 0.6 times, Hard 1.6 times); the champion $2,500, the runner-up $750. It goes into the Store money and the court's result box says so. A new competition puts the cash back to $2,000; what was bought is kept. Every figure is in `store-settings.json`.
+- **Saved after every match.** A match left early is played again.
+- **Proof:** `harness/competition.mjs` 38 of 38 (twice); the Store's 33 of 33 unchanged; the pages on the built game, `competition-28c.mjs` 15 of 15 (`proof/28c/`).
+
+### Section 30: the Store's pictures and the Inventory
+- **30b, the Inventory: done.** Laid out like the Store: its tile size across the page, the accessories by kind, then the prints. Pictured on the built game with demo 9.
+- **30a, each item on its own and enlarged:** `StoreThumbs` changed to draw only the item (no body, hair or swimwear), framed to fill about three quarters of the tile, each turned to show what it is. Rendered when the USB copy is done, then pictured in the Store and Inventory.
+
+### Still to do, in order
+1. The USB copy (running), then the Unity files in, compiled, and the proofs: lockstep, the online court as host and guest, the two-player court both ways, the D6 Exhibition proof again, the item pictures.
+2. Demo 9: built, the one-PC online test in two pages, the Store and Inventory pictured, installed with Rob's demo save guarded, the USB copy swapped after.
+3. Step 6 (the career on the new court; the full harness overnight, capped at 3 runs) and step 7 (the Steam package; no upload without Rob's yes).
