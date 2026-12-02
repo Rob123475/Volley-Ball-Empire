@@ -1822,3 +1822,28 @@ they are until Rob says.
 
 **Order:** 28d and 28e are small and belong in the next demo build with sections 25 and 26. 28b and 28c
 are steps 4 and 5 of section 27 and are built in that order.
+
+## 29. Rob's answers to the five questions at the top of the status file (Thu 3 Dec, 8:29 am)
+
+Rob read the five questions with the checker's recommendation beside each and said: "yes allk good".
+The answers he agreed to:
+
+1. **The Store's figures: keep them** as they are in `store-settings.json` ($2,000 and the Sunglasses
+   and Bangle to start; a win on Medium $250, a loss $30; the prices; the competition's pay). They stay
+   one settings file so he can change any of them later.
+2. **The competition's shape: yes.** Twelve teams, each plays the other eleven once, then the top two
+   play the final. The number of teams stays a setting.
+3. **Steam online: go ahead** with step 3's network code, on the free lobbies and relay only. Section
+   27's rule stands: if any ongoing cost appears, stop and tell Rob. The two-house test still needs his
+   yes before anything is uploaded to a private beta branch.
+4. **The leftover folder: delete it.** `C:\build\vbe-1.2-demo-2026-12-02\test-saves-run1` only. Before
+   deleting, check once more that Rob's demo save and the live save are where they should be and
+   unchanged; delete nothing else.
+5. **Speed: leave it as it is.** 16.3 to 16.8 ms a frame is accepted for now; Rob has not noticed lag.
+   Nothing seen is traded for speed. Put it on `POLISH-LATER.md` with the figures, for step 6 or after.
+
+Take these five off the "Questions for Rob" list at the top of the status file.
+
+**Then carry on in section 27's order.** If demo 8 is not installed yet, finish and install it (Rob's
+demo save guarded, the USB copy swapped after), and write its entry in the status file so Rob knows
+which demo to play. Then step 3, step 4 (28b), step 5 (28c), step 6, step 7.

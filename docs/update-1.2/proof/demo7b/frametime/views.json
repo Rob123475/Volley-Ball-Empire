@@ -1,0 +1,120 @@
+{
+  "app": "C:\\build\\vbe-1.2-demo-2026-12-02\\win-unpacked\\Beach Volleyball Empire 1.2 Demo.exe",
+  "screen": {
+    "w": 2560,
+    "h": 1440,
+    "dpr": 1,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "seconds": 80,
+  "runs": [
+    {
+      "venue": "africa_middle_east",
+      "view": 1,
+      "name": "Behind your baseline",
+      "shadows": 90,
+      "rallyFrames": 2691,
+      "median": 16.5,
+      "p95": 18.3
+    },
+    {
+      "venue": "africa_middle_east",
+      "view": 1,
+      "name": "Behind your baseline",
+      "shadows": 40,
+      "rallyFrames": 2005,
+      "median": 16.4,
+      "p95": 17.9
+    },
+    {
+      "venue": "oceania",
+      "view": 1,
+      "name": "Behind your baseline",
+      "shadows": 90,
+      "rallyFrames": 2211,
+      "median": 16.7,
+      "p95": 18.2
+    },
+    {
+      "venue": "oceania",
+      "view": 1,
+      "name": "Behind your baseline",
+      "shadows": 40,
+      "rallyFrames": 1999,
+      "median": 16.6,
+      "p95": 19.5
+    },
+    {
+      "venue": "north_america",
+      "view": 1,
+      "name": "Behind your baseline",
+      "shadows": 90,
+      "rallyFrames": 2296,
+      "median": 16.4,
+      "p95": 17.7
+    },
+    {
+      "venue": "north_america",
+      "view": 1,
+      "name": "Behind your baseline",
+      "shadows": 40,
+      "rallyFrames": 2612,
+      "median": 16.3,
+      "p95": 17.8
+    },
+    {
+      "venue": "south_america",
+      "view": 1,
+      "name": "Behind your baseline",
+      "shadows": 90,
+      "rallyFrames": 2585,
+      "median": 16.6,
+      "p95": 18
+    },
+    {
+      "venue": "south_america",
+      "view": 1,
+      "name": "Behind your baseline",
+      "shadows": 40,
+      "rallyFrames": 2822,
+      "median": 16.5,
+      "p95": 17.7
+    },
+    {
+      "venue": "europe",
+      "view": 1,
+      "name": "Behind your baseline",
+      "shadows": 90,
+      "rallyFrames": 2023,
+      "median": 16.6,
+      "p95": 18.4
+    },
+    {
+      "venue": "europe",
+      "view": 1,
+      "name": "Behind your baseline",
+      "shadows": 40,
+      "rallyFrames": 1725,
+      "median": 16.7,
+      "p95": 18.1
+    },
+    {
+      "venue": "asia",
+      "view": 1,
+      "name": "Behind your baseline",
+      "shadows": 90,
+      "rallyFrames": 1506,
+      "median": 16.8,
+      "p95": 18.7
+    },
+    {
+      "venue": "asia",
+      "view": 1,
+      "name": "Behind your baseline",
+      "shadows": 40,
+      "rallyFrames": 1844,
+      "median": 16.5,
+      "p95": 17.8
+    }
+  ]
+}

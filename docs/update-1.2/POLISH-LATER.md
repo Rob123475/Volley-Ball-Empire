@@ -16,3 +16,8 @@ fixed when found, not listed here.
 - 20b: the hands reach for the ball by a simple two-bone reach after the animation; extreme reaches (a dive, a stretch) can bend an elbow oddly: check in the close-ups and replays.
 - 15h: the setter's hands stop short of a high ball, and the spiker meets the ball below her raised arm (the clip's jump height): `proof/20b/15h-set.jpg`, `15h-hit.jpg`.
 - Demo 7: the TV look in a 1280 x 720 window drops 128 frames in 60 s past 33 ms (demo 6: 14); full screen at 2560 x 1440 view 1 holds 17.2 to 17.5 ms median, 95th under 20 ms in every venue (`proof/demo7/frametime/views.md`).
+
+## Speed (Rob, section 29 item 5, 3 Dec: "leave it as it is"; for step 6 or after)
+- Demo 7b, full screen at 2560 x 1440 on the RTX 5080, High, view 1, rally frames: 16.3 to 16.8 ms median in every venue (95th 17.7 to 18.7), about 3 ms over the 13.5 ms budget (`proof/demo7b/frametime/views.md`). The 90 m shadows cost about 0.1 ms and stay.
+- Demo 8 in a 1280 x 720 window, TV look: 55.9 frames a second, 17.6 ms median, 70 frames of 3,352 past 33 ms in 60 s.
+- The likeliest cost (11a, 29 Nov, not re-measured): about 500,000 vertices skinned on the CPU a frame (the band and the four players most of it) and 76 animators. Getting under 13.5 would trade something seen (a lighter band at a distance, fewer moving people in the crowd); Rob has not noticed lag, so nothing seen is traded.

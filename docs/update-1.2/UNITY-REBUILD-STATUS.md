@@ -2,11 +2,10 @@
 
 Brief: `docs/update-1.2/UNITY-REBUILD-BRIEF.md`. Plan: `docs/update-1.2/PLAYABLE-MATCH-PLAN.md`.
 
-## Questions for Rob (2 Dec, late). The building goes on meanwhile, in his order.
-1. **The Store's figures** (`STORE-PROPOSAL.md`; the table is under "Sections 25 to 28" at the end of this file): $2,000 and the Sunglasses and Bangle to start; a win on Medium $250, a loss $30; the Sun hat $900 down to the Bangle $200; the whole collection $10,300. Keep them, or change any? They are one settings file, no code.
-2. **The competition (28c):** twelve teams, each plays the other eleven once, then the top two play the final. Is that the shape?
-3. **Steam online costs nothing ongoing** (`ONLINE-STEAM-COST.md`, one page). Valve's pages state no fee for the lobbies or the relay, so step 3's network code is next; if anything on the page is not what you want, say so and it stops. The two-house test will need your yes to upload to a private beta branch.
-4. **A leftover folder from demo 7b's first install:** `C:\build\vbe-1.2-demo-2026-12-02\test-saves-run1` (599 MB: a copy of the live save and a first run's folder, from the run where the save guard's move fell short). It is not your demo save, which is back byte for byte. May it be deleted? Nothing deletes it until you say.
+## Questions for Rob
+None open. Rob answered the five of 2 Dec on 3 Dec, 8:29 am (PART-D section 29: "yes allk good"); what was done with each is under "Section 29" at the end of this file.
+
+**Which demo to play: demo 8** (`1.2.0-demo8`, installed 3 Dec, 1:47 am). It has the Store, the Inventory pill and an Exhibition's pay.
 
 ## Decisions made without Rob
 1. **Where the branches start.** The game repo's `update-1.2` starts from `update-1` at `da9bea65`. That is the same commit as `release-1.1.3`, the 1.1.3 squad-policy report. The Unity repo's `update-1.2` starts from `release-1.1.3` at `dd0a4875`. The 1.1.3 court was exported from that commit, and `feat-manual-controls` is already inside it.
@@ -2816,10 +2815,10 @@ The harness (`harness/boosts.mjs`, the Unity project's own `BoostClock.cs`, 20,0
 
 ## Sections 25 to 28 (Rob, 2 Dec): where it stands
 
-### At a glance (2 Dec, late)
-- **Done:** section 25 (demo 7b installed, 22f, the USB copy, the dig platform), section 26 (2 on, 10 rest, the recharge light), 28d (the indicator switches in flight), 28e (view 1 zooms back), step 2 of section 27 (the Store, opened and proved).
-- **In hand tonight:** 25d's frame-time reading (from 1 am, the installed demo 7b, both shadow reaches), then demo 8 (the Store, 25e, 28d, 28e), proved on its package, installed with Rob's demo save guarded, then the USB copy swapped.
-- **Left, in Rob's order:** step 3 (online with a mate: the Steam cost page first, before any network code), step 4 (two players on one PC, as 28b says), step 5 (the competition, as 28c says), step 6 (Unity into the career; the full harness runs there), step 7 (the Steam package; no upload without Rob's yes).
+### At a glance (3 Dec, morning)
+- **Done:** section 25 (demo 7b installed, 22f, the USB copy, 25d's speed reading, the dig platform), section 26 (2 on, 10 rest, the recharge light), 28d (the indicator switches in flight), 28e (view 1 zooms back), step 2 of section 27 (the Store, opened and proved), demo 8 (built, proved on its package, installed, Rob's demo save back byte for byte), section 29's five answers.
+- **In hand:** the USB copy after demo 8 (cut off overnight, resumed 3 Dec morning), then step 3's network code.
+- **Left, in Rob's order:** step 3 (online with a mate: network code next, the cost page is done), step 4 (two players on one PC, as 28b says), step 5 (the competition, as 28c says), step 6 (Unity into the career; the full harness runs there), step 7 (the Steam package; no upload without Rob's yes).
 
 ### 25a: demo 7b, built, installed and tested (2 Dec, evening)
 `1.2.0-demo7b` (22f and section 26 in it), from `C:\build\vbe-1.2-demo-2026-12-02\`. 25 checks pass (`proof/demo7/install`): its own folder, port and Uninstall entry; the real game's save, its Steam install and its Uninstall entries byte for byte unchanged; a played match from the copy of the live save to its end, its result and pay on the dashboard. **Rob's demo save ("ret") back byte for byte (342 files).**
@@ -2832,8 +2831,22 @@ Done before demo 7b. The set-up screen offers six accessories in three even rows
 ### 25c: the USB copy after demo 7b
 Done and checked, 2 Dec 22:30. With everything in the Unity repo committed (`a010b273`) and Unity closed: `D:\volleyball-unity-backup-2026-12-02-1838`, 22,912 files and 27.23 GB, the same as the source (none missing, none extra, none a different size); `git fsck` and `git lfs fsck` clean. Only the 1 Dec copy (`D:\volleyball-unity-backup-2026-12-01-1342`) was deleted; nothing else on the drive was touched.
 
-### 25d: speed (in hand)
-Runs from 1 am on the installed demo 7b: one frame time per venue, full screen at 2560 x 1440, view 1, the same match timed with the shadows at 90 m and at 40 m. The figures go here against demo 7's 17.2 to 17.5 ms and the 13.5 ms budget. The shadows' reach is not changed whatever it shows: if 90 m is what puts it over, it is Rob's choice.
+### 25d: speed, read from 1 am on 3 Dec
+The installed demo 7b, full screen at 2560 x 1440 on Rob's RTX 5080, High, view 1, 80 s a run, rally frames only. The same match was timed with the shadows at 90 m and at 40 m (`proof/demo7b/frametime/views.md`).
+
+| Venue | Shadows 90 m (median / 95th, ms) | Shadows 40 m (median / 95th, ms) | What the 90 m cost (median) |
+|---|---|---|---|
+| Africa & Middle East | 16.5 / 18.3 | 16.4 / 17.9 | +0.1 |
+| Oceania | 16.7 / 18.2 | 16.6 / 19.5 | +0.1 |
+| North America | 16.4 / 17.7 | 16.3 / 17.8 | +0.1 |
+| South America | 16.6 / 18.0 | 16.5 / 17.7 | +0.1 |
+| Europe | 16.6 / 18.4 | 16.7 / 18.1 | -0.1 |
+| Asia | 16.8 / 18.7 | 16.5 / 17.8 | +0.3 |
+
+- **Against demo 7's 17.2 to 17.5 ms:** a little better, 16.3 to 16.8 ms median in every venue.
+- **Against the 13.5 ms budget:** still over, by about 3 ms in every venue.
+- **The 90 m shadows are not what puts it over.** They cost about 0.1 ms a frame (0.3 at most, in Asia), and at the 95th percentile 90 m is sometimes the faster of the two, so the difference is within one run's noise. With the shadows at 40 m it would still be about 3 ms over. The reach stays at 90 m.
+- **Where the rest goes** was last measured at 11a (29 Nov): about 500,000 vertices skinned on the CPU each frame (WebGL has no GPU skinning; the band and the four players are most of it) and 76 animators. The in-editor breakdown for demo 7b has not run yet, so that is the likeliest cost, not a measured one. Bringing it to 13.5 would mean trading something seen (a lighter band at a distance, fewer moving people in the crowd); question 5 at the top asks Rob whether to.
 
 ### 25e: the dig platform
 **What was found:** at the contact the ball was close to her chest, and on most digs her forearms were not under it. Measured over a short match: 2 of 12 digs had both forearms under the ball, which was 0.21 m ahead of her shoulders on average and once behind them.
@@ -2929,9 +2942,25 @@ The page `docs/update-1.2/STORE-PROPOSAL.md` has each of section 23's questions 
 - The pages on the built game, `scripts/webgl-proof/store-27.mjs`: 8 of 8. Pictures in `proof/27/store/`.
 - An Exhibition played to its end in the court and paid, `scripts/webgl-proof/exhibition-pay-27.mjs`: runs on demo 8's package tonight.
 
-### 28c: the competition, Claude's proposal for the shape (Rob to confirm)
+### 28c: the competition's shape (Claude's proposal; Rob said yes on 3 Dec, section 29)
 Rob said "say 12 rounds down to a final".
 - **Twelve teams in a round robin:** each plays the other eleven once, eleven rounds, then the top two play the final. If he reaches the final, that is twelve matches.
 - **Why twelve:** an even number gives every team a match every round. Thirteen teams would mean a team sitting out each round. The number of teams is a setting, and the rounds follow from it.
 - **Prize money** is as in the table above; a competition at Medium, won half the time, pays about $2,400 before the final.
 - **In 2-player mode** (28b, separate teams) both people's teams are two of the twelve.
+
+### Demo 8: built, proved on its package, installed (3 Dec, 1:19 to 1:47 am)
+`1.2.0-demo8`, from Unity `ebd3393d` and the game's `807e4258`, in `C:\build\vbe-1.2-demo-2026-12-03\`. It has the Store and the Inventory pill, the Exhibition's pay, 25e's dig platform, 28d's switching under Off and 28e's view 1 zoom. The testing switch was checked off before packing.
+- **The Store on the package** (`store-27.mjs`): 8 of 8. No testing banner on the title screen; the Store and Inventory pills; $2,000 with the Sunglasses and the Bangle; the Sun hat bought for $900, leaving $1,100; the Inventory showing 3 of 29; the set-up screen offering only what he owns and saying what a game pays. Pictures: `proof/demo8/store/`.
+- **An Exhibition played to its end and paid** (`exhibition-pay-27.mjs`): 5 of 5. Person 1 on Hard lost, and the wallet went from $2,000 to $2,050, the settings file's $50 for a loss on Hard. The court's line says "Lost: $50 into your Store money ($2,050 now)". `proof/demo8/pay/`.
+- **The install** (`proof/demo8/install/`): 25 of 26. The demo has its own folder, port (4174) and Uninstall entry. The real game's save, the two old folders, its Steam install and its Uninstall entries are byte for byte unchanged. A match was played from the copy of the live save to its end, and its result and pay are on the dashboard. In the TV look in a 1280 x 720 window: 55.9 frames a second, 17.6 ms median.
+- **The one fail** is a set-up check, "the demo is not installed yet and has no folder". It fails because demo 7b's uninstaller leaves its empty program folder behind. It failed the same way at demo 5 and demo 7b (their "25 checks" were 25 of 26 too); nothing the demo does.
+- **Rob's demo save ("ret") back byte for byte** (342 files, the SHA-1 of each). The copy taken first: `C:\build\vbe-1.2-demo-2026-12-03-rob-demo-save`. Checked again on 3 Dec at 9 am: still 342 files, every one the same.
+- **The USB copy after demo 8:** the night's run deleted the 2 Dec copy (only that one) and began `D:\volleyball-unity-backup-2026-12-03-0149`, but the copy stopped part-way when the night's session ended. It was resumed into the same folder on 3 Dec in the morning; the result is under "Section 29" below.
+
+## Section 29 (Rob's five answers, 3 Dec, 8:29 am): what was done
+1. **The Store's figures:** kept as they are in `store-settings.json`. Nothing changed.
+2. **The competition:** twelve teams, each plays the other eleven once, then the top two in a final. Built that way in step 5; the number of teams stays a setting.
+3. **Steam online:** step 3's network code goes ahead on the free lobbies and relay only. If any ongoing cost appears it stops and Rob is told. No upload to a private beta branch without his yes.
+4. **The leftover folder: deleted** (3 Dec, 9 am), `C:\build\vbe-1.2-demo-2026-12-02\test-saves-run1` only. Checked first: Rob's demo save is 342 files, every one the same as the copy taken before demo 8's install; the live save is where it should be, last written 26 Nov, its SHA-1 `d9965b78...` the same as demo 8's install proof read. Nothing else in the folder was touched (demo 7b's installer, its `test-saves`, `win-unpacked` and `frametime-work` are still there).
+5. **Speed: left as it is.** On `POLISH-LATER.md` with the figures, for step 6 or after.

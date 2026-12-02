@@ -1,0 +1,48 @@
+
+
+DevTools listening on ws://127.0.0.1:9339/devtools/browser/7ea8863d-07b6-40f8-867a-0f60497c4ae0
+[steam] off in Beach Volleyball Empire 1.2 Demo
+[server] [static-debug] PUBLIC_DIR=C:\Users\rbonn\AppData\Local\Programs\Beach Volleyball Empire 1.2 Demo\resources\public staticDir=C:\Users\rbonn\AppData\Local\Programs\Beach Volleyball Empire 1.2 Demo\resources\public exists=true
+
+[server] {"level":30,"time":1796222393561,"pid":18764,"hostname":"Beast","tablesChecked":72,"columnsChecked":909,"msg":"schema check: save is up to date, 0 missing columns"}
+
+[server] [migrate] could not drop players.outfit_id: Failed to run the query 'ALTER TABLE players DROP COLUMN outfit_id'
+
+[server] [migrate] could not drop staff.team_id: Failed to run the query 'ALTER TABLE staff DROP COLUMN team_id'
+
+[server] {"level":30,"time":1796222393589,"pid":18764,"hostname":"Beast","starterDbPath":"C:\\Users\\rbonn\\AppData\\Roaming\\Beach Volleyball Empire 1.2 Demo\\starter-reference.db","msg":"reference data check: save is up to date, 0 rows missing, 0 rows stale"}
+{"level":30,"time":1796222393598,"pid":18764,"hostname":"Beast","rowsChanged":6,"byColumn":{"staff.specialty":2,"staff.special_trait":4},"msg":"stored Olympic text renamed to the Empire Nations Cup"}
+{"level":30,"time":1796222393619,"pid":18764,"hostname":"Beast","profiled":276,"msg":"players given a development profile or peak shift"}
+{"level":30,"time":1796222393633,"pid":18764,"hostname":"Beast","port":4174,"msg":"Server listening"}
+
+[server] {"level":30,"time":1796222393927,"pid":18764,"hostname":"Beast","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796222394028,"pid":18764,"hostname":"Beast","req":{"id":2,"method":"GET","url":"/"},"res":{"statusCode":200},"responseTime":8,"msg":"request completed"}
+
+[server] {"level":30,"time":1796222394048,"pid":18764,"hostname":"Beast","req":{"id":3,"method":"GET","url":"/assets/index-OCuFBBRP.css"},"res":{"statusCode":200},"responseTime":6,"msg":"request completed"}
+
+[server] {"level":30,"time":1796222394079,"pid":18764,"hostname":"Beast","req":{"id":4,"method":"GET","url":"/assets/index-ChdkvF8t.js"},"res":{"statusCode":200},"responseTime":37,"msg":"request completed"}
+
+[server] {"level":30,"time":1796222394165,"pid":18764,"hostname":"Beast","req":{"id":5,"method":"GET","url":"/"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796222394171,"pid":18764,"hostname":"Beast","req":{"id":6,"method":"GET","url":"/assets/index-ChdkvF8t.js"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796222394171,"pid":18764,"hostname":"Beast","req":{"id":7,"method":"GET","url":"/assets/index-OCuFBBRP.css"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796222394504,"pid":18764,"hostname":"Beast","req":{"id":8,"method":"GET","url":"/api/auth/user"},"res":{"statusCode":401},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796222394506,"pid":18764,"hostname":"Beast","req":{"id":9,"method":"GET","url":"/api/seasons/current"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796222394512,"pid":18764,"hostname":"Beast","req":{"id":10,"method":"GET","url":"/images/brand/bve-title-large.png"},"res":{"statusCode":200},"responseTime":6,"msg":"request completed"}
+
+[server] {"level":30,"time":1796222394524,"pid":18764,"hostname":"Beast","req":{"id":12,"method":"GET","url":"/api/profiles"},"res":{"statusCode":200},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796222394525,"pid":18764,"hostname":"Beast","req":{"id":13,"method":"GET","url":"/api/store/testing"},"res":{"statusCode":200},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796222394545,"pid":18764,"hostname":"Beast","req":{"id":11,"method":"GET","url":"/audio/music/beach-volleyball-empire.mp3"},"res":{"statusCode":206},"responseTime":27,"msg":"request completed"}
+
+[server] {"level":30,"time":1796222398249,"pid":18764,"hostname":"Beast","req":{"id":14,"method":"GET","url":"/api/profiles"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796222398268,"pid":18764,"hostname":"Beast","msg":"WAL checkpointed and database closed for shutdown"}
+
+[shutdown] server child exited, quitting

@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "label": "an Exhibition set up with person 1 on the home side",
+      "pass": true,
+      "detail": "200 {\"id\":\"5e964fe7-4ce9-41f7-83fd-95343c2c5382\"}"
+    },
+    {
+      "label": "the match starts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the court reports the result when the match ends",
+      "pass": true,
+      "detail": "[MatchReporter] exhibition paid: Lost: $50 into your Store money ($2,050 now).\n"
+    },
+    {
+      "label": "the wallet up by the settings file's figure (hard, a loss: $50)",
+      "pass": true,
+      "detail": "$2000 -> $2050"
+    },
+    {
+      "label": "and the line says so",
+      "pass": true,
+      "detail": "[MatchReporter] exhibition paid: Lost: $50 into your Store money ($2,050 now)."
+    }
+  ],
+  "shots": [
+    {
+      "name": "27-result-box-paid.png",
+      "why": "the result box, with what the game paid"
+    }
+  ]
+}
