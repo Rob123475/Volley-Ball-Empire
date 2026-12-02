@@ -130,7 +130,23 @@ export function InventoryPage() {
   useEffect(() => { if (data && !data.open) navigate("/"); }, [data, navigate]);
   if (!data || !data.open) return null;
   const mine = data.items.filter((i) => data.owned.some((o) => o.itemId === i.id));
-  const bySlot = mine.reduce<Record<string, StoreItem[]>>((m, i) => { (m[i.slot] ??= []).push(i); return m; }, {});
+  // 1.2 section 30b: laid out like the Store: tiles the Store's size running across the page, the accessories grouped by
+  // kind (in the Store's slot order), then the swimwear prints; each tile says its kind
+  const order = Object.keys(SLOT_LABEL);
+  const accessories = mine.filter((i) => i.slot !== "print").sort((x, y) => order.indexOf(x.slot) - order.indexOf(y.slot));
+  const prints = mine.filter((i) => i.slot === "print");
+  const tile = (i: StoreItem) => (
+    <Card key={i.id} className="flex flex-col overflow-hidden" data-testid={`inventory-${i.id}`}>
+      <div className="relative aspect-square bg-muted overflow-hidden">
+        <img src={i.picture} alt={i.name} className="w-full h-full object-cover" loading="lazy" />
+        {data.owned.find((o) => o.itemId === i.id)?.worn && <Badge className="absolute right-2 top-2">Worn</Badge>}
+      </div>
+      <CardContent className="flex flex-col gap-2 p-4">
+        <span className="font-semibold">{i.name}</span>
+        <Badge variant="secondary" className="w-fit">{SLOT_LABEL[i.slot] ?? i.slot}</Badge>
+      </CardContent>
+    </Card>
+  );
   return (
     <div className="space-y-6">
       {data.everythingOpen && <TestingNote />}
@@ -144,19 +160,14 @@ export function InventoryPage() {
           <Balance currency={data.currency} balance={data.balance} />
         </div>
       </div>
-      {Object.entries(bySlot).map(([slot, items]) => (
-        <div key={slot} className="space-y-2">
-          <h2 className="text-lg font-semibold">{SLOT_LABEL[slot] ?? slot}</h2>
-          <div className="grid gap-3 grid-cols-[repeat(auto-fill,minmax(140px,1fr))]">
-            {items.map((i) => (
-              <Card key={i.id} className="overflow-hidden" data-testid={`inventory-${i.id}`}>
-                <img src={i.picture} alt={i.name} className="aspect-square w-full object-cover" loading="lazy" />
-                <CardContent className="p-2 text-sm font-medium">{i.name}</CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
-      ))}
+      {accessories.length > 0 && <>
+        <h2 className="text-xl font-semibold">Accessories <span className="text-sm font-normal text-muted-foreground">{accessories.length} of {data.items.filter((i) => i.slot !== "print").length}</span></h2>
+        <div className="grid gap-4 grid-cols-[repeat(auto-fill,minmax(200px,1fr))]" data-testid="inventory-accessories">{accessories.map(tile)}</div>
+      </>}
+      <h2 className="text-xl font-semibold">Swimwear prints <span className="text-sm font-normal text-muted-foreground">{prints.length} of {data.items.filter((i) => i.slot === "print").length}</span></h2>
+      {prints.length > 0
+        ? <div className="grid gap-4 grid-cols-[repeat(auto-fill,minmax(200px,1fr))]" data-testid="inventory-prints">{prints.map(tile)}</div>
+        : <p className="text-sm text-muted-foreground">None yet. <button type="button" className="underline hover:text-foreground" onClick={() => navigate("/store")}>The Store has {data.items.filter((i) => i.slot === "print").length}.</button></p>}
     </div>
   );
 }

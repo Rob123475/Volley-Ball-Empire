@@ -1,0 +1,106 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "label": "the Exhibition set-up screen has the Competition button",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "28b: 'Two of us, same team' sets person 1 and person 2 on Home",
+      "pass": true,
+      "detail": "[\"0\",\"1\",\"-1\",\"-1\"]"
+    },
+    {
+      "label": "28b: 'Two of us, a team each' sets person 1 on Home and person 2 on Away",
+      "pass": true,
+      "detail": "[\"0\",\"-1\",\"1\",\"-1\"]"
+    },
+    {
+      "label": "the competition's set-up: the three ways to play",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "it says the Store money goes back to $2,000 and what was bought stays",
+      "pass": true,
+      "detail": "Your Store money goes back to $2,000; everything you have bought stays yours."
+    },
+    {
+      "label": "started: round 1 of 11",
+      "pass": true,
+      "detail": "Round 1 of 11. Medium."
+    },
+    {
+      "label": "the table has twelve teams",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "label": "his match waits with Play, and his squad of three shows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the Store money shows $2,000",
+      "pass": true,
+      "detail": "Store money: $2,000"
+    },
+    {
+      "label": "Play goes to the court with the game, as a played Exhibition from the competition",
+      "pass": true,
+      "detail": "/exhibition/competition -> /exhibition/court?exhibitionId=a84bedf0-5472-43fd-a193-6ab8a09f302e&played=1&comp=1"
+    },
+    {
+      "label": "the court's game is his match; its result pays $400 (a Medium win) with the court's line",
+      "pass": true,
+      "detail": "Round 1 won: $400 into your Store money ($2,400 now)."
+    },
+    {
+      "label": "back on the page: round 2, $2,400, round 1's results in",
+      "pass": true,
+      "detail": "Round 2 of 11. Medium."
+    },
+    {
+      "label": "'Rest her': the reserve starts",
+      "pass": true,
+      "detail": "Berlin Sand QueensTwo start, one is the reserve. A hurt starter's place goes to the reserve.Annika Bauer (84)Starts, plays nextRest herSophie Müller (83)Reserve"
+    },
+    {
+      "label": "a team each: two teams to set up",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "both people's squads, and both their matches in round 1 (or their one match if they meet)",
+      "pass": true,
+      "detail": "{\"squads\":2,\"plays\":2}"
+    }
+  ],
+  "shots": [
+    {
+      "name": "28b-who-plays.png",
+      "why": "the Exhibition set-up screen: who plays, one click each"
+    },
+    {
+      "name": "28c-set-up.png",
+      "why": "a new competition: who plays, the figures, the team"
+    },
+    {
+      "name": "28c-round-1.png",
+      "why": "round 1: his match, his squad, the table"
+    },
+    {
+      "name": "28c-round-2.png",
+      "why": "round 2: round 1's results, $400 paid, the reserve in"
+    },
+    {
+      "name": "28c-set-up-two.png",
+      "why": "two people, a team each"
+    },
+    {
+      "name": "28c-two-round-1.png",
+      "why": "two people: both squads and round 1's matches"
+    }
+  ]
+}
