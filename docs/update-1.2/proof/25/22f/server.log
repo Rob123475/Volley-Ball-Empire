@@ -1,0 +1,29 @@
+[static-debug] PUBLIC_DIR=C:\build\vbe-1.2-demo-2026-12-02\win-unpacked\resources\public staticDir=C:\build\vbe-1.2-demo-2026-12-02\win-unpacked\resources\public exists=true
+{"level":30,"time":1796195800067,"pid":50572,"hostname":"Beast","tablesChecked":72,"columnsChecked":909,"msg":"schema check: save is up to date, 0 missing columns"}
+{"level":30,"time":1796195800068,"pid":50572,"hostname":"Beast","starterDbPath":null,"reason":"STARTER_DB_PATH not set","msg":"reference data backfill skipped"}
+{"level":30,"time":1796195800075,"pid":50572,"hostname":"Beast","rowsChanged":6,"byColumn":{"staff.specialty":2,"staff.special_trait":4},"msg":"stored Olympic text renamed to the Empire Nations Cup"}
+{"level":30,"time":1796195800096,"pid":50572,"hostname":"Beast","profiled":276,"msg":"players given a development profile or peak shift"}
+{"level":30,"time":1796195800109,"pid":50572,"hostname":"Beast","port":4955,"msg":"Server listening"}
+{"level":30,"time":1796195800350,"pid":50572,"hostname":"Beast","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":9,"msg":"request completed"}
+{"level":30,"time":1796195800360,"pid":50572,"hostname":"Beast","req":{"id":2,"method":"POST","url":"/api/profiles"},"res":{"statusCode":201},"responseTime":5,"msg":"request completed"}
+{"level":30,"time":1796195800367,"pid":50572,"hostname":"Beast","req":{"id":3,"method":"POST","url":"/api/profiles/5b293e61-becf-46f9-9d4e-e551f150cf2e/select"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796195800370,"pid":50572,"hostname":"Beast","req":{"id":4,"method":"GET","url":"/api/club-templates"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796195800504,"pid":50572,"hostname":"Beast","req":{"id":5,"method":"POST","url":"/api/careers"},"res":{"statusCode":200},"responseTime":123,"msg":"request completed"}
+{"level":30,"time":1796195800514,"pid":50572,"hostname":"Beast","req":{"id":6,"method":"GET","url":"/api/day1-draft"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796195800533,"pid":50572,"hostname":"Beast","req":{"id":7,"method":"POST","url":"/api/contracts"},"res":{"statusCode":201},"responseTime":5,"msg":"request completed"}
+{"level":30,"time":1796195800537,"pid":50572,"hostname":"Beast","req":{"id":8,"method":"POST","url":"/api/contracts"},"res":{"statusCode":201},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796195800543,"pid":50572,"hostname":"Beast","req":{"id":9,"method":"POST","url":"/api/contracts"},"res":{"statusCode":201},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796195800912,"pid":50572,"hostname":"Beast","req":{"id":10,"method":"POST","url":"/api/day1-draft/finish"},"res":{"statusCode":200},"responseTime":359,"msg":"request completed"}
+{"level":30,"time":1796195801451,"pid":50572,"hostname":"Beast","req":{"id":11,"method":"GET","url":"/exhibition"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796195801462,"pid":50572,"hostname":"Beast","req":{"id":12,"method":"GET","url":"/assets/index-lcfC-uyJ.css"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796195801469,"pid":50572,"hostname":"Beast","req":{"id":13,"method":"GET","url":"/assets/index-CulcdTOx.js"},"res":{"statusCode":200},"responseTime":9,"msg":"request completed"}
+{"level":30,"time":1796195801768,"pid":50572,"hostname":"Beast","req":{"id":14,"method":"GET","url":"/api/exhibition/options"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796195801770,"pid":50572,"hostname":"Beast","req":{"id":15,"method":"GET","url":"/unity-build/StreamingAssets/commentary/TEAM.json"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796195801776,"pid":50572,"hostname":"Beast","req":{"id":16,"method":"GET","url":"/favicon.svg"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796195801790,"pid":50572,"hostname":"Beast","req":{"id":19,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_01_p2.webp"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796195801791,"pid":50572,"hostname":"Beast","req":{"id":21,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_02_p2.webp"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796195801791,"pid":50572,"hostname":"Beast","req":{"id":18,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_01_p1.webp"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+{"level":30,"time":1796195801792,"pid":50572,"hostname":"Beast","req":{"id":20,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_02_p1.webp"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796195801797,"pid":50572,"hostname":"Beast","req":{"id":17,"method":"GET","url":"/audio/music/beach-volleyball-empire.mp3"},"res":{"statusCode":206},"responseTime":22,"msg":"request completed"}
+{"level":30,"time":1796195801875,"pid":50572,"hostname":"Beast","req":{"id":22,"method":"GET","url":"/favicon.svg"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796195807961,"pid":50572,"hostname":"Beast","req":{"id":23,"method":"GET","url":"/api/exhibition/options"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}

@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "label": "four players on the set-up screen",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "label": "each player's accessories: Hat, Sunglasses, Bracelet, Earrings, Necklace, Leg piece, and no Shoes",
+      "pass": true,
+      "detail": "[\"hat\",\"sunglasses\",\"bracelet\",\"earrings\",\"necklace\",\"legpiece\"]"
+    },
+    {
+      "label": "two to a row, three even rows (window at least 640 px wide)",
+      "pass": true,
+      "detail": "1600 px wide; [594,594,638,638,682,682]"
+    },
+    {
+      "label": "the options the server sends: no shoes",
+      "pass": true,
+      "detail": "[\"hat\",\"sunglasses\",\"bracelet\",\"earrings\",\"necklace\",\"legpiece\"]"
+    }
+  ],
+  "shots": [
+    {
+      "name": "22f-exhibition-set-up.png",
+      "why": "the Exhibition set-up screen, the first team's players"
+    }
+  ]
+}

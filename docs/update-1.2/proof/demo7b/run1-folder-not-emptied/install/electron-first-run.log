@@ -1,0 +1,74 @@
+
+
+DevTools listening on ws://127.0.0.1:9339/devtools/browser/61957ea4-2cc7-4218-9308-245cb8ecf9e2
+[steam] off in Beach Volleyball Empire 1.2 Demo
+[server] [static-debug] PUBLIC_DIR=C:\Users\rbonn\AppData\Local\Programs\Beach Volleyball Empire 1.2 Demo\resources\public staticDir=C:\Users\rbonn\AppData\Local\Programs\Beach Volleyball Empire 1.2 Demo\resources\public exists=true
+
+[server] {"level":30,"time":1796195872614,"pid":28560,"hostname":"Beast","tablesChecked":72,"columnsChecked":909,"msg":"schema check: save is up to date, 0 missing columns"}
+
+[server] [migrate] could not drop players.outfit_id: Failed to run the query 'ALTER TABLE players DROP COLUMN outfit_id'
+
+[server] [migrate] could not drop staff.team_id: Failed to run the query 'ALTER TABLE staff DROP COLUMN team_id'
+
+[server] {"level":30,"time":1796195872683,"pid":28560,"hostname":"Beast","starterDbPath":"C:\\Users\\rbonn\\AppData\\Roaming\\Beach Volleyball Empire 1.2 Demo\\starter-reference.db","inserted":{},"updated":{"players":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,302,303,304,305,306]},"seededIntoCareers":{},"renamedStaff":[],"renamedYouth":[],"msg":"reference data backfilled from starter DB"}
+{"level":30,"time":1796195872704,"pid":28560,"hostname":"Beast","profiled":276,"msg":"players given a development profile or peak shift"}
+{"level":30,"time":1796195872717,"pid":28560,"hostname":"Beast","port":4174,"msg":"Server listening"}
+
+[server] {"level":30,"time":1796195872968,"pid":28560,"hostname":"Beast","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":12,"msg":"request completed"}
+
+[51040:1202/181753.023:ERROR:entry_impl.cc(1029)] No file for 80000047
+[51040:1202/181753.023:ERROR:entry_impl.cc(1029)] No file for 80000045
+[51040:1202/181753.024:ERROR:entry_impl.cc(1029)] No file for 80000043
+[51040:1202/181753.024:ERROR:entry_impl.cc(1029)] No file for 80000041
+[51040:1202/181753.025:ERROR:entry_impl.cc(1029)] No file for 8000003f
+[51040:1202/181753.025:ERROR:entry_impl.cc(1029)] No file for 8000003d
+[51040:1202/181753.025:ERROR:entry_impl.cc(1029)] No file for 8000003b
+[51040:1202/181753.026:ERROR:entry_impl.cc(1029)] No file for 80000039
+[51040:1202/181753.026:ERROR:entry_impl.cc(1029)] No file for 80000037
+[51040:1202/181753.026:ERROR:entry_impl.cc(1029)] No file for 80000035
+[51040:1202/181753.027:ERROR:entry_impl.cc(1029)] No file for 80000033
+[51040:1202/181753.027:ERROR:entry_impl.cc(1029)] No file for 80000031
+[51040:1202/181753.027:ERROR:entry_impl.cc(1029)] No file for 8000002f
+[51040:1202/181753.027:ERROR:entry_impl.cc(1029)] No file for 8000002e
+[51040:1202/181753.028:ERROR:entry_impl.cc(1029)] No file for 8000002c
+[51040:1202/181753.028:ERROR:entry_impl.cc(1029)] No file for 8000002a
+[51040:1202/181753.028:ERROR:entry_impl.cc(1029)] No file for 80000028
+[51040:1202/181753.028:ERROR:entry_impl.cc(1029)] No file for 80000027
+[51040:1202/181753.028:ERROR:entry_impl.cc(1029)] No file for 80000025
+[51040:1202/181753.029:ERROR:entry_impl.cc(1029)] No file for 80000023
+[51040:1202/181753.029:ERROR:entry_impl.cc(1029)] No file for 80000022
+[51040:1202/181753.030:ERROR:entry_impl.cc(1029)] No file for 80000020
+[51040:1202/181753.030:ERROR:entry_impl.cc(1029)] No file for 8000001f
+[51040:1202/181753.030:ERROR:entry_impl.cc(1029)] No file for 8000001e
+[51040:1202/181753.031:ERROR:entry_impl.cc(1029)] No file for 8000001d
+[server] {"level":30,"time":1796195873037,"pid":28560,"hostname":"Beast","req":{"id":2,"method":"GET","url":"/"},"res":{"statusCode":200},"responseTime":7,"msg":"request completed"}
+
+[server] {"level":30,"time":1796195873056,"pid":28560,"hostname":"Beast","req":{"id":4,"method":"GET","url":"/assets/index-lcfC-uyJ.css"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796195873086,"pid":28560,"hostname":"Beast","req":{"id":3,"method":"GET","url":"/assets/index-CulcdTOx.js"},"res":{"statusCode":200},"responseTime":36,"msg":"request completed"}
+
+[server] {"level":30,"time":1796195873104,"pid":28560,"hostname":"Beast","req":{"id":5,"method":"GET","url":"/"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796195873112,"pid":28560,"hostname":"Beast","req":{"id":6,"method":"GET","url":"/assets/index-CulcdTOx.js"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796195873113,"pid":28560,"hostname":"Beast","req":{"id":7,"method":"GET","url":"/assets/index-lcfC-uyJ.css"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796195873570,"pid":28560,"hostname":"Beast","req":{"id":8,"method":"GET","url":"/api/auth/user"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796195873573,"pid":28560,"hostname":"Beast","req":{"id":9,"method":"GET","url":"/api/seasons/current"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796195873578,"pid":28560,"hostname":"Beast","req":{"id":10,"method":"GET","url":"/images/brand/bve-title-large.png"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796195873622,"pid":28560,"hostname":"Beast","req":{"id":11,"method":"GET","url":"/audio/music/beach-volleyball-empire.mp3"},"res":{"statusCode":206},"responseTime":5,"msg":"request aborted"}
+
+[server] {"level":30,"time":1796195873624,"pid":28560,"hostname":"Beast","req":{"id":13,"method":"GET","url":"/api/team"},"res":{"statusCode":404},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796195873629,"pid":28560,"hostname":"Beast","req":{"id":14,"method":"GET","url":"/api/job-market"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796195873633,"pid":28560,"hostname":"Beast","req":{"id":12,"method":"GET","url":"/audio/music/beach-volleyball-empire.mp3"},"res":{"statusCode":206},"responseTime":10,"msg":"request completed"}
+
+[server] {"level":30,"time":1796195907889,"pid":28560,"hostname":"Beast","req":{"id":15,"method":"GET","url":"/api/profiles"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796195907899,"pid":28560,"hostname":"Beast","msg":"WAL checkpointed and database closed for shutdown"}
+
+[shutdown] server child exited, quitting

@@ -51,7 +51,13 @@ if (mode === "aside") {
   if (bad.length) throw new Error(`the copy differs in ${bad.length} files: ${bad.slice(0, 5).join(", ")}`);
   const bytes = Object.values(before).reduce((a, f) => a + f.size, 0);
   fs.writeFileSync(path.join(outDir, "save-before.json"), JSON.stringify({ folder: DEMO_DIR, backup, files: Object.keys(before).length, bytes, fingerprint: before }, null, 2));
-  fs.rmSync(DEMO_DIR, { recursive: true, force: true });
+  // 25a (2 Dec): a removal once left 191 of 342 files behind without an error, and the install test's "first run"
+  // then opened them. Retried, and the folder must be gone before the test may start.
+  for (let i = 0; i < 5 && fs.existsSync(DEMO_DIR); i++) {
+    try { fs.rmSync(DEMO_DIR, { recursive: true, force: true, maxRetries: 5, retryDelay: 500 }); } catch (e) { console.error(`removal try ${i + 1}: ${e.message}`); }
+    if (fs.existsSync(DEMO_DIR)) spawnSync("powershell", ["-NoProfile", "-Command", `Start-Sleep 2; Remove-Item -LiteralPath '${DEMO_DIR}' -Recurse -Force -ErrorAction SilentlyContinue`]);
+  }
+  if (fs.existsSync(DEMO_DIR)) throw new Error(`the demo's folder could not be removed (${DEMO_DIR}); Rob's copy is safe at ${backup}: stop`);
   console.log(`aside: ${Object.keys(before).length} files, ${(bytes / 1048576).toFixed(1)} MB copied to ${backup}, every SHA-1 matched; the demo's folder removed`);
 } else {
   const before = JSON.parse(fs.readFileSync(path.join(outDir, "save-before.json"), "utf8")).fingerprint;

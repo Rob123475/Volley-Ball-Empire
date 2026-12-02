@@ -1,0 +1,52 @@
+
+
+DevTools listening on ws://127.0.0.1:9339/devtools/browser/476caa63-8a7a-43b8-9ce5-44e7146d0a45
+[steam] off in Beach Volleyball Empire 1.2 Demo
+[server] [static-debug] PUBLIC_DIR=C:\Users\rbonn\AppData\Local\Programs\Beach Volleyball Empire 1.2 Demo\resources\public staticDir=C:\Users\rbonn\AppData\Local\Programs\Beach Volleyball Empire 1.2 Demo\resources\public exists=true
+
+[server] {"level":30,"time":1796196538828,"pid":48248,"hostname":"Beast","tablesChecked":72,"columnsChecked":909,"msg":"schema check: save is up to date, 0 missing columns"}
+
+[server] [migrate] could not drop players.outfit_id: Failed to run the query 'ALTER TABLE players DROP COLUMN outfit_id'
+
+[server] [migrate] could not drop staff.team_id: Failed to run the query 'ALTER TABLE staff DROP COLUMN team_id'
+
+[server] {"level":30,"time":1796196538852,"pid":48248,"hostname":"Beast","starterDbPath":"C:\\Users\\rbonn\\AppData\\Roaming\\Beach Volleyball Empire 1.2 Demo\\starter-reference.db","msg":"reference data check: save is up to date, 0 rows missing, 0 rows stale"}
+{"level":30,"time":1796196538861,"pid":48248,"hostname":"Beast","rowsChanged":6,"byColumn":{"staff.specialty":2,"staff.special_trait":4},"msg":"stored Olympic text renamed to the Empire Nations Cup"}
+{"level":30,"time":1796196538876,"pid":48248,"hostname":"Beast","profiled":276,"msg":"players given a development profile or peak shift"}
+{"level":30,"time":1796196538887,"pid":48248,"hostname":"Beast","port":4174,"msg":"Server listening"}
+
+[server] {"level":30,"time":1796196539167,"pid":48248,"hostname":"Beast","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796196539261,"pid":48248,"hostname":"Beast","req":{"id":2,"method":"GET","url":"/"},"res":{"statusCode":200},"responseTime":6,"msg":"request completed"}
+
+[server] {"level":30,"time":1796196539274,"pid":48248,"hostname":"Beast","req":{"id":3,"method":"GET","url":"/assets/index-lcfC-uyJ.css"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796196539314,"pid":48248,"hostname":"Beast","req":{"id":4,"method":"GET","url":"/assets/index-CulcdTOx.js"},"res":{"statusCode":200},"responseTime":44,"msg":"request completed"}
+
+[server] {"level":30,"time":1796196539552,"pid":48248,"hostname":"Beast","req":{"id":5,"method":"GET","url":"/"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796196539559,"pid":48248,"hostname":"Beast","req":{"id":6,"method":"GET","url":"/api/auth/user"},"res":{"statusCode":401},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796196539561,"pid":48248,"hostname":"Beast","req":{"id":7,"method":"GET","url":"/api/seasons/current"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796196539563,"pid":48248,"hostname":"Beast","req":{"id":8,"method":"GET","url":"/images/brand/bve-title-large.png"},"res":{"statusCode":null},"responseTime":1,"msg":"request aborted"}
+
+[server] {"level":30,"time":1796196539564,"pid":48248,"hostname":"Beast","req":{"id":9,"method":"GET","url":"/assets/index-CulcdTOx.js"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796196539564,"pid":48248,"hostname":"Beast","req":{"id":10,"method":"GET","url":"/assets/index-lcfC-uyJ.css"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796196539593,"pid":48248,"hostname":"Beast","req":{"id":11,"method":"GET","url":"/api/auth/user"},"res":{"statusCode":401},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796196539594,"pid":48248,"hostname":"Beast","req":{"id":12,"method":"GET","url":"/api/seasons/current"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796196539598,"pid":48248,"hostname":"Beast","req":{"id":13,"method":"GET","url":"/images/brand/bve-title-large.png"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796196539611,"pid":48248,"hostname":"Beast","req":{"id":15,"method":"GET","url":"/api/profiles"},"res":{"statusCode":200},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796196539625,"pid":48248,"hostname":"Beast","req":{"id":14,"method":"GET","url":"/audio/music/beach-volleyball-empire.mp3"},"res":{"statusCode":206},"responseTime":21,"msg":"request completed"}
+
+[server] {"level":30,"time":1796196543653,"pid":48248,"hostname":"Beast","req":{"id":16,"method":"GET","url":"/api/profiles"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796196543668,"pid":48248,"hostname":"Beast","msg":"WAL checkpointed and database closed for shutdown"}
+
+[shutdown] server child exited, quitting

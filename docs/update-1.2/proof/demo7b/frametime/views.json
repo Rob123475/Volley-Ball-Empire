@@ -1,0 +1,57 @@
+{
+  "app": "C:\\build\\vbe-1.2-demo-2026-12-01\\win-unpacked\\Beach Volleyball Empire 1.2 Demo.exe",
+  "screen": {
+    "w": 2560,
+    "h": 1440,
+    "dpr": 1,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "seconds": 40,
+  "runs": [
+    {
+      "venue": "oceania",
+      "view": 1,
+      "name": "Behind your baseline",
+      "rallyFrames": 791,
+      "median": 17.8,
+      "p95": 20
+    },
+    {
+      "venue": "north_america",
+      "view": 1,
+      "name": "Behind your baseline",
+      "rallyFrames": 1394,
+      "median": 16.1,
+      "p95": 18
+    },
+    {
+      "venue": "south_america",
+      "view": 1,
+      "name": "Behind your baseline",
+      "rallyFrames": 1242,
+      "median": 16.2,
+      "p95": 18.9
+    },
+    {
+      "venue": "europe",
+      "view": 1,
+      "name": "Behind your baseline",
+      "rallyFrames": 966,
+      "median": 16.4,
+      "p95": 18.5
+    },
+    {
+      "venue": "asia",
+      "view": 1,
+      "name": "Behind your baseline",
+      "rallyFrames": 957,
+      "median": 16.3,
+      "p95": 19
+    },
+    {
+      "venue": "africa_middle_east",
+      "view": 1,
+      "error": "the match never started"
+    }
+  ]
+}
