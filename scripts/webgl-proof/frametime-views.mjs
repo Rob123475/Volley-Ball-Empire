@@ -37,10 +37,16 @@ await js(`localStorage.setItem("vbe-graphics-quality", "high")`);
 const runs = [];
 for (const venue of VENUES) for (const view of VIEWS) {
   await js(`localStorage.setItem("vbe-court-camera", ${JSON.stringify(JSON.stringify({ played: { look: "game", view }, watched: { look: "game", view } }))})`);
-  const made = await app.exhibition(venue, "midday");
-  const from = Date.now();
-  await go(`/exhibition/court?exhibitionId=${made.data.id}`, 500);
-  if (!(await waitFor(/match starts/, 300000, from))) { runs.push({ venue, view, error: "the match never started" }); continue; }
+  // 25d (2 Dec): on 2 Dec at 1 am the sixth match (africa_middle_east) never started; one more try from the home page
+  let from = 0, started = false;
+  for (let attempt = 1; attempt <= 2 && !started; attempt++) {
+    if (attempt > 1) { console.error(`${venue} view ${view}: the match did not start; trying once more`); await go("/", 3000); }
+    const made = await app.exhibition(venue, "midday");
+    from = Date.now();
+    await go(`/exhibition/court?exhibitionId=${made.data.id}`, 500);
+    started = await waitFor(/match starts/, 300000, from);
+  }
+  if (!started) { runs.push({ venue, view, error: "the match never started (two tries)" }); continue; }
   await sleep(14000);   // the walk-on and the first serve
   await js(`(() => { const w = document.querySelector("iframe").contentWindow; const S = w.__s = { rows: [], t: null, k: 0 };
     const raf = w.__raf || (w.__raf = w.requestAnimationFrame.bind(w));

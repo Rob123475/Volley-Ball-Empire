@@ -6,10 +6,12 @@
 // with its own diagnostic if it fails.
 const verifyUnityBrotli = require("./verify-unity-brotli.cjs");
 const verifyNativeAbi = require("./verify-native-abi.cjs");
+const verifyStoreTesting = require("./verify-store-testing.cjs");
 
 async function beforePack(context) {
   await verifyUnityBrotli(context);
   await verifyNativeAbi(context);
+  await verifyStoreTesting(context);   // 1.2 section 27 step 2: never ship the Store's testing switch on
 }
 
 module.exports = beforePack;

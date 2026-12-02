@@ -25,6 +25,7 @@ import {
   Shield,
   Award,
   ShoppingBag,
+  Package,
 } from "lucide-react";
 import { useStore } from "@/pages/store";
 import { useNationalCoach } from "@/components/national-coach";
@@ -133,6 +134,8 @@ const NAV_GROUPS: NavGroup[] = [
   { id: "career",   label: "Career",   icon: FolderOpen, href: "/career"   },
   // 1.2 D4: shown only while the store is open (data/store-settings.json).
   { id: "store",    label: "Store",    icon: ShoppingBag, href: "/store"   },
+  // 1.2 28c (Rob: "an inventory pill showing what weve bought"): with the store.
+  { id: "inventory", label: "Inventory", icon: Package,   href: "/inventory" },
   // Update 1, overnight part 8: the gear.
   { id: "settings", label: "Settings", icon: SettingsIcon, href: "/settings" },
 ];
@@ -209,7 +212,7 @@ export function Sidebar() {
             const isOpen = openGroups.has(group.id);
 
             // ── Direct link (Dashboard) ──
-            if (group.id === "store" && !storeOpen) return null;
+            if ((group.id === "store" || group.id === "inventory") && !storeOpen) return null;
             if (group.href) {
               return (
                 <Link

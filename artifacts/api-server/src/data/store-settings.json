@@ -1,9 +1,40 @@
 {
-  "_about": "1.2 D4: the Store's switch and its wallet's numbers (Rob, 23 Nov). Change these, rebuild, no code. 'open': false ships the store closed: no Store pill in the side menu and nothing can be bought. The wallet is the profile's own and never touches a career's money.",
-  "open": false,
-  "currency": "coins",
-  "startingBalance": 1000,
-  "winReward": 100,
-  "lossPenalty": 25,
-  "income": { "amount": 20, "everyHours": 24 }
+  "_about": "1.2: the Store's switch and every one of its numbers (D4, Rob 23 Nov; section 27 step 2 and 28c, 2 Dec: docs/update-1.2/STORE-PROPOSAL.md). Change these, rebuild, no code. The wallet is the profile's own and never touches a career's money.",
+  "open": true,
+  "_everythingOpen": "For testing only: every item his, nothing charged, and the title screen says TEST: EVERYTHING OPEN. It never ships on: the demo and Steam package builds stop with an error while it is true.",
+  "everythingOpen": false,
+  "currency": "$",
+  "startingBalance": 2000,
+  "_freeAtStart": "Given when a profile's wallet is first opened (section 23 question 1).",
+  "freeAtStart": ["sunglasses", "bangle"],
+  "_prices": "Dollars. 'print' is each of the 20 swimwear prints. An item with no price here is not sold (the shoes, since 22f).",
+  "prices": {
+    "sun-hat": 900,
+    "chain-necklace": 600,
+    "pendant": 500,
+    "earrings": 400,
+    "charm-bracelet": 350,
+    "thigh-chain": 300,
+    "anklet": 250,
+    "sunglasses": 300,
+    "bangle": 200,
+    "print": 350
+  },
+  "_exhibitionPay": "A one-off Exhibition with a person playing in it, paid once when it ends (a match left early pays nothing; the AI playing itself pays nothing).",
+  "exhibitionPay": {
+    "easy": { "win": 150, "loss": 20 },
+    "medium": { "win": 250, "loss": 30 },
+    "hard": { "win": 400, "loss": 50 }
+  },
+  "_competition": "Section 27 step 5 (the Exhibition competition): used when it is built. A round's pay on Medium, times the difficulty's factor; the final's prizes; cash goes back to startingBalance when a new competition starts (28c).",
+  "competition": {
+    "roundPay": { "win": 400, "loss": 40 },
+    "difficultyFactor": { "easy": 0.6, "medium": 1, "hard": 1.6 },
+    "champion": 2500,
+    "runnerUp": 750,
+    "resetCashAtStart": true
+  },
+  "_old": "D4's hooks for online play, switched off for now (section 27 step 2): money taken for a loss and a daily income.",
+  "lossPenalty": 0,
+  "income": { "amount": 0, "everyHours": 24 }
 }

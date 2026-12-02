@@ -187,7 +187,9 @@ export const COURT_ASSISTS_KEY = "vbe-court-assists";
 export const ASSIST_PRESETS: Record<AssistPreset, CourtAssists> = {
   full: { positioning: true, switching: true, passAim: true, spikeRunUp: true, timing: true, serve: true },
   some: { positioning: true, switching: true, passAim: true, spikeRunUp: false, timing: false, serve: false },
-  off: { positioning: false, switching: false, passAim: false, spikeRunUp: false, timing: false, serve: false },
+  // 28d (Rob, 2 Dec): Off gives no help with the touches, but control still passes to whichever of his pair plays the
+  // next ball, while the ball is in flight ("we just need our player indicator to switch when ball is in flight").
+  off: { positioning: false, switching: true, passAim: false, spikeRunUp: false, timing: false, serve: false },
 };
 export const ASSISTS: ReadonlyArray<{ key: keyof CourtAssists; label: string; what: string }> = [
   { key: "positioning", label: "Positioning", what: "The player you control runs to where the ball will come down by herself; you can still steer her." },
@@ -204,6 +206,8 @@ export function readCourtAssists(): CourtAssists {
     if (!parsed) return { ...ASSIST_PRESETS.full };
     const a = { ...ASSIST_PRESETS.full };
     for (const k of Object.keys(a) as Array<keyof CourtAssists>) if (typeof parsed[k] === "boolean") a[k] = parsed[k] as boolean;
+    // 28d: every aid off was the Off preset before 2 Dec; it is now Off with Player switching on
+    if (ASSISTS.every(({ key }) => !a[key])) return { ...ASSIST_PRESETS.off };
     return a;
   } catch { return { ...ASSIST_PRESETS.full }; }
 }

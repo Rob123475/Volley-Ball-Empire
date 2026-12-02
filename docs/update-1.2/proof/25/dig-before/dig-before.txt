@@ -1,0 +1,54 @@
+=== 1.2 A3 PLAYED MATCH PROOF (V19, no api-server; difficulty easy; seed 20261125) ===
+  played match running after 11.8 s; you control Player_A1
+  CHECK Dig fires from the keyboard (J) and the gamepad (A): PASS  keyboard 1, gamepad 1
+  CHECK Set fires from the keyboard (K) and the gamepad (X): PASS  keyboard 1, gamepad 1
+  CHECK Soft fires from the keyboard (I) and the gamepad (RightShoulder): PASS  keyboard 1, gamepad 1
+  CHECK Dive fires from the keyboard (Space) and the gamepad (Circle): PASS  keyboard 1, gamepad 1
+  CHECK Switch fires from the keyboard (Q) and the gamepad (LeftShoulder): PASS  keyboard 1, gamepad 1
+  CHECK Cheer fires from the keyboard (C) and the gamepad (D-pad up): PASS  keyboard 1, gamepad 1
+  CHECK Move fires from WASD and the left stick: PASS  keyboard frames 175, gamepad frames 173
+  CHECK Settings still fires from H and DpadDown (ManualControl), and leaves the match in Manual, unpaused: PASS  keyboard 1, gamepad 1, mode Manual, paused False
+  CHECK Pause still fires from Escape and Start (ManualControl), and leaves the match in Manual, unpaused: PASS  keyboard 1, gamepad 1, mode Manual, paused False
+  CHECK Toggle still fires from Tab and Select (ManualControl), and leaves the match in Manual, unpaused: PASS  keyboard 1, gamepad 1, mode Manual, paused False
+  device checks done after 4.9 s; the autopilot takes the seat
+  picture: C:/Users/rbonn/Documents/Volley-Ball-Empire/docs/update-1.2/proof\25/dig-before\a3-serve-meter.png
+  15h close-up: C:/Users/rbonn/Documents/Volley-Ball-Empire/docs/update-1.2/proof\25/dig-before\15h-serve-hold.png; her left hand at the shot (49.06, 1.10, 11.63), the ball (49.08, 1.28, 11.66), frame 23790
+  25e dig 1 (Player_B2): ball 0.87 m up, 0.08 m ahead of her shoulders, 0.15 m ahead of her chest bone; left forearm nearest at 0.45 of the way to the wrist, gap 0.036 m, 0.104 m below the centre; right 0.27, -0.011 m, 0.060 m; UNDER the ball
+  15h close-up: C:/Users/rbonn/Documents/Volley-Ball-Empire/docs/update-1.2/proof\25/dig-before\15h-dig.png; her left hand at the shot (47.60, 0.73, 24.43), the ball (47.55, 0.87, 24.31), frame 26088
+  15h close-up: C:/Users/rbonn/Documents/Volley-Ball-Empire/docs/update-1.2/proof\25/dig-before\25e-dig-side.png; her left hand at the shot (47.60, 0.73, 24.43), the ball (47.55, 0.87, 24.31), frame 26088
+  25e dig 2 (Player_B2): ball 2.34 m up, 0.28 m ahead of her shoulders, 0.34 m ahead of her chest bone; left forearm nearest at 0.00 of the way to the wrist, gap 1.345 m, 1.434 m below the centre; right 0.00, 1.282 m, 1.379 m; NOT under the ball
+  15h close-up: C:/Users/rbonn/Documents/Volley-Ball-Empire/docs/update-1.2/proof\25/dig-before\15h-set.png; her left hand at the shot (47.54, 1.52, 22.14), the ball (47.48, 1.65, 21.98), frame 27156
+  15h close-up: C:/Users/rbonn/Documents/Volley-Ball-Empire/docs/update-1.2/proof\25/dig-before\15h-hit.png; her left hand at the shot (47.96, 2.38, 20.96), the ball (48.15, 2.06, 20.73), frame 28026
+  25e dig 3 (Player_A2): ball 0.82 m up, 0.04 m ahead of her shoulders, 0.12 m ahead of her chest bone; left forearm nearest at 0.31 of the way to the wrist, gap -0.003 m, 0.028 m below the centre; right 0.20, -0.068 m, 0.000 m; NOT under the ball
+  picture: C:/Users/rbonn/Documents/Volley-Ball-Empire/docs/update-1.2/proof\25/dig-before\a3-spike-meter.png
+  25e dig 4 (Player_B2): ball 0.85 m up, 0.19 m ahead of her shoulders, 0.27 m ahead of her chest bone; left forearm nearest at 0.55 of the way to the wrist, gap 0.054 m, 0.102 m below the centre; right 0.19, -0.073 m, 0.012 m; NOT under the ball
+  picture: C:/Users/rbonn/Documents/Volley-Ball-Empire/docs/update-1.2/proof\25/dig-before\a3-ring-incoming.png
+  25e dig 5 (Player_A1): ball 0.58 m up, 0.55 m ahead of her shoulders, 0.54 m ahead of her chest bone; left forearm nearest at 1.00 of the way to the wrist, gap 0.366 m, -0.237 m below the centre; right 1.00, 0.258 m, -0.183 m; NOT under the ball
+  25e dig 6 (Player_B1): ball 0.24 m up, 0.71 m ahead of her shoulders, 0.75 m ahead of her chest bone; left forearm nearest at 1.00 of the way to the wrist, gap 0.699 m, -0.550 m below the centre; right 1.00, 0.617 m, -0.527 m; NOT under the ball
+  25e dig 7 (Player_A1): ball 0.87 m up, 0.08 m ahead of her shoulders, 0.10 m ahead of her chest bone; left forearm nearest at 1.00 of the way to the wrist, gap 0.019 m, -0.053 m below the centre; right 1.00, 0.010 m, -0.046 m; NOT under the ball
+  25e dig 8 (Player_B2): ball 0.62 m up, 0.29 m ahead of her shoulders, 0.38 m ahead of her chest bone; left forearm nearest at 1.00 of the way to the wrist, gap 0.095 m, -0.106 m below the centre; right 1.00, 0.173 m, -0.167 m; NOT under the ball
+  25e dig 9 (Player_A2): ball 0.83 m up, 0.00 m ahead of her shoulders, 0.09 m ahead of her chest bone; left forearm nearest at 0.19 of the way to the wrist, gap -0.079 m, 0.020 m below the centre; right 0.22, -0.048 m, 0.013 m; NOT under the ball
+  25e dig 10 (Player_B1): ball 0.86 m up, 0.31 m ahead of her shoulders, 0.38 m ahead of her chest bone; left forearm nearest at 0.70 of the way to the wrist, gap 0.071 m, 0.067 m below the centre; right 1.00, 0.070 m, 0.047 m; NOT under the ball
+  25e dig 11 (Player_A1): ball 0.87 m up, -0.03 m ahead of her shoulders, 0.03 m ahead of her chest bone; left forearm nearest at 0.33 of the way to the wrist, gap 0.005 m, 0.107 m below the centre; right 0.33, 0.005 m, 0.101 m; UNDER the ball
+  25e dig 12 (Player_B1): ball 0.82 m up, 0.06 m ahead of her shoulders, 0.14 m ahead of her chest bone; left forearm nearest at 0.24 of the way to the wrist, gap -0.033 m, 0.049 m below the centre; right 0.20, -0.070 m, 0.027 m; NOT under the ball
+  a first-time player (no stick, presses sd 150 ms off, no serve tap), assists Full (positioning on, switching on, pass aim on, spike run-up on, timing window on, serve on), Easy
+  22a item 2: spikes (all four players) 10; the full move (a whole clip, her swing within 0.15 s of the contact, in the air) 10; blended clips 0, swing off the contact 0, on the ground 0
+  22d item 12: Dig: press to moving 0.00 s (median of 11); press to the contact 0.16 s (median of 11); press to her clip at the ball 0.15 s (median of 11); her clip at the ball after the contact by 0.00 s (median of 11)
+  22d item 12: Set: press to moving 0.00 s (median of 11); press to the contact 0.12 s (median of 11); press to her clip at the ball 0.13 s (median of 11); her clip at the ball after the contact by 0.00 s (median of 11)
+  22d item 12: Spike: press to moving 0.00 s (median of 10); press to the contact 0.49 s (median of 10); press to her clip at the ball 0.43 s (median of 10); her clip at the ball after the contact by -0.05 s (median of 10)
+  22d item 11: team A (his): first touches 5, followed by her partner's touch (the set) 5
+  22d item 11: team B: first touches 6, followed by her partner's touch (the set) 6
+  points: 6 played, 4 won; ways: Kill 5, Ace 1
+  touches a rally: mean 5.5; rallies of 3 or more touches 5 of 6
+  his Serves: 5: Good 5; mean quality 0.67
+  his Digs: 5: Perfect 5; mean quality 0.80
+  his Sets: 5: Perfect 5; mean quality 0.79
+  his Spikes: 5: Perfect 4, Good 1; mean quality 0.77
+  15c: his Perfect digs: 5, landing 0.42 m from the setter's spot on average (0 shanked)
+  15b: frames with the ball coming to the player he has and her more than 1 m from where she plays it: 6536; standing still in 0
+  CHECK 15b: the player he has never stands still while the ball comes to her (with Positioning on): PASS  0.0% of 6536 frames
+  CHECK 15g: with these assists a first-time player has real rallies: FAIL  5 of 6 rallies of 3+ touches
+  CHECK 15g: and wins points: PASS  4 of 6
+  CHECK the match ended on the score, every set legal: FAIL
+25e digs measured 12: under the ball 2; ball ahead of the shoulders mean 0.21 m (least -0.03), ahead of the chest bone mean 0.27 m; forearms' nearest point mean 0.55 of the way to the wrist, gap mean 0.197 m, below the centre mean 0.070 m
+RESULT: FAIL (12 passed, 2 failed)

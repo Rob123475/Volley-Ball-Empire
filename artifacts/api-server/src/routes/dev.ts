@@ -37,7 +37,7 @@ import { Router } from "express";
 import { rollInjuryType, treatmentFactor, startInjuryTx } from "../utils/injuries.js";
 import { injuryInfo, db, storeWalletsTable } from "@workspace/db";
 import { eq } from "drizzle-orm";
-import { storeOpen, setStoreOpenOverride, walletFor, walletResult } from "../utils/store.js";
+import { storeOpen, setStoreOpenOverride, walletFor, walletAdd, exhibitionPayFor, everythingOpen, setEverythingOpenOverride } from "../utils/store.js";
 import { loadPlayer, requireCareerSaveId, withCareerStateTx } from "../lib/playerDto.js";
 import { getGameDate } from "../utils/gameDate.js";
 import { getActiveTeam } from "../lib/getActiveTeam.js";
@@ -69,9 +69,16 @@ router.post("/dev/store/open", (req, res) => {
   setStoreOpenOverride(typeof open === "boolean" ? open : null);
   res.json({ open: storeOpen() });
 });
+/** Section 27 step 2: the Store's testing switch both ways, for harness/store.mjs (the file ships it off). */
+router.post("/dev/store/everything", (req, res) => {
+  const { on } = (req.body ?? {}) as { on?: boolean | null };
+  setEverythingOpenOverride(typeof on === "boolean" ? on : null);
+  res.json({ everythingOpen: everythingOpen() });
+});
 router.post("/dev/store/result", (req, res) => {
   if (!req.isAuthenticated()) { res.status(401).json({ error: "Unauthorized" }); return; }
-  res.json({ balance: walletResult(req.user.id, (req.body ?? {}).won === true).balance });
+  const b = (req.body ?? {}) as { won?: boolean; difficulty?: string };
+  res.json({ balance: walletAdd(req.user.id, exhibitionPayFor(b.difficulty ?? "medium", b.won === true)).balance });
 });
 router.post("/dev/store/income-back", (req, res) => {
   if (!req.isAuthenticated()) { res.status(401).json({ error: "Unauthorized" }); return; }

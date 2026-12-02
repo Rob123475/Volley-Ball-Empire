@@ -1,0 +1,52 @@
+========================================================================
+  1.2 D4: THE STORE AND ITS OWN MONEY
+========================================================================
+  PASS  (set-up) a career with its club's money  teams 1 500000; careers 1 500000
+
+  AS SHIPPED (section 27 step 2: the Store opened)
+  PASS  the settings file ships the store open and its testing switch off  "open": true, "everythingOpen": false
+  PASS  the title screen's testing banner is off
+  PASS  every accessory but the shoes has its price in the settings file, and the items file has no prices  sun-hat 900, sunglasses 300, bangle 200, charm-bracelet 350, earrings 400, chain-necklace 600, pendant 500, thigh-chain 300, anklet 250
+  PASS  the wallet opens with the starting balance, in dollars  $2000
+  PASS  the two items free at the start are his  ["sunglasses","bangle"]
+  PASS  for sale: the accessories with a price and every print (no shoes)  29 = 9 + 20
+  PASS  every item has its picture  29 pictures
+  PASS  the proposal's figure: the rest of the collection costs $10,300  $10300
+
+  BUYING
+  PASS  buying takes the settings file's price off the wallet  200; 2000 - 900 = 1100
+  PASS  it is in his inventory, once
+  PASS  buying it again is refused (one of each)  409 {"error":"You have the Sun hat already."}
+  PASS  an item that is not sold (the sandals) is refused, and one not in the file
+  PASS  a print is bought  200 ""
+  PASS  not enough money is refused, saying what it costs  409 {"error":"Not enough money: the Chain necklace costs $600."} with $0 left
+
+  THE EXHIBITION: WHAT HE OWNS, AND WHAT A GAME PAYS
+  PASS  the set-up screen offers only what he owns (no shoes)  sun-hat, sunglasses, bangle, charm-bracelet, earrings
+  PASS  and only the prints he owns  gingham
+  PASS  and says how many more are in the Store, and what a game pays  {"items":4,"prints":19} {"currency":"$","easy":{"win":150,"loss":20},"medium":{"win":250,"loss":30},"hard":{"win":400,"loss":50}}
+  PASS  an accessory he does not own is refused at the set-up  chain-necklace: 400 {"error":"The Chain necklace is in the Store."}
+  PASS  one he owns, in any colour, is taken  200
+  PASS  a Medium win pays the win into the wallet  {"ok":true,"paid":250,"balance":250,"currency":"$","won":true}
+  PASS  sent again, it pays nothing more  {"ok":true,"alreadyPaid":true,"paid":250,"balance":250,"currency":"$","won":true}
+  PASS  person 1 on the away side, the home side wins: a Hard loss pays the loss  {"ok":true,"paid":50,"balance":300,"currency":"$","won":false}
+  PASS  the AI playing itself pays nothing  {"ok":true,"paid":0,"currency":"$","why":"the AI played itself"}
+  PASS  a result that is not a legal match is refused  400
+
+  THE TESTING SWITCH
+  PASS  on: the title screen says so
+  PASS  on: every accessory and print is on the set-up screen  9 items, 20 prints
+  PASS  on: nothing is sold
+  • the Store's testing switch is off (everythingOpen false)
+  PASS  the package builds stop while it is on (before-pack), and go ahead with the file as it is  The Store's testing switch is on (store-settings.json "everythingOpen"): it never ships on. Set it to false and rebuild.
+
+  SEPARATE FROM THE CAREER
+  PASS  no team's or career's money moved  before: teams 1 500000; careers 1 500000; after: teams 1 500000; careers 1 500000
+
+  CLOSED (the dev switch, as setting the file's "open" to false would)
+  PASS  GET /store says closed and nothing more  {"open":false}
+  PASS  and buying is refused
+  PASS  and the set-up screen has everything open, as before the Store
+
+  33/33 checks passed
+RESULT: PASS

@@ -1672,3 +1672,153 @@ is at the contact in a dig and say what you find; fix it if her arms are not und
 4. The four ground files of 50 to 69 MB in plain git: move them to LFS or leave them.
 
 Section 18 still stands: no full harness. Tests in a small window in a corner (section 16).
+
+## 26. The boosts: Rob's length, and a recharge light on the pill (Rob, Wed 2 Dec, 5:58 pm)
+
+This settles item 1 of 25f. The other three items of 25f are still Rob's to decide.
+
+**26a. The length: 2 points on, 10 points' rest.** Rob: "2 on 10 off". It replaces 2 on, 6 rest. The
+rest of section 22e stands: while a boost runs his pair's chance of each point is at least 80% (Attack),
+or the other pair's is 20% or less (Defence); Auto only; a boost pressed mid-rally starts at the next
+serve.
+
+- Run `harness/boosts.mjs` at the new length and put the figures in the status file: an even match, 10
+  rating points weaker, 10 stronger. Claude (the checker) worked out about 79% for an even match with
+  both boosts pressed whenever ready, by a quick count of its own that matched four rows of the 22e
+  table to within 0.1; the harness's figure is the one that counts. If it comes out more than 3 points
+  away from 79%, say so plainly.
+- This is Rob's own choice of length. Do not retune it or anything else to reach a number.
+
+**26b. A recharge light around each boost pill.** Rob: "can we do a timer or a light bar that goes
+around the pill indicating the boost recharging".
+
+- A bar of light runs around the edge of the Attack pill and the Defence pill.
+- **While resting:** the bar fills around the pill as the rest is played off. The rest is counted in
+  points, so it fills in 10 equal steps, one at the end of each point, each step sweeping in smoothly
+  (about 0.3 s) so it reads as charging, not as a jump.
+- **When full:** the pill is ready. Make ready plain at a glance: the whole edge lit and a slow pulse.
+- **While the boost runs:** the bar drains in 2 steps, one per boosted point, in a second colour, so he
+  can see how much boost is left.
+- **Pressed mid-rally** (armed, waiting for the next serve): the pill shows it is armed, so he does not
+  press again.
+- If the two boosts share one rest, both pills show the same bar; if each has its own, each shows its own.
+- Colour: the venue's neon, the same family as the big screen's frame. It has to read on every venue at
+  midday, sunset and night, and in a small window.
+- It is drawn by the game's screen layer, not the 3D scene, so it must cost nothing measurable in frame time.
+- This goes in demo 7b if demo 7b is not built yet. If demo 7b is already built and installed, build
+  this as `1.2.0-demo7c`, installed the same way with Rob's demo save guarded.
+
+**Proof, kept short (section 19):** one picture of the pills resting part-way, one ready, one running,
+at midday and at night; and the harness figures from 26a.
+
+## 27. Rob's order to the finish (Wed 2 Dec, 6:13 pm). This replaces the stages of section 19 from the Store onward.
+
+Rob: "we might hold off on 3 tier online comp, letrs build the exihbition... nearly done. the shop with
+acessories and money sytstem, online so you can play with a mate, house to house, 2 player option in the
+game, small 10 round robin exhibition comp with auto save, intergrate unity into the main game and then
+package for steam. we'll come back in the new year for the online comp." And: "i want to have 90% of
+volleyball knocked over by tomorrow" (Thu 3 Dec), so that next week goes to the coffee game.
+
+**The order:**
+
+1. **The Exhibition, finished:** sections 25 and 26, demo 7b installed.
+2. **The Store, with accessories and the money system:** section 23 stands (start with nothing or about
+   two items, the rest earned by playing, no paid DLC, a testing switch). The Store was built on 28 Nov
+   (D4) behind a switch. Section 23 asked for a one-page proposal first (the free starting items, how
+   coins are earned, prices, what is in the collection); to save a day, write that page with your own
+   recommended answer filled in for each question, build to those answers, and keep every one of them a
+   number in one settings file so Rob can change it without a rebuild of the logic.
+3. **Online with a mate, house to house:** Exhibition only, one friend against one friend, each playing a
+   whole pair. Steam's free services only (lobby, relay), no rented server, no monthly bill of any kind;
+   if any ongoing cost appears, stop and tell Rob. The one-page Steam cost confirmation still comes
+   before any network code. The two-house test needs a private Steam test branch, and that needs Rob's
+   yes when it is ready; no upload before it.
+4. **A 2 player option in the game.** Rob's words; he has not yet said whether this means two people at
+   one PC, two people on one team online, or both. **Ask him before building it.** Section 24 already
+   records "two people on one team" as wanted for online.
+5. **A small round robin Exhibition competition with auto save.** Rob: "small 10 round robin exhibition
+   comp". Claude's reading, to be confirmed by Rob: ten rounds, every team plays the others, a table, a
+   winner; the competition saves itself after every match so it can be left and picked up. Offline; no
+   Steam needed.
+6. **Unity into the main game:** the new court replaces the old one in the career. This is where section
+   18's hold on the full harness ends: the full runs, capped at 3, and the speed batch belong here, overnight.
+7. **Package for Steam.** No upload without Rob's yes. `main` is still not touched until he says.
+
+**Parked until the new year:** the three-league online competition of section 24 (leagues, promotion and
+relegation, seasons, cup). Section 24 stays in this file as its design. Build nothing from it now, and
+do not build anything in steps 3 to 5 in a way that would have to be torn out for it: the same lobby,
+the same match code, the same coins.
+
+**How long it may take (Rob, 6:13 pm, a second message):** "i dont care if it builds all weekend. i want
+our work to be majority completed by tomorrow". So the date of Thu 3 Dec is for Rob's and the checker's
+part: the decisions made and this brief complete. The building may run through the weekend. Build in
+this order; do not shorten any step to reach a date; long runs overnight; at each stop, write in the
+status file which steps are done, which is in hand and what is left, in plain words Rob can read in a
+minute. Step 3 cannot be finished until two houses have played each other, which needs Rob.
+
+**Where a step needs an answer from Rob that is not in this brief yet,** do not wait on it: go on to the
+next step that does not need it, and list the question at the top of the status file.
+
+**Standing rules unchanged:** hands off the live save; no Steam upload without Rob's yes; never touch
+`main`; do not change match length or game timing; win rates are Rob's; tests in a small window; long
+runs overnight; Rob's demo save guarded on every install; USB copy swapped after each demo.
+
+## 28. Rob's answers for steps 4 and 5 of section 27, and three of 25f's items (Wed 2 Dec, 6:26 pm)
+
+Rob's words are quoted; where Claude (the checker) has had to read between them it says so, and those
+readings are Rob's to correct.
+
+**28a. Where two players are allowed: the Exhibition and the Exhibition competition only.** "only for
+exhibition not main game"; "main game is still a single player game where one play has 1 team and ai
+does the rest". Nothing in this section touches the career.
+
+**28b. The 2 player option (step 4): both kinds, on one PC with two controllers.** "if im sitting at
+home with a friend we both can play on my console"; "either have it so two players can play on the same
+team or that 2 players 2 controllers 1 pc can both play in the round robin comp as seperate teams, ai
+fills in the gaps, i play ai he plays ai, we play each other ai plays ai".
+
+- **Same team:** two people, two controllers, one pair: each plays one of the two players. No Switch
+  needed between them; each has his own player indicator.
+- **Separate teams:** each person has his own pair. In a one-off Exhibition they play each other. In the
+  competition each plays his own fixtures against the AI's teams, they play each other when the draw
+  puts them together, and the AI's teams play each other.
+- The AI fills every place a person does not hold.
+- Online with a mate, house to house (step 3) stays as section 27 has it. Claude's reading: the same two
+  choices (same team, or a team each) should be offered online once step 3 works, since the match code
+  is the same; build one PC first.
+
+**28c. The Exhibition competition (step 5).** "shgape say 12 rounds down to a final with prize money for
+wins and prizemoney and for loss".
+
+- **Shape:** about 12 rounds, then a final. Rob said "say 12", after "10" earlier, so the number is a
+  setting, not a fixed figure. Claude's reading: a round robin table through the rounds, then the top two
+  play the final. Propose the number of teams that fits and say it in the status file.
+- **Prize money, win or lose:** "money is paid win or loss win pays alot higher and loss pays very lowly".
+  No contracts, no training, no wages: "we dont need to bolance with contracts or training or money".
+- **The Store takes that cash:** "they can buy from the store with cash". So in the competition the money
+  system of section 27's step 2 is this prize money. This fits section 23 (earned by playing, no paid DLC).
+- **At the end of a competition:** "asstes or bought items are savedd and kept but cash resets to starting
+  balance whatever that is $2000". Bought items stay his for good; the cash goes back to the starting
+  balance. $2,000 is Rob's example; keep it a setting.
+- **The squad:** "you dont needd to buy players they are picked at the start 2 players and a reserve".
+- **Injuries:** "injuries count for the comp if accrued and reset when new comp starts".
+- **An inventory pill:** "just need an inventory pill showing what weve bought".
+- **Auto save** after every match (section 27).
+- Prices, prize amounts and the starting balance go in one settings file with your recommended figures,
+  so that a win buys something worth having and a loss still pays a little. Give Rob the table.
+
+**28d. Assists Off (25f item 2): the partner does not set for him.** Rob: "no thats the skill of learning
+to play we just need our player indicator to switch when ball is in flight". So under Off nothing is
+added to help the set. What is needed: the indicator showing which player he controls changes over while
+the ball is in flight, so he can see who he has before the ball arrives. Check it does that under every
+preset and fix it if it changes late or not at all. This closes the open item under Off in the status
+file's section 22.
+
+**28e. View 1 (25f item 3): "zoom baack a little".** Give view 1 a little zoom-out back. The VIP tent's
+roof may show at the foot of the picture; the roof and the flags must not cover the court or the players.
+
+**28f. Still open from 25f:** item 4, the four ground files of 50 to 69 MB in plain git. Leave them as
+they are until Rob says.
+
+**Order:** 28d and 28e are small and belong in the next demo build with sections 25 and 26. 28b and 28c
+are steps 4 and 5 of section 27 and are built in that order.

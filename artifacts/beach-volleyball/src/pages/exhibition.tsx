@@ -19,7 +19,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { ArrowLeft, Play, Users } from "lucide-react";
+import { ArrowLeft, Play, Users, ShoppingBag } from "lucide-react";
 import { ColourPicker } from "@/components/colour-picker";
 
 type Player = { id: number; name: string; nationality: string; skinTone: string; imageUrl: string | null; overall: number };
@@ -31,6 +31,9 @@ type Options = {
   teams: Team[]; players: Player[]; venues: { key: string; label: string }[];
   times: string[]; weathers: string[]; difficulties: string[]; cuts: string[]; prints: PrintOpt[]; items: Item[];
   worn: (Worn & { lens: string | null })[];
+  /** Section 27 step 2: how many more accessories and prints are in the Store (null: the store is closed), and what a game pays. */
+  inStore: { items: number; prints: number } | null;
+  pay: ({ currency: string } & Record<string, { win: number; loss: number } | string>) | null;
 };
 /** 1.2 9b: one of Rob's prints: its own colours (the player's to change; none: as painted), or its colourways. */
 type PrintOpt = { id: string; name: string; picture: string; colours: string[]; colourways?: { id: string; name: string; picture: string }[] };
@@ -221,7 +224,7 @@ export default function ExhibitionPage() {
           <div>
             <button type="button" className="mb-1 flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground" onClick={() => navigate("/")}><ArrowLeft className="h-4 w-4" /> Back</button>
             <h1 className="text-3xl font-bold tracking-tight">Exhibition Game</h1>
-            <p className="text-muted-foreground">One game, anyone against anyone, up to four people on this PC. Everything is open, and nothing in your career changes.</p>
+            <p className="text-muted-foreground">One game, anyone against anyone, up to four people on this PC. {o.inStore ? "Your players wear what you own; win to buy more in the Store." : "Everything is open,"} {o.inStore ? "Nothing" : "and nothing"} in your career changes.</p>
           </div>
           <Button size="lg" onClick={play} disabled={starting} data-testid="exhibition-play"><Play className="mr-2 h-5 w-5" />Play</Button>
         </div>
@@ -243,6 +246,17 @@ export default function ExhibitionPage() {
           <CardDescription className="flex items-center gap-2 px-6 pb-4"><Users className="h-4 w-4" />
             {people === 0 ? "Nobody plays: you watch the AI." : `${people} ${people === 1 ? "person plays" : "people play"}. Person 1 has the keyboard; persons 2 to 4 a pad each. Whoever has a whole team, control follows the ball for her.`}
           </CardDescription>
+          {o.pay && (() => {
+            const pay = o.pay[difficulty] as { win: number; loss: number } | undefined;
+            const more = o.inStore ? [o.inStore.items ? `${o.inStore.items} more ${o.inStore.items === 1 ? "accessory" : "accessories"}` : "", o.inStore.prints ? `${o.inStore.prints} swimwear prints` : ""].filter(Boolean).join(" and ") : "";
+            return (
+              <CardDescription className="flex flex-wrap items-center gap-2 px-6 pb-4" data-testid="exhibition-pay">
+                <ShoppingBag className="h-4 w-4" />
+                {people > 0 && pay ? `On ${cap(difficulty)}, a win pays ${o.pay.currency}${pay.win.toLocaleString()} and a loss ${o.pay.currency}${pay.loss.toLocaleString()} into your Store money (person 1's team).` : "Watching the AI pays nothing into your Store money."}
+                {more && <button type="button" className="underline hover:text-foreground" onClick={() => navigate("/store")} data-testid="exhibition-to-store">{more} are in the Store.</button>}
+              </CardDescription>
+            );
+          })()}
         </Card>
         <div className="grid gap-4 lg:grid-cols-2">
           <TeamPicker o={o} side="Home" team={home} onChange={setHome} taken={taken} />

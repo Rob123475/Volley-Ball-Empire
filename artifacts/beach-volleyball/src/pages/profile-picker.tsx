@@ -105,11 +105,16 @@ export default function ProfilePicker() {
     onError: () => setActionError("Could not delete that manager. Please try again."),
   });
 
+  // 1.2 section 27 step 2: the Store's testing switch (every item open) is shouted across the top; it never ships on.
+  const { data: testing } = useQuery<{ everythingOpen: boolean }>({ queryKey: ["store-testing"], queryFn: () => fetch("/api/store/testing").then((r) => r.json()) });
   const profiles = data?.profiles ?? [];
   const busy = selectMutation.isPending || createMutation.isPending || deleteMutation.isPending;
 
   return (
     <div className="min-h-screen bg-slate-950 flex items-center justify-center p-6">
+      {testing?.everythingOpen && (
+        <div className="fixed left-0 right-0 top-0 bg-amber-500 py-1 text-center text-sm font-bold text-black" data-testid="title-testing">TEST: EVERYTHING OPEN (the Store's testing switch is on)</div>
+      )}
       {/* Update 1, overnight part 8: the gear (Settings) on the title screen. */}
       <button type="button" onClick={() => navigate("/settings")} title="Settings" data-testid="title-settings"
         className="fixed right-4 top-4 rounded-full border border-white/15 bg-white/5 p-2 text-white/70 hover:bg-white/10 hover:text-white">

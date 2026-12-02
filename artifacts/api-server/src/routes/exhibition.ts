@@ -6,8 +6,12 @@
  *
  * It touches nothing in a career: no money, no ranking, no injuries. The game is kept in memory
  * only (no database row), the court reads it as it reads a career match (GET /unity/exhibition-state,
- * the same shape as /unity/match-state, with "exhibition": true and the seats), and the court
- * reports no result for it.
+ * the same shape as /unity/match-state, with "exhibition": true and the seats).
+ *
+ * Section 27 step 2 (2 Dec, docs/update-1.2/STORE-PROPOSAL.md): the set-up screen offers the accessories and
+ * swimwear prints the profile owns (bought in the Store, or free at the start; everything while the store is
+ * closed or the testing switch is on), and the court reports the result (POST /unity/exhibition-result): a game
+ * with a person in it pays the profile's Store wallet once, by difficulty and result.
  *
  * Ready for online play later: the whole set-up is one small block of data (ExhibitionSetup) that
  * could be sent to another PC; each player is a seat (a person here, the AI, later a person there).
@@ -16,7 +20,8 @@ import { Router } from "express";
 import { randomUUID } from "node:crypto";
 import { db, continentalPoolTeamsTable, continentalPoolPlayersTable, CONTINENTS, isContinentKey } from "@workspace/db";
 import { pointProbability, sideRating } from "../utils/matchEngine.js";
-import { STORE_ITEMS, storeOpen, wornFor, splitLens } from "../utils/store.js";
+import { STORE_ITEMS, STORE_SETTINGS, storeOpen, wornFor, splitLens, owns, walletAdd, exhibitionPayFor } from "../utils/store.js";
+import { isLegalResult, type SetScore } from "../utils/matchEngine.js";
 import { PRINTS, printOption, swimProblem, courtSwimwear, type SwimChoice } from "../utils/prints.js";
 
 const router = Router();
@@ -48,13 +53,19 @@ export type ExhibitionSetup = {
   commentary?: { sideline: boolean; guest: string };
 };
 
-const games = new Map<string, ExhibitionSetup>();
+/** Each game, who set it up (the profile paid for it) and what it paid (once). */
+const games = new Map<string, { setup: ExhibitionSetup; userId: string | null; paid: { amount: number; balance: number; won: boolean } | null }>();
+const userOf = (req: { isAuthenticated(): boolean; user?: { id: string } }) => (req.isAuthenticated() ? req.user!.id : null);
 
 function poolPlayers() {
   return db.select().from(continentalPoolPlayersTable).all();
 }
 
 router.get("/exhibition/options", (req, res) => {
+  const uid = userOf(req);
+  const setUpItems = STORE_ITEMS.filter(onSetUp);
+  const items = setUpItems.filter((i) => owns(uid, i.id));
+  const prints = PRINTS.filter((p) => owns(uid, `print-${p.id}`));
   const teams = db.select().from(continentalPoolTeamsTable).all();
   const players = poolPlayers();
   res.json({
@@ -68,8 +79,11 @@ router.get("/exhibition/options", (req, res) => {
       overall: Math.round((p.speed + p.power + p.defense + p.serve + p.block + p.stamina) / 6),
     })),
     venues: CONTINENTS.map((c) => ({ key: c.key, label: c.label })),
-    times: TIMES, weathers: WEATHERS, difficulties: DIFFICULTIES, cuts: CUTS, prints: PRINTS.map(printOption),
-    items: STORE_ITEMS.filter(onSetUp).map((i) => ({ id: i.id, name: i.name, slot: i.slot, picture: i.picture, ...splitLens(i.colour), lenses: i.lenses })),
+    times: TIMES, weathers: WEATHERS, difficulties: DIFFICULTIES, cuts: CUTS, prints: prints.map(printOption),
+    items: items.map((i) => ({ id: i.id, name: i.name, slot: i.slot, picture: i.picture, ...splitLens(i.colour), lenses: i.lenses })),
+    // section 27 step 2: how many more are in the Store (the set-up screen points to it), and what a game pays
+    inStore: storeOpen() ? { items: setUpItems.length - items.length, prints: PRINTS.length - prints.length } : null,
+    pay: storeOpen() ? { currency: STORE_SETTINGS.currency, ...STORE_SETTINGS.exhibitionPay } : null,
     // D4: what the profile bought and wears goes on its first player (when the store is open).
     worn: req.isAuthenticated() && storeOpen()
       ? wornFor(req.user.id).filter(onSetUp).map((w) => ({ itemId: STORE_ITEMS.find((i) => i.unity === w.unity)?.id, ...splitLens(w.colour) }))
@@ -77,7 +91,7 @@ router.get("/exhibition/options", (req, res) => {
   });
 });
 
-function invalid(s: ExhibitionSetup, ids: Set<number>): string | null {
+function invalid(s: ExhibitionSetup, ids: Set<number>, uid: string | null): string | null {
   if (!s?.home || !s?.away) return "Two teams are needed.";
   for (const t of [s.home, s.away]) {
     if (typeof t.name !== "string" || !t.name.trim() || t.name.length > 30) return "A team needs a name (up to 30 letters).";
@@ -86,11 +100,15 @@ function invalid(s: ExhibitionSetup, ids: Set<number>): string | null {
     for (const p of t.players) {
       if (!ids.has(p.poolPlayerId)) return "No such player.";
       if (typeof p.name !== "string" || !p.name.trim() || p.name.length > 30) return "A player needs a name (up to 30 letters).";
-      if (p.swimwear) { const why = swimProblem(p.swimwear, CUTS); if (why) return why; }
+      if (p.swimwear) {
+        const why = swimProblem(p.swimwear, CUTS); if (why) return why;
+        if (p.swimwear.print !== "plain" && !owns(uid, `print-${p.swimwear.print}`)) return "That print is in the Store.";
+      }
       for (const w of p.wear ?? []) {
         const item = STORE_ITEMS.find((i) => i.id === w.itemId && onSetUp(i));
         if (!item || !HEX.test(w.colour)) return "An accessory is an item and a colour.";
         if (w.lens != null && !(item.lenses ?? []).includes(w.lens)) return "Sunglasses' lenses are one of their tints.";
+        if (!owns(uid, item.id)) return `The ${item.name} is in the Store.`;
       }
     }
   }
@@ -107,17 +125,18 @@ function invalid(s: ExhibitionSetup, ids: Set<number>): string | null {
 
 router.post("/exhibition", (req, res) => {
   const setup = req.body as ExhibitionSetup;
-  const err = invalid(setup, new Set(poolPlayers().map((p) => p.id)));
+  const uid = userOf(req);
+  const err = invalid(setup, new Set(poolPlayers().map((p) => p.id)), uid);
   if (err) { res.status(400).json({ error: err }); return; }
   const id = randomUUID();
-  games.set(id, setup);
+  games.set(id, { setup, userId: uid, paid: null });
   while (games.size > 20) games.delete(games.keys().next().value!);   // only the latest few are kept
   res.json({ id });
 });
 
 /** The court's view of an exhibition: /unity/match-state's shape, with the seats and what each player wears. */
 router.get("/unity/exhibition-state", (req, res) => {
-  const s = games.get(String(req.query.id ?? ""));
+  const s = games.get(String(req.query.id ?? ""))?.setup;
   if (!s) { res.status(404).json({ error: "No such exhibition game." }); return; }
   const pool = new Map(poolPlayers().map((p) => [p.id, p]));
   const player = (t: SetupTeam, sp: SetupPlayer) => {
@@ -145,6 +164,35 @@ router.get("/unity/exhibition-state", (req, res) => {
     commentary: { sideline: s.commentary?.sideline ?? true, guest: s.commentary && s.commentary.guest !== "none" ? s.commentary.guest : "" },
     manualAllowed: s.seats.some((x) => x >= 0),
   });
+});
+
+/**
+ * Section 27 step 2: POST /unity/exhibition-result { exhibitionId, sets: [{home,away}, ...] }, from the court when an
+ * exhibition ends. A game with a person in it pays the Store wallet of the profile that set it up, once: the
+ * settings file's figure for its difficulty and for the result of person 1's pair. Nothing else changes (no career).
+ * Answers what it paid, so the result box can say so; sent twice, the second pays nothing more.
+ */
+router.post("/unity/exhibition-result", (req, res) => {
+  const body = (req.body ?? {}) as { exhibitionId?: unknown; sets?: unknown };
+  const g = games.get(String(body.exhibitionId ?? ""));
+  if (!g) { res.status(404).json({ error: "No such exhibition game." }); return; }
+  const sets: SetScore[] = Array.isArray(body.sets) ? (body.sets as { home?: unknown; away?: unknown }[]).map((x) => ({ home: Number(x?.home), away: Number(x?.away) })) : [];
+  if (!sets.length || !sets.every((x) => Number.isInteger(x.home) && Number.isInteger(x.away)) || !isLegalResult(sets)) {
+    res.status(400).json({ error: "Not a legal best-of-3-to-11 result (win by 2)." }); return;
+  }
+  const currency = STORE_SETTINGS.currency;
+  if (g.paid) { res.json({ ok: true, alreadyPaid: true, paid: g.paid.amount, balance: g.paid.balance, currency, won: g.paid.won }); return; }
+  const homeWon = sets.filter((x) => x.home > x.away).length * 2 > sets.length;
+  // person 1's pair: the side with seat 0 (A1, A2 home; B1, B2 away); no person in the game, nothing paid
+  const p1 = g.setup.seats.indexOf(0);
+  if (p1 < 0 || !g.userId || !storeOpen()) {
+    res.json({ ok: true, paid: 0, currency, why: p1 < 0 ? "the AI played itself" : !g.userId ? "no profile" : "the store is closed" }); return;
+  }
+  const won = (p1 < 2) === homeWon;
+  const amount = exhibitionPayFor(g.setup.difficulty, won);
+  const balance = walletAdd(g.userId, amount).balance;
+  g.paid = { amount, balance, won };
+  res.json({ ok: true, paid: amount, balance, currency, won });
 });
 
 export default router;

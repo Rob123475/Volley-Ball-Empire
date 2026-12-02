@@ -2,6 +2,12 @@
 
 Brief: `docs/update-1.2/UNITY-REBUILD-BRIEF.md`. Plan: `docs/update-1.2/PLAYABLE-MATCH-PLAN.md`.
 
+## Questions for Rob (2 Dec, late). The building goes on meanwhile, in his order.
+1. **The Store's figures** (`STORE-PROPOSAL.md`; the table is under "Sections 25 to 28" at the end of this file): $2,000 and the Sunglasses and Bangle to start; a win on Medium $250, a loss $30; the Sun hat $900 down to the Bangle $200; the whole collection $10,300. Keep them, or change any? They are one settings file, no code.
+2. **The competition (28c):** twelve teams, each plays the other eleven once, then the top two play the final. Is that the shape?
+3. **Steam online costs nothing ongoing** (`ONLINE-STEAM-COST.md`, one page). Valve's pages state no fee for the lobbies or the relay, so step 3's network code is next; if anything on the page is not what you want, say so and it stops. The two-house test will need your yes to upload to a private beta branch.
+4. **A leftover folder from demo 7b's first install:** `C:\build\vbe-1.2-demo-2026-12-02\test-saves-run1` (599 MB: a copy of the live save and a first run's folder, from the run where the save guard's move fell short). It is not your demo save, which is back byte for byte. May it be deleted? Nothing deletes it until you say.
+
 ## Decisions made without Rob
 1. **Where the branches start.** The game repo's `update-1.2` starts from `update-1` at `da9bea65`. That is the same commit as `release-1.1.3`, the 1.1.3 squad-policy report. The Unity repo's `update-1.2` starts from `release-1.1.3` at `dd0a4875`. The 1.1.3 court was exported from that commit, and `feat-manual-controls` is already inside it.
 2. **One settings line left out of git.** Unity batch runs add `APP_UI_EDITOR_ONLY` to the WebGL defines in `ProjectSettings/ProjectSettings.asset`. That line was already changed before this session started. It stays uncommitted, and it must be reverted before the WebGL build in Part C.
@@ -2807,3 +2813,125 @@ Built: while a boost runs his pair's chance of each point is at least 80% (Attac
 | **Rob's 80%, 2 on, 6 rest (built)** | **27%** | **88.2% (88.8% in the harness)** |
 
 The harness (`harness/boosts.mjs`, the Unity project's own `BoostClock.cs`, 20,000 matches a cell) passes 12 of 12: even match 51.8% -> 88.8% with Attack whenever ready, 88.4% Defence, 88.8% the two in turn; 10 rating points weaker 39.8% -> 83.6%; 10 stronger 63.9% -> 92.4%. Claude's note, once: both boosts move the result by the same amount, so the difference between them is what is seen; and at this length an Auto match where he boosts whenever ready is won about 9 times in 10. Rob picks the length from the table.
+
+## Sections 25 to 28 (Rob, 2 Dec): where it stands
+
+### At a glance (2 Dec, late)
+- **Done:** section 25 (demo 7b installed, 22f, the USB copy, the dig platform), section 26 (2 on, 10 rest, the recharge light), 28d (the indicator switches in flight), 28e (view 1 zooms back), step 2 of section 27 (the Store, opened and proved).
+- **In hand tonight:** 25d's frame-time reading (from 1 am, the installed demo 7b, both shadow reaches), then demo 8 (the Store, 25e, 28d, 28e), proved on its package, installed with Rob's demo save guarded, then the USB copy swapped.
+- **Left, in Rob's order:** step 3 (online with a mate: the Steam cost page first, before any network code), step 4 (two players on one PC, as 28b says), step 5 (the competition, as 28c says), step 6 (Unity into the career; the full harness runs there), step 7 (the Steam package; no upload without Rob's yes).
+
+### 25a: demo 7b, built, installed and tested (2 Dec, evening)
+`1.2.0-demo7b` (22f and section 26 in it), from `C:\build\vbe-1.2-demo-2026-12-02\`. 25 checks pass (`proof/demo7/install`): its own folder, port and Uninstall entry; the real game's save, its Steam install and its Uninstall entries byte for byte unchanged; a played match from the copy of the live save to its end, its result and pay on the dashboard. **Rob's demo save ("ret") back byte for byte (342 files).**
+
+What went wrong on the way, and what changed: on the first run the save guard's move left 191 of the 342 files behind without an error (the demo's first start had them open). Rob's save was put back from the checked copy, unharmed. The guard now tries again and stops the install if the demo's folder is not gone.
+
+### 25b: 22f, the Shoes choice off the Exhibition set-up screen
+Done before demo 7b. The set-up screen offers six accessories in three even rows; the colour pickers are as they were; the shoe models stay in the game. Proved on the package: `proof/25/22f/22f-exhibition-set-up.png`.
+
+### 25c: the USB copy after demo 7b
+Done and checked, 2 Dec 22:30. With everything in the Unity repo committed (`a010b273`) and Unity closed: `D:\volleyball-unity-backup-2026-12-02-1838`, 22,912 files and 27.23 GB, the same as the source (none missing, none extra, none a different size); `git fsck` and `git lfs fsck` clean. Only the 1 Dec copy (`D:\volleyball-unity-backup-2026-12-01-1342`) was deleted; nothing else on the drive was touched.
+
+### 25d: speed (in hand)
+Runs from 1 am on the installed demo 7b: one frame time per venue, full screen at 2560 x 1440, view 1, the same match timed with the shadows at 90 m and at 40 m. The figures go here against demo 7's 17.2 to 17.5 ms and the 13.5 ms budget. The shadows' reach is not changed whatever it shows: if 90 m is what puts it over, it is Rob's choice.
+
+### 25e: the dig platform
+**What was found:** at the contact the ball was close to her chest, and on most digs her forearms were not under it. Measured over a short match: 2 of 12 digs had both forearms under the ball, which was 0.21 m ahead of her shoulders on average and once behind them.
+
+**Fixed** (Unity `17815fef`, HandReach): as she reaches for a low dig she steps back from the ball a little and her arms go out straight towards it, tipped so that the ball lands on the flat of her forearms, the wrists together.
+- **After:** 5 of 12 digs under the ball; the ball 0.31 m ahead of her shoulders on average (least 0.21); waist-high digs land on her forearms. The touches' grades and where the digs go are unchanged (5 Perfect, 0.42 m from the setter's spot, before and after).
+- **Side-on pictures, before and after:** `proof/25/dig-before/25e-dig-side.png` and `proof/25/dig-after/25e-dig-side.png`.
+
+**Still short:** the digs that are not counted as under are balls over her head (a 2.4 m "dig", which is really a set) and very low balls (knee height and below), where her forearms stay above the ball because her dig clip does not crouch that low. Fixing the low ones needs a deeper crouch in the clip. Not started; it is a look, not the game's play.
+
+### 26a: the boosts, 2 points on, 10 points' rest
+Built (Unity `a010b273`). `harness/boosts.mjs` at that length, 12 of 12 pass. An even match: 51.8% won without a boost, **79.4%** with Attack pressed whenever ready (79.0% Defence, 79.7% the two in turn), within 0.4 of the checker's 79%. 10 rating points weaker: 39.8% -> 71.3%. 10 stronger: 63.9% -> 86.3%. Nothing was retuned.
+
+### 26b: the recharge light round each boost pill
+Built (Unity `a010b273`, `PillEdgeBar`). It is drawn in the venue's neon, the big screen's family.
+- **Resting:** the light fills a step at the end of each point, each step sweeping in over 0.3 s.
+- **Ready:** the whole edge is lit, with a slow pulse.
+- **Running:** the light drains in gold, a step for each boosted point.
+- **Armed:** pressed mid-rally, the pill blinks gold until the serve.
+
+It is screen layer only. Pictures at midday and night, resting, ready, running and armed: `proof/26/boost-edge/`.
+
+### 28d: the player indicator switches while the ball is in flight
+**What was found:** under the assists preset Off, switching was off, so the indicator never moved to the player who would play the ball. Counted over a short match, he held the player who touched the ball at 0 of 4 of his pair's touches; he had her partner at all 4. This is the open item under Off in section 22.
+
+**Fixed** (Unity `ebd3393d`): Off now switches as Some and Full do. Nothing else under Off changed: the partner still does not set for him (Rob: "thats the skill of learning to play").
+
+**After, every preset** (`proof/28/switch/`, a first-time player on Easy):
+
+| Preset | His pair's touches | He had the one who played it | Already his before the last touch | Handed over in flight: after the last touch (latest) | The flight |
+|---|---|---|---|---|---|
+| Off as it was (switching off) | 4 | **0** (he had her partner all 4) | 0 | never | |
+| **Off now** (switching on, every other aid off) | 8 | **8** | 3 | 5: 0.02 s on average (0.12 s) | 1.45 s on average |
+| Some | 16 | 16 | 1 | 15: 0.01 s (0.11 s) | 1.17 s |
+| Full | 14 | 14 | 4 | 10: 0.00 s (0.00 s) | 1.37 s |
+
+So under every preset the indicator moves to the player who will play the ball as soon as the ball leaves the last touch, well over a second before it arrives. Each run is 6 points in a small window. Its other FAILs are the short run's own: a 6-point match never ends on the score, and 15g's first-time-player rally counts are not this check.
+
+What was wrong with the first measure: it did not count a serve or a block as the last touch, so flights came out at up to 8 s. Fixed before the figures above.
+
+### 28e: view 1 zooms back a little
+**What was found:** a view zooms out by moving the camera back along its line. For view 1, with the VIP tent right behind it, the first half-metre back put the tent's roof across the near court, so its zoom-out stayed at 0.
+
+**Changed** (Unity `ebd3393d`): view 1 now zooms out with its lens, from where the camera stands. The picture widens as if it stood up to 4 m further back. The roof can only come into the foot of the picture, and the lines from the camera to the court and the players are the same clear lines view 1 already has. The other five views zoom as before.
+
+**After, all six venues** (`proof/28/view1/<venue>/`, view 1 and view 1 zoomed all the way out, midday and sunset): 4.0 m in every venue, by the lens 38.0 -> 44.7 degrees. The zoomed-out picture adds stands at the sides and more sea and sky; in the pictures checked (oceania at midday, asia at sunset) the foot is still sand, the roof does not come in, and the court and players are clear.
+
+### Section 27 step 2: the Store, opened
+The page `docs/update-1.2/STORE-PROPOSAL.md` has each of section 23's questions with Claude's recommended answer, and the Store is built to it. Every figure is in one settings file, `artifacts/api-server/src/data/store-settings.json`: change it and rebuild, no code.
+- **His from the start:** $2,000 and two items, the Sunglasses and the Bangle.
+- **Earned by playing an Exhibition with a person in it,** paid once at its end:
+
+  | | Win | Loss |
+  |---|---|---|
+  | Easy | $150 | $20 |
+  | Medium | $250 | $30 |
+  | Hard | $400 | $50 |
+
+  A match left early pays nothing, and neither does the AI playing itself.
+- **Prices:**
+
+  | Item | Price |
+  |---|---|
+  | Sun hat | $900 |
+  | Chain necklace | $600 |
+  | Pendant | $500 |
+  | Earrings | $400 |
+  | Charm bracelet | $350 |
+  | Ankle chain | $300 |
+  | Sunglasses | $300 |
+  | Leg band | $250 |
+  | Bangle | $200 |
+  | Each of the 20 swimwear prints | $350 |
+
+  The shoes are not sold (22f). Everything is bought once and worn in any colour, free.
+- **The whole collection** costs $10,300, so $8,300 to earn after the start: about 60 Medium matches at half won, 32 Hard at 60%, or 67 Easy at 80%; or two to three competitions (28c).
+- **The competition's figures,** used when step 5 is built:
+  - a round pays $400 for a win and $40 for a loss on Medium, times 0.6 on Easy and 1.6 on Hard;
+  - the champion gets $2,500 and the runner-up $750;
+  - the cash goes back to $2,000 when a new competition starts, and bought items are kept.
+- **No paid DLC.** The online hooks (money taken for a loss, a daily income) are set to 0.
+- **The testing switch** (`"everythingOpen"`): every item his, nothing charged, and the title screen says TEST: EVERYTHING OPEN. The demo and Steam package builds stop with an error while it is on (`scripts/verify-store-testing.cjs`).
+
+**What is seen:**
+- the Store and Inventory pills in the side menu;
+- the Store, with his balance, Buy, "In your inventory", and Accessories and Swimwear prints;
+- the Inventory pill's page (28c), what he has by kind;
+- the Exhibition set-up screen, which offers only what he owns and says what a game pays and what is in the Store;
+- the result box, which says what the game paid ("Won: $400 into your Store money ($2,400 now)").
+
+**Proof:**
+- `harness/store.mjs`: 33 of 33.
+- The pages on the built game, `scripts/webgl-proof/store-27.mjs`: 8 of 8. Pictures in `proof/27/store/`.
+- An Exhibition played to its end in the court and paid, `scripts/webgl-proof/exhibition-pay-27.mjs`: runs on demo 8's package tonight.
+
+### 28c: the competition, Claude's proposal for the shape (Rob to confirm)
+Rob said "say 12 rounds down to a final".
+- **Twelve teams in a round robin:** each plays the other eleven once, eleven rounds, then the top two play the final. If he reaches the final, that is twelve matches.
+- **Why twelve:** an even number gives every team a match every round. Thirteen teams would mean a team sitting out each round. The number of teams is a setting, and the rounds follow from it.
+- **Prize money** is as in the table above; a competition at Medium, won half the time, pays about $2,400 before the final.
+- **In 2-player mode** (28b, separate teams) both people's teams are two of the twelve.

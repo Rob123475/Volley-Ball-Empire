@@ -55,7 +55,7 @@ import LeagueLadders      from "@/pages/league-ladders";
 import Leaderboard        from "@/pages/leaderboard";
 import Rules from "@/pages/rules";
 import SettingsPage from "@/pages/settings";
-import StorePage from "@/pages/store";
+import StorePage, { InventoryPage } from "@/pages/store";
 import ExhibitionPage from "@/pages/exhibition";
 
 // Competition pages — Continental
@@ -204,6 +204,7 @@ function Router() {
               <Route path="/club"        component={ClubHub}      />
               <Route path="/finances"    component={Finances}     />
               <Route path="/store"       component={StorePage}    />
+              <Route path="/inventory"   component={InventoryPage} />
               <Route path="/clubs"       component={ClubsPage}    />
               <Route path="/clubs/:id"   component={ClubDetailPage} />
               <Route path="/career"      component={CareerHub}    />

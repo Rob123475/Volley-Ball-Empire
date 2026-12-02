@@ -1,0 +1,67 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "label": "the title screen has no testing banner (the switch is off as shipped)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the side menu has the Store and Inventory pills",
+      "pass": true,
+      "detail": "[\"/store\",\"/inventory\"]"
+    },
+    {
+      "label": "the Store: $2,000 to spend, the Sunglasses and the Bangle his from the start",
+      "pass": true,
+      "detail": "$2,000; [\"sunglasses\",\"bangle\"]"
+    },
+    {
+      "label": "the Sun hat bought: $900 off",
+      "pass": true,
+      "detail": "$1,100"
+    },
+    {
+      "label": "the Inventory: 3 of 29, the hat, the sunglasses and the bangle",
+      "pass": true,
+      "detail": "3 of 29 collected. Everything here is yours to wear in an Exhibition game, in any colour."
+    },
+    {
+      "label": "the set-up screen offers only what he owns",
+      "pass": true,
+      "detail": "[\"hat:sun-hat\",\"sunglasses:sunglasses\",\"bracelet:bangle\"]"
+    },
+    {
+      "label": "and says what a game pays and what is in the Store",
+      "pass": true,
+      "detail": "On Medium, a win pays $250 and a loss $30 into your Store money (person 1's team).6 more accessories and 20 swimwear prints are in the Store."
+    },
+    {
+      "label": "the testing switch on: the title screen says TEST: EVERYTHING OPEN",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "shots": [
+    {
+      "name": "27-store.png",
+      "why": "the Store as a new profile finds it"
+    },
+    {
+      "name": "27-store-hat-bought.png",
+      "why": "the Sun hat bought"
+    },
+    {
+      "name": "27-inventory.png",
+      "why": "the Inventory pill's page"
+    },
+    {
+      "name": "27-exhibition-set-up.png",
+      "why": "the set-up screen: what he owns, the pay line, the Store"
+    },
+    {
+      "name": "27-title-testing.png",
+      "why": "the testing switch on (harness only)"
+    }
+  ]
+}

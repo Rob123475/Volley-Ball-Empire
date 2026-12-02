@@ -1,17 +1,8 @@
 /**
- * 1.2 D4 (Rob, 23 Nov): the Store and its own money, on a copy of the starter DB.
- *
- *   - closed as shipped (data/store-settings.json "open": false): GET /store says only that it is
- *     closed, and nothing can be bought or worn;
- *   - opened (the dev switch stands in for flipping the file): the wallet opens with the starting
- *     balance, every item from data/store-items.json is listed with a picture that exists;
- *   - buying: the price comes off the wallet; a colour that does not fit is refused; 1.2 9b: Rob's
- *     prints from data/prints.json, each in its own colours (two or three, the buyer's), a colourway,
- *     or as painted; not enough money is refused; wearing one item of a slot takes the other off;
- *   - Rob's four hooks: the starting balance, a win's reward, a loss's penalty (never below zero),
- *     the income dribble for each whole period;
- *   - separate from the career: no team's or career's money moves through any of it;
- *   - closed again: GET /store is closed and buying is refused.
+ * 1.2 D4 (Rob, 23 Nov): the Store and its own money, on a copy of the starter DB. Rewritten for section 27 step 2
+ * (2 Dec: the Store opened; docs/update-1.2/STORE-PROPOSAL.md): every number from data/store-settings.json, two items
+ * free at the start, one of each item, the Exhibition set-up limited to what he owns, an Exhibition's pay (once), the
+ * testing switch (and the package builds refusing it on), separate from the career, and the store closed again.
  *
  * Usage: node harness/store.mjs
  */
@@ -78,76 +69,92 @@ try {
   const before = money();
   check("(set-up) a career with its club's money", !/careers 0 /.test(before), before);
 
-  console.log("\n  AS SHIPPED");
-  check("the settings file ships the store closed", SETTINGS.open === false, `"open": ${SETTINGS.open}`);
+  console.log("\n  AS SHIPPED (section 27 step 2: the Store opened)");
+  check("the settings file ships the store open and its testing switch off", SETTINGS.open === true && SETTINGS.everythingOpen === false, `"open": ${SETTINGS.open}, "everythingOpen": ${SETTINGS.everythingOpen}`);
+  check("the title screen's testing banner is off", (await call("GET", "/store/testing")).data.everythingOpen === false);
+  const sold = ITEMS.filter((i) => typeof SETTINGS.prices[i.id] === "number");
+  check("every accessory but the shoes has its price in the settings file, and the items file has no prices", sold.length === ITEMS.length - 2 && ITEMS.filter((i) => i.slot === "shoes").every((i) => SETTINGS.prices[i.id] === undefined) && ITEMS.every((i) => i.price === undefined),
+    sold.map((i) => `${i.id} ${SETTINGS.prices[i.id]}`).join(", "));
   let s = await call("GET", "/store");
-  check("GET /store says closed and nothing more", s.status === 200 && s.data.open === false && Object.keys(s.data).length === 1, JSON.stringify(s.data));
-  let b = await call("POST", "/store/buy", { itemId: ITEMS[0].id, colour: ITEMS[0].colour });
-  check("buying is refused while closed", b.status === 403, `${b.status} ${JSON.stringify(b.data)}`);
-  check("wearing is refused while closed", (await call("POST", "/store/wear", { ownedId: 1, worn: true })).status === 403);
-
-  console.log("\n  OPENED (the dev switch, as flipping the file would)");
-  await call("POST", "/dev/store/open", { open: true });
-  s = await call("GET", "/store");
-  check("the wallet opens with the starting balance", s.data.open === true && s.data.balance === SETTINGS.startingBalance, `${s.data.balance} ${s.data.currency}`);
-  check("every item in the data file is listed, and every print in prints.json (9b)", s.data.items?.length === ITEMS.length + PRINTS.length, `${s.data.items?.length} of ${ITEMS.length} + ${PRINTS.length}`);
+  check("the wallet opens with the starting balance, in dollars", s.data.open === true && s.data.balance === SETTINGS.startingBalance && s.data.currency === "$", `${s.data.currency}${s.data.balance}`);
+  check("the two items free at the start are his", SETTINGS.freeAtStart.length === 2 && SETTINGS.freeAtStart.every((id) => s.data.owned.some((o) => o.itemId === id)) && s.data.owned.length === 2, JSON.stringify(s.data.owned.map((o) => o.itemId)));
+  check("for sale: the accessories with a price and every print (no shoes)", s.data.items?.length === sold.length + PRINTS.length && !s.data.items.some((i) => i.slot === "shoes") && s.data.items.filter((i) => i.slot === "print").every((i) => i.price === SETTINGS.prices.print),
+    `${s.data.items?.length} = ${sold.length} + ${PRINTS.length}`);
   const missing = s.data.items.filter((i) => !fs.existsSync(path.join(PUBLIC, i.picture)));
-  check("every item has its picture (the accessories in public/store, Rob's prints in public/prints)", missing.length === 0, missing.length ? missing.map((i) => i.picture).join(", ") : `${s.data.items.length} pictures`);
-  const hat = ITEMS.find((i) => i.slot === "hat"), print = s.data.items.find((i) => i.id === "print-hibiscus-white-on-red");
-  b = await call("POST", "/store/buy", { itemId: hat.id, colour: "#FF0000" });
-  check("buying takes the price off the wallet", b.status === 200 && b.data.balance === SETTINGS.startingBalance - hat.price, `${b.status}; ${SETTINGS.startingBalance} - ${hat.price} = ${b.data.balance}`);
-  check("the item is owned in the colour chosen", b.data.owned?.length === 1 && b.data.owned[0].colour === "#ff0000" && b.data.owned[0].worn === false, JSON.stringify(b.data.owned));
-  check("a colour that is not #rrggbb is refused", (await call("POST", "/store/buy", { itemId: hat.id, colour: "red" })).status === 400);
-  check("a print with one colour is refused", (await call("POST", "/store/buy", { itemId: print.id, colour: "#ffffff" })).status === 400);
-  b = await call("POST", "/store/buy", { itemId: print.id, colour: "#112233,#ddeeff" });
-  check("a print in two colours is bought", b.status === 200 && b.data.owned.some((o) => o.itemId === print.id && o.colour === "#112233,#ddeeff"));
-  for (let i = 0; i < 8; i++) await call("POST", "/dev/store/result", { won: true });   // the wallet topped up (hook 2) for the buys below
-  b = await call("POST", "/store/buy", { itemId: "print-gingham", colour: "#1e2a78,#a9c4f7,#ffffff" });
-  check("9b: gingham in three colours of the buyer's", b.status === 200 && b.data.owned.some((o) => o.itemId === "print-gingham" && o.colour === "#1e2a78,#a9c4f7,#ffffff"), `${b.status}`);
-  b = await call("POST", "/store/buy", { itemId: "print-leopard", colour: "" });
-  check("9b: the leopard as Rob painted it (no colours), and refused in a colour", b.status === 200 && (await call("POST", "/store/buy", { itemId: "print-leopard", colour: "#ffffff" })).status === 400, `${b.status}`);
-  b = await call("POST", "/store/buy", { itemId: "print-paisley", colour: "green" });
-  check("9b: paisley in one of Rob's four colourways, and refused in one he did not paint", b.status === 200 && b.data.owned.some((o) => o.itemId === "print-paisley" && o.colour === "green") && (await call("POST", "/store/buy", { itemId: "print-paisley", colour: "purple" })).status === 400, `${b.status}`);
-  check("an item that is not in the file is refused", (await call("POST", "/store/buy", { itemId: "no-such-thing", colour: "#ffffff" })).status === 404);
-  // 1.2 9a: the sunglasses' lens tint, chosen beside the frame colour.
-  const glasses = ITEMS.find((i) => i.slot === "sunglasses");
-  b = await call("POST", "/store/buy", { itemId: glasses.id, colour: "#333333;blue-mirror" });
-  check("9a: sunglasses bought in a frame colour with blue mirror lenses", b.status === 200 && b.data.owned.some((o) => o.itemId === glasses.id && o.colour === "#333333;blue-mirror"), `${b.status} ${JSON.stringify(b.data.owned?.filter((o) => o.itemId === glasses.id))}`);
-  check("9a: a lens they do not come in is refused, and so is no lens", (await call("POST", "/store/buy", { itemId: glasses.id, colour: "#333333;purple" })).status === 400 && (await call("POST", "/store/buy", { itemId: glasses.id, colour: "#333333" })).status === 400);
-  const firstHat = b.data.owned.find((o) => o.itemId === hat.id);
-  let w = await call("POST", "/store/wear", { ownedId: firstHat.id, worn: true });
-  check("the hat is worn", w.status === 200 && w.data.owned.find((o) => o.id === firstHat.id).worn === true);
-  b = await call("POST", "/store/buy", { itemId: hat.id, colour: "#00ff00" });
-  const secondHat = b.data.owned.filter((o) => o.itemId === hat.id).at(-1);
-  w = await call("POST", "/store/wear", { ownedId: secondHat.id, worn: true });
-  check("wearing a second hat takes the first off", w.data.owned.find((o) => o.id === secondHat.id).worn === true && w.data.owned.find((o) => o.id === firstHat.id).worn === false);
-  let bal = (await call("GET", "/store")).data.balance;
-  let spent = 0;
-  while (bal >= hat.price && spent < 50) { await call("POST", "/store/buy", { itemId: hat.id, colour: "#000000" }); bal = (await call("GET", "/store")).data.balance; spent++; }
-  b = await call("POST", "/store/buy", { itemId: hat.id, colour: "#000000" });
-  check("not enough money is refused", b.status === 409, `${b.status} ${JSON.stringify(b.data)} with ${bal} left`);
+  check("every item has its picture", missing.length === 0, missing.length ? missing.map((i) => i.picture).join(", ") : `${s.data.items.length} pictures`);
+  const collection = s.data.items.filter((i) => !SETTINGS.freeAtStart.includes(i.id)).reduce((a, i) => a + i.price, 0);
+  check("the proposal's figure: the rest of the collection costs $10,300", collection === 10300, `$${collection}`);
 
-  console.log("\n  ROB'S FOUR WALLET HOOKS (for online play)");
-  const r1 = (await call("POST", "/dev/store/result", { won: true })).data.balance;
-  check("a win pays the win reward", r1 === bal + SETTINGS.winReward, `${bal} + ${SETTINGS.winReward} = ${r1}`);
-  const r2 = (await call("POST", "/dev/store/result", { won: false })).data.balance;
-  check("a loss takes the loss penalty", r2 === Math.max(0, r1 - SETTINGS.lossPenalty), `${r1} - ${SETTINGS.lossPenalty} = ${r2}`);
-  let low = r2; for (let i = 0; i < 20; i++) low = (await call("POST", "/dev/store/result", { won: false })).data.balance;
-  check("losses never take the wallet below zero", low === 0, `${low}`);
-  const inc = (await call("POST", "/dev/store/income-back", { hours: SETTINGS.income.everyHours * 3 + 1 })).data.balance;
-  check("the income dribble pays each whole period since the last", inc === 3 * SETTINGS.income.amount, `3 periods of ${SETTINGS.income.everyHours} h at ${SETTINGS.income.amount}: ${inc}`);
-  const again = (await call("GET", "/store")).data.balance;
-  check("and not twice for the same periods", again === inc, `${again}`);
+  console.log("\n  BUYING");
+  const hat = s.data.items.find((i) => i.slot === "hat");
+  let b = await call("POST", "/store/buy", { itemId: hat.id });
+  check("buying takes the settings file's price off the wallet", b.status === 200 && b.data.balance === SETTINGS.startingBalance - SETTINGS.prices[hat.id], `${b.status}; ${SETTINGS.startingBalance} - ${SETTINGS.prices[hat.id]} = ${b.data.balance}`);
+  check("it is in his inventory, once", b.data.owned?.filter((o) => o.itemId === hat.id).length === 1);
+  b = await call("POST", "/store/buy", { itemId: hat.id });
+  check("buying it again is refused (one of each)", b.status === 409, `${b.status} ${JSON.stringify(b.data)}`);
+  check("an item that is not sold (the sandals) is refused, and one not in the file", (await call("POST", "/store/buy", { itemId: "sandals" })).status === 404 && (await call("POST", "/store/buy", { itemId: "no-such-thing" })).status === 404);
+  b = await call("POST", "/store/buy", { itemId: "print-gingham" });
+  check("a print is bought", b.status === 200 && b.data.owned.some((o) => o.itemId === "print-gingham"), `${b.status} ${JSON.stringify(b.data.error ?? "")}`);
+  let bal = (await call("GET", "/store")).data.balance, n = 0;
+  for (const i of s.data.items) { if (n > 40) break; if (i.price > bal) continue; const r = await call("POST", "/store/buy", { itemId: i.id }); if (r.status === 200) { bal = r.data.balance; n++; } }
+  const mineNow = new Set((await call("GET", "/store")).data.owned.map((x) => x.itemId));
+  const dear = s.data.items.find((i) => i.price > bal && !mineNow.has(i.id));
+  b = dear ? await call("POST", "/store/buy", { itemId: dear.id }) : { status: 0, data: {} };
+  check("not enough money is refused, saying what it costs", b.status === 409 && /costs \$/.test(b.data.error ?? ""), `${b.status} ${JSON.stringify(b.data)} with $${bal} left`);
+
+  console.log("\n  THE EXHIBITION: WHAT HE OWNS, AND WHAT A GAME PAYS");
+  let o = (await call("GET", "/exhibition/options")).data;
+  const owned = new Set((await call("GET", "/store")).data.owned.map((x) => x.itemId));
+  check("the set-up screen offers only what he owns (no shoes)", o.items.length > 0 && o.items.every((i) => owned.has(i.id) && i.slot !== "shoes"), o.items.map((i) => i.id).join(", "));
+  check("and only the prints he owns", o.prints.every((x) => owned.has(`print-${x.id}`)) && o.prints.some((x) => x.id === "gingham"), o.prints.map((x) => x.id).join(", "));
+  check("and says how many more are in the Store, and what a game pays", o.inStore && o.inStore.items + o.items.length === ITEMS.filter((i) => i.slot !== "shoes").length && o.pay?.medium?.win === SETTINGS.exhibitionPay.medium.win, JSON.stringify(o.inStore) + " " + JSON.stringify(o.pay));
+  const T = (t, ids) => ({ poolTeamId: t.id, name: t.name, primary: t.primary, secondary: t.secondary, players: ids.map((id) => ({ poolPlayerId: id, name: o.players.find((x) => x.id === id).name, wear: [] })) });
+  const game = (difficulty, seats, wear) => { const h = T(o.teams[0], o.teams[0].players.slice(0, 2)), a = T(o.teams[1], o.teams[1].players.slice(0, 2)); if (wear) h.players[0].wear = [wear];
+    return { home: h, away: a, venue: o.venues[0].key, timeOfDay: "midday", weather: "sunny", difficulty, seats }; };
+  const notMine = ITEMS.find((i) => i.slot !== "shoes" && !owned.has(i.id));
+  let g = notMine ? await call("POST", "/exhibition", game("medium", [0, -1, -1, -1], { itemId: notMine.id, colour: "#ffffff" })) : { status: 0, data: {} };
+  check("an accessory he does not own is refused at the set-up", g.status === 400 && /in the Store/.test(g.data.error ?? ""), `${notMine?.id}: ${g.status} ${JSON.stringify(g.data)}`);
+  g = await call("POST", "/exhibition", game("medium", [0, -1, -1, -1], { itemId: hat.id, colour: "#ff0000" }));
+  check("one he owns, in any colour, is taken", g.status === 200 && !!g.data.id, `${g.status}`);
+  const before2 = (await call("GET", "/store")).data.balance;
+  let r = await call("POST", "/unity/exhibition-result", { exhibitionId: g.data.id, sets: [{ home: 11, away: 7 }, { home: 11, away: 9 }] });
+  check("a Medium win pays the win into the wallet", r.status === 200 && r.data.paid === SETTINGS.exhibitionPay.medium.win && r.data.balance === before2 + SETTINGS.exhibitionPay.medium.win && r.data.won === true, JSON.stringify(r.data));
+  r = await call("POST", "/unity/exhibition-result", { exhibitionId: g.data.id, sets: [{ home: 11, away: 7 }, { home: 11, away: 9 }] });
+  check("sent again, it pays nothing more", r.data.alreadyPaid === true && (await call("GET", "/store")).data.balance === before2 + SETTINGS.exhibitionPay.medium.win, JSON.stringify(r.data));
+  g = await call("POST", "/exhibition", game("hard", [-1, -1, 0, -1]));
+  r = await call("POST", "/unity/exhibition-result", { exhibitionId: g.data.id, sets: [{ home: 11, away: 5 }, { home: 9, away: 11 }, { home: 11, away: 8 }] });
+  check("person 1 on the away side, the home side wins: a Hard loss pays the loss", r.data.paid === SETTINGS.exhibitionPay.hard.loss && r.data.won === false, JSON.stringify(r.data));
+  g = await call("POST", "/exhibition", game("easy", [-1, -1, -1, -1]));
+  r = await call("POST", "/unity/exhibition-result", { exhibitionId: g.data.id, sets: [{ home: 11, away: 5 }, { home: 11, away: 8 }] });
+  check("the AI playing itself pays nothing", r.status === 200 && r.data.paid === 0, JSON.stringify(r.data));
+  r = await call("POST", "/unity/exhibition-result", { exhibitionId: g.data.id, sets: [{ home: 11, away: 10 }] });
+  check("a result that is not a legal match is refused", r.status === 400, `${r.status}`);
+
+  console.log("\n  THE TESTING SWITCH");
+  await call("POST", "/dev/store/everything", { on: true });
+  check("on: the title screen says so", (await call("GET", "/store/testing")).data.everythingOpen === true);
+  o = (await call("GET", "/exhibition/options")).data;
+  check("on: every accessory and print is on the set-up screen", o.items.length === ITEMS.filter((i) => i.slot !== "shoes").length && o.prints.length === PRINTS.length, `${o.items.length} items, ${o.prints.length} prints`);
+  check("on: nothing is sold", (await call("POST", "/store/buy", { itemId: notMine?.id ?? "earrings" })).status === 409);
+  await call("POST", "/dev/store/everything", { on: null });
+  const verify = (await import("../scripts/verify-store-testing.cjs")).default;
+  const onCopy = path.join(WORK, "settings-on.json"); fs.writeFileSync(onCopy, JSON.stringify({ ...SETTINGS, everythingOpen: true }));
+  let refused = null; try { await verify(null, onCopy); } catch (e) { refused = e.message; }
+  let passes = true; try { await verify(null); } catch { passes = false; }
+  check("the package builds stop while it is on (before-pack), and go ahead with the file as it is", !!refused && passes, refused ?? "not refused");
 
   console.log("\n  SEPARATE FROM THE CAREER");
   const after = money();
   check("no team's or career's money moved", before === after, `before: ${before}; after: ${after}`);
 
-  console.log("\n  CLOSED AGAIN");
+  console.log("\n  CLOSED (the dev switch, as setting the file's \"open\" to false would)");
   await call("POST", "/dev/store/open", { open: false });
   s = await call("GET", "/store");
-  check("GET /store is closed again", s.data.open === false);
-  check("and buying is refused", (await call("POST", "/store/buy", { itemId: hat.id, colour: "#ffffff" })).status === 403);
+  check("GET /store says closed and nothing more", s.status === 200 && s.data.open === false && Object.keys(s.data).length === 1, JSON.stringify(s.data));
+  check("and buying is refused", (await call("POST", "/store/buy", { itemId: hat.id })).status === 403);
+  o = (await call("GET", "/exhibition/options")).data;
+  check("and the set-up screen has everything open, as before the Store", o.items.length === ITEMS.filter((i) => i.slot !== "shoes").length && o.inStore === null);
+  await call("POST", "/dev/store/open", { open: null });
 } catch (e) {
   failures++; console.log(`  FAIL  ${e.stack ?? e}`);
 } finally {
