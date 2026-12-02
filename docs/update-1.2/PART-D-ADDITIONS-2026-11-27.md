@@ -1634,3 +1634,41 @@ So the sketch above is now Rob's direction, with these added:
   top of either.
 - A match played as a team of two credits both players' own ladder places and coins; Steam's ladder holds
   one entry per player, not per team.
+
+## 25. Finish section 22 and install demo 7b (Rob asked for a check, Wed 2 Dec, 1:11 pm)
+
+Rob asked how the build went. Claude (the checker) read `UNITY-REBUILD-STATUS.md` as it stood at
+8:35 pm on Tue 1 Dec, both repos' logs (game `e416bffb`, Unity `ec6fd01e`, each the same as its origin)
+and the pictures in `proof/22/`. Most of section 22 is built and its pictures bear it out. What the
+status file does not record:
+
+**25a. Demo 7b.** The status file has no entry saying demo `1.2.0-demo7b` was built, installed and
+tested. If it has been, write that entry now (when, the checks passed, Rob's demo save "ret" back byte
+for byte) and go to 25c. If it has not: do 25b, then build and install it as section 22 says, with
+Rob's demo save guarded, and write the entry. Do not hold demo 7b for the speed breakdown in 25d.
+
+**25b. Section 22f is not in the status file.** The Shoes drop-down removed from the Exhibition set-up
+screen, the colour pickers left as they are. Do it before demo 7b is built, and say so in the status file.
+
+**25c. The USB copy after demo 7b** (section 21a's swap), once demo 7b is installed and everything in
+the Unity repo is committed. Checked the same way as before.
+
+**25d. Speed.** The status file says the in-editor breakdown did not run and no frame time was read from
+demo 7b. Section 16 still stands: the full-screen speed readings run overnight, not while Rob is
+working. Report one frame time per venue against demo 7's 17.2 to 17.5 ms and the 13.5 ms budget, and
+what the 90 m shadows cost. If the shadows' reach is what puts it over, say so and give Rob the choice;
+do not shorten it without him.
+
+**25e. One thing from the pictures.** In `proof/22/serve/15h-dig.png` the ball is hard against her
+chest with her forearms behind it, not on forearms held out in front of her. Check where her platform
+is at the contact in a dig and say what you find; fix it if her arms are not under the ball.
+
+**25f. Still Rob's to decide; do not build until he says.** These are listed so they are not lost:
+
+1. The boost length, from the table in the status file's 22e (built: 2 points on, 6 points' rest, an
+   even Auto match won about 88% of the time when he boosts whenever ready).
+2. Whether the partner should set for him under assists Off when he does not press Set.
+3. Whether view 1 gets a little zoom-out back, with the VIP tent's roof at the foot of the picture.
+4. The four ground files of 50 to 69 MB in plain git: move them to LFS or leave them.
+
+Section 18 still stands: no full harness. Tests in a small window in a corner (section 16).

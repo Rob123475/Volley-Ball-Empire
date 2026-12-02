@@ -26,6 +26,9 @@ const WEATHERS = ["sunny", "windy", "cloudy", "rain"] as const;
 const DIFFICULTIES = ["easy", "medium", "hard"] as const;
 const CUTS = ["bikini-1", "bikini-2", "bikini-3", "swimsuit-1", "swimsuit-2", "swimsuit-3"] as const;
 const HEX = /^#[0-9a-fA-F]{6}$/;
+/** The accessories offered on the set-up screen: not the prints (the swimwear has its own choice) and, since 22f
+ *  (Rob, 1 Dec), not the shoes: players are barefoot on the sand. The two shoe models stay in the store's list. */
+const onSetUp = (i: { slot: string }) => i.slot !== "print" && i.slot !== "shoes";
 
 type SetupPlayer = {
   poolPlayerId: number; name: string;
@@ -66,10 +69,10 @@ router.get("/exhibition/options", (req, res) => {
     })),
     venues: CONTINENTS.map((c) => ({ key: c.key, label: c.label })),
     times: TIMES, weathers: WEATHERS, difficulties: DIFFICULTIES, cuts: CUTS, prints: PRINTS.map(printOption),
-    items: STORE_ITEMS.filter((i) => i.slot !== "print").map((i) => ({ id: i.id, name: i.name, slot: i.slot, picture: i.picture, ...splitLens(i.colour), lenses: i.lenses })),
+    items: STORE_ITEMS.filter(onSetUp).map((i) => ({ id: i.id, name: i.name, slot: i.slot, picture: i.picture, ...splitLens(i.colour), lenses: i.lenses })),
     // D4: what the profile bought and wears goes on its first player (when the store is open).
     worn: req.isAuthenticated() && storeOpen()
-      ? wornFor(req.user.id).filter((w) => w.slot !== "print").map((w) => ({ itemId: STORE_ITEMS.find((i) => i.unity === w.unity)?.id, ...splitLens(w.colour) }))
+      ? wornFor(req.user.id).filter(onSetUp).map((w) => ({ itemId: STORE_ITEMS.find((i) => i.unity === w.unity)?.id, ...splitLens(w.colour) }))
       : [],
   });
 });
@@ -85,7 +88,7 @@ function invalid(s: ExhibitionSetup, ids: Set<number>): string | null {
       if (typeof p.name !== "string" || !p.name.trim() || p.name.length > 30) return "A player needs a name (up to 30 letters).";
       if (p.swimwear) { const why = swimProblem(p.swimwear, CUTS); if (why) return why; }
       for (const w of p.wear ?? []) {
-        const item = STORE_ITEMS.find((i) => i.id === w.itemId && i.slot !== "print");
+        const item = STORE_ITEMS.find((i) => i.id === w.itemId && onSetUp(i));
         if (!item || !HEX.test(w.colour)) return "An accessory is an item and a colour.";
         if (w.lens != null && !(item.lenses ?? []).includes(w.lens)) return "Sunglasses' lenses are one of their tints.";
       }

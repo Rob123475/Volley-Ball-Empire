@@ -10,8 +10,12 @@
  * requestAnimationFrame timestamp, summed). Frames within 4 s of a point being awarded or a cutaway are left out.
  *
  * Usage: node scripts/webgl-proof/frametime-views.mjs <win-unpacked dir> <work dir> <outDir>
- *          [--venues europe,oceania] [--views 1,2,4,5] [--seconds 40]
+ *          [--venues europe,oceania] [--views 1,2,4,5] [--seconds 40] [--shadows 90,40]
  * Writes views.md and views.json to outDir.
+ *
+ * --shadows (1.2 section 25d, 2 Dec): time the same match at each shadow reach in turn (GraphicsQuality.SetShadowReach,
+ * metres from the camera), in two rounds (90, 40, 90, 40) so a drift over the match falls on both; --seconds is then
+ * each reach's total. Without it the reach is the quality level's own.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -24,6 +28,7 @@ const outDir = path.resolve(outDirArg);
 const VENUES = opt("--venues", "oceania,europe").split(",");
 const VIEWS = opt("--views", "1,2,4,5").split(",").map(Number);
 const SECONDS = Number(opt("--seconds", "40"));
+const SHADOWS = opt("--shadows", "") ? opt("--shadows", "").split(",").map(Number) : [null];
 const NAMES = ["", "Behind your baseline", "Behind the far baseline", "Side-on at the net", "High sideline", "Overhead", "Low courtside"];
 
 const app = await realApp({ appDir, workDir, outDir, uncapped: true, fullscreen: true, managerName: "Frame Views" });
@@ -41,18 +46,28 @@ for (const venue of VENUES) for (const view of VIEWS) {
     const raf = w.__raf || (w.__raf = w.requestAnimationFrame.bind(w));
     w.requestAnimationFrame = (cb) => raf((t) => { if (t !== S.t) { if (S.t !== null) S.rows.push([Date.now(), S.k]); S.t = t; S.k = 0; }
       const a = w.performance.now(); try { cb(t); } finally { S.k += w.performance.now() - a; } }); })()`);
-  await sleep(SECONDS * 1000);
-  const rows = await js(`document.querySelector("iframe").contentWindow.__s.rows`);
+  const rounds = SHADOWS[0] === null ? 1 : 2;
+  const got = new Map(SHADOWS.map((m) => [m, []]));
+  for (let r = 0; r < rounds; r++) for (const m of SHADOWS) {
+    if (m !== null) { await js(`document.querySelector("iframe").contentWindow.__vbeUnity.SendMessage("GraphicsQuality", "SetShadowReach", "${m}")`); await sleep(1000); }
+    await js(`document.querySelector("iframe").contentWindow.__s.rows = []`);
+    await sleep(SECONDS * 1000 / rounds);
+    got.get(m).push(...await js(`document.querySelector("iframe").contentWindow.__s.rows`));
+  }
   const breaks = app.lines.filter((l) => l.at >= from && /cutaway|\[Point\] awarded/.test(l.text)).map((l) => l.at);
-  const rally = rows.filter(([at]) => !breaks.some((b) => at >= b && at < b + 4000)).map(([, k]) => k).sort((a, b) => a - b);
-  const pct = (p) => +rally[Math.min(rally.length - 1, Math.floor(rally.length * p))].toFixed(1);
-  const run = { venue, view, name: NAMES[view], rallyFrames: rally.length, median: pct(0.5), p95: pct(0.95) };
-  runs.push(run);
-  console.error(`${venue} view ${view} (${run.name}): ${run.rallyFrames} rally frames, Unity's work ${run.median} ms median, ${run.p95} ms 95th`);
+  for (const m of SHADOWS) {
+    const rally = got.get(m).filter(([at]) => !breaks.some((b) => at >= b && at < b + 4000)).map(([, k]) => k).sort((a, b) => a - b);
+    if (!rally.length) { runs.push({ venue, view, shadows: m, error: "no rally frames" }); continue; }
+    const pct = (p) => +rally[Math.min(rally.length - 1, Math.floor(rally.length * p))].toFixed(1);
+    const run = { venue, view, name: NAMES[view], shadows: m, rallyFrames: rally.length, median: pct(0.5), p95: pct(0.95) };
+    runs.push(run);
+    console.error(`${venue} view ${view} (${run.name})${m === null ? "" : `, shadows ${m} m`}: ${run.rallyFrames} rally frames, Unity's work ${run.median} ms median, ${run.p95} ms 95th`);
+  }
 }
 fs.writeFileSync(path.join(outDir, "views.json"), JSON.stringify({ app: app.exe, screen, seconds: SECONDS, runs }, null, 2));
 fs.writeFileSync(path.join(outDir, "views.md"), [
   `Screen ${screen?.w} x ${screen?.h}, ${screen?.gpu}; quality High; ${SECONDS} s a view, rally frames only (not within 4 s of a point or a cutaway).`, "",
-  "| Venue | View | Rally frames | Unity's work per frame, ms (median / 95th) |", "|---|---|---|---|",
-  ...runs.map((r) => r.error ? `| ${r.venue} | ${r.view} | ERROR ${r.error} | |` : `| ${r.venue} | ${r.view} ${r.name} | ${r.rallyFrames} | ${r.median} / ${r.p95} |`)].join("\n") + "\n");
+  "| Venue | View | Shadows reach | Rally frames | Unity's work per frame, ms (median / 95th) |", "|---|---|---|---|---|",
+  ...runs.map((r) => { const sh = r.shadows == null ? "the level's own" : `${r.shadows} m`;
+    return r.error ? `| ${r.venue} | ${r.view} | ${sh} | ERROR ${r.error} | |` : `| ${r.venue} | ${r.view} ${r.name} | ${sh} | ${r.rallyFrames} | ${r.median} / ${r.p95} |`; })].join("\n") + "\n");
 process.exit(0);
