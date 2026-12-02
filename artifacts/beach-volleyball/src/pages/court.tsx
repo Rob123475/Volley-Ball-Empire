@@ -7,6 +7,7 @@ import { SkipSettings } from "@/components/skip-settings";
 import { ExitGame } from "@/components/exit-game";
 import { useMusic } from "@/components/music/music-provider";
 import { useLocation } from "wouter";
+import { getNet } from "@/lib/online-net";
 import { useQueryClient } from "@tanstack/react-query";
 import { Monitor, UploadCloud, Loader2, LogOut, Settings as SettingsIcon, X, Pause, Play } from "lucide-react";
 import {
@@ -58,7 +59,13 @@ export default function ThreeDCourt() {
   // 1.2 D6: an exhibition game (the pick screen's id). Played (Manual) when a person plays in it; it reports nothing to a career, and it ends back at the pick screen.
   const exhibitionId = new URLSearchParams(window.location.search).get("exhibitionId");
   const exhibitionPlayed = new URLSearchParams(window.location.search).get("played") === "1";
-  const leaveTo = exhibitionId ? "/exhibition" : "/";
+  // 1.2 section 27 step 3: an online Exhibition against a friend (pages/exhibition-online.tsx): it ends back on the online screen.
+  const exhibitionOnline = !!exhibitionId && new URLSearchParams(window.location.search).get("online") === "1";
+  // section 27 step 5: a competition's match goes back to the competition
+  const exhibitionComp = !!exhibitionId && new URLSearchParams(window.location.search).get("comp") === "1";
+  const leaveTo = exhibitionOnline ? "/exhibition/online" : exhibitionComp ? "/exhibition/competition" : exhibitionId ? "/exhibition" : "/";
+  // the court's NetBridge.jslib reads window.vbeNet: made before the court loads
+  useState(() => (exhibitionOnline ? getNet() : null));
   const [openingMode] = useState<ControlMode>(() => (exhibitionId ? (exhibitionPlayed ? "manual" : "auto") : readControlMode()));
   // The mode now: the opening one, then the court's own switches and the settings over the match.
   const [mode, setMode] = useState<ControlMode>(openingMode);
@@ -257,6 +264,8 @@ export default function ThreeDCourt() {
   async function leaveMatch() {
     setLeaving(true);
     setLeaveError(null);
+    // section 27 step 3: the friend's court is told at once (Lockstep.cs: "bye"); the AI plays this pair there
+    if (exhibitionOnline) getNet()?.sendMatch("bye");
     try {
       if (matchId) {
         const r = await fetch(`/api/matches/${matchId}/leave`, { method: "POST", credentials: "same-origin" });

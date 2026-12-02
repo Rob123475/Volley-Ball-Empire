@@ -31,5 +31,22 @@ export const storeOwnedTable = sqliteTable("store_owned", {
   boughtAt: text("bought_at").notNull(),
 }, (t) => [index("store_owned_user").on(t.userId)]);
 
+/**
+ * 1.2 section 27 step 5 (28c, Rob 2 Dec): the Exhibition competition, one row per competition a profile starts. The
+ * whole competition (its twelve teams, squads, fixtures, results, injuries and what it paid) is one JSON block in
+ * "data" (artifacts/api-server/src/utils/competition.ts), written after every match: that is its auto save.
+ * Nothing here touches a career.
+ */
+export const exhibitionCompetitionsTable = sqliteTable("exhibition_competitions", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  userId: text("user_id").notNull(),
+  /** "running" or "done". */
+  status: text("status").notNull(),
+  data: text("data").notNull(),
+  startedAt: text("started_at").notNull(),
+  updatedAt: text("updated_at").notNull(),
+}, (t) => [index("exhibition_competitions_user").on(t.userId)]);
+
 export type StoreWallet = typeof storeWalletsTable.$inferSelect;
+export type ExhibitionCompetitionRow = typeof exhibitionCompetitionsTable.$inferSelect;
 export type StoreOwned = typeof storeOwnedTable.$inferSelect;

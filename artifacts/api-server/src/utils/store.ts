@@ -124,6 +124,13 @@ export function walletAdd(userId: string, amount: number): StoreWallet {
   return { ...w, balance };
 }
 
+/** Section 27 step 5 (28c): the cash back to a figure (a new competition: the starting balance; bought items kept). */
+export function walletSet(userId: string, balance: number): StoreWallet {
+  const w = walletFor(userId);
+  db.update(storeWalletsTable).set({ balance: Math.max(0, Math.round(balance)) }).where(eq(storeWalletsTable.userId, userId)).run();
+  return { ...w, balance: Math.max(0, Math.round(balance)) };
+}
+
 /** Section 27 step 2: what a one-off Exhibition pays the profile whose person played it, by difficulty and result. */
 export function exhibitionPayFor(difficulty: string, won: boolean): number {
   const d = (["easy", "medium", "hard"] as const).find((x) => x === difficulty) ?? "medium";

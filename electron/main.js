@@ -3,6 +3,7 @@ const { app, BrowserWindow, Menu, dialog, ipcMain } = require("electron");
 const windowSettings = require("./window-settings");
 // 1.2 demo: the real game or the demo, kept apart (electron/edition.js).
 const edition = require("./edition");
+const { setupOnline } = require("./online");
 const path = require("path");
 const fs = require("fs");
 const { fork } = require("child_process");
@@ -426,6 +427,8 @@ ipcMain.handle("window-settings:set", (_e, patch) => {
 // Rob, 16 Oct: Settings' "Exit game" quits the app as closing the window does:
 // before-quit below asks the server to checkpoint and close the save first.
 ipcMain.handle("app:quit", () => { app.quit(); });
+// 1.2 section 27 step 3: an Exhibition against a friend in another house, over Steam (electron/online.js).
+const online = setupOnline({ ipcMain, getClient: () => steamClient, getWindow: () => mainWindow, argv: process.argv });
 
 function createWindow() {
   const settings = windowSettings.readWindowSettings(userDataPath);
@@ -473,6 +476,8 @@ function createWindow() {
   mainWindow.webContents.on("did-finish-load", () => {
     mainWindow.webContents.setZoomFactor(windowSettings.readWindowSettings(userDataPath).zoom);
   });
+  // 1.2 section 27 step 3: once the page is up, join the lobby Steam started the game for (Join Game, +connect_lobby).
+  mainWindow.webContents.once("did-finish-load", () => online.ready());
 
   // R-65: with no application menu there are no menu accelerators either, so
   // Ctrl+Shift+I (dev tools) is wired here by hand — and only for an unpackaged
@@ -497,7 +502,8 @@ const gotTheLock = app.requestSingleInstanceLock();
 if (!gotTheLock) {
   app.quit();
 } else {
-  app.on("second-instance", () => {
+  app.on("second-instance", (_event, args) => {
+    online.secondInstance(Array.isArray(args) ? args : []);
     if (mainWindow) {
       if (mainWindow.isMinimized()) mainWindow.restore();
       mainWindow.focus();

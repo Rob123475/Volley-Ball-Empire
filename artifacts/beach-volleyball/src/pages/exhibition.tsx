@@ -19,15 +19,15 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { ArrowLeft, Play, Users, ShoppingBag } from "lucide-react";
+import { ArrowLeft, Play, Users, ShoppingBag, Globe, Trophy } from "lucide-react";
 import { ColourPicker } from "@/components/colour-picker";
 
-type Player = { id: number; name: string; nationality: string; skinTone: string; imageUrl: string | null; overall: number };
-type Team = { id: number; name: string; continent: string; primary: string; secondary: string; players: number[] };
+export type Player = { id: number; name: string; nationality: string; skinTone: string; imageUrl: string | null; overall: number };
+export type Team = { id: number; name: string; continent: string; primary: string; secondary: string; players: number[] };
 type Item = { id: string; name: string; slot: string; picture: string; colour: string; lens: string | null; lenses?: string[] };
 /** 1.2 9a: an accessory as worn: its colour, and for the sunglasses the lens tint. */
 type Worn = { itemId: string; colour: string; lens?: string };
-type Options = {
+export type Options = {
   teams: Team[]; players: Player[]; venues: { key: string; label: string }[];
   times: string[]; weathers: string[]; difficulties: string[]; cuts: string[]; prints: PrintOpt[]; items: Item[];
   worn: (Worn & { lens: string | null })[];
@@ -39,10 +39,17 @@ type Options = {
 type PrintOpt = { id: string; name: string; picture: string; colours: string[]; colourways?: { id: string; name: string; picture: string }[] };
 /** A custom team's swimwear: plain in one colour, or a print in its colours (or a colourway). */
 type Swim = { cut: string; print: string; colours: string[]; colourway?: string };
-type PickPlayer = { poolPlayerId: number; name: string; seat: number; swimwear: Swim; wear: Worn[] };
-type PickTeam = { poolTeamId: number | null; name: string; primary: string; secondary: string; players: [PickPlayer, PickPlayer] };
+export type PickPlayer = { poolPlayerId: number; name: string; seat: number; swimwear: Swim; wear: Worn[] };
+export type PickTeam = { poolTeamId: number | null; name: string; primary: string; secondary: string; players: [PickPlayer, PickPlayer] };
 
-const SEATS = [{ v: -1, label: "AI" }, { v: 0, label: "Person 1 (keyboard)" }, { v: 1, label: "Person 2 (pad 1)" }, { v: 2, label: "Person 3 (pad 2)" }, { v: 3, label: "Person 4 (pad 3)" }];
+const SEATS = [{ v: -1, label: "AI" }, { v: 0, label: "Person 1 (white ring)" }, { v: 1, label: "Person 2 (orange ring)" }, { v: 2, label: "Person 3 (green ring)" }, { v: 3, label: "Person 4 (pink ring)" }];
+/** 1.2 section 28b (Rob, 2 Dec: "2 players 2 controllers 1 pc"): the usual ways to share the court, one click each (seats home 1, home 2, away 1, away 2). */
+const WHO_PLAYS: { key: string; label: string; seats: [number, number, number, number] }[] = [
+  { key: "one", label: "Just me", seats: [0, -1, -1, -1] },
+  { key: "same", label: "Two of us, same team", seats: [0, 1, -1, -1] },
+  { key: "each", label: "Two of us, a team each", seats: [0, -1, 1, -1] },
+  { key: "watch", label: "Watch the AI", seats: [-1, -1, -1, -1] },
+];
 const CUT_LABEL: Record<string, string> = { "bikini-1": "Bikini 1 (with wrap)", "bikini-2": "Bikini 2", "bikini-3": "Bikini 3", "swimsuit-1": "Swimsuit 1", "swimsuit-2": "Swimsuit 2", "swimsuit-3": "Swimsuit 3" };
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 const LENS_LABEL: Record<string, string> = { black: "Black lenses", brown: "Brown lenses", "blue-mirror": "Blue mirror", amber: "Amber lenses", rose: "Rose lenses" };
@@ -51,12 +58,12 @@ const selectClass = "h-9 w-full rounded-md border border-input bg-background px-
 function playerFor(p: Player, seat: number): PickPlayer {
   return { poolPlayerId: p.id, name: p.name, seat, swimwear: { cut: "bikini-2", print: "plain", colours: ["#1e2a78"] }, wear: [] };
 }
-function teamFrom(t: Team, players: Player[], seats: [number, number]): PickTeam {
+export function teamFrom(t: Team, players: Player[], seats: [number, number]): PickTeam {
   const [a, b] = t.players.map((id) => players.find((p) => p.id === id)!);
   return { poolTeamId: t.id, name: t.name, primary: t.primary, secondary: t.secondary, players: [playerFor(a, seats[0]), playerFor(b, seats[1])] };
 }
 
-function PlayerPicker({ o, team, idx, onChange, taken }: { o: Options; team: PickTeam; idx: 0 | 1; onChange: (p: PickPlayer) => void; taken: Set<number> }) {
+function PlayerPicker({ o, team, idx, onChange, taken, noSeat }: { o: Options; team: PickTeam; idx: 0 | 1; onChange: (p: PickPlayer) => void; taken: Set<number>; noSeat?: boolean }) {
   const p = team.players[idx];
   const custom = team.poolTeamId == null;
   const bySlot = useMemo(() => o.items.reduce<Record<string, Item[]>>((m, i) => { (m[i.slot] ??= []).push(i); return m; }, {}), [o.items]);
@@ -78,14 +85,16 @@ function PlayerPicker({ o, team, idx, onChange, taken }: { o: Options; team: Pic
     <div className="space-y-2 rounded-lg border p-3" data-testid={`ex-player-${idx}`}>
       <div className="flex items-center gap-3">
         {pl?.imageUrl && <img src={pl.imageUrl} alt="" className="h-12 w-12 rounded-md object-cover" />}
-        <div className="grid flex-1 grid-cols-2 gap-2">
+        <div className={`grid flex-1 gap-2 ${noSeat ? "grid-cols-1" : "grid-cols-2"}`}>
           <select className={selectClass} value={p.poolPlayerId} aria-label="Player"
             onChange={(e) => { const np = o.players.find((x) => x.id === Number(e.target.value))!; onChange({ ...p, poolPlayerId: np.id, name: np.name }); }}>
             {o.players.filter((x) => x.id === p.poolPlayerId || !taken.has(x.id)).map((x) => <option key={x.id} value={x.id}>{x.name} ({x.overall})</option>)}
           </select>
-          <select className={selectClass} value={p.seat} aria-label="Who plays her" onChange={(e) => onChange({ ...p, seat: Number(e.target.value) })}>
-            {SEATS.map((s) => <option key={s.v} value={s.v}>{s.label}</option>)}
-          </select>
+          {!noSeat && (
+            <select className={selectClass} value={p.seat} aria-label="Who plays her" onChange={(e) => onChange({ ...p, seat: Number(e.target.value) })}>
+              {SEATS.map((s) => <option key={s.v} value={s.v}>{s.label}</option>)}
+            </select>
+          )}
         </div>
       </div>
       <Input value={p.name} maxLength={30} aria-label="Her name" onChange={(e) => onChange({ ...p, name: e.target.value })} />
@@ -135,7 +144,8 @@ function PlayerPicker({ o, team, idx, onChange, taken }: { o: Options; team: Pic
   );
 }
 
-function TeamPicker({ o, side, team, onChange, taken }: { o: Options; side: string; team: PickTeam; onChange: (t: PickTeam) => void; taken: Set<number> }) {
+/** Section 27 step 3: noSeat for the online screen, where each person plays his whole pair. */
+export function TeamPicker({ o, side, team, onChange, taken, noSeat }: { o: Options; side: string; team: PickTeam; onChange: (t: PickTeam) => void; taken: Set<number>; noSeat?: boolean }) {
   return (
     <Card>
       <CardHeader className="pb-3">
@@ -156,7 +166,7 @@ function TeamPicker({ o, side, team, onChange, taken }: { o: Options; side: stri
       </CardHeader>
       <CardContent className="space-y-3">
         {([0, 1] as const).map((i) => (
-          <PlayerPicker key={i} o={o} team={team} idx={i} taken={taken}
+          <PlayerPicker key={i} o={o} team={team} idx={i} taken={taken} noSeat={noSeat}
             onChange={(p) => onChange({ ...team, players: (i === 0 ? [p, team.players[1]] : [team.players[0], p]) as [PickPlayer, PickPlayer] })} />
         ))}
       </CardContent>
@@ -197,6 +207,10 @@ export default function ExhibitionPage() {
   const taken = new Set([...home.players, ...away.players].map((p) => p.poolPlayerId));
   const seats = [...home.players, ...away.players].map((p) => p.seat) as [number, number, number, number];
   const people = new Set(seats.filter((s) => s >= 0)).size;
+  const setSeats = (to: [number, number, number, number]) => {
+    setHome({ ...home, players: [{ ...home.players[0], seat: to[0] }, { ...home.players[1], seat: to[1] }] });
+    setAway({ ...away, players: [{ ...away.players[0], seat: to[2] }, { ...away.players[1], seat: to[3] }] });
+  };
 
   async function play() {
     setError(null); setStarting(true);
@@ -226,7 +240,13 @@ export default function ExhibitionPage() {
             <h1 className="text-3xl font-bold tracking-tight">Exhibition Game</h1>
             <p className="text-muted-foreground">One game, anyone against anyone, up to four people on this PC. {o.inStore ? "Your players wear what you own; win to buy more in the Store." : "Everything is open,"} {o.inStore ? "Nothing" : "and nothing"} in your career changes.</p>
           </div>
-          <Button size="lg" onClick={play} disabled={starting} data-testid="exhibition-play"><Play className="mr-2 h-5 w-5" />Play</Button>
+          <div className="flex flex-wrap gap-2">
+            {/* section 27 step 3: against a friend in another house, over Steam */}
+            {/* section 27 step 5: twelve teams, a round robin and a final */}
+            <Button size="lg" variant="outline" onClick={() => navigate("/exhibition/competition")} data-testid="exhibition-competition"><Trophy className="mr-2 h-5 w-5" />Competition</Button>
+            <Button size="lg" variant="outline" onClick={() => navigate("/exhibition/online")} data-testid="exhibition-online"><Globe className="mr-2 h-5 w-5" />Play a friend online</Button>
+            <Button size="lg" onClick={play} disabled={starting} data-testid="exhibition-play"><Play className="mr-2 h-5 w-5" />Play</Button>
+          </div>
         </div>
         {error && <div className="rounded-lg border border-destructive/50 bg-destructive/10 p-3 text-sm">{error}</div>}
         <Card>
@@ -243,8 +263,13 @@ export default function ExhibitionPage() {
               {crew?.sideline.name ?? "The sideline reporter"} on the sand
             </label>
           </CardContent>
+          <CardContent className="flex flex-wrap gap-2" data-testid="exhibition-who-plays">
+            {WHO_PLAYS.map((w) => (
+              <Button key={w.key} size="sm" variant={w.seats.every((v, i) => v === seats[i]) ? "default" : "outline"} onClick={() => setSeats(w.seats)} data-testid={`who-${w.key}`}>{w.label}</Button>
+            ))}
+          </CardContent>
           <CardDescription className="flex items-center gap-2 px-6 pb-4"><Users className="h-4 w-4" />
-            {people === 0 ? "Nobody plays: you watch the AI." : `${people} ${people === 1 ? "person plays" : "people play"}. Person 1 has the keyboard; persons 2 to 4 a pad each. Whoever has a whole team, control follows the ball for her.`}
+            {people === 0 ? "Nobody plays: you watch the AI." : `${people} ${people === 1 ? "person plays" : "people play"}. ${people === 1 ? "You have the keyboard and any pad." : "With a pad for each of you, person 1 has pad 1 (and the keyboard), person 2 pad 2; with one pad fewer, person 1 has the keyboard and the others a pad each."} Each person's player has a ring in his colour; whoever has a whole team, control follows the ball for her.`}
           </CardDescription>
           {o.pay && (() => {
             const pay = o.pay[difficulty] as { win: number; loss: number } | undefined;

@@ -26,8 +26,9 @@
     "medium": { "win": 250, "loss": 30 },
     "hard": { "win": 400, "loss": 50 }
   },
-  "_competition": "Section 27 step 5 (the Exhibition competition): used when it is built. A round's pay on Medium, times the difficulty's factor; the final's prizes; cash goes back to startingBalance when a new competition starts (28c).",
+  "_competition": "Section 27 step 5 (the Exhibition competition, 28c): the number of teams (kept even; each plays every other once, then the top two play the final). A round's pay on Medium, times the difficulty's factor; the final's prizes; cash goes back to startingBalance when a new competition starts (28c).",
   "competition": {
+    "teams": 12,
     "roundPay": { "win": 400, "loss": 40 },
     "difficultyFactor": { "easy": 0.6, "medium": 1, "hard": 1.6 },
     "champion": 2500,

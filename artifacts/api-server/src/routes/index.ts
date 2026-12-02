@@ -40,6 +40,7 @@ import calendarRouter from "./calendar";
 import devRouter from "./dev";
 import storeRouter from "./store";
 import exhibitionRouter from "./exhibition";
+import competitionRouter from "./competition";
 import unityRouter from "./unity";
 import regionalLeagueRouter from "./regional-league";
 import worldTourRouter from "./world-tour";
@@ -56,6 +57,7 @@ router.use(authRouter);
 router.use(profileRouter);
 router.use(storeRouter);
 router.use(exhibitionRouter);
+router.use(competitionRouter);   // 1.2 section 27 step 5
 router.use(locationsRouter);
 router.use(playersRouter);
 router.use(outfitsRouter);
