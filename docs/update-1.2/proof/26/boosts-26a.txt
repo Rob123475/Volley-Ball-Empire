@@ -1,0 +1,24 @@
+========================================================================
+  UNITY 3: BOOSTS, COUNTED IN POINTS, WORTH SOMETHING
+========================================================================
+  PASS  the Unity project's BoostClock.cs and PointModel.cs compile and run  on 2 points, cooldown 10; while on, his pair's chance of each point at least 0.8
+  PASS  22e: while a boost runs his pair's chance of a point is at least 80% (Attack), the other pair's at most 20% (Defence)
+  PASS  26a: boosts last 2 points and rest for 10 (Rob's length)
+
+  REPORT  match win rate, 20000 matches per cell (best of 3 to 11):
+          case                                             no boosts   attack every time  defence every timealternate every time
+          even match (70 v 70), p 0.5032                       51.8%               79.4%               79.0%               79.7%
+          10 rating points weaker (65 v 75), p 0.4819               39.8%               71.3%               71.4%               71.7%
+          10 rating points stronger (75 v 65), p 0.5245               63.9%               86.3%               85.4%               86.1%
+
+  PASS  even match: attack every time it is ready wins far more often (25 points or more up)  51.8% -> 79.4%
+  PASS  10 points weaker: attack every time wins far more often (25 points or more up)  39.8% -> 71.3%
+  PASS  10 points stronger: attack still helps  63.9% -> 86.3%
+  PASS  even match: defence every time it is ready wins far more often (25 points or more up)  51.8% -> 79.0%
+  PASS  10 points weaker: defence every time wins far more often (25 points or more up)  39.8% -> 71.4%
+  PASS  10 points stronger: defence still helps  63.9% -> 85.4%
+  PASS  even match: alternate every time it is ready wins far more often (25 points or more up)  51.8% -> 79.7%
+  PASS  10 points weaker: alternate every time wins far more often (25 points or more up)  39.8% -> 71.7%
+  PASS  10 points stronger: alternate still helps  63.9% -> 86.1%
+
+=== 12/12 passed ===

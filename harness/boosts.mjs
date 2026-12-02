@@ -18,6 +18,7 @@
  * floor, the length, and that used every time they are ready each boost wins an
  * even match far more often than none, and still helps a weaker and a stronger pair.
  * The measured numbers are printed for the status file; Rob picks the length.
+ * 1.2 section 26a (Rob, 2 Dec): his length, 2 points on and 10 points' rest.
  *
  * Usage: node harness/boosts.mjs
  */
@@ -56,7 +57,7 @@ check("the Unity project's BoostClock.cs and PointModel.cs compile and run", run
   run.status === 0 ? `on ${out?.activePoints} points, cooldown ${out?.cooldownPoints}; while on, his pair's chance of each point at least ${out?.boostedChance}` : (run.stderr || run.stdout).slice(-400));
 
 check("22e: while a boost runs his pair's chance of a point is at least 80% (Attack), the other pair's at most 20% (Defence)", out?.boostedChance === 0.8);
-check("22e: boosts last 2 points and rest for 6 (about a quarter of a match)", out?.activePoints === 2 && out?.cooldownPoints === 6);
+check("26a: boosts last 2 points and rest for 10 (Rob's length)", out?.activePoints === 2 && out?.cooldownPoints === 10);
 
 const rate = (k, pol) => (out?.results?.[k]?.[pol] ?? NaN) / N * 100;
 console.log(`\n  REPORT  match win rate, ${N} matches per cell (best of 3 to 11):`);

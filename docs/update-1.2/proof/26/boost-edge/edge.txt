@@ -1,0 +1,10 @@
+match running; the boost panel shown (Auto)
+midday-resting: clock active Normal, pending False, points left 0, rest left 6; Attack's edge 0.40 lit, colour 26FFC9F2; Defence's 0.40, 26FFC9F2
+midday-ready: clock active Normal, pending False, points left 0, rest left 0; Attack's edge 1.00 lit, colour 26FFC9FB; Defence's 1.00, 26FFC9FB
+midday-running: clock active Attack, pending False, points left 1, rest left 0; Attack's edge 0.50 lit, colour FFD140FF; Defence's 0.00, 26FFC9FF
+midday-armed: clock active Defence, pending True, points left 2, rest left 0; Attack's edge 0.00 lit, colour 26FFC9FF; Defence's 1.00, FFD1408C
+night-resting: clock active Normal, pending False, points left 0, rest left 6; Attack's edge 0.40 lit, colour 26FFC9F2; Defence's 0.40, 26FFC9F2
+night-ready: clock active Normal, pending False, points left 0, rest left 0; Attack's edge 1.00 lit, colour 26FFC9F5; Defence's 1.00, 26FFC9F5
+night-running: clock active Attack, pending False, points left 1, rest left 0; Attack's edge 0.50 lit, colour FFD140FF; Defence's 0.00, 26FFC9FF
+night-armed: clock active Defence, pending True, points left 2, rest left 0; Attack's edge 0.00 lit, colour 26FFC9FF; Defence's 1.00, FFD140FF
+RESULT: 8 pictures
