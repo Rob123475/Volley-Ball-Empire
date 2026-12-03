@@ -203,7 +203,7 @@ export default function ExhibitionOnlinePage() {
             )}
             {role && !connected && (
               <>
-                <span>{role === "host" ? "Waiting for your friend. In Steam's friends list he right-clicks you and chooses Join Game." : "Joining your friend…"}</span>
+                <span>{role === "host" ? "Waiting for your friend. In Steam's friends list they right-click you and choose Join Game." : "Joining your friend…"}</span>
                 {role === "host" && net.kind === "steam" && <Button variant="outline" onClick={() => void window.vbeOnline!.invite()}><UserPlus className="mr-2 h-4 w-4" />Invite (Steam overlay)</Button>}
               </>
             )}

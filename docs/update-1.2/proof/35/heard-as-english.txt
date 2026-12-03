@@ -1,0 +1,128 @@
+Section 35a check: what Windows' own English speech recogniser (System.Speech, offline, en-US dictation) heard in each take, and the share of the line's words (3+ letters) it caught.
+It is rough with every voice (Kailey's and Hukum's takes, native English, score 21% and 11% on average); Nicole's 15 average 47%, lowest 11%: every one heard as English words, none as French. Rob's ear is the real check.
+
+A_ace_1	0%	East new relay a handle on its
+A_ace_2	20%	Store isolates new light on the lion
+A_ace_3	0%	A statute that Linda Hartley
+A_comeback_1	56%	They were behind and now at fort Bragg little
+A_comeback_2	67%	Let hot lack the momentum has swung a
+A_comeback_3	0%	For a story now have a clue more than $1.00
+A_dig_4	33%	All witness the really an reflexes
+A_dig_5	0%	Pentathlon installs the insulin
+A_error_1	0%	All in a row and not gotten longer
+A_error_2	0%	As a closely era
+A_error_3	20%	And our fourth in or out and not simply a fifth
+A_guest_kai_1	0%	Unless the Leonard Slatkin any of our lives client were all
+A_guest_roxy_1	57%	And you as the latter film star Roxy colored
+A_matchpoint_1	0%	
+A_matchpoint_2	0%	The polite her and her E
+A_matchpoint_3	20%	Fillets can I met
+A_matchwon_1	17%	The house with lack of moments
+A_matchwon_2	0%	Slap at am not
+A_matchwon_3	20%	The indicts the delay and
+A_point_4	20%	One award
+A_point_5	20%	Fillets to the crowd
+A_rally_4	29%	And I4 am not on and hence
+A_rally_5	0%	I were a lot the last
+A_serve_4	29%	He and was of Hemet son got one
+A_serve_5	0%	He tells his Pleas away all done all it has
+A_set_4	0%	Select heroines to view holds that
+A_set_5	20%	Zealously right now it's
+A_setpoint_1	50%	Set 14th
+A_setpoint_2	0%	Les Aucoin tennis site that has
+A_setpoint_3	60%	Seattle ace the pressure along now
+A_spike_4	0%	C not have a steal at Lyon
+A_spike_5	50%	Full power on its way into
+A_tosideline_1	40%	Let's start outlook: the second
+A_tosideline_2	40%	Littler Gore is courtside for as little
+A_walkon_1	29%	It hit as well as the eighth
+A_walkon_2	63%	The player out to an Oklahoma and ready
+A_walkon_3	0%	The mall and Leslie of the Mets lawn
+B_ace_1	0%	He's got someone on the Hubble
+B_ace_2	0%	Elisa Dorothy unknown
+B_ace_3	0%	East La 2:00 AM so these
+B_comeback_1	25%	Here it lacked
+B_comeback_2	0%	It low lackey
+B_comeback_3	40%	Before it hall and let the crowd
+B_dig_4	0%	Logon four I know how
+B_dig_5	0%	Hewlett holder a lot of
+B_error_1	33%	She will court date
+B_error_2	0%	Vitriol and black
+B_error_3	0%	It lauded
+B_fromsideline_1	0%	Whitlow
+B_guest_react_1	0%	It might solve
+B_guest_react_2	40%	And not a lightly what you
+B_matchpoint_1	14%	Martz going to run the clock is all three
+B_matchpoint_2	0%	That's a lot of other labs
+B_matchpoint_3	33%	The reader at that point
+B_matchwon_1	25%	The Glory who attended a crowd
+B_matchwon_2	33%	That's a red alder oriental aid
+B_matchwon_3	0%	All of our two legal for eighth
+B_point_4	43%	They often not one of odd way
+B_point_5	0%	Vladislav Lloyd
+B_rally_4	14%	Gotta but the dined in Raleigh
+B_rally_5	13%	Dream any louder than not
+B_serve_4	0%	Guard vessel nets of the thing
+B_serve_5	29%	Citrus bowl that one
+B_set_4	0%	It had a lot of
+B_set_5	43%	And it all has sat under pressure
+B_setpoint_1	0%	Satellite, not
+B_setpoint_2	13%	The 10 call it has rightly a
+B_setpoint_3	0%	All and going to
+B_spike_4	0%	It lends not
+B_spike_5	25%	Lendl called attack
+B_tosideline_1	0%	Whitlow medical
+B_walkon_1	0%	Hombre allow telephone bath tags
+B_walkon_2	0%	It has sat and
+B_walkon_3	0%	It laid
+C_ace_1	0%	And when Anna I think all in things would lessen knock our
+C_ace_2	0%	Collis and Mattheis log: klein's high
+C_block_1	29%	High into the hats and door slammed and Jennifer Heath
+C_block_2	0%	
+C_comeback_1	17%	Then it's gone now is a lot to lift
+C_error_1	29%	Allah has a bug of the one dies on the rail
+C_error_2	14%	Law and we've only from AC cowling
+C_film_1	50%	In a in the all him on the doll to die on picking the pair in front
+C_film_2	33%	Citron story we didn't see it coming months will not allow said of
+C_intro_1	46%	It hurt my length gowns but I have never done this
+C_intro_2	36%	The college and I told me some numbness, double for Colin three
+C_matchpoint_1	33%	Scorned, though I'm looking
+C_matchwon_1	20%	It you're a lot of fall and
+C_matchwon_2	0%	La as Leslie of all
+C_rally_1	38%	It has gone on longer the Minot for a
+C_rally_2	29%	Assaults that is watching somebody Alcott
+C_setpoint_1	20%	Select or eat now they see that, a China
+Colitis	0%	0.03
+D_ace_1	36%	A niece when you're in absolute going to hear the cloud
+D_ace_2	0%	Klein Il I think the team's slow
+D_block_1	11%	It lot of pu are climbing and get a
+D_block_2	0%	It ruined a column for anyone to a
+D_comeback_1	14%	You know what god of lighter out I'm not deceive its
+D_error_1	56%	Should you off their retail goods missed one like that
+D_error_2	60%	Out to the midpoint is the only one that mothers know
+D_intro_1	50%	It here a difference or symbol of lies I know that feeling well
+D_intro_2	10%	I thought you were tired but when it sold today the idols lot
+D_matchpoint_1	57%	Much going to believe that one more good one
+D_matchwon_1	13%	That's a little about this but the old but it's
+D_matchwon_2	43%	Lara's invalid that feeling a little old
+D_past_1	18%	Then why did other nice and MoneyLine all these to look for ectf
+D_past_2	44%	All the longest sentence Hardeman that looks I've tried it once
+D_rally_1	25%	It led longer lives that some real fitness
+D_rally_2	38%	Laurel wanted more wind has let simple as that
+D_setpoint_1	9%	The vessel in a wind of one another
+From the longer I felt one from a pay a	0%	0.06
+S_band_1	13%	Kenneth G SB tomorrow and a lot of it
+S_decider_1	11%	The way it has done and nobody's sitting anymore
+S_drinks_1	50%	Clever during can't believe me they needed out here
+S_drinks_2	57%	Acquittal of a quick works and the legal again
+S_matchwon_1	63%	All are the winners are hunting right in front of me
+S_matchwon_2	20%	And if they taste and will try to grab worded when it's
+S_matchwon_3	25%	And if the Nist the women have netted
+S_night_1	70%	Under the lights night and it looks and minute fate from the send
+S_setend_1	58%	Lester said that you could feel that one coming from Downey and
+S_setend_2	20%	Cecil luck unless Betty Lukas of breath and clay and
+S_setend_3	40%	Let's set Don I can handle losing pet talking it over and die on north county
+S_walkon_1	79%	Borderless the end of the players are on their way out and this crowd is ready
+S_walkon_2	47%	Can write this letter Coretta until you have the stand is hot installing the mood
+S_walkon_3	64%	All it lacks down here that will not last long
+S_weather_1	89%	The wind is picking up down here that ball is going to dense

@@ -27,7 +27,22 @@
  * The API key is read from Downloads\11labs api.txt (first line) at run time
  * only; it is never written anywhere or printed.
  *
- * Usage: node scripts/elevenlabs-commentary.mjs [--only A_spike_1,B_rally_3] [--test]
+ * 1.2 section 35 (Rob, 3 Dec 2026): the commentary team's three new voices, found in Rob's account by
+ * their names (35a) and checked to match one voice each: S = Nicole Dupont (Emilie - Pro, a French voice
+ * speaking English, so her takes are sent with language_code "en"), C = Roxy Calderwood (Lizzie - Cockney
+ * Character), D = Kai Brennock (Denzel Authentic Jamaican Gangster). Same model and settings as the 48.
+ * Tags: A and B as before, by kind ([shouting] also for ace, match point and match won, as
+ * COMMENTARY-NEW-LINES.md says; [excited] otherwise, the hand-overs too). S, C and D: [excited] for the big
+ * moments (walk-on or intro, ace, block, comeback, set point, a long rally for Roxy, the band, the deciding
+ * set, match won), no tag for the quiet ones (an error, match point, the drinks, a set's end, the weather,
+ * the night, a film or the old days). A take's length must fit its words: 0.6 s to the larger of 3.9 s and
+ * 1.5 s + 0.45 s a word (the team's lines are longer than the 48).
+ * --lines <file>: speak the lines of that file (the same "file<TAB>line" form as LINES.txt) instead of
+ * LINES.txt, so LINES.txt names a clip only once it exists. --wavs <dir>: keep each levelled WAV there too.
+ * If ElevenLabs refuses for credits, the run stops, keeps what it made, and says how many characters the
+ * rest needs. The report goes to stdout and, with --report <file>, to that file.
+ *
+ * Usage: node scripts/elevenlabs-commentary.mjs [--only A_spike_1,B_rally_3] [--lines list.txt] [--wavs dir] [--report file] [--test]
  *   --test  speaks one short line to a scratch folder and exits
  */
 import { execFileSync } from "node:child_process";
@@ -42,11 +57,18 @@ const KEY_FILE = path.join(os.homedir(), "Downloads", "11labs api.txt");
 export const VOICES = {
   A: { name: "Kailey", id: "h1nUqvAFfvrCaHydX12x" },
   B: { name: "Hukum", id: "CSyG9YhQsyznH6ETWS8Q" },
+  S: { name: "Nicole Dupont (Emilie - Pro)", id: "i6ke7jvmGEVUyV4zjSaT", language: "en" },
+  C: { name: "Roxy Calderwood (Lizzie - Cockney Character)", id: "EQx6HGDYjkDpcli6vorJ" },
+  D: { name: "Kai Brennock (Denzel Authentic Jamaican Gangster)", id: "dhwafD61uVd8h85wAZSE" },
 };
 const MODEL = "eleven_v4";
 const SETTINGS = { stability: 0.0, style: 0.8, similarity_boost: 0.75, use_speaker_boost: true };
-const TAG = (file) => (/_(block|point|rally)_/.test(file) ? "[shouting]" : "[excited]");
-const MIN_S = 0.6, MAX_S = 3.9;
+const TAG = (file) => {
+  if (/^[AB]_/.test(file)) return /^[AB]_(block|point|rally|ace|matchpoint|matchwon)_/.test(file) ? "[shouting]" : "[excited]";
+  return /_(walkon|intro|ace|block|comeback|setpoint|band|decider|matchwon)_/.test(file) || /^C_rally_/.test(file) ? "[excited]" : "";
+};
+const MIN_S = 0.6;
+const maxSeconds = (text) => Math.max(3.9, 1.5 + 0.45 * text.split(/\s+/).filter(Boolean).length);
 const RATE = 24000;
 const TARGET_DB = -18, PEAK_DB = -1;
 
@@ -55,15 +77,17 @@ const only = args.includes("--only") ? new Set(args[args.indexOf("--only") + 1].
 const test = args.includes("--test");
 const key = fs.readFileSync(KEY_FILE, "utf8").split(/\r?\n/)[0].trim();
 
-async function speak(voiceId, text) {
+class OutOfCredits extends Error {}
+async function speak(voiceId, text, language) {
   for (let attempt = 1; ; attempt++) {
     const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voiceId}?output_format=pcm_${RATE}`, {
       method: "POST",
       headers: { "xi-api-key": key, "content-type": "application/json", accept: "audio/pcm" },
-      body: JSON.stringify({ text, model_id: MODEL, voice_settings: SETTINGS }),
+      body: JSON.stringify({ text, model_id: MODEL, voice_settings: SETTINGS, ...(language ? { language_code: language } : {}) }),
     });
     if (r.ok) return { pcm: Buffer.from(await r.arrayBuffer()), cost: Number(r.headers.get("character-cost") ?? text.length) };
     const body = (await r.text()).slice(0, 300);
+    if (/quota|credit|insufficient/i.test(body)) throw new OutOfCredits(`HTTP ${r.status}: ${body}`);
     if (attempt >= 3 || (r.status !== 429 && r.status < 500)) throw new Error(`HTTP ${r.status}: ${body}`);
     await new Promise((res) => setTimeout(res, 3000 * attempt));
   }
@@ -101,30 +125,47 @@ function wav(pcm) {
   return Buffer.concat([h, pcm]);
 }
 
-const lines = fs.readFileSync(path.join(CLIPS, "LINES.txt"), "utf8").split(/\r?\n/)
+const opt = (k) => (args.includes(k) ? args[args.indexOf(k) + 1] : null);
+const lines = fs.readFileSync(opt("--lines") ?? path.join(CLIPS, "LINES.txt"), "utf8").split(/\r?\n/)
   .filter((l) => /\.mp3\t/.test(l)).map((l) => { const [file, text] = l.split("\t"); return { file, text, speaker: file[0] }; })
   .filter((l) => (test ? l.file === "A_point_1.mp3" : !only || only.has(l.file.replace(/\.mp3$/, ""))));
 const work = fs.mkdtempSync(path.join(os.tmpdir(), "bve-11labs-"));
 const outDir = test ? work : CLIPS;
+const wavs = opt("--wavs");
+if (wavs) fs.mkdirSync(wavs, { recursive: true });
 fs.mkdirSync(COPY, { recursive: true });
-let chars = 0, sent = 0;
+let chars = 0, sent = 0, made = 0, stopped = null;
 const report = [];
-for (const l of lines) {
+const say = (s) => { report.push(s); console.log(s); };
+for (const [i, l] of lines.entries()) {
   const v = VOICES[l.speaker];
+  if (!v) throw new Error(`no voice for ${l.file}`);
+  const max = maxSeconds(l.text);
   let n, takes = 0;
-  for (;;) {
-    const text = `${TAG(l.file)} ${l.text}`;
-    const { pcm, cost } = await speak(v.id, text);
-    chars += cost; sent += text.length; takes++;
-    n = normalise(pcm);
-    if ((n.seconds >= MIN_S && n.seconds <= MAX_S) || takes >= 4) break;
-    console.log(`  ${l.file}: take ${takes} was ${n.seconds.toFixed(2)} s, again`);
+  try {
+    for (;;) {
+      const text = `${TAG(l.file)} ${l.text}`.trim();
+      const { pcm, cost } = await speak(v.id, text, v.language);
+      chars += cost; sent += text.length; takes++;
+      n = normalise(pcm);
+      if ((n.seconds >= MIN_S && n.seconds <= max) || takes >= 4) break;
+      console.log(`  ${l.file}: take ${takes} was ${n.seconds.toFixed(2)} s (${MIN_S}-${max.toFixed(1)} s wanted), again`);
+    }
+  } catch (e) {
+    if (!(e instanceof OutOfCredits)) throw e;
+    const rest = lines.slice(i);
+    stopped = `STOPPED at ${l.file}: ElevenLabs refused for credits (${e.message.slice(0, 200)}). Made ${made} of ${lines.length}; the other ${rest.length} need about ${rest.reduce((a, x) => a + `${TAG(x.file)} ${x.text}`.trim().length, 0)} characters (more if takes are redone): ${rest.map((x) => x.file).join(", ")}`;
+    break;
   }
   const w = path.join(work, l.file.replace(/\.mp3$/, ".wav"));
   fs.writeFileSync(w, wav(n.out));
+  if (wavs) fs.copyFileSync(w, path.join(wavs, path.basename(w)));
   execFileSync("powershell", ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", path.join(REPO, "scripts", "wav-to-mp3.ps1"), w, outDir, l.file], { stdio: "ignore" });
   if (!test) fs.copyFileSync(path.join(outDir, l.file), path.join(COPY, l.file));
-  report.push(`${l.file}\t${v.name}\t${n.seconds.toFixed(2)} s (${takes} take${takes > 1 ? "s" : ""})\t${n.before.rmsDb.toFixed(1)} -> ${n.after.rmsDb.toFixed(1)} dBFS (peak ${n.after.peakDb.toFixed(1)})\t${l.text}`);
-  console.log(report[report.length - 1]);
+  made++;
+  say(`${l.file}\t${v.name}\t${n.seconds.toFixed(2)} s (${takes} take${takes > 1 ? "s" : ""}${n.seconds > max || n.seconds < MIN_S ? ", STILL OUTSIDE " + MIN_S + "-" + max.toFixed(1) + " s" : ""})\t${n.before.rmsDb.toFixed(1)} -> ${n.after.rmsDb.toFixed(1)} dBFS (peak ${n.after.peakDb.toFixed(1)})\t${TAG(l.file) || "(no tag)"}\t${l.text}`);
 }
-console.log(`characters used: ${chars} (billed, character-cost header); ${sent} characters of text sent; clips: ${lines.length}; to ${outDir}${test ? "" : ` and ${COPY}`}`);
+if (stopped) say(stopped);
+say(`characters used: ${chars} (billed, character-cost header); ${sent} characters of text sent; clips made: ${made} of ${lines.length}; to ${outDir}${test ? "" : ` and ${COPY}`}`);
+if (opt("--report")) fs.writeFileSync(opt("--report"), report.join("\n") + "\n");
+process.exit(stopped ? 3 : 0);

@@ -1,0 +1,123 @@
+A_serve_4.mp3	Here's the serve, and it's a good one!
+A_serve_5.mp3	She tosses, she swings, and over it goes!
+A_dig_4.mp3	Up it comes! Brilliant reflexes!
+A_dig_5.mp3	She gets under it just in time!
+A_set_4.mp3	Soft hands! That's a beautiful set!
+A_set_5.mp3	Set up nicely, right by the net!
+A_spike_4.mp3	She's up, and she lets it fly!
+A_spike_5.mp3	Full power on that swing!
+A_point_4.mp3	That's another one on the board!
+A_point_5.mp3	Point! Just listen to this crowd!
+A_rally_4.mp3	Back and forth, and nobody gave an inch!
+A_rally_5.mp3	I need to catch my breath after that!
+A_ace_1.mp3	Ace! Nobody laid a hand on it!
+A_ace_2.mp3	Service ace! Right on the line!
+A_ace_3.mp3	Ace! She found the gap perfectly!
+A_error_1.mp3	Oh no, that one's gone long!
+A_error_2.mp3	Into the net! A costly error!
+A_error_3.mp3	An unforced error, and that's a gift!
+A_comeback_1.mp3	They were behind, and now they've fought back level!
+A_comeback_2.mp3	What a comeback! The momentum has swung!
+A_comeback_3.mp3	From three down, they've clawed their way back!
+A_setpoint_1.mp3	Set point!
+A_setpoint_2.mp3	One more point and the set is theirs!
+A_setpoint_3.mp3	Set point! The pressure is on now!
+A_matchpoint_1.mp3	Match point!
+A_matchpoint_2.mp3	One point from victory!
+A_matchpoint_3.mp3	Match point! Can they finish it?
+A_walkon_1.mp3	Here come the teams! Welcome to the beach!
+A_walkon_2.mp3	The players are out, and the crowd is ready!
+A_walkon_3.mp3	What an atmosphere for this one!
+A_matchwon_1.mp3	And that's the match! What a performance!
+A_matchwon_2.mp3	Game, set and match!
+A_matchwon_3.mp3	They've done it! The match is theirs!
+B_serve_4.mp3	Good pace on that serve, and it's dipping!
+B_serve_5.mp3	She's picked her spot with that one!
+B_dig_4.mp3	Low platform, good angle, and it's up!
+B_dig_5.mp3	She was in the right place before the ball was!
+B_set_4.mp3	That's exactly the height the hitter wants!
+B_set_5.mp3	Nice and calm on the set under pressure!
+B_spike_4.mp3	She's hit that at the top of her jump!
+B_spike_5.mp3	Plenty of arm on that attack!
+B_point_4.mp3	They earned that one the hard way!
+B_point_5.mp3	That's how you finish a point!
+B_rally_4.mp3	Both pairs emptied the tank in that rally!
+B_rally_5.mp3	You won't see many rallies better than that!
+B_ace_1.mp3	An ace! That serve was unplayable!
+B_ace_2.mp3	Clean ace! The receiver never moved!
+B_ace_3.mp3	Ace! What a weapon that serve is!
+B_error_1.mp3	Out! She overcooked it!
+B_error_2.mp3	That's a mistake they'll want back!
+B_error_3.mp3	An error hands them the point!
+B_comeback_1.mp3	Here comes the comeback!
+B_comeback_2.mp3	They just won't go away!
+B_comeback_3.mp3	The fightback is on! Listen to this crowd!
+B_setpoint_1.mp3	Set point coming up!
+B_setpoint_2.mp3	They can close out the set right here!
+B_setpoint_3.mp3	Big moment! Set point!
+B_matchpoint_1.mp3	Match point, and the crowd is on its feet!
+B_matchpoint_2.mp3	They're serving for the match!
+B_matchpoint_3.mp3	This is it! Match point!
+B_walkon_1.mp3	A big welcome for both pairs!
+B_walkon_2.mp3	They're walking out to a great reception!
+B_walkon_3.mp3	Let's get this match under way!
+B_matchwon_1.mp3	Victory! Listen to that crowd!
+B_matchwon_2.mp3	That's it! A brilliant win!
+B_matchwon_3.mp3	Match over! What a way to finish!
+A_tosideline_1.mp3	Let's go down to Nicole on the sand.
+A_tosideline_2.mp3	Nicole Dupont is courtside for us. Nicole?
+B_tosideline_1.mp3	What's it like down there, Nicole?
+B_fromsideline_1.mp3	Thanks, Nicole.
+B_guest_react_1.mp3	Ha! Couldn't have put it better myself.
+B_guest_react_2.mp3	And that's why we invited you.
+A_guest_roxy_1.mp3	And joining us today, film star Roxy Calderwood!
+A_guest_kai_1.mp3	And with us today, a champion in his own right, Kai Brennock!
+S_walkon_1.mp3	Bonjour from the sand! The players are on their way out, and this crowd is ready.
+S_walkon_2.mp3	I'm right beside the court, and I can tell you, the sand is hot and so is the mood.
+S_walkon_3.mp3	Both pairs look relaxed down here. That will not last long!
+S_setend_1.mp3	That's the set! You could feel that one coming from down here.
+S_setend_2.mp3	Set over, and the winners barely look out of breath. Incroyable.
+S_setend_3.mp3	One set done. I can hear the losing pair talking it over, and they are not happy.
+S_drinks_1.mp3	Time for a drink. Believe me, they need it out here.
+S_drinks_2.mp3	A quick drink, a quick word, and then we go again.
+S_decider_1.mp3	One set each! Down here nobody is sitting any more.
+S_band_1.mp3	And the band is keeping this beach moving. I love it!
+S_weather_1.mp3	The wind is picking up down here. That ball is going to dance.
+S_night_1.mp3	Under the lights tonight, and it looks magnifique from the sand.
+S_matchwon_1.mp3	It's over! The winners are hugging right in front of me!
+S_matchwon_2.mp3	What a finish! I'm going to try to grab a word with the winners.
+S_matchwon_3.mp3	That's the match! Back to you in the booth. Merci!
+C_intro_1.mp3	Thank you for having me! I've done my own stunts, but I have never done this.
+C_intro_2.mp3	I'm Roxy Calderwood, and I'm told there is no stunt double for commentary.
+C_ace_1.mp3	Ooh! Nobody moved! I've seen fight scenes with less of a knockout.
+C_ace_2.mp3	An ace! That is what I call a clean take.
+C_block_1.mp3	Denied! That's a door slammed right in her face.
+C_block_2.mp3	What a block! I felt that one from up here.
+C_error_1.mp3	Oh, that's a blooper. That one goes on the reel.
+C_error_2.mp3	Long! We've all missed our mark, darling.
+C_rally_1.mp3	This rally has gone on longer than my last film!
+C_rally_2.mp3	I'm exhausted just watching. Somebody yell cut!
+C_setpoint_1.mp3	Set point? Now this is a cliffhanger.
+C_matchpoint_1.mp3	Match point. I can't look. I'm looking.
+C_comeback_1.mp3	They're back in it! Now that is a plot twist.
+C_film_1.mp3	You know, in "The Dog or Him?" I picked the dog. Today I'm picking the pair in front.
+C_film_2.mp3	"Sabotage 3: We Didn't See It Coming". Much like that last serve.
+C_matchwon_1.mp3	And that's a wrap! What a performance!
+C_matchwon_2.mp3	Roll the credits! I want a sequel!
+D_intro_1.mp3	Good to be here! Different sport, same butterflies. I know that feeling well.
+D_intro_2.mp3	Kai Brennock here. I've retired from winning, so today I just watch.
+D_ace_1.mp3	Ace! When you're in that zone, you don't even hear the crowd.
+D_ace_2.mp3	Clean as you like. That's a champion's serve.
+D_block_1.mp3	Big block! That's pure timing, and you can't teach it.
+D_block_2.mp3	She read that early. That's hours of training right there.
+D_error_1.mp3	Shake it off. Every champion has missed one like that.
+D_error_2.mp3	Out. The next point is the only one that matters now.
+D_rally_1.mp3	Look at the legs on these players! That's real fitness.
+D_rally_2.mp3	Whoever wants it more wins this rally. Simple as that.
+D_setpoint_1.mp3	Set point. This is where you find out who's got the nerve.
+D_matchpoint_1.mp3	Match point. Breathe. One more good one.
+D_comeback_1.mp3	Never count a fighter out. I love to see this.
+D_past_1.mp3	In my day I'd have been icing my knees by now. These two look fresh.
+D_past_2.mp3	I'll be honest, sand is harder than it looks. I've tried it. Once.
+D_matchwon_1.mp3	That's how you close it out! Respect to both pairs.
+D_matchwon_2.mp3	Winners! Enjoy it. That feeling never gets old.

@@ -271,7 +271,7 @@ export default function ExhibitionPage() {
             ))}
           </CardContent>
           <CardDescription className="flex items-center gap-2 px-6 pb-4"><Users className="h-4 w-4" />
-            {people === 0 ? "Nobody plays: you watch the AI." : `${people} ${people === 1 ? "person plays" : "people play"}. ${people === 1 ? "You have the keyboard and any pad." : "With a pad for each of you, person 1 has pad 1 (and the keyboard), person 2 pad 2; with one pad fewer, person 1 has the keyboard and the others a pad each."} Each person's player has a ring in his colour; whoever has a whole team, control follows the ball for her.`}
+            {people === 0 ? "Nobody plays: you watch the AI." : `${people} ${people === 1 ? "person plays" : "people play"}. ${people === 1 ? "You have the keyboard and any pad." : "With a pad for each of you, person 1 has pad 1 (and the keyboard), person 2 pad 2; with one pad fewer, person 1 has the keyboard and the others a pad each."} Each person's player has a ring in that person's colour; whoever has a whole team, control follows the ball for her.`}
           </CardDescription>
           {o.pay && (() => {
             const pay = o.pay[difficulty] as { win: number; loss: number } | undefined;

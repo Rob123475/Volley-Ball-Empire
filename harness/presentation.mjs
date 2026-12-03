@@ -99,7 +99,7 @@ console.log("\nB2. BETWEEN POINTS");
     /if \(HeldForPresentation\(\)\) \{ UpdatePlayerLabels\(\); return; \}/.test(mm) && /yield return AfterPresentation\(\);/.test(mm)
     && /private bool HeldForPresentation\(\)/.test(mmp) && /private System\.Collections\.IEnumerator AfterPresentation\(\)/.test(mmp));
   // Additions section 4: it waits through the drinks break too.
-  check("(Unity source) a played match: the engine waits while the point is presented, and through the drinks break", /if \(PointPresenter\.Busy \|\| MatchMoments\.OnBreak\) return;/.test(run));
+  check("(Unity source) a played match: the engine waits while the point is presented, and through the drinks break", /bool busy = PointPresenter\.Busy \|\| MatchMoments\.OnBreak;[\s\S]{0,120}if \(busy\) return;/.test(run));
   check("(Unity source) the old reactions, fired as the point was scored, are gone (PointPresenter has them)", !/OnPointWon/.test(helper) && /PointPresenter's now/.test(helper));
   check("(Unity source) skippable: Enter, or R3 on a pad", pp.includes(`AddBinding("<Keyboard>/enter")`) && pp.includes(`AddBinding("<Gamepad>/rightStickPress")`));
   check("(Unity source) replays are positions, not video (ReplayRecorder), of aces, blocks, diving saves and hard spikes",
@@ -142,8 +142,11 @@ console.log("\nB4. CROWD AND COMMENTARY");
   const said = [...lines.matchAll(/new\[\] \{ ("[^}]*") \}, \/\/ (Ace|Error|Comeback|SetPoint|MatchPoint|WalkOn|MatchWon)/g)].map((m) => [...m[1].matchAll(/"([^"]*)"/g)].map((x) => x[1]));
   const inDoc = [...doc.matchAll(/\| `[AB]_[a-z]+_\d\.mp3` \| ([^|]+) \|/g)].map((m) => m[1].trim());
   check("and each written line is the line in the code (CommentaryLines.cs)", said.flat().length === 42 && said.flat().every((l) => inDoc.includes(l)), `${said.flat().length} lines in the code, ${inDoc.length} in the list`);
-  check("none is recorded yet (no audio was made): the court falls back to a point line, the walk-on to nothing",
-    files.every((f) => !recorded.includes(f)) && recorded.length === 48 && /k == PlayKind\.WalkOn \? \(PlayKind\?\)null : k >= PlayKind\.Ace \? PlayKind\.Point : k/.test(cm), `${recorded.length} clips in the folder`);
+  // Section 35b (Rob, 3 Dec 2026): all 42 recorded, with 33d's 24 and the team's 57; each in LINES.txt, which the
+  // court asks clips by. A kind with no clip still falls back to a point line, the walk-on to nothing.
+  const listed = fs.readFileSync(path.join(folder, "LINES.txt"), "utf8");
+  check("all 42 recorded now (section 35b) and listed in LINES.txt; a kind with no clip still falls back to a point line, the walk-on to nothing",
+    files.every((f) => recorded.includes(f) && listed.includes(f + "\t")) && /k == PlayKind\.WalkOn \? \(PlayKind\?\)null : k >= PlayKind\.Ace \? PlayKind\.Point : k/.test(cm), `${files.filter((f) => recorded.includes(f)).length} of 42 in the folder, ${recorded.length} clips in all`);
   check("(Unity source) the point's line from what happened; the crowd erupts on aces and blocks",
     /private PlayKind ResolvePoint\(\)/.test(cm) && /if \(kind == PlayKind\.Point\) \{ _resolvePointAt = Time\.frameCount; return; \}/.test(cm) && /m\.how != "Ace" && m\.how != "BlockStuff"/.test(au));
   const proof = path.join(PROOF, "B4", "b4-crowd-and-commentary.txt");

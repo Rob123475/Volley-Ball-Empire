@@ -2051,3 +2051,94 @@ yours was running at 12:05 pm on 3 Dec, say so in the status file so the cause c
 **34b. Nicole, Roxy and Kai get three new voices.** Rob could not find the voices he used for the samples
 in ElevenLabs, so he is choosing three more. 33c stands: wait for the three names from the checker; do
 not choose for him. His four samples in `1.2 props\voices\` stay on file as what he was aiming for.
+
+## 35. The three guest voices, and answers to questions 1 and 4 (Rob, Thu 3 Dec, 8:52 pm)
+
+**35a. The voices.** Rob has saved five voices in his ElevenLabs account, under My Voices, in a
+collection named "Volleyball". His screenshot of that page is at
+`C:\Users\rbonn\Game_Dev\VolleyBall Empire\1.2 props\voices\elevenlabs-my-voices-2026-12-03.png`.
+Rob: "denzel is kai. emilie is nicole and lizzie is Roxy, hukum and kailey are there as well".
+
+| In the game | File letter | The voice's name in his account, as the page shows it | Shown as |
+|---|---|---|---|
+| Nicole Dupont, sideline reporter | `S` | Emilie - Pro | French, Parisian |
+| Roxy Calderwood, celebrity guest | `C` | Lizzie - Cockney Character | English, British |
+| Kai Brennock, celebrity guest | `D` | Denzel Authentic Jamaican Gangster | English, Jamaican |
+| Hukum | `B` | Hukum – Sports Commentary: High... (the name is cut short on the page) | English, Indian |
+| Kailey | `A` | Kailey | English, Australian |
+
+- Find each voice in his account by its name and use that one; if a name matches more than one voice, or
+  none, stop and say which, and do not pick a near match.
+- Kailey and Hukum stay on the voices the first 48 clips used. If the script's voice for either is not
+  the one in this list, say so before making anything.
+- Emilie is a French voice. Nicole's lines are in English with a few French words: she is to speak them
+  in English with her accent. If a take comes out in French, or the English cannot be understood, say
+  so and keep the take for Rob to hear; do not swap the voice.
+- These replace the voices of Rob's four samples, which he could not find again (34b). The samples stay
+  on file.
+
+**35b. Question 4 at the top of the status file: yes.** Rob said yes in chat at 12:00 pm ("ok lets go with
+claude doing it") and repeats it in the prompt that brings you here. Make the clips with his ElevenLabs
+key, within 33a's limits:
+
+- the 74 for Kailey and Hukum (33b);
+- the 49 for Nicole, Roxy and Kai (15 + 17 + 17 in `COMMENTARY-TEAM-LINES.md`), now that 35a names them.
+
+That is all 123. Report the characters used. If the credits run short part-way, stop, keep what was
+made, and say how many characters the rest needs.
+
+**35c. Question 1: the round robin competition is in 1.3, not 1.2.** Rob, 9:32 am: "no leave the comp for
+later release". Leave it built and switched off.
+
+**35d. Questions 2 and 3** (the other models of section 11 for Steam's AI disclosure; the Pendant's
+name) are with Rob. Carry on meanwhile.
+
+**After the clips are made:** put them in the game as 33e says, and build them into the next demo so Rob
+can hear the team. Tell Rob in the status file which demo that is.
+
+## 36. Answers to questions 2 and 3 (Rob, Thu 3 Dec, 8:57 pm)
+
+**36a. Question 2, Steam's AI disclosure: yes, all of them.** Rob: "all were generated in chat gpt and
+made 3d in tripo by me and the ais. i figure if i generate the image instead of grabbing and image then
+theres issue witth copyright of image". (The checker reads the last part as: there is then no issue
+with copying someone else's picture.) So every model Rob made for section 11 goes on the list with the
+food van and the VIP tent: the commentary stand, the green tent, the umpire's chair, the thatched stall,
+the towels, the mascots, and any other prop of his in the scenes. Each is a picture generated in ChatGPT
+and turned into a 3D model in Tripo. List them by name in the status file under what the store page has
+to declare, with the ElevenLabs voices.
+
+**36b. Question 3, the Pendant: "call it a bead necklace".** Rename the item to **Bead necklace**
+everywhere its name shows (the Store, the Inventory, the set-up screen, the settings file, the sheets).
+Its price and its place in the collection do not change. Anyone who already owns it keeps it under the
+new name; check Rob's demo save still shows what it owned.
+
+Take both off the "Questions for Rob" list.
+
+## 37. A big, clear Store button on the Exhibition set-up page (Rob, Thu 3 Dec, 9:07 pm, playing demo 9)
+
+Rob's screenshot: `C:\Users\rbonn\Game_Dev\VolleyBall Empire\1.2 props\rob-screenshots\2026-12-03\01-exhibition-setup-store-link.png`.
+It shows the Exhibition set-up page. The only way to the Store he could see is the small underlined
+line "7 more accessories and 20 swimwear prints are in the Store." Rob: "if this is the only way to the
+shop its not very clear can we add a shop button to this page big and clear".
+
+**37a. A Store button on the Exhibition set-up page.**
+
+- A proper button, not a line of text: the word **Store** with the bag picture, as large as the page's
+  main buttons, in the game's accent colour, placed where the eye lands first (the top of the page,
+  beside the page's heading or beside the play-mode pills), not buried under the notes.
+- Beside it, his Store money (for example "$2,000") so he can see what he has before he goes in, and an
+  **Inventory** button of the same size.
+- The small line about how many items are in the Store may stay as a note, but it is no longer the way in.
+- Coming back from the Store returns him to this page with everything he had chosen still set.
+- The page's boxes stay lined up and no gap is left (Rob's standing rule on empty space).
+
+**37b. The same on every screen that leads to a match or to dressing a player.** Wherever a player's
+accessories or swimwear are chosen, the Store is one clear button away. In the career (when the court
+goes in, 31c step 4) the Store and the Inventory have their own entries in the main menu.
+
+**37c. Say in the status file every way into the Store that exists in demo 9,** so Rob knows whether the
+small line really was the only one on this page.
+
+**Proof, kept short:** the Exhibition set-up page pictured again with the button.
+
+**When:** in the next demo, with the commentary clips.
