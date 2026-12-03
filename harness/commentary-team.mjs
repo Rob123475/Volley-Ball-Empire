@@ -31,7 +31,7 @@ const SERVER = path.join(REPO, "artifacts", "api-server", "dist", "index.mjs");
 const ELECTRON = requireElectronBinary(REPO);
 const WORK = fs.mkdtempSync(path.join(os.tmpdir(), "vbe-commentary-team-"));
 const DB = path.join(WORK, "save.sqlite");
-const PORT = 4971;
+const PORT = Number(process.env.TEAM_PORT ?? 4971);   // TEAM_PORT: a second run beside the full harness
 const BASE = `http://localhost:${PORT}/api`;
 const UNITY = process.argv.includes("--unity");
 const UNITY_EXE = "C:/Program Files/Unity/Hub/Editor/6000.3.16f1/Editor/Unity.exe";
@@ -152,7 +152,9 @@ try {
       if (tag === "career" || tag === "roxy") check("  Nicole decided at the walk-on, every drinks break and the match won; the guest after the residents' calls, never two in three points", sideline >= 3 && guestLines >= 2 && lines.some((l) => /walk-on: (Roxy|Kai)/.test(l)), `${sideline} sideline lines, ${guestLines} guest lines`);
       if (tag === "kai") check("  no reporter: none of her lines; Kai after the residents' calls", sideline === 0 && guestLines >= 2, `${sideline} sideline lines, ${guestLines} guest lines`);
       if (tag === "residents") check("  the residents alone: no guest line, no reporter's line", sideline === 0 && guestLines === 0, `${sideline}, ${guestLines}`);
-      check("  every line not recorded is skipped in silence, nothing played", lines.length > 0 ? lines.every((l) => /skipped in silence|introduces|only once|is off/.test(l)) && /0 lines played/.test(text) : tag === "residents", `${lines.length} decisions`);
+      // Section 35 (3 Dec 2026): every team line is recorded now, so each line decided plays (the residents alone: none).
+      const played = Number(/(\d+) lines played/.exec(text)?.[1] ?? -1);
+      check("  every line decided has its clip and is heard (section 35); the residents alone: no team line", !lines.some((l) => /not recorded/.test(l)) && (tag === "residents" ? played === 0 : played > 0), `${lines.length} decisions, ${played} lines played`);
     }
   }
 } catch (e) {

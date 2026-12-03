@@ -1,5 +1,7 @@
 # 1.2 commentary team: new lines for Rob to record (written 28 Nov 2026)
 
+**Recorded, 3 Dec 2026 (section 35).** All 57 lines are now clips in the game's folder, made with Rob's ElevenLabs key by `scripts/elevenlabs-commentary.mjs`. The voices are those Rob named in section 35a, found in his account by name: Nicole = Emilie - Pro (speaking English), Roxy = Lizzie - Cockney Character, Kai = Denzel Authentic Jamaican Gangster; the hand-overs are Kailey's and Hukum's own voices. They replace the voices of Rob's four samples below, which stay on file. Levelled to the 48's loudness; the court plays them by `TEAM.json`. Proof: `docs/update-1.2/proof/35/`.
+
 The team Rob confirmed on 28 Nov: the two resident commentators, **Kailey** and **Hukum**; a **sideline
 reporter**, French, on the sand; and a **celebrity guest**, one of two, **Roxy Calderwood** or **Kai Brennock**.
 

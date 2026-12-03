@@ -1,5 +1,7 @@
 # 1.2 B4: new commentary lines for Rob to record
 
+**Recorded, 3 Dec 2026 (section 35).** Every line in this file is now a clip in the game's folder, made with Rob's ElevenLabs key by `scripts/elevenlabs-commentary.mjs` (Kailey and Hukum, the 48's voices and settings), levelled to the 48's loudness and listed in `LINES.txt`. What was made, the characters used and each take's length: `docs/update-1.2/proof/35/clips-made.txt`. What follows is kept as it was written, for the record; where it says nothing is recorded yet, that was before 3 Dec.
+
 The court now says what really happened: an ace, an error, a comeback, set point, match point, the walk-on, and the match won.
 
 **What exists today.** The existing 48 clips cover 8 kinds of play: serve, dig, set, spike, block attempt, block, point and rally. They are still used, as before.
