@@ -1,0 +1,51 @@
+1.2 section 43: the boost pill's ring, what demo 9 drew and what it draws now
+Unity commit b63b98dd (update-1.2, local). Files: Assets/Scripts/BoostUIController.cs, Assets/Scripts/PillEdgeBar.cs,
+proof Assets/Editor/BoostRingProof.cs. Boost rules, lengths (2 on, 10 rest), match length and game timing unchanged.
+
+WHAT DEMO 9 DREW (section 26b as built, commit a010b273; read from the code)
+Was 26b built and drawing? Yes, it was built and drawing: Rob's yellow line is 26b's gold "running" ring.
+The ring was whole at "2 pts left" because the ring shows points left out of 2, and the clock counts a point
+off at the END of each boosted point. So all through the first boosted point it is 2 of 2, which is a full
+ring (this part is what Rob asked for too: "loses half at the end of each boosted point").
+- pressed (armed, waiting for the serve): whole ring, gold, blinking. Words "ATTACK BOOST / starts next serve".
+  The other pill: its ring swept to nothing (0.3 s); words "(Unavailable)".
+- first boosted point (Rob's screenshot): whole ring, gold, steady. "ATTACK ACTIVE / 2 pts left".
+- one point in: half ring, gold (0.3 s sweep). "1 pt left".
+- boost ended: the half ring switched AT ONCE to the venue's turning neon colour and swept away in 0.3 s, so the
+  gold never visibly ran out; then nothing. Both pills "COOLDOWN / 10 pts".
+- resting: both rings grew a tenth a point in the neon, whose colour turns round the whole colour wheel every
+  40 s (so for part of each turn it was gold/yellow, the same as the running ring). "COOLDOWN / n pts".
+- ready: whole ring in the turning neon, slow pulse. "(Ready [A])" / "(Ready [D])".
+Why it did not read as wearing out and recharging: the line was 4 units of the 1080 canvas (about 2.7 px in a
+1280 x 720 window, under 2 px in a small window) over a 55%-black track on a dark pill and panel, so the gone part
+hardly showed; each step was a 0.3 s change; the end of the boost swapped colour before retreating; and the
+charging colour was not one colour (sometimes the same gold as running). The Defence pill showed no ring and only
+"(Unavailable)" while Attack ran.
+
+WHAT IT DRAWS NOW (from a played match in the editor, V19 in Auto, the boost clock the match's own;
+ring-proof.txt has the ring's lit share sampled every 0.1 s at each stage)
+1-just-pressed.png        first boosted point: full PINK ring. "ATTACK ACTIVE / 2 pts left". Defence: dark ring
+                          (its green swept away at the press), "DEFENCE BOOST / ready in 12".
+                          (Armed, before the serve: the full pink ring blinking, "starts next serve", as before.)
+2-after-one-boosted-point.png  half pink ring; it swept back 1.00 -> 0.95 -> 0.82 -> 0.67 -> 0.55 -> 0.50 over
+                          0.5 s. "1 pt left". Defence "ready in 11".
+3-just-ended.png          the last half retreated IN PINK 0.50 -> 0.45 -> 0.32 -> 0.17 -> 0.05 -> 0 over 0.5 s,
+                          then the ring is dark. Both pills "ready in 10".
+4-half-recharged.png      both rings half GREEN (a tenth more at the end of each rest point, each a 0.5 s sweep in).
+                          Both "ready in 5".
+5-ready.png               both rings full green with 26b's slow pulse (about once in 3 s). "(Ready [A])", "(Ready [D])".
+Both pills behave the same; the two boosts share one rest, so both show the same green ring while resting.
+
+THE TWO COLOURS (fixed points of the venue's neon wheel: NeonEdge's saturation 0.85, value 1)
+- running down: neon pink #FF26CF (hue 0.87) - Rob's "pink line".
+- charging up and ready: neon aqua-green #26FFBF (hue 0.45).
+Neither is the pill's red (#D92626) or blue (#2666D9) fill, and they are far apart from each other.
+
+THICKNESS
+Lit line 7 units of the 1920 x 1080 commentary canvas, 2.5 from the pill (about 4.7 px in a 1280 x 720 window,
+3.5 px at 960 x 540, 9.3 px at 1440p). Under it a near-black channel (alpha 0.9) 9 units wide, 1 wider each side,
+the whole way round: the part that has gone, or not yet come, is plainly dark. The boost panel is 412 x 84 (was
+400 x 80) to hold the thicker rings; the active boost's glow is 30 larger than its pill (was 14) so it shows past
+the ring. The strip is now one seamless strip (no seams at the corners' steps).
+
+Pictures: the pills cut from a 1280 x 720 frame (the small window), shown at twice size.

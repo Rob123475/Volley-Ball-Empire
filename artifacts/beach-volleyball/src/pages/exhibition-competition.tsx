@@ -217,8 +217,8 @@ export default function ExhibitionCompetitionPage() {
       {settings.storeOpen && (
         <div className="flex flex-wrap items-center gap-2">
           {c?.balance != null && <span className="rounded-md border px-3 py-1.5 text-sm" data-testid="comp-balance">Store money: <b>{money(cur, c.balance)}</b></span>}
-          <Button variant="outline" size="sm" onClick={() => navigate("/store")}><ShoppingBag className="mr-1 h-4 w-4" />Store</Button>
-          <Button variant="outline" size="sm" onClick={() => navigate("/inventory")}><Package className="mr-1 h-4 w-4" />Inventory</Button>
+          <Button variant="outline" size="sm" onClick={() => navigate("/exhibition/store")}><ShoppingBag className="mr-1 h-4 w-4" />Store</Button>
+          <Button variant="outline" size="sm" onClick={() => navigate("/exhibition/inventory")}><Package className="mr-1 h-4 w-4" />Inventory</Button>
         </div>
       )}
     </div>
