@@ -7,6 +7,7 @@
  * The court reports the result as for any Exhibition (POST /unity/exhibition-result, routes/exhibition.ts), which
  * records it here, pays and saves.
  */
+import { profileKey } from "../utils/exhibition-profiles.js";
 import { Router } from "express";
 import { db, continentalPoolTeamsTable, continentalPoolPlayersTable, CONTINENTS, isContinentKey } from "@workspace/db";
 import {
@@ -61,8 +62,8 @@ function view(userId: string, id: number, status: string, c: Competition) {
 router.get("/competition", (req, res) => {
   if (!req.isAuthenticated()) { res.status(401).json({ error: "Unauthorized" }); return; }
   const s = compSettings();
-  const row = latestCompetition(req.user.id);
-  res.json({ settings: { ...s, storeOpen: storeOpen() }, competition: row ? view(req.user.id, row.id, row.status, row.comp) : null });
+  const row = latestCompetition(profileKey(req.user.id));
+  res.json({ settings: { ...s, storeOpen: storeOpen() }, competition: row ? view(profileKey(req.user.id), row.id, row.status, row.comp) : null });
 });
 
 function startProblem(b: StartInput, uid: string): string | null {
@@ -100,31 +101,31 @@ function startProblem(b: StartInput, uid: string): string | null {
 router.post("/competition/start", (req, res) => {
   if (!req.isAuthenticated()) { res.status(401).json({ error: "Unauthorized" }); return; }
   const b = req.body as StartInput;
-  const why = startProblem(b, req.user.id);
+  const why = startProblem(b, profileKey(req.user.id));
   if (why) { res.status(400).json({ error: why }); return; }
   try {
-    const row = startCompetition(req.user.id, b);
-    res.json({ competition: view(req.user.id, row.id, row.status, row.comp) });
+    const row = startCompetition(profileKey(req.user.id), b);
+    res.json({ competition: view(profileKey(req.user.id), row.id, row.status, row.comp) });
   } catch (e) { res.status(400).json({ error: (e as Error).message }); }
 });
 
 router.post("/competition/squad", (req, res) => {
   if (!req.isAuthenticated()) { res.status(401).json({ error: "Unauthorized" }); return; }
   const { team, starters } = (req.body ?? {}) as { team?: number; starters?: number[] };
-  const row = latestCompetition(req.user.id);
+  const row = latestCompetition(profileKey(req.user.id));
   if (!row || row.status !== "running") { res.status(404).json({ error: "No competition running." }); return; }
   const t = row.comp.teams[Number(team)];
   if (!t || t.person == null) { res.status(400).json({ error: "Only your own team's squad." }); return; }
   if (!Array.isArray(starters) || starters.length !== 2 || !starters.every((i) => [0, 1, 2].includes(i)) || starters[0] === starters[1]) { res.status(400).json({ error: "Two of the three start." }); return; }
   t.starters = [starters[0], starters[1]];
   saveCompetition(row.id, row.comp);
-  res.json({ competition: view(req.user.id, row.id, row.status, row.comp) });
+  res.json({ competition: view(profileKey(req.user.id), row.id, row.status, row.comp) });
 });
 
 /** The next match with a person in it, set up as an Exhibition game for the court. */
 router.post("/competition/play", (req, res) => {
   if (!req.isAuthenticated()) { res.status(401).json({ error: "Unauthorized" }); return; }
-  const uid = req.user.id;
+  const uid = profileKey(req.user.id);
   const row = latestCompetition(uid);
   if (!row || row.status !== "running") { res.status(404).json({ error: "No competition running." }); return; }
   const c = row.comp;

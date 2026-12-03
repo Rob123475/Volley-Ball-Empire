@@ -33,7 +33,7 @@ wallet per profile, so two people on one PC share it.
 
 | Item | Price | | Item | Price |
 |---|---|---|---|---|
-| Sun hat | $900 | | Pendant | $500 |
+| Sun hat | $900 | | Bead necklace (was Pendant; section 36b) | $500 |
 | Chain necklace | $600 | | Charm bracelet | $350 |
 | Earrings | $400 | | Ankle chain | $300 |
 | Each swimwear print (20) | $350 | | Leg band | $250 |

@@ -175,6 +175,10 @@ function Router() {
       </Route>
       {/* 1.2 D6: the exhibition game, from the title screen: no career needed, and nothing in one changes. */}
       <Route path="/exhibition" component={ExhibitionPage} />
+      {/* 1.2 section 38 (Rob, 3 Dec): the Store and the Inventory from the Exhibition, with no career loaded: outside
+          the guard (which sends a profile with no career to the title screen). In a career: /store and /inventory below. */}
+      <Route path="/exhibition/store"><StorePage exhibition /></Route>
+      <Route path="/exhibition/inventory"><InventoryPage exhibition /></Route>
       {/* 1.2 section 27 step 3: against a friend in another house, over Steam */}
       {ONLINE_ON && <Route path="/exhibition/online" component={ExhibitionOnlinePage} />}
       {/* 1.2 section 27 step 5 (28c): twelve teams, a round robin and a final, prize money into the Store */}
@@ -212,8 +216,8 @@ function Router() {
               <Route path="/olympics"    component={OlympicsHub}  />
               <Route path="/club"        component={ClubHub}      />
               <Route path="/finances"    component={Finances}     />
-              <Route path="/store"       component={StorePage}    />
-              <Route path="/inventory"   component={InventoryPage} />
+              <Route path="/store"><StorePage /></Route>
+              <Route path="/inventory"><InventoryPage /></Route>
               <Route path="/clubs"       component={ClubsPage}    />
               <Route path="/clubs/:id"   component={ClubDetailPage} />
               <Route path="/career"      component={CareerHub}    />

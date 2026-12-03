@@ -1,6 +1,8 @@
 {
   "_about": "1.2: the Store's switch and every one of its numbers (D4, Rob 23 Nov; section 27 step 2 and 28c, 2 Dec: docs/update-1.2/STORE-PROPOSAL.md). Change these, rebuild, no code. The wallet is the profile's own and never touches a career's money.",
   "open": true,
+  "_maxProfiles": "Sections 39 to 41 (Rob, 3 Dec): how many Exhibition profiles one person can have (the Load list shows every place, the free ones marked). 1 to 8.",
+  "maxProfiles": 8,
   "_everythingOpen": "For testing only: every item his, nothing charged, and the title screen says TEST: EVERYTHING OPEN. It never ships on: the demo and Steam package builds stop with an error while it is true.",
   "everythingOpen": false,
   "currency": "$",

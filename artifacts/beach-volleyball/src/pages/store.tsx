@@ -12,7 +12,7 @@ import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { ShoppingBag, Wallet, Check, Package } from "lucide-react";
+import { ShoppingBag, Wallet, Check, Package, ArrowLeft } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 type PrintOpt = { colours: string[]; colourways?: { id: string; name: string; picture: string }[] };
@@ -20,7 +20,7 @@ type StoreItem = { id: string; name: string; slot: string; price: number; pictur
 type Owned = { id: number; itemId: string; colour: string; worn: boolean };
 export type StoreState =
   | { open: false }
-  | { open: true; everythingOpen: boolean; currency: string; balance: number; free: string[]; items: StoreItem[]; owned: Owned[] };
+  | { open: true; everythingOpen: boolean; profile?: { id: number; name: string }; currency: string; balance: number; free: string[]; items: StoreItem[]; owned: Owned[] };
 
 /** The store's state; the side menu shows the Store and Inventory pills only when it says open. */
 export function useStore() {
@@ -48,7 +48,7 @@ function ItemCard({ item, mine, free, currency, balance, testing }: { item: Stor
   const { toast } = useToast();
   const buy = useMutation({
     mutationFn: () => post("/api/store/buy", { itemId: item.id, colour: item.colour }),
-    onSuccess: () => { qc.invalidateQueries({ queryKey: ["store"] }); qc.invalidateQueries({ queryKey: ["exhibition-options"] }); toast({ title: `${item.name} bought`, description: "Wear it on the Exhibition set-up screen, in any colour." }); },
+    onSuccess: () => { qc.invalidateQueries({ queryKey: ["store"] }); qc.invalidateQueries({ queryKey: ["exhibition-options"] }); qc.invalidateQueries({ queryKey: ["exhibition-profiles"] }); toast({ title: `${item.name} bought. Saved`, description: "In your inventory and saved in this profile. Wear it on the Exhibition set-up screen, in any colour." }); },
     onError: (e: Error) => toast({ title: "Not bought", description: e.message, variant: "destructive" }),
   });
   const short = balance < item.price;
@@ -91,11 +91,36 @@ export function TestingNote() {
   return <div className="rounded-lg border border-amber-500/60 bg-amber-500/10 p-3 text-sm font-semibold" data-testid="store-testing">TEST: EVERYTHING OPEN. Every item is yours and nothing is sold (data/store-settings.json, "everythingOpen"). Never shipped on.</div>;
 }
 
-export default function StorePage() {
+/**
+ * 1.2 section 38 (Rob, 3 Dec): from the Exhibition set-up page the Store and the Inventory are their own pages
+ * (/exhibition/store, /exhibition/inventory), outside the career's guard, so they open with no career loaded; a
+ * Back button returns to the set-up, which the profile saved on the way out (39b). In a career they stay in its
+ * side menu (/store, /inventory).
+ */
+function Frame({ exhibition, children }: { exhibition?: boolean; children: React.ReactNode }) {
+  const [, navigate] = useLocation();
+  if (!exhibition) return <>{children}</>;
+  return (
+    <div className="min-h-screen bg-background p-4 sm:p-8">
+      <div className="mx-auto max-w-6xl space-y-4">
+        <button type="button" className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground" onClick={() => navigate("/exhibition")} data-testid="store-back-to-exhibition"><ArrowLeft className="h-4 w-4" /> Back to the Exhibition set-up</button>
+        {children}
+      </div>
+    </div>
+  );
+}
+function NotSignedIn({ exhibition }: { exhibition?: boolean }) {
+  return <Frame exhibition={exhibition}><p className="text-muted-foreground" data-testid="store-not-signed-in">Choose a profile on the title screen first.</p></Frame>;
+}
+const signedOut = (d: unknown) => !!d && typeof d === "object" && !("open" in (d as object));
+
+export default function StorePage({ exhibition }: { exhibition?: boolean } = {}) {
   const { data } = useStore();
   const [, navigate] = useLocation();
+  const base = exhibition ? "/exhibition" : "";
   // Closed: no way in.
-  useEffect(() => { if (data && !data.open) navigate("/"); }, [data, navigate]);
+  useEffect(() => { if (data && data.open === false) navigate(exhibition ? "/exhibition" : "/"); }, [data, navigate, exhibition]);
+  if (signedOut(data)) return <NotSignedIn exhibition={exhibition} />;
   if (!data || !data.open) return null;
   const owned = new Set(data.owned.map((o) => o.itemId));
   const accessories = data.items.filter((i) => i.slot !== "print"), prints = data.items.filter((i) => i.slot === "print");
@@ -103,15 +128,16 @@ export default function StorePage() {
     <ItemCard key={item.id} item={item} mine={owned.has(item.id)} free={data.free.includes(item.id)} currency={data.currency} balance={data.balance} testing={data.everythingOpen} />
   );
   return (
-    <div className="space-y-6">
+    <Frame exhibition={exhibition}>
+    <div className="space-y-6" data-testid="store-page">
       {data.everythingOpen && <TestingNote />}
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-3xl font-bold tracking-tight">Store</h1>
+          <h1 className="text-3xl font-bold tracking-tight">Store{data.profile && <span className="ml-3 text-lg font-semibold text-muted-foreground" data-testid="store-profile">{data.profile.name}</span>}</h1>
           <p className="text-muted-foreground">For Exhibition games: earn money by playing them, a win pays more. Your own money: it never touches a career's.</p>
         </div>
         <div className="flex items-center gap-2">
-          <Button variant="outline" onClick={() => navigate("/inventory")} data-testid="store-to-inventory"><Package className="h-4 w-4 mr-2" />Inventory ({owned.size} of {data.items.length})</Button>
+          <Button variant="outline" onClick={() => navigate(`${base}/inventory`)} data-testid="store-to-inventory"><Package className="h-4 w-4 mr-2" />Inventory ({owned.size} of {data.items.length})</Button>
           <Balance currency={data.currency} balance={data.balance} />
         </div>
       </div>
@@ -120,14 +146,17 @@ export default function StorePage() {
       <h2 className="text-xl font-semibold">Swimwear prints <span className="text-sm font-normal text-muted-foreground">for a custom team's players</span></h2>
       <div className="grid gap-4 grid-cols-[repeat(auto-fill,minmax(200px,1fr))]">{prints.map(card)}</div>
     </div>
+    </Frame>
   );
 }
 
 /** Section 28c: the Inventory pill's page: what he has bought (and the two from the start), by kind. */
-export function InventoryPage() {
+export function InventoryPage({ exhibition }: { exhibition?: boolean } = {}) {
   const { data } = useStore();
   const [, navigate] = useLocation();
-  useEffect(() => { if (data && !data.open) navigate("/"); }, [data, navigate]);
+  const base = exhibition ? "/exhibition" : "";
+  useEffect(() => { if (data && data.open === false) navigate(exhibition ? "/exhibition" : "/"); }, [data, navigate, exhibition]);
+  if (signedOut(data)) return <NotSignedIn exhibition={exhibition} />;
   if (!data || !data.open) return null;
   const mine = data.items.filter((i) => data.owned.some((o) => o.itemId === i.id));
   // 1.2 section 30b: laid out like the Store: tiles the Store's size running across the page, the accessories grouped by
@@ -148,15 +177,16 @@ export function InventoryPage() {
     </Card>
   );
   return (
-    <div className="space-y-6">
+    <Frame exhibition={exhibition}>
+    <div className="space-y-6" data-testid="inventory-page">
       {data.everythingOpen && <TestingNote />}
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-3xl font-bold tracking-tight">Inventory</h1>
+          <h1 className="text-3xl font-bold tracking-tight">Inventory{data.profile && <span className="ml-3 text-lg font-semibold text-muted-foreground">{data.profile.name}</span>}</h1>
           <p className="text-muted-foreground" data-testid="inventory-count">{mine.length} of {data.items.length} collected. Everything here is yours to wear in an Exhibition game, in any colour.</p>
         </div>
         <div className="flex items-center gap-2">
-          <Button variant="outline" onClick={() => navigate("/store")}><ShoppingBag className="h-4 w-4 mr-2" />Store</Button>
+          <Button variant="outline" onClick={() => navigate(`${base}/store`)} data-testid="inventory-to-store"><ShoppingBag className="h-4 w-4 mr-2" />Store</Button>
           <Balance currency={data.currency} balance={data.balance} />
         </div>
       </div>
@@ -167,7 +197,8 @@ export function InventoryPage() {
       <h2 className="text-xl font-semibold">Swimwear prints <span className="text-sm font-normal text-muted-foreground">{prints.length} of {data.items.filter((i) => i.slot === "print").length}</span></h2>
       {prints.length > 0
         ? <div className="grid gap-4 grid-cols-[repeat(auto-fill,minmax(200px,1fr))]" data-testid="inventory-prints">{prints.map(tile)}</div>
-        : <p className="text-sm text-muted-foreground">None yet. <button type="button" className="underline hover:text-foreground" onClick={() => navigate("/store")}>The Store has {data.items.filter((i) => i.slot === "print").length}.</button></p>}
+        : <p className="text-sm text-muted-foreground">None yet. <button type="button" className="underline hover:text-foreground" onClick={() => navigate(`${base}/store`)}>The Store has {data.items.filter((i) => i.slot === "print").length}.</button></p>}
     </div>
+    </Frame>
   );
 }

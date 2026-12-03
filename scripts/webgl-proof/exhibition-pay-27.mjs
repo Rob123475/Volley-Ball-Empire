@@ -38,6 +38,10 @@ try {
   const after = (await call("GET", "/store")).data.balance;
   check(`the wallet up by the settings file's figure (${difficulty}, ${won ? "a win" : "a loss"}: $${pay})`, after === before + pay, `$${before} -> $${after}`);
   check("and the line says so", new RegExp(`\\$${pay}\\b`).test(paidLine?.text ?? ""), paidLine?.text?.split("\n")[0]);
+  // 1.2 section 39b: the Exhibition profile in use saved itself after the match (its pay is its money)
+  const prof = (await call("GET", "/exhibition/profiles")).data;
+  const curP = prof?.profiles?.find((p) => p.id === prof.current);
+  check("39b: the profile in use saved itself after the match", curP?.savedWhat === "a match" && !!curP?.savedAt, JSON.stringify(curP && { name: curP.name, balance: curP.balance, savedWhat: curP.savedWhat }));
   await sleep(4000);
   await shot("27-result-box-paid.png", "the result box, with what the game paid");
 } catch (e) {

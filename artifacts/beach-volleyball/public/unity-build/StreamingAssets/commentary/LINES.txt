@@ -1,6 +1,12 @@
 Commentary clips the 3D match plays (overnight brief 30 Sep, item 21).
 Replace any file with one of the same name (MP3). Lines: Downloads\bve-commentary\COMMENTARY-SCRIPT.md.
 Voices: ElevenLabs, A = Kailey, B = Hukum (eleven_v4, stability 0.0, style 0.8, [excited] / [shouting] for block, point, rally; 1 Oct); scripts/elevenlabs-commentary.mjs regenerates them. The 30 Sep clips: Downloads\bve-commentary\clips-01oct.
+Five voices, five settings (section 45, Rob 3 Dec): each voice its own model, settings, language and tags in scripts/elevenlabs-commentary.mjs; only the levelling (loudness) is shared.
+  Kailey (A): eleven_v4, stability 0.0, style 0.8, similarity 0.75, speaker boost; [shouting] for a block, point, rally, ace, match point, match won, [excited] for the rest.
+  Hukum (B): eleven_v4, stability 0.0, style 0.8, similarity 0.75, speaker boost; [shouting] for a block, point, rally, ace, match point, match won, [excited] for the rest.
+  Nicole (S, Emilie - Pro): not chosen yet (44: Rob picks by ear). Her 15 clips here were made on eleven_v4, stability 0.0, style 0.8, similarity 0.75, English, [excited] for the big moments; Rob turned them down.
+  Roxy (C, Lizzie - Cockney Character): not chosen yet (44). Her 17 clips here: the same settings as Nicole's; turned down.
+  Kai (D, Denzel Authentic Jamaican Gangster): not chosen yet (44). His 17 clips here: the same settings as Nicole's; turned down.
 
 A_serve_1.mp3	Jump float serve, dancing over the net!
 A_serve_2.mp3	She goes deep to the back corner!

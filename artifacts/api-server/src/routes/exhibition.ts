@@ -22,6 +22,7 @@
  * own profile owns (the friend's are his to own), and the four players' ratings travel with the game from the host,
  * so both courts start from the very same numbers even if the two saves' clubs differ. Each PC pays its own person.
  */
+import { profileKey, markSaved } from "../utils/exhibition-profiles.js";
 import { Router } from "express";
 import { randomUUID } from "node:crypto";
 import { db, continentalPoolTeamsTable, continentalPoolPlayersTable, CONTINENTS, isContinentKey } from "@workspace/db";
@@ -72,7 +73,8 @@ export type ExhibitionSetup = {
 
 /** Each game, who set it up (the profile paid for it) and what it paid (once); section 27 step 5: a competition's match, which one. */
 const games = new Map<string, { setup: ExhibitionSetup; userId: string | null; paid: { amount: number; balance: number; won: boolean } | null; comp?: { id: number; fixture: number } }>();
-const userOf = (req: { isAuthenticated(): boolean; user?: { id: string } }) => (req.isAuthenticated() ? req.user!.id : null);
+// 1.2 sections 39 to 41: the Store key of the Exhibition profile in use (the first profile's is users.id itself)
+const userOf = (req: { isAuthenticated(): boolean; user?: { id: string } }) => (req.isAuthenticated() ? profileKey(req.user!.id) : null);
 
 function poolPlayers() {
   return db.select().from(continentalPoolPlayersTable).all();
@@ -103,7 +105,7 @@ router.get("/exhibition/options", (req, res) => {
     pay: storeOpen() ? { currency: STORE_SETTINGS.currency, ...STORE_SETTINGS.exhibitionPay } : null,
     // D4: what the profile bought and wears goes on its first player (when the store is open).
     worn: req.isAuthenticated() && storeOpen()
-      ? wornFor(req.user.id).filter(onSetUp).map((w) => ({ itemId: STORE_ITEMS.find((i) => i.unity === w.unity)?.id, ...splitLens(w.colour) }))
+      ? wornFor(profileKey(req.user.id)).filter(onSetUp).map((w) => ({ itemId: STORE_ITEMS.find((i) => i.unity === w.unity)?.id, ...splitLens(w.colour) }))
       : [],
   });
 });
@@ -247,6 +249,7 @@ router.post("/unity/exhibition-result", (req, res) => {
   const won = (p1 < 2) === homeWon;
   const amount = exhibitionPayFor(g.setup.difficulty, won);
   const balance = walletAdd(g.userId, amount).balance;
+  markSaved(g.userId, "a match");   // section 39b: it saves by itself after a match
   g.paid = { amount, balance, won };
   res.json({ ok: true, paid: amount, balance, currency, won });
 });

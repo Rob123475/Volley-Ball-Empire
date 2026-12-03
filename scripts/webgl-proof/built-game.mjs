@@ -31,7 +31,7 @@ const CHROME = ["C:/Program Files/Google/Chrome/Application/chrome.exe", "C:/Pro
 const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".png": "image/png", ".webp": "image/webp", ".svg": "image/svg+xml", ".json": "application/json", ".mp3": "audio/mpeg", ".woff2": "font/woff2", ".jpg": "image/jpeg", ".wasm": "application/wasm" };
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function builtGame({ outDir, ports, width = 1600, height = 1000, managerName = "Page Proof", production = false, packaged = null, chromeFlags = [] }) {
+export async function builtGame({ outDir, ports, width = 1600, height = 1000, managerName = "Page Proof", production = false, packaged = null, chromeFlags = [], career = true }) {
   if (packaged) production = true;
   const server = packaged ? path.join(packaged, "resources", "server", "dist", "index.mjs") : SERVER;
   const pages = packaged ? path.join(packaged, "resources", "public") : path.join(REPO, "artifacts", "api-server", "dist", "public");
@@ -72,8 +72,9 @@ export async function builtGame({ outDir, ports, width = 1600, height = 1000, ma
   };
   const prof = (await call("POST", "/profiles", { name: managerName })).data;
   await call("POST", `/profiles/${prof.id}/select`);
-  const club = (await call("GET", "/club-templates")).data.clubs.find((c) => c.name === "Sydney Riptide");
-  await startCareer(call, { managerFaceId: 8, slotNumber: 1, managerName, managerNationality: "Australia", clubName: club.name, originalClubName: club.name,
+  // 1.2 section 38: career false: a profile with no career (the title screen offers START NEW CAREER and EXHIBITION GAME)
+  const club = career ? (await call("GET", "/club-templates")).data.clubs.find((c) => c.name === "Sydney Riptide") : null;
+  if (career) await startCareer(call, { managerFaceId: 8, slotNumber: 1, managerName, managerNationality: "Australia", clubName: club.name, originalClubName: club.name,
     budget: club.startingBudget, difficulty: "established", primaryColor: "#1e3a8a", secondaryColor: "#f59e0b", crestShapeIndex: 0 });
 
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), "built-game-chrome-"));

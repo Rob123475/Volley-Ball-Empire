@@ -2,6 +2,13 @@
 
 **Recorded, 3 Dec 2026 (section 35).** All 57 lines are now clips in the game's folder, made with Rob's ElevenLabs key by `scripts/elevenlabs-commentary.mjs`. The voices are those Rob named in section 35a, found in his account by name: Nicole = Emilie - Pro (speaking English), Roxy = Lizzie - Cockney Character, Kai = Denzel Authentic Jamaican Gangster; the hand-overs are Kailey's and Hukum's own voices. They replace the voices of Rob's four samples below, which stay on file. Levelled to the 48's loudness; the court plays them by `TEAM.json`. Proof: `docs/update-1.2/proof/35/`.
 
+**Five voices, five settings (section 45, Rob 3 Dec): each voice its own model, settings, language and tags in scripts/elevenlabs-commentary.mjs; only the levelling (loudness) is shared.**
+- Kailey (A): eleven_v4, stability 0.0, style 0.8, similarity 0.75, speaker boost; [shouting] for a block, point, rally, ace, match point, match won, [excited] for the rest.
+- Hukum (B): eleven_v4, stability 0.0, style 0.8, similarity 0.75, speaker boost; [shouting] for a block, point, rally, ace, match point, match won, [excited] for the rest.
+- Nicole (S, Emilie - Pro): not chosen yet (44: Rob picks by ear). Her 15 clips here were made on eleven_v4, stability 0.0, style 0.8, similarity 0.75, English, [excited] for the big moments; Rob turned them down.
+- Roxy (C, Lizzie - Cockney Character): not chosen yet (44). Her 17 clips here: the same settings as Nicole's; turned down.
+- Kai (D, Denzel Authentic Jamaican Gangster): not chosen yet (44). His 17 clips here: the same settings as Nicole's; turned down.
+
 The team Rob confirmed on 28 Nov: the two resident commentators, **Kailey** and **Hukum**; a **sideline
 reporter**, French, on the sand; and a **celebrity guest**, one of two, **Roxy Calderwood** or **Kai Brennock**.
 

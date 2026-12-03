@@ -14,12 +14,14 @@
  */
 import { useEffect, useMemo, useState } from "react";
 import { useLocation } from "wouter";
-import { useQuery } from "@tanstack/react-query";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { ArrowLeft, Play, Users, ShoppingBag, Globe, Trophy } from "lucide-react";
+import { ArrowLeft, Play, Users, ShoppingBag, Globe, Trophy, FolderOpen } from "lucide-react";
+import { useToast } from "@/hooks/use-toast";
+import { useProfiles, profilePost, profileLine, ProfilesPanel, type Profiles } from "@/components/exhibition-profiles";
 import { ColourPicker } from "@/components/colour-picker";
 import { ONLINE_ON, COMPETITION_ON } from "@/lib/features";
 
@@ -59,6 +61,25 @@ const selectClass = "h-9 w-full rounded-md border border-input bg-background px-
 function playerFor(p: Player, seat: number): PickPlayer {
   return { poolPlayerId: p.id, name: p.name, seat, swimwear: { cut: "bikini-2", print: "plain", colours: ["#1e2a78"] }, wear: [] };
 }
+/** 1.2 section 39b: a profile's saved team, as far as it still fits (players and clubs there, only items and prints it owns). */
+function restoreTeam(t: unknown, o: Options): PickTeam | null {
+  const x = t as PickTeam | null;
+  if (!x || !Array.isArray(x.players) || x.players.length !== 2 || typeof x.name !== "string") return null;
+  if (x.poolTeamId != null && !o.teams.some((y) => y.id === x.poolTeamId)) return null;
+  const items = new Set(o.items.map((i) => i.id)), prints = new Set(o.prints.map((p) => p.id));
+  const players = x.players.map((p) => {
+    if (!p || !o.players.some((y) => y.id === p.poolPlayerId)) return null;
+    const sw = p.swimwear && o.cuts.includes(p.swimwear.cut) && (p.swimwear.print === "plain" || prints.has(p.swimwear.print)) && Array.isArray(p.swimwear.colours)
+      ? p.swimwear : { cut: o.cuts.includes(p.swimwear?.cut) ? p.swimwear.cut : "bikini-2", print: "plain", colours: [p.swimwear?.colours?.[0] ?? "#1e2a78"] };
+    return { ...p, seat: Number.isInteger(p.seat) && p.seat >= -1 && p.seat <= 3 ? p.seat : -1, swimwear: sw, wear: (Array.isArray(p.wear) ? p.wear : []).filter((w) => items.has(w.itemId)) };
+  });
+  if (players.some((p) => !p)) return null;
+  return { ...x, players: players as [PickPlayer, PickPlayer] };
+}
+type SavedSetup = { home: PickTeam; away: PickTeam; venue: string; time: string; weather: string; difficulty: string; guest: string | null; sideline: boolean };
+const SEEN = (id: number) => `vbe-exhibition-saved-seen-${id}`;
+const pill = "h-12 min-w-[8.5rem] rounded-full px-7 text-base font-bold text-white shadow-md";
+
 export function teamFrom(t: Team, players: Player[], seats: [number, number]): PickTeam {
   const [a, b] = t.players.map((id) => players.find((p) => p.id === id)!);
   return { poolTeamId: t.id, name: t.name, primary: t.primary, secondary: t.secondary, players: [playerFor(a, seats[0]), playerFor(b, seats[1])] };
@@ -195,14 +216,80 @@ export default function ExhibitionPage() {
   const guestKey = guest ?? crew?.guests[0]?.key ?? "none";
   const [error, setError] = useState<string | null>(null);
   const [starting, setStarting] = useState(false);
+  // 1.2 sections 39 to 41: the Exhibition profiles (each its own Store money and items and its last set-up)
+  const qc = useQueryClient();
+  const { toast } = useToast();
+  const { data: prof } = useProfiles();
+  const cur = prof?.profiles.find((p) => p.id === prof.current) ?? null;
+  const [panel, setPanel] = useState(false);
+  const [busy, setBusy] = useState(false);
 
+  /** A profile's last set-up onto the page, or the usual start (what the profile bought and wears on home's first player). */
+  const apply = (saved: unknown, opts: Options) => {
+    const sv = saved as SavedSetup | null;
+    const h = sv ? restoreTeam(sv.home, opts) : null, a = sv ? restoreTeam(sv.away, opts) : null;
+    if (sv && h && a) {
+      setHome(h); setAway(a);
+      if (opts.venues.some((v) => v.key === sv.venue)) setVenue(sv.venue);
+      if (opts.times.includes(sv.time)) setTime(sv.time);
+      if (opts.weathers.includes(sv.weather)) setWeather(sv.weather);
+      if (opts.difficulties.includes(sv.difficulty)) setDifficulty(sv.difficulty);
+      setGuest(typeof sv.guest === "string" ? sv.guest : null);
+      setSideline(sv.sideline !== false);
+      return;
+    }
+    const nh = teamFrom(opts.teams[0], opts.players, [0, -1]);
+    nh.players[0].wear = opts.worn.filter((w) => w.itemId).map(({ lens, ...w }) => (lens ? { ...w, lens } : w));   // D4: what the profile bought and wears
+    setHome(nh);
+    setAway(teamFrom(opts.teams[Math.min(1, opts.teams.length - 1)], opts.players, [-1, -1]));
+  };
   useEffect(() => {
-    if (!o || home) return;
-    const h = teamFrom(o.teams[0], o.players, [0, -1]);
-    h.players[0].wear = o.worn.filter((w) => w.itemId).map(({ lens, ...w }) => (lens ? { ...w, lens } : w));   // D4: what the profile bought and wears
-    setHome(h);
-    setAway(teamFrom(o.teams[Math.min(1, o.teams.length - 1)], o.players, [-1, -1]));
-  }, [o, home]);
+    if (!o || home || prof === undefined) return;
+    apply(cur?.setup ?? null, o);
+  }, [o, home, prof]);   // eslint-disable-line react-hooks/exhaustive-deps
+
+  // 39b: "Saved" after a match (its pay is in the profile's money); a purchase says so in the Store itself
+  useEffect(() => {
+    if (!cur) return;
+    const seen = sessionStorage.getItem(SEEN(cur.id));
+    if (cur.savedAt && seen !== null && seen !== cur.savedAt && cur.savedWhat === "a match") {
+      toast({ title: "Saved", description: `The match's pay is in ${cur.name}'s Store money: ${profileLine(cur, prof!.currency)}.` });
+    }
+    sessionStorage.setItem(SEEN(cur.id), cur.savedAt ?? "");
+  }, [cur?.id, cur?.savedAt]);   // eslint-disable-line react-hooks/exhaustive-deps
+
+  const setupNow = (): SavedSetup | null => (home && away ? { home, away, venue, time, weather, difficulty, guest, sideline } : null);
+  const seenNow = (d: Profiles) => { const c = d.profiles.find((p) => p.id === d.current); if (c) sessionStorage.setItem(SEEN(c.id), c.savedAt ?? ""); };
+  /** Into the profile in use; quietly unless Save now. */
+  const saveSetupNow = async (what: string, loud: boolean) => {
+    if (!prof) return null;
+    try {
+      const d = await profilePost("/save", { setup: setupNow(), what });
+      seenNow(d); qc.setQueryData(["exhibition-profiles"], d);
+      if (loud) toast({ title: "Saved", description: `This set-up is saved in ${d.profiles.find((p) => p.id === d.current)?.name}.` });
+      return d;
+    } catch (e) { if (loud) toast({ title: "Not saved", description: (e as Error).message, variant: "destructive" }); return null; }
+  };
+  /** Another profile in use: its items, its money, its last set-up. */
+  const switched = async (d: Profiles, msg: string) => {
+    seenNow(d); qc.setQueryData(["exhibition-profiles"], d);
+    qc.invalidateQueries({ queryKey: ["store"] });
+    const fresh = await qc.fetchQuery<Options>({ queryKey: ["exhibition-options"], queryFn: () => fetch("/api/exhibition/options", { credentials: "same-origin" }).then((r) => r.json()), staleTime: 0 });
+    apply(d.profiles.find((p) => p.id === d.current)?.setup ?? null, fresh);
+    toast({ title: msg, description: profileLine(d.profiles.find((p) => p.id === d.current)!, d.currency) });
+  };
+  const load = async (id: number) => {
+    setBusy(true);
+    await saveSetupNow("switching", false);   // the one in use keeps this set-up
+    try { const d = await profilePost(`/${id}/use`); await switched(d, `Loaded ${d.profiles.find((p) => p.id === id)?.name}`); setPanel(false); }
+    catch (e) { toast({ title: "Not loaded", description: (e as Error).message, variant: "destructive" }); }
+    setBusy(false);
+  };
+  const changed = async (d: Profiles, msg: string) => {
+    if (d.current !== prof?.current) { setBusy(true); await switched(d, msg); setBusy(false); }
+    else { qc.setQueryData(["exhibition-profiles"], d); toast({ title: msg }); }
+  };
+  const toStore = async () => { await saveSetupNow("Store", false); navigate("/exhibition/store"); };
 
   if (!o || !home || !away) return <div className="flex h-screen items-center justify-center text-muted-foreground">Loading…</div>;
   const taken = new Set([...home.players, ...away.players].map((p) => p.poolPlayerId));
@@ -215,6 +302,7 @@ export default function ExhibitionPage() {
 
   async function play() {
     setError(null); setStarting(true);
+    await saveSetupNow("Play", false);   // 39b: its last set-up
     const team = (t: PickTeam) => ({ ...t, players: t.players.map(({ seat: _seat, swimwear, ...p }) => ({ ...p, swimwear: t.poolTeamId == null ? swimwear : undefined })) });
     const r = await fetch("/api/exhibition", { method: "POST", credentials: "same-origin", headers: { "content-type": "application/json" },
       body: JSON.stringify({ home: team(home!), away: team(away!), venue, timeOfDay: time, weather, difficulty, seats, commentary: { sideline, guest: guestKey } }) });
@@ -247,7 +335,17 @@ export default function ExhibitionPage() {
             {/* section 31: both off in 1.2 (lib/features.ts) */}
             {COMPETITION_ON && <Button size="lg" variant="outline" onClick={() => navigate("/exhibition/competition")} data-testid="exhibition-competition"><Trophy className="mr-2 h-5 w-5" />Competition</Button>}
             {ONLINE_ON && <Button size="lg" variant="outline" onClick={() => navigate("/exhibition/online")} data-testid="exhibition-online"><Globe className="mr-2 h-5 w-5" />Play a friend online</Button>}
-            <Button size="lg" onClick={play} disabled={starting} data-testid="exhibition-play"><Play className="mr-2 h-5 w-5" />Play</Button>
+            {/* 1.2 section 40 (Rob, 3 Dec): three pills, the same height and shape, each a picture and a word: Play (blue),
+                Store (START NEW CAREER's warm orange; the Inventory is reached from the Store), Load / Save (teal); the
+                profile in use beside them (39b). */}
+            <div className="flex flex-col items-end gap-1">
+              <div className="flex flex-wrap items-center gap-2" data-testid="exhibition-pills">
+                <Button size="lg" className={`${pill} bg-sky-600 hover:bg-sky-600/90`} onClick={play} disabled={starting || busy} data-testid="exhibition-play"><Play className="mr-2 h-5 w-5 fill-white" />Play</Button>
+                {o.inStore && <Button size="lg" className={`${pill} bg-secondary hover:bg-secondary/90`} onClick={toStore} disabled={busy} data-testid="exhibition-store"><ShoppingBag className="mr-2 h-5 w-5" />Store</Button>}
+                {prof && <Button size="lg" className={`${pill} bg-teal-600 hover:bg-teal-600/90`} onClick={() => setPanel(true)} disabled={busy} data-testid="exhibition-load-save"><FolderOpen className="mr-2 h-5 w-5" />Load / Save</Button>}
+              </div>
+              {prof && cur && <div className="pr-2 text-sm font-semibold text-muted-foreground" data-testid="exhibition-profile">{profileLine(cur, prof.currency)}</div>}
+            </div>
           </div>
         </div>
         {error && <div className="rounded-lg border border-destructive/50 bg-destructive/10 p-3 text-sm">{error}</div>}
@@ -279,8 +377,8 @@ export default function ExhibitionPage() {
             return (
               <CardDescription className="flex flex-wrap items-center gap-2 px-6 pb-4" data-testid="exhibition-pay">
                 <ShoppingBag className="h-4 w-4" />
-                {people > 0 && pay ? `On ${cap(difficulty)}, a win pays ${o.pay.currency}${pay.win.toLocaleString()} and a loss ${o.pay.currency}${pay.loss.toLocaleString()} into your Store money (person 1's team).` : "Watching the AI pays nothing into your Store money."}
-                {more && <button type="button" className="underline hover:text-foreground" onClick={() => navigate("/store")} data-testid="exhibition-to-store">{more} are in the Store.</button>}
+                {people > 0 && pay ? `On ${cap(difficulty)}, a win pays ${o.pay.currency}${pay.win.toLocaleString()} and a loss ${o.pay.currency}${pay.loss.toLocaleString()} into ${cur ? `${cur.name}'s` : "your"} Store money (person 1's team).` : "Watching the AI pays nothing into your Store money."}
+                {more && <button type="button" className="underline hover:text-foreground" onClick={toStore} data-testid="exhibition-to-store">{more} are in the Store.</button>}
               </CardDescription>
             );
           })()}
@@ -289,6 +387,7 @@ export default function ExhibitionPage() {
           <TeamPicker o={o} side="Home" team={home} onChange={setHome} taken={taken} />
           <TeamPicker o={o} side="Away" team={away} onChange={setAway} taken={taken} />
         </div>
+        {prof && <ProfilesPanel open={panel} onOpenChange={setPanel} data={prof} busy={busy} onSaveNow={() => saveSetupNow("Save now", true)} onLoad={load} onChanged={changed} />}
       </div>
     </div>
   );

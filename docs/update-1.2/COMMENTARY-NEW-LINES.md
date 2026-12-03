@@ -2,6 +2,13 @@
 
 **Recorded, 3 Dec 2026 (section 35).** Every line in this file is now a clip in the game's folder, made with Rob's ElevenLabs key by `scripts/elevenlabs-commentary.mjs` (Kailey and Hukum, the 48's voices and settings), levelled to the 48's loudness and listed in `LINES.txt`. What was made, the characters used and each take's length: `docs/update-1.2/proof/35/clips-made.txt`. What follows is kept as it was written, for the record; where it says nothing is recorded yet, that was before 3 Dec.
 
+**Five voices, five settings (section 45, Rob 3 Dec): each voice its own model, settings, language and tags in scripts/elevenlabs-commentary.mjs; only the levelling (loudness) is shared.**
+- Kailey (A): eleven_v4, stability 0.0, style 0.8, similarity 0.75, speaker boost; [shouting] for a block, point, rally, ace, match point, match won, [excited] for the rest.
+- Hukum (B): eleven_v4, stability 0.0, style 0.8, similarity 0.75, speaker boost; [shouting] for a block, point, rally, ace, match point, match won, [excited] for the rest.
+- Nicole (S, Emilie - Pro): not chosen yet (44: Rob picks by ear). Her 15 clips here were made on eleven_v4, stability 0.0, style 0.8, similarity 0.75, English, [excited] for the big moments; Rob turned them down.
+- Roxy (C, Lizzie - Cockney Character): not chosen yet (44). Her 17 clips here: the same settings as Nicole's; turned down.
+- Kai (D, Denzel Authentic Jamaican Gangster): not chosen yet (44). His 17 clips here: the same settings as Nicole's; turned down.
+
 The court now says what really happened: an ace, an error, a comeback, set point, match point, the walk-on, and the match won.
 
 **What exists today.** The existing 48 clips cover 8 kinds of play: serve, dig, set, spike, block attempt, block, point and rally. They are still used, as before.

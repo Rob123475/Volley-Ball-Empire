@@ -54,19 +54,34 @@ const REPO = path.resolve(import.meta.dirname, "..");
 const CLIPS = path.join(REPO, "artifacts", "beach-volleyball", "public", "unity-build", "StreamingAssets", "commentary");
 const COPY = path.join(os.homedir(), "Downloads", "bve-commentary", "clips");
 const KEY_FILE = path.join(os.homedir(), "Downloads", "11labs api.txt");
+/**
+ * 1.2 section 45 (Rob, 3 Dec: "i want 5 individual voices so 5 indiviodual settings"): each voice has its own
+ * block: the model, the voice settings, the language and its own tags. No voice takes another's; nothing is shared
+ * but the levelling (loudness only). Kailey and Hukum keep the first 48's settings. Nicole, Roxy and Kai hold the
+ * settings their section 35 clips were made with, which Rob turned down (44); each is replaced by the option Rob picks
+ * by ear from the section 44 tests (proof/44/VOICES-44.md), and their 49 lines made again only then.
+ */
+const BIG_AB = /^[AB]_(block|point|rally|ace|matchpoint|matchwon)_/;
+const BIG_GUEST = /_(walkon|intro|ace|block|comeback|setpoint|band|decider|matchwon)_/;
 export const VOICES = {
-  A: { name: "Kailey", id: "h1nUqvAFfvrCaHydX12x" },
-  B: { name: "Hukum", id: "CSyG9YhQsyznH6ETWS8Q" },
-  S: { name: "Nicole Dupont (Emilie - Pro)", id: "i6ke7jvmGEVUyV4zjSaT", language: "en" },
-  C: { name: "Roxy Calderwood (Lizzie - Cockney Character)", id: "EQx6HGDYjkDpcli6vorJ" },
-  D: { name: "Kai Brennock (Denzel Authentic Jamaican Gangster)", id: "dhwafD61uVd8h85wAZSE" },
+  A: { name: "Kailey", id: "h1nUqvAFfvrCaHydX12x", model: "eleven_v4",
+    settings: { stability: 0.0, style: 0.8, similarity_boost: 0.75, use_speaker_boost: true },
+    tag: (file) => (BIG_AB.test(file) ? "[shouting]" : "[excited]") },
+  B: { name: "Hukum", id: "CSyG9YhQsyznH6ETWS8Q", model: "eleven_v4",
+    settings: { stability: 0.0, style: 0.8, similarity_boost: 0.75, use_speaker_boost: true },
+    tag: (file) => (BIG_AB.test(file) ? "[shouting]" : "[excited]") },
+  // awaiting Rob's pick (44): these are the settings of the clips he turned down
+  S: { name: "Nicole Dupont (Emilie - Pro)", id: "i6ke7jvmGEVUyV4zjSaT", model: "eleven_v4", language: "en",
+    settings: { stability: 0.0, style: 0.8, similarity_boost: 0.75, use_speaker_boost: true },
+    tag: (file) => (BIG_GUEST.test(file) ? "[excited]" : "") },
+  C: { name: "Roxy Calderwood (Lizzie - Cockney Character)", id: "EQx6HGDYjkDpcli6vorJ", model: "eleven_v4",
+    settings: { stability: 0.0, style: 0.8, similarity_boost: 0.75, use_speaker_boost: true },
+    tag: (file) => (BIG_GUEST.test(file) || /^C_rally_/.test(file) ? "[excited]" : "") },
+  D: { name: "Kai Brennock (Denzel Authentic Jamaican Gangster)", id: "dhwafD61uVd8h85wAZSE", model: "eleven_v4",
+    settings: { stability: 0.0, style: 0.8, similarity_boost: 0.75, use_speaker_boost: true },
+    tag: (file) => (BIG_GUEST.test(file) ? "[excited]" : "") },
 };
-const MODEL = "eleven_v4";
-const SETTINGS = { stability: 0.0, style: 0.8, similarity_boost: 0.75, use_speaker_boost: true };
-const TAG = (file) => {
-  if (/^[AB]_/.test(file)) return /^[AB]_(block|point|rally|ace|matchpoint|matchwon)_/.test(file) ? "[shouting]" : "[excited]";
-  return /_(walkon|intro|ace|block|comeback|setpoint|band|decider|matchwon)_/.test(file) || /^C_rally_/.test(file) ? "[excited]" : "";
-};
+const TAG = (file) => VOICES[file[0]]?.tag(file) ?? "";
 const MIN_S = 0.6;
 const maxSeconds = (text) => Math.max(3.9, 1.5 + 0.45 * text.split(/\s+/).filter(Boolean).length);
 const RATE = 24000;
@@ -78,12 +93,12 @@ const test = args.includes("--test");
 const key = fs.readFileSync(KEY_FILE, "utf8").split(/\r?\n/)[0].trim();
 
 class OutOfCredits extends Error {}
-async function speak(voiceId, text, language) {
+async function speak(v, text) {
   for (let attempt = 1; ; attempt++) {
-    const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voiceId}?output_format=pcm_${RATE}`, {
+    const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${v.id}?output_format=pcm_${RATE}`, {
       method: "POST",
       headers: { "xi-api-key": key, "content-type": "application/json", accept: "audio/pcm" },
-      body: JSON.stringify({ text, model_id: MODEL, voice_settings: SETTINGS, ...(language ? { language_code: language } : {}) }),
+      body: JSON.stringify({ text, model_id: v.model, voice_settings: v.settings, ...(v.language ? { language_code: v.language } : {}) }),
     });
     if (r.ok) return { pcm: Buffer.from(await r.arrayBuffer()), cost: Number(r.headers.get("character-cost") ?? text.length) };
     const body = (await r.text()).slice(0, 300);
@@ -145,7 +160,7 @@ for (const [i, l] of lines.entries()) {
   try {
     for (;;) {
       const text = `${TAG(l.file)} ${l.text}`.trim();
-      const { pcm, cost } = await speak(v.id, text, v.language);
+      const { pcm, cost } = await speak(v, text);
       chars += cost; sent += text.length; takes++;
       n = normalise(pcm);
       if ((n.seconds >= MIN_S && n.seconds <= max) || takes >= 4) break;

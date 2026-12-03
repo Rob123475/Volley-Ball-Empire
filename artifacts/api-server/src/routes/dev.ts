@@ -33,6 +33,7 @@
  * they used. What is left is the two routes the harness actually calls, and
  * they read and write nothing.
  */
+import { profileKey } from "../utils/exhibition-profiles.js";
 import { Router } from "express";
 import { rollInjuryType, treatmentFactor, startInjuryTx } from "../utils/injuries.js";
 import { injuryInfo, db, storeWalletsTable } from "@workspace/db";
@@ -78,14 +79,14 @@ router.post("/dev/store/everything", (req, res) => {
 router.post("/dev/store/result", (req, res) => {
   if (!req.isAuthenticated()) { res.status(401).json({ error: "Unauthorized" }); return; }
   const b = (req.body ?? {}) as { won?: boolean; difficulty?: string };
-  res.json({ balance: walletAdd(req.user.id, exhibitionPayFor(b.difficulty ?? "medium", b.won === true)).balance });
+  res.json({ balance: walletAdd(profileKey(req.user.id), exhibitionPayFor(b.difficulty ?? "medium", b.won === true)).balance });
 });
 router.post("/dev/store/income-back", (req, res) => {
   if (!req.isAuthenticated()) { res.status(401).json({ error: "Unauthorized" }); return; }
   const hours = Number((req.body ?? {}).hours ?? 0);
-  const w = walletFor(req.user.id);
-  db.update(storeWalletsTable).set({ incomeAt: new Date(Date.parse(w.incomeAt) - hours * 3600_000).toISOString() }).where(eq(storeWalletsTable.userId, req.user.id)).run();
-  res.json({ balance: walletFor(req.user.id).balance });
+  const w = walletFor(profileKey(req.user.id));
+  db.update(storeWalletsTable).set({ incomeAt: new Date(Date.parse(w.incomeAt) - hours * 3600_000).toISOString() }).where(eq(storeWalletsTable.userId, profileKey(req.user.id))).run();
+  res.json({ balance: walletFor(profileKey(req.user.id)).balance });
 });
 
 router.post("/dev/board/review-table", (req, res) => {

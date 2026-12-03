@@ -51,8 +51,9 @@ console.log("=".repeat(72));
 fs.copyFileSync(SHIPPED, DB);
 const out = fs.openSync(path.join(WORK, "server.log"), "w");
 const child = forkServer({ server: SERVER, electron: ELECTRON, out,
-  env: { ...process.env, ELECTRON_RUN_AS_NODE: "1", DB_PATH: DB, PORT: String(PORT), NODE_ENV: "production", SESSION_SECRET: "exhibition", STARTER_DB_PATH: SHIPPED,
-    // the built pages too, as the game serves them: the court loads Rob's prints from /prints (1.2 9b)
+  env: { ...process.env, ELECTRON_RUN_AS_NODE: "1", DB_PATH: DB, PORT: String(PORT), NODE_ENV: process.argv.includes("--unity") ? "production" : "development", SESSION_SECRET: "exhibition", STARTER_DB_PATH: SHIPPED,
+    // development (3 Dec): the harness's Store switch (dev routes) closes the Store for this suite. With --unity, production, so
+    // the built pages are served too, as the game serves them: the court loads Rob's prints from /prints (1.2 9b)
     PUBLIC_DIR: path.join(REPO, "artifacts", "api-server", "dist", "public") } });
 let cookie = "";
 async function call(method, p, body) {
@@ -78,6 +79,9 @@ try {
   await startCareer(call, { managerFaceId: 8, slotNumber: 1, managerName: "Exhibition Proof", managerNationality: "Australia", clubName: club.name, originalClubName: club.name,
     budget: club.startingBudget, difficulty: "established", primaryColor: "#1e3a8a", secondaryColor: "#f59e0b", crestShapeIndex: 0 });
 
+  // The Store opened on 2 Dec (section 27 step 2): what is free here with the Store closed is this suite's; harness/store.mjs
+  // and the store proofs cover it open (only what the profile owns). The dev switch is the harness's alone.
+  if (!process.argv.includes("--unity")) check("the Store closed for this suite (the harness's switch)", (await call("POST", "/dev/store/open", { open: false })).data?.open === false);
   const o = (await call("GET", "/exhibition/options")).data;
   check("the options: 60 clubs, 120 players", o.teams?.length === 60 && o.players?.length === 120, `${o.teams?.length} clubs, ${o.players?.length} players`);
   check("six venues, four times, four weathers, three difficulties", o.venues?.length === 6 && o.times?.length === 4 && o.weathers?.length === 4 && o.difficulties?.length === 3, o.venues?.map((v) => v.key).join(", "));
@@ -85,7 +89,7 @@ try {
   check("9b: Rob's rule: 11 prints the player recolours (2 or 3 colours), 9 as painted, paisley in 4 colourways",
     o.prints.filter((p) => p.colours.length >= 2 && p.colours.length <= 3).length === 11 && o.prints.filter((p) => p.colours.length === 0).length === 9 && o.prints.find((p) => p.id === "paisley")?.colourways?.length === 4,
     o.prints.map((p) => `${p.id} ${p.colourways ? p.colourways.length + " ways" : p.colours.length}`).join(", "));
-  check("the accessories, all free here", o.items?.length === 11, `${o.items?.length} items`);
+  check("the accessories, all free here: the 11 less the two shoes (not on the set-up screen since 22f)", o.items?.length === 9 && !o.items.some((i) => i.slot === "shoes"), `${o.items?.length} items`);
 
   const [t1, t2] = [o.teams[0], o.teams[7]];
   const pl = (id) => o.players.find((p) => p.id === id);

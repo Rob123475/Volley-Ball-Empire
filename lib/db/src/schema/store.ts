@@ -50,3 +50,28 @@ export const exhibitionCompetitionsTable = sqliteTable("exhibition_competitions"
 export type StoreWallet = typeof storeWalletsTable.$inferSelect;
 export type ExhibitionCompetitionRow = typeof exhibitionCompetitionsTable.$inferSelect;
 export type StoreOwned = typeof storeOwnedTable.$inferSelect;
+
+/**
+ * 1.2 sections 39 to 41 (Rob, 3 Dec): an Exhibition profile. Up to "maxProfiles" (data/store-settings.json, 8) per
+ * person signed in (users.id). Each has its own Store money and items (store_wallets and store_owned, keyed by its
+ * store_key: the first profile's is users.id itself, so everything bought before profiles existed is the first
+ * profile's) and its last set-up (teams, colours, the guest, who plays), as one JSON block. The one in use is the one
+ * used last (used_at). Nothing here touches a career.
+ */
+export const exhibitionProfilesTable = sqliteTable("exhibition_profiles", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  userId: text("user_id").notNull(),
+  /** Its place in the Load list (1 to maxProfiles). */
+  slot: integer("slot").notNull(),
+  name: text("name").notNull(),
+  /** The key its Store money, items and competitions are kept under. */
+  storeKey: text("store_key").notNull(),
+  /** Its last set-up (pages/exhibition.tsx), JSON; null until one is saved. */
+  setup: text("setup"),
+  /** When it was last saved, and what by ("a purchase", "a match", "Save now"). */
+  savedAt: text("saved_at"),
+  savedWhat: text("saved_what"),
+  usedAt: text("used_at").notNull(),
+  createdAt: text("created_at").notNull(),
+}, (t) => [index("exhibition_profiles_user").on(t.userId)]);
+export type ExhibitionProfileRow = typeof exhibitionProfilesTable.$inferSelect;

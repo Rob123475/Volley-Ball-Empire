@@ -10,7 +10,7 @@
     {"id":"charm-bracelet","name":"Charm bracelet","slot":"bracelet","unity":"SK_BG_BRACELET_02","picture":"/store/charm-bracelet.png","colour":"#c0c0c8"},
     {"id":"earrings","name":"Earrings","slot":"earrings","unity":"SK_BG_EARRINGS","picture":"/store/earrings.png","colour":"#d4af37"},
     {"id":"chain-necklace","name":"Chain necklace","slot":"necklace","unity":"SK_BG_NECKLACE_01","picture":"/store/chain-necklace.png","colour":"#d4af37"},
-    {"id":"pendant","name":"Pendant","slot":"necklace","unity":"SK_BG_NECKLACE_02","picture":"/store/pendant.png","colour":"#c0c0c8"},
+    {"id":"pendant","name":"Bead necklace","slot":"necklace","unity":"SK_BG_NECKLACE_02","picture":"/store/pendant.png","colour":"#c0c0c8"},
     {"id":"thigh-chain","name":"Ankle chain","slot":"legpiece","unity":"SK_BG_LEG_ACS_01","picture":"/store/thigh-chain.png","colour":"#d4af37"},
     {"id":"anklet","name":"Leg band","slot":"legpiece","unity":"SK_BG_LEG_ACS_02","picture":"/store/anklet.png","colour":"#c0c0c8"}
   ]

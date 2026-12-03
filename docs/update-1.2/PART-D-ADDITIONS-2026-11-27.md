@@ -2142,3 +2142,357 @@ small line really was the only one on this page.
 **Proof, kept short:** the Exhibition set-up page pictured again with the button.
 
 **When:** in the next demo, with the commentary clips.
+
+## 38. FAULT in demo 9: the Store link sends Rob to the title screen (Rob, Thu 3 Dec, 9:11 pm). Do this before section 37.
+
+Rob, on the Exhibition set-up page in the installed demo: "i click that underline 7 more accessories and
+it takes me back to attached not to a store page". His screenshot is at
+`C:\Users\rbonn\Game_Dev\VolleyBall Empire\1.2 props\rob-screenshots\2026-12-03\02-store-link-lands-on-title-screen.png`.
+
+What the screenshot shows (the checker's reading of it, not a guess at the cause):
+
+- The title screen, with **START NEW CAREER** and **EXHIBITION GAME**, and under them "Signed in · Set
+  up your team to begin."
+- No Continue button and no sign of his save "ret".
+- The window's title bar reads "Beach Volleyball Empire".
+
+So as Rob used it tonight, **he cannot reach the Store at all.** The Store's proof (`proof/27/store/`)
+was taken with a save loaded; Rob came in through EXHIBITION GAME from the title screen.
+
+**38a. Find the cause on the installed demo, by doing what Rob did:** open the demo, click EXHIBITION
+GAME on the title screen, click the Store line on the set-up page. Say in the status file what happens
+and why.
+
+**38b. Fix it so the Store and the Inventory open from the Exhibition with no career loaded.** The Store
+money, what is owned and what is bought there belong to the Exhibition as section 23 and 28c describe;
+they must not need a career save to exist. Buying an item there, going back to the set-up page and
+finding it on offer has to work from the title screen's EXHIBITION GAME, start to finish.
+
+**38c. Check Rob's demo save.** The title screen offered only START NEW CAREER. Say plainly whether his
+save "ret" is still in the demo's own save folder, unchanged, and whether the title screen is supposed
+to offer it (a Continue or Load button). If the save is there and the screen does not offer it, that is
+a second fault: fix it. If the save is not there, stop and tell Rob at the top of the status file before
+doing anything else. Do not touch the live save.
+
+**38d. Then section 37** (the big Store button), tested the same way: from the title screen, through
+EXHIBITION GAME, with no career loaded.
+
+**38e. From now on, every proof of a screen Rob will use starts from the title screen of the installed
+demo,** the way he starts, not from a state set up by a script.
+
+Rob has been told not to click START NEW CAREER in the meantime.
+
+## 39. Save and load for the Exhibition (Rob, Thu 3 Dec, 9:14 pm). Built with section 38.
+
+Rob: "we need a save /load button for exhibitions, i know it auto save but how do i load a previous save
+that has purchased items on it".
+
+**39a. First, say how it works today.** In the status file, in plain words: where the Exhibition's Store
+money and bought items are kept in demo 9, whether they survive closing the game, whether they are tied
+to a career save, and what a player who opens the game and clicks EXHIBITION GAME gets. Rob does not know,
+and the checker could not tell him.
+
+**39b. What Rob needs: he can always get back to what he bought.**
+
+- **An Exhibition profile** holds his Store money, everything he has bought, his last set-up (teams,
+  colours, guest, play mode) and, when 1.3 comes, a competition in progress. It does not need a career.
+- **It loads by itself.** Opening EXHIBITION GAME brings back the profile last used, with its items. A
+  player who never touches Save or Load loses nothing.
+- **It saves by itself** after every purchase and every match (section 27's auto save), and says so on
+  screen for a moment ("Saved").
+- **A Save button and a Load button on the Exhibition set-up page,** clear and of a size with the Store
+  button of section 37. Save writes the profile now. Load opens a list of his profiles to pick from.
+- **The profile in use is shown at the top of the page:** its name, the Store money and how many items
+  it owns (for example "Rob · $2,000 · 3 of 29").
+- **More than one profile** (the checker's suggestion, since two people can now play on one PC; Rob has
+  not ruled on the number): up to five, each with a name, so a friend or one of the kids can have their
+  own. New, rename and delete are on the Load list; delete asks first.
+- With two people playing, the Store money goes to person 1's profile as the page says today, unless Rob
+  says otherwise.
+
+**39c. Safety.**
+
+- Exhibition profiles are kept apart from career saves. Loading or deleting a profile never touches a
+  career save, and never the live save.
+- A profile from an older demo opens in a newer one with nothing lost.
+- If what Rob bought in demos 8 and 9 can be found, bring it into his first profile, so he does not
+  start again.
+
+**Proof, kept short, from the title screen of the installed demo (38e):** buy an item, close the game,
+open it, click EXHIBITION GAME, and the item is there; make a second profile, switch to it and back.
+
+## 40. Where the Store and Load/Save buttons go (Rob, Thu 3 Dec, 9:15 pm). This settles the placing left open in 37a and 39b.
+
+Rob's screenshot of the top of the Exhibition set-up page:
+`C:\Users\rbonn\Game_Dev\VolleyBall Empire\1.2 props\rob-screenshots\2026-12-03\03-exhibition-setup-play-line.png`.
+It shows the heading "Exhibition Game", its note, and the blue **Play** pill alone on its line.
+
+Rob: "put store and load /save on same line as play but give all 3 pills diffeerent colours".
+
+- **Three pills on the Play line, in this order: Play, Store, Load / Save.** The same height and shape as
+  the Play pill is now, each with its small picture and its word.
+- **Three different colours,** so they cannot be mistaken for one another. Play stays the blue it is. The
+  other two are the checker's suggestion and Rob's to change when he sees them: Store in the game's warm
+  orange (the title screen's START NEW CAREER colour), Load / Save in a green or teal. Each must read
+  clearly on the page's dark background, and the words on them must be easy to read.
+- **Load / Save is one pill.** Pressing it opens a small panel with Save now, Load a profile, and the
+  profile list of 39b (new, rename, delete).
+- **The Inventory is reached from the Store** (its "Inventory (n of 29)" at the top right, as now), so
+  there is no fourth pill. This replaces the separate Inventory button of 37a.
+- The profile line of 39b (name, Store money, items owned) sits to the right of the three pills on the
+  same line if it fits, or directly under them; it fills the space on that line, which is empty today.
+- The small Store line lower down the page may go, now that the pill is the way in.
+
+Everything else in sections 37, 38 and 39 stands.
+
+## 41. Eight Exhibition profiles (Rob, Thu 3 Dec, 9:17 pm)
+
+Rob: "at least 5 profiles, make it 8". This replaces "up to five" in 39b: **up to eight named
+Exhibition profiles.** Keep the number a setting. The Load list shows all eight places at once, the
+empty ones marked as free, with no scrolling at 1440p or in a small window. Everything else in section
+39 stands.
+
+## 42. The three guest voices have lost their accents: test, then remake the 49 (Rob, Thu 3 Dec, 9:30 pm)
+
+Rob listened to one clip of each new voice (`S_walkon_1`, `C_intro_2`, `D_intro_2`) and said: "your french
+woman now sounds english, your english woman sounds too toff and the rast dont sound rasta". He chose
+tonight's three voices because they have "thicker accents" and "more colour and variation between them".
+The clips do not sound like the voices he picked.
+
+The checker read `scripts/elevenlabs-commentary.mjs`: the right three voices were called (Emilie - Pro,
+Lizzie - Cockney Character, Denzel Authentic Jamaican Gangster). So the voices are right and what was
+done to them is wrong. What the script does to them, any of which may be the cause: Nicole's takes are
+sent with the language forced to English; all three use the first 48's model and settings (stability
+0.0, style 0.8) and the [excited] / [shouting] tags, which were chosen for Kailey and Hukum.
+
+**42a. Find out, for each of the three voices, what makes it sound the way Rob heard it when he chose
+it.** Read each voice's own details from his account (the model its preview was made with, the settings
+it recommends, its languages). Do not guess.
+
+**42b. Make a small test set, and nothing else yet.** One line per voice, each made three ways:
+
+| Line | Voice |
+|---|---|
+| `S_walkon_1`: "Bonjour from the sand! The players are on their way out, and this crowd is ready." | Emilie - Pro (Nicole) |
+| `C_intro_2`: "I'm Roxy Calderwood, and I'm told there is no stunt double for commentary." | Lizzie - Cockney Character (Roxy) |
+| `D_intro_2`: "Kai Brennock here. I've retired from winning, so today I just watch." | Denzel Authentic Jamaican Gangster (Kai) |
+
+- **Option 1:** the voice as its own preview has it: the model and settings the voice itself recommends,
+  no tags, and for Nicole no language forced.
+- **Option 2:** tonight's model, but steadier (stability about 0.5, style about 0.3), no tags, and for
+  Nicole no language forced.
+- **Option 3:** as option 2 with only a light [excited] tag, to see whether a little energy can be had
+  without losing the accent.
+
+Nine clips. Level them as the others are. Save them, named so Rob can tell them apart
+(`Nicole-option-1.mp3` and so on), in
+`C:\Users\rbonn\Game_Dev\VolleyBall Empire\1.2 props\voices\tests-2026-12-03\`, with a short text file
+beside them saying exactly what each option used. **Do not put them in the game.** Say in the status
+file that they are there and how many characters they used. The checker sends them to Rob to hear.
+
+**42c. Then wait for Rob to pick an option for each voice.** He may pick a different one for each. Only
+then remake the 49 guest clips (15 Nicole, 17 Roxy, 17 Kai) with what he picked.
+
+- Nicole speaks the lines in English with her French accent thick; that is what Rob wants. If an option
+  makes her speak French, say so; do not use it.
+- If none of the three options keeps an accent, say so plainly and stop; do not try more without Rob.
+
+**42d. What does not change:** Kailey's and Hukum's 74 new clips and the first 48 stay exactly as they
+are. Tonight's 49 guest clips are kept on file in a dated folder when they are replaced, not thrown
+away. The limits of 33a still hold (his account and key, his saved voices only, no purchase; stop if the
+credits run short).
+
+**Order:** after section 38 (the Store fault). The test set is small and can be made as soon as there is
+a gap.
+
+## 43. The boost pill's light does not read as wearing out and recharging (Rob, Thu 3 Dec, 9:32 pm, playing demo 9)
+
+Rob's screenshot: `C:\Users\rbonn\Game_Dev\VolleyBall Empire\1.2 props\rob-screenshots\2026-12-03\04-attack-active-pill.png`.
+It shows the Attack pill red, reading "ATTACK ACTIVE / 2 pts left", with an unbroken yellow line around
+it, and the Defence pill reading "DEFENCE BOOST (Unavailable)".
+
+Rob: "i pressed boost, i expected pink line to retreat showing boost wearing out then extende back again
+as it recharges in a different colour".
+
+So section 26b's light, as built, did not show him the boost running down. What he wants to see, in
+his order:
+
+1. **While the boost runs, the line around the pill retreats.** It starts as a full ring in the boost's
+   own colour (Rob calls it the pink line) and gets shorter as the boost is used up, until it is gone
+   when the boost ends. With a 2-point boost it loses half at the end of each boosted point; each loss
+   is a clear sweep back along the edge (about half a second), not a blink.
+2. **Then it extends back again in a different colour as it recharges.** From empty, a line in a second,
+   plainly different colour grows around the pill, a tenth at the end of each point of the 10-point
+   rest, each step sweeping in.
+3. **When it is full, the pill is ready:** the full ring and the slow pulse of 26b.
+
+To make it readable:
+
+- The part of the ring that has gone is plainly dark, so a half ring looks like a half ring.
+- The line is thick enough to see at a glance in a small window and at 1440p.
+- The two colours are different enough that nobody mixes up "running down" and "charging up", and both
+  differ from the pill's own fill. On the venue's neon as 26b says, if two such colours can be had from
+  it; if not, readability wins.
+- The words on the pill agree with the ring: "2 pts left", "1 pt left" while it runs; while it rests,
+  the points still to go (for example "ready in 7") in place of "(Unavailable)".
+- Both pills behave the same way. If the two boosts share one rest, the Defence pill shows the same
+  recharge ring while Attack rests, not only the word "Unavailable".
+
+**Say in the status file what demo 9 actually draws** at each stage (pressed, one point in, boost ended,
+resting, ready) and why the ring Rob saw was whole with 2 points left, so it is clear whether 26b was
+built and hard to see, or not drawing.
+
+**Proof, kept short, from a match on the installed demo:** five pictures of the pill: just pressed, after
+one boosted point, just ended, half recharged, ready.
+
+**When:** the next demo, after section 38.
+
+## 44. Rob has heard tonight's guest clips: they are not the voices he chose. Added to section 42. (Rob, Thu 3 Dec, 9:42 pm)
+
+Rob played the three clips the checker sent him from the game's folder (`S_walkon_1.mp3`,
+`C_intro_2.mp3`, `D_intro_2.mp3`, all made tonight). His words: "these are the old voices and not the
+ones i gave you tonight"; "one should be a cockney, none of them sound cockney"; "i want the new ones in
+the game". Earlier: Emilie "retained the french accent more than any other in 11 labs", and the Denzel
+voice was "so thick using rasta slang words", while "the guy in the game now is flat".
+
+So either the wrong voices were called, or the right voices were called and what was done to them took
+their character away. **Find out which before anything is remade. Do 44a first; it costs no credits.**
+
+**44a. Prove which voices were called.** For each of the three IDs in `scripts/elevenlabs-commentary.mjs`
+(S `i6ke7jvmGEVUyV4zjSaT`, C `EQx6HGDYjkDpcli6vorJ`, D `dhwafD61uVd8h85wAZSE`):
+
+- read the voice's record from Rob's account and write in the status file its name, its accent and
+  language labels, and its description, word for word;
+- say whether that ID was in the script before tonight or was added tonight, and where it came from;
+- download the voice's own preview clip from the account, as it is, and save it in
+  `C:\Users\rbonn\Game_Dev\VolleyBall Empire\1.2 props\voices\tests-2026-12-03\` as
+  `Emilie-preview-from-account.mp3`, `Lizzie-preview-from-account.mp3` and
+  `Denzel-preview-from-account.mp3`. Do not level or change them.
+
+Rob will listen to those three previews. If a preview is the voice he chose, the right voice was called
+and the settings are at fault (42b's test set answers that). If a preview is not the voice he chose,
+the wrong voice is saved or was found, and Rob will point to the right one.
+
+**44b. Also list every voice in his "Volleyball" collection and in My Voices** with its name and ID, so
+it is plain whether two voices share a name.
+
+**44c. Then 42b's nine test clips,** saved in the same folder.
+
+**44d. Rob is playing the installed demo.** Demo 9 was built before any of tonight's clips existed, so
+none of the new commentary is in it. He wants the new voices in the game: once he has picked (42c) and
+the 49 are remade, they go into the next demo build, and the status file says which demo that is.
+
+Nothing is put in the game from the test folder. Kailey's and Hukum's clips are not touched.
+
+## 45. Five voices, five settings (Rob, Thu 3 Dec, 9:46 pm). A standing rule for the commentary.
+
+Rob: "dont tune my commentators to one voice i want 5 individual voices so 5 indiviodual settings".
+
+- **Each of the five has its own settings in the script:** the model, stability, style, any tags, and
+  the language, held per voice (Kailey, Hukum, Nicole, Roxy, Kai). No voice inherits another's. One
+  shared block of settings applied to all of them is what this rule ends.
+- **Each voice's settings are chosen to keep that voice's own character** as Rob heard it when he picked
+  it: Nicole's French accent, Roxy's cockney, Kai's thick Jamaican with his slang, Kailey's and Hukum's
+  own sound. Rob chooses by ear from test clips (42b, 44); nothing is chosen for him.
+- **The tags are per voice too.** [excited] and [shouting] were written for Kailey and Hukum. A guest
+  line gets a tag only if Rob's chosen option for that voice has one.
+- **Levelling is the one thing they share,** and it is loudness only: every clip sits at the same level
+  under the crowd. Levelling must not change a voice's tone or speed.
+- **Kailey and Hukum:** their settings are the first 48's and stay theirs. Their 122 clips are not
+  remade unless Rob asks.
+- Write the five sets of settings, once chosen, in `LINES.txt` and the recording sheets, one line per
+  voice, so the next person does not have to read the script to know them.
+
+This applies to 42b's test set: each option is made with settings suited to that one voice, not one
+recipe used three times. In the text file beside the tests, give each clip's exact settings.
+
+## 46. Rob's plan to the Steam release (Thu 3 Dec, 9:49 pm)
+
+Rob: "claude code will build that we do final test and polish tomorrow before packaging to steam, i can
+put it on steam sat sun if it ready by then just not monday, otherwise tuesday".
+
+**46a. Tonight (Thu 3 Dec): build everything from this evening, in this order.**
+
+1. Section 38: the Store fault, and Rob's demo save checked.
+2. Sections 39, 40, 41: Exhibition profiles (eight), and Play / Store / Load-Save on one line in three colours.
+3. Section 37b and 37c: the Store one clear button away wherever players are dressed; every way in listed.
+4. Section 43: the boost pill's ring that retreats and then recharges in a second colour.
+5. Sections 44, 42, 45: prove which voices were called, save the three previews and the nine test clips,
+   and stop there for Rob's ear.
+6. Section 36: the Bead necklace, the AI disclosure list.
+7. A demo with 1 to 4 and 6 in it (demo 10), installed the usual way with Rob's demo save guarded, proved
+   from the title screen of the installed demo (38e), ready for Rob on Friday morning. The status file
+   says it is demo 10 and what is in it.
+
+**46b. Overnight tonight: the long tests** of 31c step 5 on the real game's package, capped at three
+full runs. Say in the status file where that count stands: the commit of 9:15 pm says runs 1 and 2 were
+stopped "in seconds" by the starter-database check. A run stopped at its first check has tested
+nothing; say plainly how many full runs have actually been made, and do not start a fourth full one
+without Rob.
+
+**46c. Friday 4 Dec: Rob's final test and polish.** He plays demo 10, picks the guests' voice options,
+and gives his notes. The 49 guest clips are remade with his picks and go in. His polish notes are built
+the same day; anything he marks as able to wait goes on `POLISH-LATER.md`.
+
+**46d. Then the package** (31c step 6, with its checks) **and the private Steam test branch** (step 7).
+Ask Rob for his yes before the upload to the private branch. He tries it there as a player would.
+
+**46e. The public swap: Saturday 5 or Sunday 6 Dec if it is ready; never Monday 7 Dec; otherwise
+Tuesday 8 Dec.** Only on Rob's yes. "Ready" means all of these, written as a short list at the top of
+the status file with a yes or no beside each:
+
+- Rob has played the final demo and said it is right.
+- The long tests are clean, and the 1.1.3 save opens in 1.2 with nothing lost.
+- The guest voices are the ones Rob chose, and he has heard them in a match.
+- The package checks of 31c step 6 are done (nothing that must not ship; the AI disclosure list; the
+  Store's testing switch off).
+- Rob has tried the private test branch and said yes.
+
+If any line is "no" on Sunday night, it goes on Tuesday. Do not shorten or skip a step to reach the
+weekend; Rob's own rule is that a date is a guess, not a deadline.
+
+All standing rules stand: hands off the live save, `main` untouched until Rob says, no upload without his
+yes, tests silent and in a small window, long runs overnight.
+
+## 47. Overnight, Thu 3 to Fri 4 Dec: read this first. Rob has gone to bed (9:52 pm).
+
+The checker read the status file as it stood at 9:47 pm. It does not yet mention any of sections 36 to
+46, and it describes a chain for tonight (`night5b.sh`: demo 10, then the full harness's run 3, then the
+USB copy) built from the state before those sections. This section puts tonight in one order.
+
+**47a. Everything Rob asked for this evening is in sections 36 to 46.** Read them all, in number order,
+before building. In short: 36 his answers on the AI list and the Bead necklace; 37 a clear Store button;
+38 a FAULT, the Store link sends him to the title screen, and his demo save is to be checked; 39 to 41
+Exhibition profiles (eight) with Save and Load; 40 Play, Store and Load / Save on one line in three
+colours; 42, 44, 45 the guests' voices are not the ones he chose, five voices get five settings, prove
+which voices were called, save the previews and test clips and stop; 43 the boost pill's ring; 46 his
+plan to the release.
+
+**47b. Do not spend the full harness's run 3 before tonight's building is done.** Runs 1 and 2 stopped
+in seconds at their first check and tested nothing, so run 3 is the only full run there will be. It
+must test what will ship. Sections 38 to 43 change the Exhibition, the Store and what is saved
+(profiles are new saved data: run the pre-checks, the starter database among them, before the night's
+run this time). Order: build 46a's items 1 to 4 and 6, run every pre-check, then run 3.
+
+- If run 3 has already started from the chain when you read this, let it finish and report it as it is;
+  do not start another full run. Say plainly that it ran before tonight's changes, and Rob will decide
+  in the morning whether one more is made.
+
+**47c. The demo for Rob's morning has tonight's work in it.** If the chain's demo 10 is already built or
+installed without sections 36 to 43, leave it, and build the one with them as **demo 11**. The line at
+the top of the status file names the one demo Rob is to play and what is in it. Proved from the title
+screen of the installed demo (38e), his demo save guarded, the USB copy swapped and checked after.
+
+**47d. The guests' clips now in the game are the ones Rob has rejected.** They stay in for now so the
+team can be heard working, but the status file says so in the "which demo" line, so he does not judge
+the voices from that demo. The previews and the nine test clips (44a, 42b) are what he judges from.
+
+**47e. Hold for Rob, as always:** no upload of any kind, `main` untouched, the live save untouched. If
+his demo save is not where it should be (38c), stop and put that at the top of the status file.
+
+**47f. One thing the checker will show Rob in the morning, not to be changed:** the win rates of 31c
+step 5 (measured, his to rule on), and the oddity you noted that on Hard, Full aids win less than Some
+or Off.
+
+**In the morning the status file should open with:** which demo to play; the five "ready" lines of 46e
+with yes or no; what was built overnight, what failed, what is left; and any question for Rob.
