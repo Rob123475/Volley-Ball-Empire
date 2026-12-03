@@ -1,0 +1,96 @@
+========================================================================
+  1.2 SECTION 5: THE COMMENTARY TEAM
+========================================================================
+
+  EVERY LINE IN ROB'S SHEET, AND THE CLIP THE COURT EXPECTS FOR IT
+    ok  S_walkon_1.mp3           walkon        recorded  "Bonjour from the sand! The players are on their way out, and this crowd is ready."
+    ok  S_walkon_2.mp3           walkon        recorded  "I'm right beside the court, and I can tell you, the sand is hot and so is the mood."
+    ok  S_walkon_3.mp3           walkon        recorded  "Both pairs look relaxed down here. That will not last long!"
+    ok  S_setend_1.mp3           setend        recorded  "That's the set! You could feel that one coming from down here."
+    ok  S_setend_2.mp3           setend        recorded  "Set over, and the winners barely look out of breath. Incroyable."
+    ok  S_setend_3.mp3           setend        recorded  "One set done. I can hear the losing pair talking it over, and they are not happy."
+    ok  S_drinks_1.mp3           drinks        recorded  "Time for a drink. Believe me, they need it out here."
+    ok  S_drinks_2.mp3           drinks        recorded  "A quick drink, a quick word, and then we go again."
+    ok  S_decider_1.mp3          decider       recorded  "One set each! Down here nobody is sitting any more."
+    ok  S_band_1.mp3             band          recorded  "And the band is keeping this beach moving. I love it!"
+    ok  S_weather_1.mp3          weather       recorded  "The wind is picking up down here. That ball is going to dance."
+    ok  S_night_1.mp3            night         recorded  "Under the lights tonight, and it looks magnifique from the sand."
+    ok  S_matchwon_1.mp3         matchwon      recorded  "It's over! The winners are hugging right in front of me!"
+    ok  S_matchwon_2.mp3         matchwon      recorded  "What a finish! I'm going to try to grab a word with the winners."
+    ok  S_matchwon_3.mp3         matchwon      recorded  "That's the match! Back to you in the booth. Merci!"
+    ok  C_intro_1.mp3            intro         recorded  "Thank you for having me! I've done my own stunts, but I have never done this."
+    ok  C_intro_2.mp3            intro         recorded  "I'm Roxy Calderwood, and I'm told there is no stunt double for commentary."
+    ok  C_ace_1.mp3              ace           recorded  "Ooh! Nobody moved! I've seen fight scenes with less of a knockout."
+    ok  C_ace_2.mp3              ace           recorded  "An ace! That is what I call a clean take."
+    ok  C_block_1.mp3            block         recorded  "Denied! That's a door slammed right in her face."
+    ok  C_block_2.mp3            block         recorded  "What a block! I felt that one from up here."
+    ok  C_error_1.mp3            error         recorded  "Oh, that's a blooper. That one goes on the reel."
+    ok  C_error_2.mp3            error         recorded  "Long! We've all missed our mark, darling."
+    ok  C_rally_1.mp3            rally         recorded  "This rally has gone on longer than my last film!"
+    ok  C_rally_2.mp3            rally         recorded  "I'm exhausted just watching. Somebody yell cut!"
+    ok  C_setpoint_1.mp3         setpoint      recorded  "Set point? Now this is a cliffhanger."
+    ok  C_matchpoint_1.mp3       matchpoint    recorded  "Match point. I can't look. I'm looking."
+    ok  C_comeback_1.mp3         comeback      recorded  "They're back in it! Now that is a plot twist."
+    ok  C_film_1.mp3             quiet         recorded  "You know, in "The Dog or Him?" I picked the dog. Today I'm picking the pair in front."
+    ok  C_film_2.mp3             quiet         recorded  ""Sabotage 3: We Didn't See It Coming". Much like that last serve."
+    ok  C_matchwon_1.mp3         matchwon      recorded  "And that's a wrap! What a performance!"
+    ok  C_matchwon_2.mp3         matchwon      recorded  "Roll the credits! I want a sequel!"
+    ok  D_intro_1.mp3            intro         recorded  "Good to be here! Different sport, same butterflies. I know that feeling well."
+    ok  D_intro_2.mp3            intro         recorded  "Kai Brennock here. I've retired from winning, so today I just watch."
+    ok  D_ace_1.mp3              ace           recorded  "Ace! When you're in that zone, you don't even hear the crowd."
+    ok  D_ace_2.mp3              ace           recorded  "Clean as you like. That's a champion's serve."
+    ok  D_block_1.mp3            block         recorded  "Big block! That's pure timing, and you can't teach it."
+    ok  D_block_2.mp3            block         recorded  "She read that early. That's hours of training right there."
+    ok  D_error_1.mp3            error         recorded  "Shake it off. Every champion has missed one like that."
+    ok  D_error_2.mp3            error         recorded  "Out. The next point is the only one that matters now."
+    ok  D_rally_1.mp3            rally         recorded  "Look at the legs on these players! That's real fitness."
+    ok  D_rally_2.mp3            rally         recorded  "Whoever wants it more wins this rally. Simple as that."
+    ok  D_setpoint_1.mp3         setpoint      recorded  "Set point. This is where you find out who's got the nerve."
+    ok  D_matchpoint_1.mp3       matchpoint    recorded  "Match point. Breathe. One more good one."
+    ok  D_comeback_1.mp3         comeback      recorded  "Never count a fighter out. I love to see this."
+    ok  D_past_1.mp3             quiet         recorded  "In my day I'd have been icing my knees by now. These two look fresh."
+    ok  D_past_2.mp3             quiet         recorded  "I'll be honest, sand is harder than it looks. I've tried it. Once."
+    ok  D_matchwon_1.mp3         matchwon      recorded  "That's how you close it out! Respect to both pairs."
+    ok  D_matchwon_2.mp3         matchwon      recorded  "Winners! Enjoy it. That feeling never gets old."
+    ok  A_tosideline_1.mp3       tosideline    recorded  "Let's go down to Nicole on the sand."
+    ok  A_tosideline_2.mp3       tosideline    recorded  "Nicole Dupont is courtside for us. Nicole?"
+    ok  B_tosideline_1.mp3       tosideline    recorded  "What's it like down there, Nicole?"
+    ok  B_fromsideline_1.mp3     fromsideline  recorded  "Thanks, Nicole."
+    ok  A_guest_roxy_1.mp3       guest-roxy    recorded  "And joining us today, film star Roxy Calderwood!"
+    ok  A_guest_kai_1.mp3        guest-kai     recorded  "And with us today, a champion in his own right, Kai Brennock!"
+    ok  B_guest_react_1.mp3      guestreact    recorded  "Ha! Couldn't have put it better myself."
+    ok  B_guest_react_2.mp3      guestreact    recorded  "And that's why we invited you."
+  PASS  every line in the sheet is in the court's data, same file, voice and words  57 of 57
+  PASS  and the data has nothing the sheet does not  57 in TEAM.json, 57 in the sheet
+  PASS  57 new lines: 15 sideline, 17 Roxy, 17 Kai, 8 resident hand-overs  15, Roxy Calderwood 17, Kai Brennock 17, 8
+  PASS  every line has a moment the court knows
+  PASS  TEAM.json is up to date with the sheet (scripts/commentary-team-data.mjs)
+  (57 of 57 recorded so far)
+
+  THE COURT'S VIEW OF A CAREER MATCH, AND OF AN EXHIBITION
+  PASS  a career match: the sideline reporter on, a guest at random per match (the court picks by its id)  {"sideline":true,"guest":"random"}
+  PASS  an exhibition, Kai in the booth, the reporter off  {"sideline":false,"guest":"kai"}
+  PASS  an exhibition, no guest, the reporter on  {"sideline":true,"guest":""}
+  PASS  an exhibition, with no commentary choice sent (the reporter on, no guest)  {"sideline":true,"guest":""}
+  PASS  refused: a commentary that is not a guest key and an on or off  400 {"error":"The commentary is a guest (or none) and the sideline reporter on or off."}
+
+  THE COURT PLAYS A WHOLE MATCH WITH EACH TEAM (Unity, batch, 3x)
+  PASS  career (the reporter on, a guest at random): the court played the match through  exit 0; SUMMARY: 62 decisions; 20 lines played (their clips were there); the guest Kai Brennock; the sideline reporter on
+  PASS    the booth: Kailey, a guest (Roxy or Kai, the match's pick) and Hukum; Nicole on the sand, or heard only where the venue has stands (22d)  seat 1: Kailey (casual21_f_highpoly); seat 2: Kai Brennock (sportive09_m_highpoly); seat 3: Hukum (casual01_m_highpoly)
+  PASS    Nicole decided at the walk-on, every drinks break and the match won; the guest after the residents' calls, never two in three points  5 sideline lines, 18 guest lines
+  PASS    every line decided has its clip and is heard (section 35); the residents alone: no team line  41 decisions, 20 lines played
+  PASS  roxy (Roxy and the reporter): the court played the match through  exit 0; SUMMARY: 70 decisions; 20 lines played (their clips were there); the guest Roxy Calderwood; the sideline reporter on
+  PASS    the booth: Kailey, Roxy Calderwood and Hukum; Nicole on the sand, or heard only where the venue has stands (22d)  seat 1: Kailey (casual21_f_highpoly); seat 2: Roxy Calderwood (Girl_44); seat 3: Hukum (casual01_m_highpoly)
+  PASS    Nicole decided at the walk-on, every drinks break and the match won; the guest after the residents' calls, never two in three points  6 sideline lines, 21 guest lines
+  PASS    every line decided has its clip and is heard (section 35); the residents alone: no team line  45 decisions, 20 lines played
+  PASS  kai (Kai, no reporter): the court played the match through  exit 0; SUMMARY: 41 decisions; 4 lines played (their clips were there); the guest Kai Brennock; the sideline reporter off
+  PASS    the booth: Kailey, Kai Brennock and Hukum; nobody on the sand  seat 1: Kailey (casual21_f_highpoly); seat 2: Kai Brennock (sportive09_m_highpoly); seat 3: Hukum (casual01_m_highpoly)
+  PASS    no reporter: none of her lines; Kai after the residents' calls  0 sideline lines, 12 guest lines
+  PASS    every line decided has its clip and is heard (section 35); the residents alone: no team line  24 decisions, 4 lines played
+  PASS  residents (the residents alone): the court played the match through  exit 0; SUMMARY: 3 decisions; 0 lines played (their clips were there); the guest none; the sideline reporter off
+  PASS    the booth: Kailey, an empty seat, Hukum; nobody on the sand  seat 1: Kailey (casual21_f_highpoly); seat 2: empty (no guest); seat 3: Hukum (sportive09_m_highpoly)
+  PASS    the residents alone: no guest line, no reporter's line  0, 0
+  PASS    every line decided has its clip and is heard (section 35); the residents alone: no team line  3 decisions, 0 lines played
+
+  26/26 checks passed
+RESULT: PASS
