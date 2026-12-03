@@ -72,7 +72,7 @@ try {
   }
 
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), "staff-off-chrome-"));
-  chrome = spawn(CHROME, ["--headless=new", `--remote-debugging-port=${CDP}`, `--user-data-dir=${profile}`, "--use-angle=swiftshader", "--enable-unsafe-swiftshader",
+  chrome = spawn(CHROME, ["--headless=new", "--mute-audio", `--remote-debugging-port=${CDP}`, `--user-data-dir=${profile}`, "--use-angle=swiftshader", "--enable-unsafe-swiftshader",
     `--window-size=${W},${H}`, "--no-first-run", "--no-default-browser-check", "about:blank"], { stdio: "ignore" });
   let wsUrl = null;
   for (let i = 0; i < 60 && !wsUrl; i++) {

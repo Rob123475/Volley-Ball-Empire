@@ -254,6 +254,9 @@ let steamClient = null;
 function initSteam() {
   // The 1.2 demo runs without Steam, so it can never unlock the real game's achievements.
   if (!edition.steam) { console.log(`[steam] off in ${APP_NAME}`); return; }
+  // 1.2 step 4 (3 Dec 2026): a proof run of the real game outside Steam (a copy of a save in a throwaway folder)
+  // must not attach to the real app id and move Rob's achievements. Players never set this.
+  if (process.env.VBE_STEAM_OFF === "1") { console.log(`[steam] off for this run (VBE_STEAM_OFF=1)`); return; }
   try {
     const steamworks = require("steamworks.js");
     steamClient = steamworks.init(STEAM_APP_ID);
@@ -461,6 +464,10 @@ function createWindow() {
     },
   });
 
+  // Section 34a (Rob, 3 Dec 2026): a test run makes no sound while Rob works. Any run the proofs start (VBE_TEST_WINDOW,
+  // or VBE_TEST_MUTE=1 for the overnight full-screen ones) is muted at the window; only a run that has to check sound,
+  // overnight, sets VBE_TEST_SOUND=1. Players never set any of these.
+  if ((process.env.VBE_TEST_WINDOW || process.env.VBE_TEST_MUTE === "1") && process.env.VBE_TEST_SOUND !== "1") mainWindow.webContents.setAudioMuted(true);
   // Overnight part 8: as the player last set it (a game never set up opens
   // maximised, as it always has).
   mainWindow.once("ready-to-show", () => {

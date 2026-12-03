@@ -45,7 +45,7 @@ async function session(name, body) {
   fs.mkdirSync(saveFolder, { recursive: true });
   fs.copyFileSync(path.join(SAVES, name, "volleyball-empire.sqlite"), path.join(saveFolder, "volleyball-empire.sqlite"));
   const log = fs.openSync(path.join(outDir, `electron-${name}.log`), "w");
-  const app = spawn(EXE, [`--user-data-dir=${path.join(tmp, "root")}`, `--remote-debugging-port=${CDP}`,
+  const app = spawn(EXE, [`--user-data-dir=${path.join(tmp, "root")}`, "--mute-audio", `--remote-debugging-port=${CDP}`,
     "--disable-features=CalculateNativeWinOcclusion", "--disable-backgrounding-occluded-windows", "--disable-renderer-backgrounding", "--disable-background-timer-throttling"], { stdio: ["ignore", log, log] });
   step(`${name}: started the packaged exe`, { save: info.saves[name]?.date });
   let ws;

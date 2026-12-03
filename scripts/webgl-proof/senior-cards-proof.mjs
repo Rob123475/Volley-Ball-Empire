@@ -71,7 +71,7 @@ try {
   d.close();
 
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), "senior-cards-chrome-"));
-  chrome = spawn(CHROME, ["--headless=new", `--remote-debugging-port=${CDP}`, `--user-data-dir=${profile}`, "--use-angle=swiftshader", "--enable-unsafe-swiftshader",
+  chrome = spawn(CHROME, ["--headless=new", "--mute-audio", `--remote-debugging-port=${CDP}`, `--user-data-dir=${profile}`, "--use-angle=swiftshader", "--enable-unsafe-swiftshader",
     "--window-size=1920,1080", "--no-first-run", "--no-default-browser-check", "about:blank"], { stdio: "ignore" });
   let wsUrl = null;
   for (let i = 0; i < 60 && !wsUrl; i++) {

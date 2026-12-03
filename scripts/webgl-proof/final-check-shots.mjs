@@ -38,7 +38,7 @@ const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "vbe-final-check-"));
 const udRoot = path.join(tmp, "root");
 out.profileFolder = path.join(tmp, "Beach Volleyball Empire");
 const log = fs.openSync(path.join(outDir, "electron.log"), "w");
-const app = spawn(EXE, [`--user-data-dir=${udRoot}`, `--remote-debugging-port=${CDP}`,
+const app = spawn(EXE, [`--user-data-dir=${udRoot}`, "--mute-audio", `--remote-debugging-port=${CDP}`,
   "--disable-features=CalculateNativeWinOcclusion", "--disable-backgrounding-occluded-windows", "--disable-renderer-backgrounding", "--disable-background-timer-throttling"], { stdio: ["ignore", log, log] });
 step("started the packaged exe", { pid: app.pid, userDataDir: udRoot });
 

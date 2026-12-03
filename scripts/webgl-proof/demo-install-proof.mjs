@@ -94,7 +94,7 @@ let app = null, ws = null;
 const corner = await screenCorner();
 const launch = async (label) => {
   const log = fs.openSync(path.join(outDir, `electron-${label}.log`), "w");
-  app = spawn(EXE, [`--remote-debugging-port=${CDP}`,
+  app = spawn(EXE, ["--mute-audio", `--remote-debugging-port=${CDP}`,
     // The PC is unattended (screen off or locked): keep the window painting and its timers running.
     "--disable-features=CalculateNativeWinOcclusion", "--disable-backgrounding-occluded-windows", "--disable-renderer-backgrounding", "--disable-background-timer-throttling"],
     // Section 16: a small window in a corner, behind Rob's work, never taking his keyboard (electron/main.js VBE_TEST_WINDOW).

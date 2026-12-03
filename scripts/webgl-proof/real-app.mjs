@@ -55,11 +55,11 @@ export async function realApp({ appDir, workDir, outDir, uncapped = false, fulls
   fs.writeFileSync(path.join(saveDir, "window-settings.json"), JSON.stringify(fullscreen ? { mode: "fullscreen", size: null, zoom: 1 } : { mode: "windowed", size: "1280x800", zoom: 1 }));
   fs.mkdirSync(outDir, { recursive: true });
 
-  const flags = [`--user-data-dir=${root}`, `--remote-debugging-port=${CDP}`, ...(uncapped ? ["--disable-gpu-vsync", "--disable-frame-rate-limit"] : [])];
+  const flags = [`--user-data-dir=${root}`, "--mute-audio", `--remote-debugging-port=${CDP}`, ...(uncapped ? ["--disable-gpu-vsync", "--disable-frame-rate-limit"] : [])];
   // VBE_APP_LOG=FILE keeps what the app itself prints (its server included), to see why it stops.
   const log = process.env.VBE_APP_LOG ? fs.openSync(process.env.VBE_APP_LOG, "w") : "ignore";
   const corner = await screenCorner();
-  const env = fullscreen ? process.env : { ...process.env, VBE_TEST_WINDOW: `${SMALL.width}x${SMALL.height}@${corner.x},${corner.y}` };
+  const env = fullscreen ? { ...process.env, VBE_TEST_MUTE: "1" } : { ...process.env, VBE_TEST_WINDOW: `${SMALL.width}x${SMALL.height}@${corner.x},${corner.y}` };
   const app = spawn(path.join(appDir, exe), flags, { stdio: ["ignore", log, log], env });
   if (!fullscreen) placeSmall(corner);   // a build without VBE_TEST_WINDOW: moved to the corner as soon as it shows
   for (let i = 0; i < 240; i++) { try { if ((await fetch(`http://localhost:${PORT}/api/healthz`)).ok) break; } catch { /* booting */ } await sleep(500); }

@@ -34,6 +34,10 @@ import path from "node:path";
 import { startCareer } from "../../harness/harness-club.mjs";
 import { AUDIO_TAP } from "./court-audio.mjs";
 
+// Section 34a (Rob, 3 Dec 2026): this proof listens to what really comes out of the speakers, so it cannot run muted.
+// It runs overnight only, said in the status file first; VBE_SOUND_RUN=1 says this is that run.
+if (process.env.VBE_SOUND_RUN !== "1") { console.error("section 34a: a sound run is overnight only; set VBE_SOUND_RUN=1 in that run"); process.exit(2); }
+
 // Every <audio> the game makes (the music), so its volume and mute can be read.
 const MEDIA_HOOK = `(() => {
   const make = Document.prototype.createElement;

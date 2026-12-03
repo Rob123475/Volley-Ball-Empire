@@ -26,7 +26,7 @@ console.log(`GL mode: ${GPU ? "real GPU (ANGLE d3d11)" : "SwiftShader (software)
 const profile = fs.mkdtempSync(path.join(os.tmpdir(), "r40-chrome-"));
 const chrome = spawn(CHROME, [
   "--headless=new",
-  `--remote-debugging-port=${PORT}`,
+  "--mute-audio", `--remote-debugging-port=${PORT}`,
   `--user-data-dir=${profile}`,
   ...glFlags,
   "--window-size=1280,720",

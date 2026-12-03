@@ -3,10 +3,11 @@
 Brief: `docs/update-1.2/UNITY-REBUILD-BRIEF.md`. Plan: `docs/update-1.2/PLAYABLE-MATCH-PLAN.md`.
 
 ## Questions for Rob
-Three, from sections 30 to 32 (3 Dec). Work goes on meanwhile.
+Four, from sections 30 to 33 (3 Dec). Work goes on meanwhile.
 1. **The round robin competition (28c): in 1.2, or with online in 1.3?** Section 31d reads it as 1.3. It is built and proved, and switched off in 1.2 for now; turning it on is one switch.
 2. **For Steam's AI disclosure:** were your other models from section 11 (the commentary stand, the green tent, the umpire's chair, the thatched stall, the towels, the mascots) also made in Tripo from AI pictures, like the food van and the VIP tent? If so they go on the list too.
 3. **The Pendant:** its model is a necklace of silver beads with no pendant on it (the new picture shows it plainly; it looks much like the Anklet). Keep the name, or call it a bead necklace?
+4. **Section 33a: make Kailey's and Hukum's clips now, with your ElevenLabs key?** Your words to me in chat that morning were "Do not generate any voice yourself", and section 33 in this file says yes. Making them spends credits from your account, so I am waiting for your yes in chat before running `scripts/elevenlabs-commentary.mjs`. The batch: 74 clips (the 42 B4 lines, the 8 hand-overs, the 24 of 33d), about 2,540 characters of text (about 3,300 with the [excited] / [shouting] tags), more for any take that has to be made again (up to 4 per clip). Everything else of section 33 is done and does not wait for it.
 
 Rob's five of 2 Dec were answered on 3 Dec, 8:29 am (section 29); what was done with each is under "Section 29" further down.
 
@@ -3041,3 +3042,27 @@ Only the original 48 clips are in the game (`StreamingAssets/commentary`). The 9
 - **Done:** 31c steps 1 to 3 (section 30's pictures, two players on one PC both ways, demo 9 installed and the USB copy swapped); 31b and 31d (online and the round robin switched off, kept); section 32 noted.
 - **In hand:** step 4, the court in the career, proved on the main game's package (not the demo) with a copy of the live save.
 - **Left:** step 5 overnight (the full harness, at most 3 runs; a real 1.1.3 save opened by 1.2 and played on; the win-rate table for Rob), step 6 (the Steam package and its checks), steps 7 and 8 (Rob's yes). The three questions at the top.
+
+## Sections 33 and 34 (Rob, 3 Dec, 12:00 and 12:05 pm)
+
+### 34a: the crowd noise at 12:05 pm was ours
+At 12:05 pm the two-player check (28b, `TwoPlayerProof`) was playing a match in Unity in batch mode; its run ended at 12:05 (`two-same.log`) and the next, a team each, at 12:07. Unity's batch mode still plays sound, so the crowd came out of Rob's speakers. Sorry. From now on every test runs silent:
+- **Unity batch runs:** `Assets/Editor/BatchMute.cs` (editor only, never in the game) mutes the editor's sound in any `-batchmode` run, in and out of Play mode.
+- **The game's app under test:** `electron/main.js` mutes the window whenever a proof starts it (`VBE_TEST_WINDOW`, or `VBE_TEST_MUTE=1` for the overnight full-screen frame-time runs; `real-app.mjs` sets it).
+- **The browser proofs:** every proof in `scripts/webgl-proof` that starts Chrome or the app passes `--mute-audio` (36 files). They read sound inside the page (what is playing, at what volume), which muting the speakers does not change.
+- **The two that must hear real sound** run overnight only, said here first: `package-sound-proof.mjs` (it listens to Windows' own output) refuses to start without `VBE_SOUND_RUN=1`, and Unity's `SoundVolumeProof` needs `VBE_TEST_SOUND=1`. Neither is planned.
+- The full harness makes no sound (no court, no browser).
+
+### 34b and 33c: the guests' voices
+Nicole, Roxy and Kai wait for the three voice names from the checker. No voice is chosen here. Rob's four samples in the 1.2 props voices folder stay as they are.
+
+### 33: Kailey's and Hukum's lines
+- **33a, the clips: held for Rob's yes in chat** (question 4 at the top). Nothing has been sent to ElevenLabs.
+- **33d: the 24 new lines** are in the recording sheet (`COMMENTARY-NEW-LINES.md`, at its end) and in the court (`CommentaryLines.cs`: a 4th and 5th line on serve, dig, set, spike, point and rally for each). They go into `LINES.txt` with their clips, not before: the court asks for every clip `LINES.txt` lists, and a listed clip that was missing once stopped the court at the walk-on.
+- **33e, in the court** (`CommentaryManager.cs`): it loads as many clips per kind as the kind has lines (no fixed three); it picks only among lines whose clip is in the folder; never the line that voice said last for that kind; and `B_point_4` ("They earned that one the hard way") never for an ace or an error (those still say a point line until they are recorded). The two voices' lines are all different words. Levelling: the script sets each clip to the same speech loudness as the 48 (RMS -18 dBFS over the voiced part, peaks under -1 dBFS).
+
+### 33e proved on stand-in clips (3 Dec, 4:46 pm)
+Until the real clips exist, the court was pointed at a scratch folder holding the 48 clips and, under each of the 24 new names, a copy of that kind's first clip (`LINES.txt` listing all 72), and played 5 minutes in Unity, muted (`CommentaryPlayProof`, `proof/33/commentary-stand-ins.txt`): 72 of 72 clips loaded; 65 lines; 21 of them a 4th or 5th line; no line twice in a row; Kailey and Hukum in turn every time, never over each other; the crowd ducked under every clip; 5 lines said for an ace or an error, `B_point_4` said once and not for either. Unity `fd3e0a27` (local).
+
+### Step 5 tonight (from 9 pm, silent, small windows)
+One chain (`night5.sh`): the court's WebGL export with 33e, into the game; the full harness (at most 2 of the 3 runs); the real 1.1.3 save played on (`scripts/webgl-proof/played-on-1.1.3.mjs`: a copy of the live save, checked byte for byte against it first, opened by the 1.2 server as built, both careers in it played on day by day through the season's end and the rollover to 1 Feb 2027, then every row of the career's own tables checked still there and every earlier match's score unchanged); the win rates measured, not tuned (A6 as before, and a new A6P: the average player at each preset of the aids, Full, Some and Off, on Easy, Medium and Hard, 200 matches a cell); the real game's package rebuilt (`C:uildbe-1.2-main-2026-12-04`) and step 4's career proof run on it again. Results in `proof/31-5` and here in the morning.

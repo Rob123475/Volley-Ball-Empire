@@ -1,0 +1,67 @@
+Item 21 commentary proof: V19, 300 s of play, scene not saved; clips loaded 72 of 72 listed
+lines spoken 65; A/B alternation breaks 0; lines starting before the last ended 0; same line twice in a row 0; crowd ducked (under 0.5) in 191274 of 191274 frames mid-clip, back to full in 95981 of 95981 quiet frames; subtitle names the speaker in 239864 of 239864 frames; 4th or 5th lines picked 21; lines said for an ace or an error 5; B_point_4 said 1, for an ace or an error 0
+    14.1 s  A:serve:5          3.14 s  She tosses, she swings, and over it goes!
+    19.8 s  B:blockattempt:2   2.66 s  Blocking the angle, her partner's on the line!
+    24.8 s  A:block:1          1.94 s  What a block!
+    29.2 s  B:set:4            3.05 s  That's exactly the height the hitter wants!
+    32.5 s  A:block:2          2.26 s  She gets both hands on it!
+    35.0 s  B:rally:5          3.89 s  You won't see many rallies better than that!
+    41.3 s  A:set:5            2.98 s  Set up nicely, right by the net!
+    44.5 s  B:block:2          2.50 s  Denied! Stuffed at the net!
+    47.3 s  A:rally:5          2.57 s  I need to catch my breath after that!
+    53.0 s  B:blockattempt:1   2.50 s  Up she goes with the hitter!
+    56.8 s  A:point:5          2.81 s  Point! Just listen to this crowd!
+    59.9 s  B:rally:4          3.89 s  Both pairs emptied the tank in that rally!
+    64.0 s  A:point:4          2.81 s  That's another one on the board!
+    67.2 s  B:point:5          2.81 s  That's how you finish a point!
+    72.4 s  A:blockattempt:1   2.26 s  She's up at the net to block!
+    74.9 s  B:block:1          2.81 s  Blocked! Great timing at the net!
+    80.4 s  A:set:4            2.98 s  Soft hands! That's a beautiful set!
+    83.6 s  B:rally:3          3.05 s  That's beach volleyball at its best!
+    89.0 s  A:dig:2            3.46 s  Full stretch in the sand, and she gets it up!
+    92.7 s  B:rally:2          3.38 s  Wow! They'll need a breather after that!
+    98.8 s  A:blockattempt:2   2.42 s  She shuts the line down!
+   103.6 s  B:blockattempt:2   2.66 s  Blocking the angle, her partner's on the line!
+   106.5 s  A:rally:2          3.72 s  Long exchange! Both teams dug deep!
+   110.7 s  B:point:1          2.81 s  Bang! Another point on the board!
+   116.2 s  A:blockattempt:1   2.26 s  She's up at the net to block!
+   121.2 s  B:blockattempt:3   2.74 s  Hands up at the net! Can she stop it?
+   126.7 s  A:blockattempt:2   2.42 s  She shuts the line down!
+   130.2 s  B:point:4          2.81 s  They earned that one the hard way!
+   133.3 s  A:rally:1          2.57 s  What a rally that was!
+   138.3 s  B:blockattempt:1   2.50 s  Up she goes with the hitter!
+   143.5 s  A:blockattempt:3   3.22 s  Big block jump, arms reaching over!
+   147.0 s  B:rally:4          3.89 s  Both pairs emptied the tank in that rally!
+   152.4 s  A:point:2          3.22 s  Point won! The crowd loves it!
+   155.8 s  B:rally:1          3.89 s  Brilliant rally! Great defence on both sides!
+   160.0 s  A:point:3          2.66 s  Boom! They take the point!
+   165.0 s  B:set:2            2.81 s  A lovely high set into the wind!
+   168.1 s  A:point:2          3.22 s  Point won! The crowd loves it!
+   171.5 s  B:rally:5          3.89 s  You won't see many rallies better than that!
+   175.7 s  A:rally:5          2.57 s  I need to catch my breath after that!
+   181.0 s  B:blockattempt:2   2.66 s  Blocking the angle, her partner's on the line!
+   186.6 s  A:spike:3          2.74 s  Big swing, looking for the line!
+   189.6 s  B:rally:1          3.89 s  Brilliant rally! Great defence on both sides!
+   193.7 s  A:point:3          2.66 s  Boom! They take the point!
+   196.6 s  B:point:3          2.50 s  That point could be huge in this set!
+   200.3 s  A:point:2          3.22 s  Point won! The crowd loves it!
+   206.6 s  B:blockattempt:3   2.74 s  Hands up at the net! Can she stop it?
+   212.4 s  A:blockattempt:1   2.26 s  She's up at the net to block!
+   217.8 s  B:blockattempt:1   2.50 s  Up she goes with the hitter!
+   221.4 s  A:point:4          2.81 s  That's another one on the board!
+   224.4 s  B:rally:3          3.05 s  That's beach volleyball at its best!
+   230.2 s  A:blockattempt:2   2.42 s  She shuts the line down!
+   232.9 s  B:rally:2          3.38 s  Wow! They'll need a breather after that!
+   237.5 s  A:point:2          3.22 s  Point won! The crowd loves it!
+   243.9 s  B:set:4            3.05 s  That's exactly the height the hitter wants!
+   248.6 s  A:point:1          2.81 s  Yes! And that's the point!
+   251.6 s  B:rally:5          3.89 s  You won't see many rallies better than that!
+   261.9 s  A:serve:2          2.74 s  She goes deep to the back corner!
+   264.9 s  B:point:1          2.81 s  Bang! Another point on the board!
+   269.8 s  A:point:4          2.81 s  That's another one on the board!
+   275.4 s  B:blockattempt:3   2.74 s  Hands up at the net! Can she stop it?
+   279.3 s  A:point:5          2.81 s  Point! Just listen to this crowd!
+   282.3 s  B:rally:3          3.05 s  That's beach volleyball at its best!
+   287.7 s  A:spike:4          2.81 s  She's up, and she lets it fly!
+   290.7 s  B:rally:5          3.89 s  You won't see many rallies better than that!
+   297.3 s  A:spike:3          2.74 s  Big swing, looking for the line!

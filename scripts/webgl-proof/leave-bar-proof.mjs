@@ -65,7 +65,7 @@ try {
   if (!VIA_DASHBOARD) await api("POST", `/matches/${matchId}/watch`, {});
 
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), "leave-bar-chrome-"));
-  chrome = spawn(CHROME, ["--headless=new", `--remote-debugging-port=${CDP}`, `--user-data-dir=${profile}`, "--use-angle=swiftshader", "--enable-unsafe-swiftshader",
+  chrome = spawn(CHROME, ["--headless=new", "--mute-audio", `--remote-debugging-port=${CDP}`, `--user-data-dir=${profile}`, "--use-angle=swiftshader", "--enable-unsafe-swiftshader",
     `--window-size=${SIZES[0][0]},${SIZES[0][1]}`, "--no-first-run", "--no-default-browser-check", "about:blank"], { stdio: "ignore" });
   let wsUrl = null;
   for (let i = 0; i < 60 && !wsUrl; i++) {

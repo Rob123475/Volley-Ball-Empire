@@ -2038,3 +2038,16 @@ Add these 24 to `LINES.txt` and to the recording sheet so there is one list.
 the new lines being picked and no line repeated back to back.
 
 **When:** now, alongside section 31c. It does not wait for Nicole, Roxy and Kai.
+
+## 34. Tests run silent; and the three guest voices will be new ones (Rob, Thu 3 Dec, 12:05 pm)
+
+**34a. No sound from tests while Rob is working.** Rob: "why is the crowed noise coming the my speaker".
+Crowd noise was coming out of his speakers while he worked on something else. If that is a test or proof
+run of the game: every test, proof and harness run of the court or the app runs muted from now on (the
+game's own sound off for that run, or the window muted), the same way section 16 keeps them in a small
+window. A run that has to check sound says so in the status file first and runs overnight. If nothing of
+yours was running at 12:05 pm on 3 Dec, say so in the status file so the cause can be looked for elsewhere.
+
+**34b. Nicole, Roxy and Kai get three new voices.** Rob could not find the voices he used for the samples
+in ElevenLabs, so he is choosing three more. 33c stands: wait for the three names from the checker; do
+not choose for him. His four samples in `1.2 props\voices\` stay on file as what he was aiming for.

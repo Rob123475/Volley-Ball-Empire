@@ -82,3 +82,34 @@ If more than one fits, the court picks one in this order: match won, comeback, a
 | `B_matchwon_3.mp3` | Match over! What a way to finish! |
 
 "They're serving for the match" is always true when it is said: under rally scoring, the pair that has just reached match point won the last point, so it serves next.
+
+## Section 33d (Rob, 3 Dec 2026): 24 more lines, so Kailey and Hukum repeat less
+
+A 4th and 5th line for each resident on the six kinds heard most. Written by the checker; Rob may change any. The court has them (`CommentaryLines.cs`) and says one only once its clip is in the folder; until then it picks from lines 1 to 3 as before. The court never picks the line the same voice said last for that kind, and never says `B_point_4` for an ace or an error. Tags as the kind's existing lines: [excited] for serve, dig, set and spike, [shouting] for point and rally. These go into `LINES.txt` when their clips are made, not before: the court asks for every clip `LINES.txt` lists, and a listed clip that is missing once stopped the court at the walk-on.
+
+| File | Voice | Line |
+|---|---|---|
+| `A_serve_4.mp3` | Kailey | Here's the serve, and it's a good one! |
+| `A_serve_5.mp3` | Kailey | She tosses, she swings, and over it goes! |
+| `A_dig_4.mp3` | Kailey | Up it comes! Brilliant reflexes! |
+| `A_dig_5.mp3` | Kailey | She gets under it just in time! |
+| `A_set_4.mp3` | Kailey | Soft hands! That's a beautiful set! |
+| `A_set_5.mp3` | Kailey | Set up nicely, right by the net! |
+| `A_spike_4.mp3` | Kailey | She's up, and she lets it fly! |
+| `A_spike_5.mp3` | Kailey | Full power on that swing! |
+| `A_point_4.mp3` | Kailey | That's another one on the board! |
+| `A_point_5.mp3` | Kailey | Point! Just listen to this crowd! |
+| `A_rally_4.mp3` | Kailey | Back and forth, and nobody gave an inch! |
+| `A_rally_5.mp3` | Kailey | I need to catch my breath after that! |
+| `B_serve_4.mp3` | Hukum | Good pace on that serve, and it's dipping! |
+| `B_serve_5.mp3` | Hukum | She's picked her spot with that one! |
+| `B_dig_4.mp3` | Hukum | Low platform, good angle, and it's up! |
+| `B_dig_5.mp3` | Hukum | She was in the right place before the ball was! |
+| `B_set_4.mp3` | Hukum | That's exactly the height the hitter wants! |
+| `B_set_5.mp3` | Hukum | Nice and calm on the set under pressure! |
+| `B_spike_4.mp3` | Hukum | She's hit that at the top of her jump! |
+| `B_spike_5.mp3` | Hukum | Plenty of arm on that attack! |
+| `B_point_4.mp3` | Hukum | They earned that one the hard way! |
+| `B_point_5.mp3` | Hukum | That's how you finish a point! |
+| `B_rally_4.mp3` | Hukum | Both pairs emptied the tank in that rally! |
+| `B_rally_5.mp3` | Hukum | You won't see many rallies better than that! |

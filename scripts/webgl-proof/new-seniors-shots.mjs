@@ -42,7 +42,7 @@ const saveFolder = path.join(tmp, "Beach Volleyball Empire");
 fs.mkdirSync(saveFolder, { recursive: true });
 for (const f of fs.readdirSync(saveDir)) if (f.startsWith("volleyball-empire.sqlite")) fs.copyFileSync(path.join(saveDir, f), path.join(saveFolder, f));
 const log = fs.openSync(path.join(outDir, "electron-1.1.2.log"), "w");
-const app = spawn(EXE, [`--user-data-dir=${udRoot}`, `--remote-debugging-port=${CDP}`,
+const app = spawn(EXE, [`--user-data-dir=${udRoot}`, "--mute-audio", `--remote-debugging-port=${CDP}`,
   "--disable-features=CalculateNativeWinOcclusion", "--disable-backgrounding-occluded-windows", "--disable-renderer-backgrounding", "--disable-background-timer-throttling"], { stdio: ["ignore", log, log] });
 step("started the packaged exe on the prepared save", { saveFolder });
 

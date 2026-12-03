@@ -77,7 +77,7 @@ export async function builtGame({ outDir, ports, width = 1600, height = 1000, ma
     budget: club.startingBudget, difficulty: "established", primaryColor: "#1e3a8a", secondaryColor: "#f59e0b", crestShapeIndex: 0 });
 
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), "built-game-chrome-"));
-  const chrome = spawn(CHROME, ["--headless=new", `--remote-debugging-port=${ports.cdp}`, `--user-data-dir=${profile}`, `--window-size=${width},${height}`, "--no-first-run",
+  const chrome = spawn(CHROME, ["--headless=new", "--mute-audio", `--remote-debugging-port=${ports.cdp}`, `--user-data-dir=${profile}`, `--window-size=${width},${height}`, "--no-first-run",
     "--autoplay-policy=no-user-gesture-required", "--enable-gpu", "--use-angle=d3d11", "--ignore-gpu-blocklist", ...chromeFlags, "about:blank"], { stdio: "ignore" });
   let wsUrl = null;
   for (let i = 0; i < 60 && !wsUrl; i++) { try { wsUrl = (await (await fetch(`http://127.0.0.1:${ports.cdp}/json/list`)).json()).find((t) => t.type === "page")?.webSocketDebuggerUrl; } catch { /* up soon */ } if (!wsUrl) await sleep(500); }
