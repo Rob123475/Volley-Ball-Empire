@@ -2,14 +2,25 @@
 
 Brief: `docs/update-1.2/UNITY-REBUILD-BRIEF.md`. Plan: `docs/update-1.2/PLAYABLE-MATCH-PLAN.md`.
 
+<!-- morning top: start -->
+## Read first: Friday 4 Dec (section 47)
+
+**Which demo to play: demo 11** (`1.2.0-demo11`), once tonight's chain has installed it (this line says so when it has; until then demo 9 is installed). Over demo 9: the Store opens from the Exhibition with no career (38); Play, Store and Load / Save on one line (40); Exhibition profiles, up to eight, saving by themselves (39, 41); the Bead necklace (36b); the boost ring that runs down in pink and recharges in green (43); the whole commentary team. **The guests' voices in it (Nicole, Roxy, Kai) are the clips you turned down (44): they are in only so the team can be heard working. Judge the voices from the nine test clips, not from this demo.**
+
+**Ready for the public swap? (46e)**
+- Rob has played the final demo and said it is right: **no** (demo 11 is tonight's).
+- The long tests are clean, and the 1.1.3 save opens in 1.2 with nothing lost: **no, not yet**: the save **yes** (6 of 6, 3 Dec); the full harness's run 3 is tonight's (below).
+- The guest voices are the ones Rob chose, and he has heard them in a match: **no** (the nine test clips wait for his pick).
+- The package checks of 31c step 6 are done: **no** (step 6 is after Friday's test; the AI list is ready below; the Store's testing switch is off in every build).
+- Rob has tried the private test branch and said yes: **no** (nothing uploaded; it waits for his yes).
+
+**Overnight (3 to 4 Dec):** in hand; results here when the chain ends.
+
 ## Questions for Rob
-Two, from section 32 (3 Dec). Work goes on meanwhile. Questions 1 and 4 of the day were answered in section 35: the round robin waits for 1.3, and the clips are made (below).
-1. **For Steam's AI disclosure:** were your other models from section 11 (the commentary stand, the green tent, the umpire's chair, the thatched stall, the towels, the mascots) also made in Tripo from AI pictures, like the food van and the VIP tent? If so they go on the list too.
-2. **The Pendant:** its model is a necklace of silver beads with no pendant on it (the new picture shows it plainly; it looks much like the Anklet). Keep the name, or call it a bead necklace?
-
-Rob's five of 2 Dec were answered on 3 Dec, 8:29 am (section 29); what was done with each is under "Section 29" further down.
-
-**Which demo to play: demo 10** (`1.2.0-demo10`), once tonight's chain has installed it (see "Demo 10" under section 35; this line says so in the morning). Over demo 9 it has the whole commentary team: Kailey and Hukum's 74 new clips and Nicole, Roxy and Kai, all recorded. Until then, demo 9.
+1. **The guests' voices (42c):** listen to `1.2 props\voices\tests-2026-12-03\` (three options each for Nicole, Roxy and Kai, and their previews) and pick one per voice, or say none keeps the accent. The 49 are remade only after that. Details under "42, 44, 45" below and in `proof/44/VOICES-44.md`.
+2. **Your 20 swimwear prints, for the AI list:** were they made with an AI too? Section 36a covers your models and the voices; the prints are pictures, so they are asked about separately.
+3. **47f, to rule on, nothing changed:** on Hard, Full aids win less than Some or Off (even pairs 27% against 58% and 48%). Leave it, or look at it?
+<!-- morning top: end -->
 
 ## Decisions made without Rob
 1. **Where the branches start.** The game repo's `update-1.2` starts from `update-1` at `da9bea65`. That is the same commit as `release-1.1.3`, the 1.1.3 squad-policy report. The Unity repo's `update-1.2` starts from `release-1.1.3` at `dd0a4875`. The 1.1.3 court was exported from that commit, and `feat-manual-controls` is already inside it.
@@ -3133,3 +3144,51 @@ Rob said yes in chat ("Yes, make the commentary clips with my ElevenLabs key"). 
 - **Done:** 31c steps 1 to 4; step 5's played-on save (6 of 6), the win rates (A6, A6P) and the package's career proof (21 of 21); 33 and 35 (all 123 clips made, levelled, in the game, proved in the court); 34a; 35c.
 - **In hand tonight:** demo 10 built, proved and installed; the full harness's run 3 of 3; the USB copy swapped.
 - **Left:** step 6 (the Steam package and its checks); steps 7 and 8 (your yes); questions 1 and 2 at the top.
+
+## Sections 36 to 47 (Rob, 3 Dec, 8:57 to 9:52 pm): built tonight
+
+### 36a: what the store page must declare for AI (Rob: all of his models were made in ChatGPT, then Tripo)
+Each of these is a picture Rob generated in ChatGPT and made 3D in Tripo (his folder `1.2 props`), so each goes on Steam's AI disclosure:
+- the commentary stand; the umpire's chair with its umbrella; the thatched food stall and the thatched bar; the food van; the VIP tent (three versions: the deck's, the green, the plain); the beach kiosk;
+- the two mascots (Bump and Sunny); the beach chair; the beach signpost; the sign panel (palm and ball); the two towels (green, white and red; palm and ball);
+- the drinks: the magenta bottle with a handle, the pink bottle, the three neon bottles, the red cup with a straw;
+- the ice-cream cart (two versions); the lifeguard tower; the surfboards (lying with a leash, upright orange) and the surfboard rack; the T-shirt shop (two versions); the seagull (standing and flying);
+- the commentary voices: ElevenLabs (Kailey, Hukum, Nicole, Roxy, Kai, and the earlier sideline and guest lines).
+Not on the list: the models bought on CGTrader (`1.2 props\cgtrader-assets`) and the Asset Store packs (the players, the venues' own scenery). One thing 36a does not say, so it is a question at the top: Rob's 20 swimwear prints.
+
+### 36b: the Pendant is the Bead necklace
+Renamed where its name shows: the Store, the Inventory and the set-up screen (all read `store-items.json`), and the Store's sheet (`STORE-PROPOSAL.md`). Its id stays `pendant`, so its price ($500) and place are unchanged and anyone who owns it keeps it. Proved on demo 11's package and on the installed demo (the Store shows "Bead necklace", nowhere "Pendant").
+
+### 37: the Store one button away
+- **37a, now:** the set-up page's top line has three pills, the same height and shape, each a picture and a word: **Play** (blue), **Store** (START NEW CAREER's warm orange), **Load / Save** (teal), with the profile in use under them ("Rob · $2,000 · 2 of 29": the profile's name, its Store money, its items of the 29). The Inventory is one button inside the Store (no fourth pill). The small underlined line stays as a note and leads to the Store too. Picture: `proof/38-41/built/40-set-up-pills.png`.
+- **37b:** the competition page's Store and Inventory buttons (the competition is off in 1.2) now open the Exhibition's Store pages; the online page (off in 1.2) dresses no one. In the career the Store and the Inventory are in the side menu, as before.
+- **37c, every way into the Store in demo 9:** (1) in a career, the side menu's Store and Inventory pills; (2) on the Exhibition set-up page, only the small underlined line "N more ... are in the Store": with a career loaded it opened the career's Store page, with none it landed on the title screen (38); (3) the competition page's buttons, but the competition was switched off, so no one could reach them. So with no career there was no way in at all.
+
+### 38: the FAULT, its cause, and Rob's demo save
+- **38a, the cause:** the Store and the Inventory pages sat inside the career's guard (the part of the game that sends a profile with no career to the title screen). From EXHIBITION GAME with no career, the Store line asked for a career page, and the guard sent him to the title screen. The Store's own money and items never needed a career.
+- **38b, the fix:** the Exhibition has its own Store and Inventory pages, outside the guard, with "Back to the Exhibition set-up"; the set-up is saved into the profile on the way out and put back on return, so every choice is still set. Proved from the title screen with no career: the Store opens, the Sun hat bought ($2,000 to $1,100, "Saved"), the Inventory 3 of 29, back on the set-up page with the venue and the team's new name kept, the hat on offer (`proof/38-41/built`, 26 of 26; on demo 11's package and installed below).
+- **38c, Rob's demo save:** it is where it should be, `AppData\Roaming\Beach Volleyball Empire 1.2 Demo\volleyball-empire.sqlite`, 2,084,864 bytes, last written 29 Nov, 6:07 pm, MD5 `e05f75e019d7252a936fdb085d68b5ad` (read from a copy; the file itself only hashed). It holds one profile, **"ret"**, and **no career** (0 career saves), so the title screen rightly shows START NEW CAREER and EXHIBITION GAME and **no Continue**. Its Store tables are empty: nothing was bought in it, so there were no demo 8 or 9 purchases to bring across. Note: it has not been written since 29 Nov, so demo 9 was not played on this PC with it (perhaps on the USB copy or another PC); demo 11 opens it as it is.
+
+### 39 to 41: Exhibition profiles
+- **39a, how it worked in demo 9:** the Store's money and items belonged to the person chosen on the title screen's profile list (one wallet each, kept in the save file and written at each purchase and each paid match); there was no Exhibition profile, no Save or Load, and the set-up page started afresh every time (the bought items worn by the home team's first player).
+- **Now:** each person on the title screen has up to **eight** Exhibition profiles (`maxProfiles` in `store-settings.json`). Each holds its own Store money and items and its last set-up (the teams, names, colours, swimwear, what each wears, venue, time, weather, difficulty, the guest, the sideline reporter, who plays). It saves by itself: after a purchase (the Store says "Saved") and after a match (its pay is in the profile's money; the set-up page says "Saved" when you come back), and before Play and the Store. With two people, the pay goes to person 1's side, into the profile in use.
+- **Load / Save** opens one panel: **Save now**, then all eight places in two columns of four (no scrolling, at 1440p and in a 1280x720 window), the profile in use marked, each with its money, items and when it was saved, to **Load**, **Rename** or **Delete** (Delete asks first: "Delete X, its money and its items?"; the last one cannot be deleted), and **New profile** in any free place (it starts with the Store's $2,000 and the two free items).
+- **39c, safety:** kept in its own table and the Store's two, never a career's; nothing reads or writes the live save; an older save (Rob's demo save, demo 8 and 9 saves) opens with its first profile made from the person's name, and **its Store money and items are that first profile's** (they are kept under the same key), so nothing is moved or lost. The new table is in the shipped starter database too (made by the server's own code on a copy; no row changed).
+- **Proof** on the built game from the title screen (`proof/38-41/built`, 26 of 26): bought, closed (a new session from the title screen), opened again: the hat, the money and the last set-up there; a second profile with its own $2,000 and no hat; switched back: Rob's money, hat and set-up; rename; delete asks first; a ninth refused.
+
+### 42, 44, 45: the guests' voices (done by the second session; written up in `proof/44/VOICES-44.md`)
+- **The right three voices were called** (the three in Rob's "Volleyball" collection; no other voice of his shares their names). What went wrong is how they were made: Nicole (Emilie) has French-accented English only on the `eleven_turbo_v2_5` and `eleven_flash_v2_5` models, and her clips were made on `eleven_v4` with English forced; Roxy and Kai were made at Kailey's and Hukum's settings (stability 0.0, style 0.8), far from their own (0.5, 0). Kai's slang would have to be in his lines' words; they are plain English.
+- **Nine test clips** (three options a voice, settings chosen for each voice) and the three previews are in `C:\Users\rbonn\Game_Dev\VolleyBall Empire\1.2 props\voices\tests-2026-12-03\`, each clip's settings in `WHAT-EACH-OPTION-USED.txt`; about 257 characters. **Nobody has listened yet; the 49 are remade only after Rob picks** (question 1).
+- **45:** the ElevenLabs script now holds a separate block per voice (model, settings, language, tags); `LINES.txt` and both recording sheets list the five, Kailey's and Hukum's as the 48's, the three guests "not chosen yet".
+
+### 43: the boost pill's ring (Unity `b63b98dd`, local)
+- **What demo 9 drew:** 26b as built. The ring counts points left of 2, and a point is used only when a boosted point ends, so through the whole first boosted point it was full ("2 pts left" with an unbroken line: Rob's screenshot). Then half for the second point. At the end the last half turned to the venue's colour-changing neon and swept away in 0.3 s, so it never visibly ran out; resting, both rings grew a tenth a point in that neon, which every 40 s passes through the same gold. The line was 4 units of 1080 (under 3 pixels in a small window) over a faint track on a dark pill, so a half ring hardly read; the other pill said only "(Unavailable)".
+- **Now:** running down in **neon pink**: full at "2 pts left", half at "1 pt left", each loss a half-second sweep back, the last half retreating in pink when the boost ends. Then recharging in **neon aqua-green**, growing a tenth at the end of each of the 10 rest points, each a half-second sweep; full is ready, with 26b's slow pulse. The line is 7 units in a near-black channel, so the gone part is plainly dark. Both pills share the one rest, so both show the green ring and "ready in N"; while one runs, the other shows "ready in N" for its points plus the rest. No boost rule, length or timing changed.
+- **Pictures:** `proof/43/1-just-pressed.png` to `5-ready.png`, from a played match in the editor, with `drawn-by-stage.txt`. They are not from the installed demo; demo 11 has the new ring in its court.
+
+### Two things for Rob, not changed (47f)
+- **The win rates** (section 35, "Step 5 overnight: results"): measured, his to rule on.
+- **The aids' oddity:** on Hard, Full aids win less than Some or Off (even pairs 27% against 58% and 48%). On Easy and Medium more aid wins more, as it should.
+
+### The team proof in Unity
+The rerun at 9:46 pm (with the booth check following 22d) passed every commentary check of its career match (every line decided had its clip and was heard; 13 lines; Nicole at the walk-on, drinks and match won; the guest after the residents, never two in three points), but the match itself never ended: twice, the Unity editor running the batch proof reloaded its scripts in the middle of play (an "Asset Pipeline Refresh ... ForceDomainReload"), which wipes the court's rally data and leaves it repeating an error. That is the editor, not the game (the game in WebGL never reloads its scripts). It was stopped at 10:25 pm and run again tonight with Unity free (below).
