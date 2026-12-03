@@ -1,0 +1,16 @@
+=== 1.2 SECTION 28b: TWO PEOPLE, TWO PADS, ONE PC (the same team; seats person 1, person 2, AI, AI; 2 pads and the keyboard) ===
+  CHECK two people here: PASS  2 people
+  CHECK person 1: the keyboard and pad 1: PASS  TwoPlayerKeyboard,TwoPlayerPad1
+  CHECK person 2: pad 2 alone: PASS  TwoPlayerPad2
+  CHECK person 2 plays Player_A2, his seat in the engine: PASS  controls 1
+  CHECK a press on pad 2 is person 2's, not person 1's: PASS  person 2 0 -> 1, person 1 0 -> 0
+  CHECK a press on pad 1 is person 1's, not person 2's: PASS  person 1 0 -> 1, person 2 1 -> 1
+  CHECK person 2's ring is up, under his player: PASS  0.00 m off
+  CHECK in his colour, orange: PASS  RGBA(1.000, 0.600, 0.150, 0.451)
+  -> two-same-rings.png
+  -> two-same-his-ring-close.png
+  (the serve handed to his player at the next point: nobody presses, so his side may never win it back)
+  CHECK when his player serves, the serve meter is up for him: PASS
+  -> two-same-his-serve.png
+  CHECK alone again, person 1 has every device: PASS  all
+RESULT: PASS (10 passed, 0 failed)
