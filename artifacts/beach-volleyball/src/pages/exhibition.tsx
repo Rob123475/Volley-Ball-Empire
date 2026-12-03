@@ -21,6 +21,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { ArrowLeft, Play, Users, ShoppingBag, Globe, Trophy } from "lucide-react";
 import { ColourPicker } from "@/components/colour-picker";
+import { ONLINE_ON, COMPETITION_ON } from "@/lib/features";
 
 export type Player = { id: number; name: string; nationality: string; skinTone: string; imageUrl: string | null; overall: number };
 export type Team = { id: number; name: string; continent: string; primary: string; secondary: string; players: number[] };
@@ -243,8 +244,9 @@ export default function ExhibitionPage() {
           <div className="flex flex-wrap gap-2">
             {/* section 27 step 3: against a friend in another house, over Steam */}
             {/* section 27 step 5: twelve teams, a round robin and a final */}
-            <Button size="lg" variant="outline" onClick={() => navigate("/exhibition/competition")} data-testid="exhibition-competition"><Trophy className="mr-2 h-5 w-5" />Competition</Button>
-            <Button size="lg" variant="outline" onClick={() => navigate("/exhibition/online")} data-testid="exhibition-online"><Globe className="mr-2 h-5 w-5" />Play a friend online</Button>
+            {/* section 31: both off in 1.2 (lib/features.ts) */}
+            {COMPETITION_ON && <Button size="lg" variant="outline" onClick={() => navigate("/exhibition/competition")} data-testid="exhibition-competition"><Trophy className="mr-2 h-5 w-5" />Competition</Button>}
+            {ONLINE_ON && <Button size="lg" variant="outline" onClick={() => navigate("/exhibition/online")} data-testid="exhibition-online"><Globe className="mr-2 h-5 w-5" />Play a friend online</Button>}
             <Button size="lg" onClick={play} disabled={starting} data-testid="exhibition-play"><Play className="mr-2 h-5 w-5" />Play</Button>
           </div>
         </div>

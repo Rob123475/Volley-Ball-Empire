@@ -29,8 +29,9 @@ contextBridge.exposeInMainWorld("vbeApp", {
 });
 
 // 1.2 section 27 step 3: an Exhibition against a friend over Steam (electron/online.js). The page sends and receives
-// plain text lines; Steam stays in the main process.
-contextBridge.exposeInMainWorld("vbeOnline", {
+// plain text lines; Steam stays in the main process. Section 31b: switched off in 1.2 (main.js passes --vbe-online=1
+// only when VBE_ONLINE=1), so the page sees no window.vbeOnline.
+if (argValue("vbe-online") === "1") contextBridge.exposeInMainWorld("vbeOnline", {
   status: () => ipcRenderer.invoke("online:status"),
   host: () => ipcRenderer.invoke("online:host"),
   invite: () => ipcRenderer.invoke("online:invite"),

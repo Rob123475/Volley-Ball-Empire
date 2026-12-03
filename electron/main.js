@@ -3,7 +3,6 @@ const { app, BrowserWindow, Menu, dialog, ipcMain } = require("electron");
 const windowSettings = require("./window-settings");
 // 1.2 demo: the real game or the demo, kept apart (electron/edition.js).
 const edition = require("./edition");
-const { setupOnline } = require("./online");
 const path = require("path");
 const fs = require("fs");
 const { fork } = require("child_process");
@@ -428,7 +427,12 @@ ipcMain.handle("window-settings:set", (_e, patch) => {
 // before-quit below asks the server to checkpoint and close the save first.
 ipcMain.handle("app:quit", () => { app.quit(); });
 // 1.2 section 27 step 3: an Exhibition against a friend in another house, over Steam (electron/online.js).
-const online = setupOnline({ ipcMain, getClient: () => steamClient, getWindow: () => mainWindow, argv: process.argv });
+// Section 31b (Rob, 3 Dec): online is not in 1.2 (it waits for 1.3). It stays in the code, switched off: online.js is
+// loaded only when VBE_ONLINE=1 is set (a test run), and the package leaves the file out (package.json build.files).
+const ONLINE_ON = process.env.VBE_ONLINE === "1";
+const online = ONLINE_ON
+  ? require("./online").setupOnline({ ipcMain, getClient: () => steamClient, getWindow: () => mainWindow, argv: process.argv })
+  : { ready() {}, secondInstance() {} };
 
 function createWindow() {
   const settings = windowSettings.readWindowSettings(userDataPath);
@@ -453,7 +457,7 @@ function createWindow() {
       // Update 1, overnight part 8: Settings > Display talks to the window here.
       preload: path.join(__dirname, "preload.js"),
       // The title screen shows the version (preload.js reads it).
-      additionalArguments: [`--vbe-version=${edition.version}`, `--vbe-name=${APP_NAME}`],
+      additionalArguments: [`--vbe-version=${edition.version}`, `--vbe-name=${APP_NAME}`, ...(ONLINE_ON ? ["--vbe-online=1"] : [])],
     },
   });
 

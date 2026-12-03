@@ -42,6 +42,7 @@
     },
     "files": [
       "electron/**/*",
+      "!electron/online.js",
       "node_modules/steamworks.js/**/*"
     ],
     "asarUnpack": [

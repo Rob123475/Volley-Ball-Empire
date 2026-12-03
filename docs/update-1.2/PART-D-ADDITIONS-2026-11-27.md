@@ -1847,3 +1847,194 @@ Take these five off the "Questions for Rob" list at the top of the status file.
 **Then carry on in section 27's order.** If demo 8 is not installed yet, finish and install it (Rob's
 demo save guarded, the USB copy swapped after), and write its entry in the status file so Rob knows
 which demo to play. Then step 3, step 4 (28b), step 5 (28c), step 6, step 7.
+
+## 30. The Store's and Inventory's item pictures (Rob, Thu 3 Dec, 9:17 am)
+
+Rob looked at the Store page (`proof/27/store/27-store.png`) and said: "i was thinking just the item not
+on a model so that the item isnt obscured by hair, clothing etc, the bracelet looks tiny because you
+panned back to show the arm, remove the body part and enlarge the item on all items".
+
+**30a. Every accessory is pictured on its own.** No head, arm, leg or body in the picture; nothing in
+front of the item.
+
+- All nine: Sun hat, Sunglasses, Bangle, Charm bracelet, Earrings, Chain necklace, Pendant, Ankle
+  chain, Leg band.
+- **The item fills the tile.** Frame each one to its own size so the small pieces (the bangle, the
+  bracelets, the earrings, the ankle chain) are as easy to see as the hat. As a guide, the item takes up
+  about three quarters of the tile's width or height, whichever it reaches first.
+- Turn each item to the angle that shows what it is: the sunglasses from the front and a little to one
+  side, the hat from a little above, the chains and bracelets laid as they hang so the links and charms
+  can be seen.
+- Lit so the metal and stones read against the tile's background; the same plain background for all.
+- The pictures are made from the game's own models, as they are now. Nothing new is bought or downloaded.
+- The same pictures are used in the Store, the Inventory and anywhere else an accessory's picture is
+  shown (the set-up screen, if it shows them).
+- The swimwear prints are patterns, not pieces on a body; leave their tiles as they are unless a body
+  part is in them.
+
+**30b. The Inventory page's empty space (the checker's point, under Rob's standing rule on empty space
+on every screen).** In `proof/27/store/27-inventory.png` the items are small tiles in one column down
+the left with the rest of the page empty. Lay the Inventory out like the Store: tiles the same size as
+the Store's, running across the page, grouped by kind. Rob has not been asked about this one; if he
+says otherwise, his word stands.
+
+**Proof, kept short:** the Store page and the Inventory page pictured again on the built game.
+
+**When:** fit this in before the next demo is built. It does not hold up step 3's network code.
+
+## 31. What ships as 1.2, and what waits (Rob, Thu 3 Dec, 9:29 am). This replaces the order of section 27.
+
+Rob: "lets get 2 player in and do what youve suggested, i want the new game on steam, lets do that. thenm
+finish coffee game and releasse then we might add online before starting a new project, on line testing
+with my friend will be better between Dec 20 and jan14 as he has the time off".
+
+What the checker had suggested, and Rob agreed to: put the new court into the career ahead of online,
+test it, try it on a private Steam test branch, then swap it on Steam as 1.2; online follows later.
+
+**31a. 1.2 is: the new court, the Store, and two players on one PC.**
+
+**31b. Stop step 3 now.** Online with a mate is not in 1.2. If any network code has been started, commit
+what is there on its own, leave it switched off and out of the 1.2 package, and write one paragraph in
+the status file on where it stands. Do not delete it. The Steam cost page stays as written.
+
+**31c. The order to the 1.2 release:**
+
+1. **Section 30** (the Store's item pictures, the Inventory's layout).
+2. **Two players on one PC** (section 28b): Exhibition only, two controllers, both kinds: the two on one
+   team, or a team each against one another. The career is untouched and stays single player.
+3. **A demo with 1 and 2 in it** for Rob to play (demo 9), installed the usual way, his demo save guarded,
+   the USB copy swapped and checked after.
+4. **The court into the career** (section 27's step 6). The new court replaces the old one in the main
+   game. The Store, the Exhibition and the two-player option come with it.
+5. **The long tests,** overnight, the full harness capped at 3 runs (section 18's hold ends here). They
+   must include: a real 1.1.3 save opened by 1.2 and played on, with nothing lost; a copy of the live
+   save, never the live save itself; win rates measured and given to Rob as a table, not retuned.
+6. **The package for Steam** (section 27's step 7), with these checks written into the status file:
+   - **Nothing that must not ship is in it.** Section 14h: the coconut palm (SpeedTree paths) and the
+     tall building's TexturesCom textures are not to ship. Say what replaced them.
+   - **A list for Rob of every CGTrader and other free model that is in the package,** by name and
+     where it is used, so he can confirm each licence. He has not done this yet; the release waits on it.
+   - **The commentary lines:** say plainly which of the 57 team lines and 42 resident lines are in the
+     package as recorded audio and which are missing, and what the game does where one is missing.
+   - The Store's testing switch is off; no real brands or logos; no alcohol or cigarettes in a player's hand.
+7. **A private Steam test branch,** so Rob installs it as a player would and tries it on a copy of a real
+   save. **Ask Rob for his yes before the upload;** nothing is uploaded without it.
+8. **The swap on Steam,** only on Rob's yes, and on a Tuesday (his standing rule: nothing important goes
+   out on a Monday). `main` is not touched until he says.
+
+**31d. What waits, as a later update (1.3):** online with a mate, house to house. Rob: "we might add
+online before starting a new project", after the coffee game is finished and released. His friend is
+free for the two-house test between 20 Dec and 14 Jan, so that is the window to aim the test at. The
+checker's reading, for Rob to correct: the round robin Exhibition competition (28c) goes with 1.3 as
+well, since he named only the two-player option for 1.2. The three-league competition (section 24)
+stays parked until the new year, as section 27 says.
+
+**31e. Build nothing in 1.2 that 1.3 would have to tear out:** the two-player option on one PC uses the
+same match code that online will, with the second player's controls coming from a second controller
+now and from the network later.
+
+All standing rules stand.
+
+## 32. The CGTrader licences are confirmed, and where the commentary lines stand (Rob, Thu 3 Dec, 11:47 am)
+
+**32a. The four CGTrader buildings in the game are cleared to ship.** Rob opened each model's page and
+sent screenshots; the checker matched each to its file. All four show "Royalty Free License (no AI)",
+"Free for personal and commercial use": the two villas (Semi Modern House 2 and 1, by HT-3d-World), the
+curved towers (Apartment Building concept, by gordiichuk) and the motel (by iyad-nasra). The record,
+with model IDs and the screenshots, is in
+`C:\Users\rbonn\Game_Dev\VolleyBall Empire\1.2 props\cgtrader-assets\NOTES.md`.
+
+This closes that item of 31c step 6 for these four. What the licence asks of the package:
+
+- The models are built into the game and cannot be pulled out as stand-alone files by a player. The
+  raw FBX files are not in the package or anywhere a player can download them. Say in the status file
+  how the package holds them.
+- These files are not fed into any AI model-making or training tool ("no AI").
+- If any other downloaded model has gone into a scene since 14g, or goes in later, name it in the status
+  file so Rob can check it the same way. Step 6's list is still wanted, so nothing is missed.
+
+**32b. Rob's own models:** the food van and the VIP tent were made by Rob in Tripo from pictures he
+generated with ChatGPT. No licence to check. They count as AI-made content for Steam's AI disclosure;
+list them, with the ElevenLabs voices, in the status file under what the store page has to declare.
+
+**32c. The commentary lines.** Only the original 48 clips are in the game. Rob is to generate the 99 new
+lines in ElevenLabs (57 in `COMMENTARY-TEAM-LINES.md`, 42 in `COMMENTARY-NEW-LINES.md`) and save them,
+named as the sheets say, in `C:\Users\rbonn\Game_Dev\VolleyBall Empire\1.2 props\voices\recorded\`. The
+checker will tell you when a batch is there. Then: check every name against the sheets, level each clip
+to the existing clips' loudness, copy them into the game's commentary folder, and report which lines are
+in and which are still missing. Do not generate any voice yourself.
+
+## 33. The commentary lines: Claude Code makes them, and more variety for Kailey and Hukum (Rob, Thu 3 Dec, 12:00 pm)
+
+This replaces 32c. Rob: "ok lets go with claude doing it but i ask the question can we record a dozen
+extra lines... kailey and hukum repeat a bit so i dont want 4 voices saying the same thing".
+
+**33a. Rob's yes: Claude Code generates the commentary clips** with `scripts/elevenlabs-commentary.mjs`,
+the way the first 48 were made. This lifts "no audio is made" for these lines only. The limits:
+
+- Rob's own ElevenLabs account and the key already set up on the beast. If the key is missing or is
+  refused, stop and tell Rob; do not look for another way in.
+- Voices that are already in his account only. No new sign-up, no change of plan, no purchase. If the
+  account has too few credits left for the batch, stop and tell Rob how many characters are needed.
+- The same settings as `LINES.txt` records for the first 48 (model, stability, style, the [excited] and
+  [shouting] tags as the sheets say).
+- Report in the status file how many clips were made and how many characters they used.
+- Never touch Rob's music. These are speech clips only.
+
+**33b. What can be made now: Kailey's and Hukum's lines.** Their voices are known to the script.
+
+- The 42 lines in `COMMENTARY-NEW-LINES.md`.
+- The 8 hand-over lines at the end of `COMMENTARY-TEAM-LINES.md`.
+- The 24 new lines in 33d.
+
+**33c. What waits for Rob: Nicole, Roxy and Kai** (15 + 17 + 17 lines in `COMMENTARY-TEAM-LINES.md`).
+Rob is finding the three voices again in ElevenLabs; the files he downloaded were not kept there. His
+four samples are in `1.2 props\voices\` (1 Roxy, English; 2 Kai, Jamaican; 3 and 4 Nicole, French). The
+checker will give you the three voice names when Rob has them. Do not choose voices for them yourself.
+
+**33d. Twenty-four more lines, so the residents repeat less.** The checker's reading of Rob's "a dozen
+extra lines": a dozen each for Kailey and Hukum, on the six kinds heard most. Written by the checker;
+Rob may change any. None repeats a line the guests or Nicole say.
+
+| File | Voice | Line |
+|---|---|---|
+| `A_serve_4.mp3` | Kailey | Here's the serve, and it's a good one! |
+| `A_serve_5.mp3` | Kailey | She tosses, she swings, and over it goes! |
+| `A_dig_4.mp3` | Kailey | Up it comes! Brilliant reflexes! |
+| `A_dig_5.mp3` | Kailey | She gets under it just in time! |
+| `A_set_4.mp3` | Kailey | Soft hands! That's a beautiful set! |
+| `A_set_5.mp3` | Kailey | Set up nicely, right by the net! |
+| `A_spike_4.mp3` | Kailey | She's up, and she lets it fly! |
+| `A_spike_5.mp3` | Kailey | Full power on that swing! |
+| `A_point_4.mp3` | Kailey | That's another one on the board! |
+| `A_point_5.mp3` | Kailey | Point! Just listen to this crowd! |
+| `A_rally_4.mp3` | Kailey | Back and forth, and nobody gave an inch! |
+| `A_rally_5.mp3` | Kailey | I need to catch my breath after that! |
+| `B_serve_4.mp3` | Hukum | Good pace on that serve, and it's dipping! |
+| `B_serve_5.mp3` | Hukum | She's picked her spot with that one! |
+| `B_dig_4.mp3` | Hukum | Low platform, good angle, and it's up! |
+| `B_dig_5.mp3` | Hukum | She was in the right place before the ball was! |
+| `B_set_4.mp3` | Hukum | That's exactly the height the hitter wants! |
+| `B_set_5.mp3` | Hukum | Nice and calm on the set under pressure! |
+| `B_spike_4.mp3` | Hukum | She's hit that at the top of her jump! |
+| `B_spike_5.mp3` | Hukum | Plenty of arm on that attack! |
+| `B_point_4.mp3` | Hukum | They earned that one the hard way! |
+| `B_point_5.mp3` | Hukum | That's how you finish a point! |
+| `B_rally_4.mp3` | Hukum | Both pairs emptied the tank in that rally! |
+| `B_rally_5.mp3` | Hukum | You won't see many rallies better than that! |
+
+Add these 24 to `LINES.txt` and to the recording sheet so there is one list.
+
+**33e. In the court:**
+
+- The court plays clips 4 and 5 of a kind as it plays 1 to 3. If the number per kind is fixed at three
+  anywhere, make it read what is in the folder.
+- **No voice says the same line twice in a row, and no two voices say the same words.** The court does
+  not pick the clip it last played for that kind while another is there.
+- "They earned that one the hard way" (`B_point_4`) is not said after an ace or after an error.
+- Level every new clip to the loudness of the first 48.
+
+**Proof, kept short:** the list of clips made, with any that failed; a match's commentary log showing
+the new lines being picked and no line repeated back to back.
+
+**When:** now, alongside section 31c. It does not wait for Nicole, Roxy and Kai.

@@ -1,0 +1,13 @@
+=== 1.2 SECTION 27 STEP 3: AN ONLINE MATCH ON THE COURT (V19; this PC the friend who joined, Away; seed 20261203; presses 6 steps ahead; the line 40-120 ms each way) ===
+  the online match is running after 9.6 s; the court plays Away; the camera: Game view 2
+  CHECK the match starts as an online played match: PASS  serving first: Away, Player_B2
+  CHECK the friend who joined sees it from his own end (view 2, behind the far baseline): PASS  Game view 2
+  picture: proof/online\27-3\online-guest.png
+  CHECK both PCs reach the end of the match: PASS  the court 2-0 (11-1, 11-0); the friend's 2-0 (11-1, 11-0)
+  CHECK the same score at both: PASS  2-0 (11-1, 11-0)
+  CHECK the same points at the same moments: PASS  23 points here, 23 there
+  CHECK the engines agreed to the bit every second: PASS  196 checks matched here, 196 there; disagreement: none
+  CHECK the friend was never taken for gone: PASS
+  CHECK a picture of the court mid-match: PASS
+  the court waited for the friend in 131763 frames (longest 603 ms); the friend's PC in 132172 frames; lines out 18776, in 20425; 2543 bytes a second out, 2725 in (at 2x); 2.5 min of proof
+RESULT: PASS (8 passed, 0 failed)

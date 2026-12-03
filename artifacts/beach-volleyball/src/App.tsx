@@ -59,6 +59,7 @@ import StorePage, { InventoryPage } from "@/pages/store";
 import ExhibitionPage from "@/pages/exhibition";
 import ExhibitionOnlinePage from "@/pages/exhibition-online";
 import ExhibitionCompetitionPage from "@/pages/exhibition-competition";
+import { ONLINE_ON, COMPETITION_ON } from "@/lib/features";
 import { useEffect } from "react";
 import { useLocation } from "wouter";
 
@@ -175,9 +176,9 @@ function Router() {
       {/* 1.2 D6: the exhibition game, from the title screen: no career needed, and nothing in one changes. */}
       <Route path="/exhibition" component={ExhibitionPage} />
       {/* 1.2 section 27 step 3: against a friend in another house, over Steam */}
-      <Route path="/exhibition/online" component={ExhibitionOnlinePage} />
+      {ONLINE_ON && <Route path="/exhibition/online" component={ExhibitionOnlinePage} />}
       {/* 1.2 section 27 step 5 (28c): twelve teams, a round robin and a final, prize money into the Store */}
-      <Route path="/exhibition/competition" component={ExhibitionCompetitionPage} />
+      {COMPETITION_ON && <Route path="/exhibition/competition" component={ExhibitionCompetitionPage} />}
       <Route path="/exhibition/court">
         <div style={{ position: "fixed", inset: 0, overflow: "hidden", display: "flex", flexDirection: "column" }}>
           <ThreeDCourt />
@@ -294,7 +295,7 @@ function App() {
                 location itself to duck the volume on /court. */}
             <MusicProvider>
               <Router />
-              <OnlineJoinListener />
+              {ONLINE_ON && <OnlineJoinListener />}
             </MusicProvider>
           </WouterRouter>
           <Toaster />
