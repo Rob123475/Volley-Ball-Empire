@@ -1,0 +1,392 @@
+{
+  "exe": "C:\\build\\vbe-1.2-main-2026-12-03\\win-unpacked\\Beach Volleyball Empire.exe",
+  "steps": [
+    {
+      "at": "05:43:02",
+      "s": "fingerprints before",
+      "real save folder": {
+        "files": 993
+      },
+      "old 'Volleyball Empire' folder": {
+        "files": 385
+      },
+      "old 'workspace' folder": {
+        "files": 372
+      },
+      "Steam install": {
+        "files": 2193
+      },
+      "liveSaveSha1": "d9965b782896ab1164f9280d633a7b989ad4e890"
+    },
+    {
+      "at": "05:43:02",
+      "s": "the copy before 1.2 opens it (rows per table)",
+      "tables": 72,
+      "completedMatches": 20
+    },
+    {
+      "at": "05:43:08",
+      "s": "profiles in the copy",
+      "profiles": [
+        "Rob",
+        "Garry"
+      ],
+      "chosen": "Rob"
+    },
+    {
+      "at": "05:43:15",
+      "s": "the copy's career, before the match",
+      "name": "Sydney Riptide",
+      "budget": 218110,
+      "wins": 3,
+      "losses": 18
+    },
+    {
+      "at": "05:43:16",
+      "s": "match day",
+      "box": "MATCH DAY! | WORLD TOUR R23 | BRONZE | Sydney RiptidevsMiami Shoreline Queens | "
+    },
+    {
+      "at": "05:43:20",
+      "s": "Unity loaded",
+      "loaded": true
+    },
+    {
+      "at": "05:52:29",
+      "s": "copy of the live save: quit",
+      "exited": {
+        "code": 0,
+        "at": 1796277148920
+      }
+    },
+    {
+      "at": "05:52:29",
+      "s": "other tables with rows gone (the game's own housekeeping, reported)",
+      "match_live_state": "1 of 1"
+    },
+    {
+      "at": "05:52:29",
+      "s": "tables 1.2 added",
+      "tables": [
+        "exhibition_competitions",
+        "store_owned",
+        "store_wallets"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "label": "(set-up) the real game's live save exists and has no -wal (the game is closed)",
+      "pass": true,
+      "detail": "C:\\Users\\rbonn\\AppData\\Roaming\\Beach Volleyball Empire\\volleyball-empire.sqlite"
+    },
+    {
+      "label": "two copies of the live save in the work folder, both its bytes",
+      "pass": true,
+      "detail": "C:\\build\\vbe-1.2-main-2026-12-03\\test-saves\\copy-of-live-save\\Beach Volleyball Empire; sha1 d9965b782896ab1164f9280d633a7b989ad4e890"
+    },
+    {
+      "label": "the title screen shows the real game's name and 1.2.0",
+      "pass": true,
+      "detail": "Beach Volleyball Empire · version 1.2.0"
+    },
+    {
+      "label": "on the real game's port (4173)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Steam off for this run; its save folder is the work folder's",
+      "pass": true,
+      "detail": "[steam] off for this run (VBE_STEAM_OFF=1) | [server] {\"level\":30,\"time\":1796276583323,\"pid\":10964,\"hostname\":\"Beast\",\"tablesChecked\":73,\"columnsChecked\":915,\"tablesCreated\":[\"exhibition_competitions\",\"store_owned\",\"store_wallets\"],\"columnsAdded\":[],\"indexesCreated\":[\"exhibition_competitions_user\",\"store_owned_user\"],\"problems\":[],\"msg\":\"schema brought forward for an older save\"} | [server] [migrate] could not drop players.team_id: Failed to run the query 'ALTER TABLE players DROP COLUMN team_id' | [server] [migrate] could not drop players.outfit_id: Failed to run the query 'ALTER TABLE players DROP COLUMN outfit_id' | [server] [migrate] could not drop staff.team_id: Failed to run the query 'ALTER TABLE staff DROP COLUMN team_id' | [server] {\"level\":30,\"time\":1796276583395,\"pid\":10964,\"hostname\":\"Beast\",\"starterDbPath\":\"C:\\\\build\\\\vbe-1.2-main-2026-12-03\\\\test-saves\\\\copy-of-live-save\\\\Beach Volleyball Empire\\\\starter-reference.db\",\"inserted\":{},\"updated\":{\"players\":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,302,303,304,305,306]},\"seededIntoCareers\":{},\"renamedStaff\":[],\"renamedYouth\":[],\"msg\":\"reference data backfilled from starter DB\"}"
+    },
+    {
+      "label": "the side menu has the Store and the Inventory",
+      "pass": true,
+      "detail": "[\"/store\",\"/inventory\"]"
+    },
+    {
+      "label": "the Exhibition offers two people on one PC (same team, a team each)",
+      "pass": true,
+      "detail": "{\"same\":true,\"each\":true,\"online\":false,\"competition\":false}"
+    },
+    {
+      "label": "and no online or round robin button (switched off for 1.2)",
+      "pass": true,
+      "detail": "{\"same\":true,\"each\":true,\"online\":false,\"competition\":false}"
+    },
+    {
+      "label": "Watch Match opens the new court (the Unity build) in Manual",
+      "pass": true,
+      "detail": "/unity-build/index.html?careerSaveId=16&matchId=688&mode=manual"
+    },
+    {
+      "label": "the career match went to its end on the court and its result reached the game",
+      "pass": true,
+      "detail": "{\"id\":688,\"recorded\":{\"score\":\"0-2\",\"sets\":[{\"home\":4,\"away\":11},{\"home\":1,\"away\":11}],\"home\":\"Sydney Riptide\",\"away\":\"Miami Shoreline Queens\"},\"minutes\":8.4,\"playedServes\":1,\"presses\":3453}"
+    },
+    {
+      "label": "Continue on the result box goes back to the dashboard",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the dashboard's Recent Results shows this match, with its WIN or LOSS",
+      "pass": true,
+      "detail": "row: \"Miami Shoreline Queens Plava Laguna Beach, Poreč 0 – 2 LOSS\"; recorded 0-2 v Miami Shoreline Queens"
+    },
+    {
+      "label": "it pays out: the loss counted, its prize on the ledger, and the balance moved by exactly the new ledger rows",
+      "pass": true,
+      "detail": "wins 3->3, losses 18->19; Runner-up prize: World Tour R23 vs Miami Shoreline Queens $2667; balance 218110 -> 215030"
+    },
+    {
+      "label": "quit from the page (Exit game)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "nothing of the career lost: every row of its 21 own tables still there (by id)",
+      "pass": true,
+      "detail": "{}"
+    },
+    {
+      "label": "its 20 completed matches' scores unchanged",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "real save folder byte for byte unchanged (993 files, SHA-1 of each)",
+      "pass": true,
+      "detail": "C:\\Users\\rbonn\\AppData\\Roaming\\Beach Volleyball Empire"
+    },
+    {
+      "label": "old 'Volleyball Empire' folder byte for byte unchanged (385 files, SHA-1 of each)",
+      "pass": true,
+      "detail": "C:\\Users\\rbonn\\AppData\\Roaming\\Volleyball Empire"
+    },
+    {
+      "label": "old 'workspace' folder byte for byte unchanged (372 files, SHA-1 of each)",
+      "pass": true,
+      "detail": "C:\\Users\\rbonn\\AppData\\Roaming\\workspace"
+    },
+    {
+      "label": "Steam install byte for byte unchanged (2193 files, SHA-1 of each)",
+      "pass": true,
+      "detail": "C:/Program Files (x86)/Steam/steamapps/common/Beach Volleyball Empire"
+    },
+    {
+      "label": "the live save's own SHA-1 unchanged",
+      "pass": true,
+      "detail": "d9965b782896ab1164f9280d633a7b989ad4e890"
+    }
+  ],
+  "shots": [
+    "01-title-screen.png",
+    "02-exhibition-two-of-us.png",
+    "03-dashboard-before.png",
+    "04-match-day.png",
+    "05-court-career-match.png",
+    "06-court-result-box.png",
+    "07-dashboard-after-match.png"
+  ],
+  "before": {
+    "real save folder": {
+      "files": 993
+    },
+    "old 'Volleyball Empire' folder": {
+      "files": 385
+    },
+    "old 'workspace' folder": {
+      "files": 372
+    },
+    "Steam install": {
+      "files": 2193
+    }
+  },
+  "liveSaveSha1": "d9965b782896ab1164f9280d633a7b989ad4e890",
+  "saveBefore": {
+    "sessions": 16,
+    "users": 2,
+    "achievements": 1,
+    "active_camps": 0,
+    "calendar_state": 2,
+    "career_history_entries": 0,
+    "career_saves": 2,
+    "club_templates": 10,
+    "continental_pool_players": 120,
+    "continental_pool_teams": 60,
+    "continental_scouting_missions": 2,
+    "contracts": 10,
+    "facilities": 22,
+    "finance_transactions": 134,
+    "hall_of_fame": 0,
+    "injury_history": 1,
+    "locations": 11,
+    "manager_season_summaries": 0,
+    "match_live_state": 1,
+    "matches": 118,
+    "outfits": 5,
+    "players": 1116,
+    "promo_deals": 21,
+    "regional_league_fixtures": 900,
+    "regional_league_results": 396,
+    "regional_league_seasons": 30,
+    "season_final_standings": 0,
+    "season_injury_stats": 1,
+    "seasons": 4,
+    "staff": 410,
+    "teams": 2,
+    "training_sessions": 2,
+    "trophies": 0,
+    "unity_match_stats": 0,
+    "user_profiles": 0,
+    "wellbeing_effects": 0,
+    "world_tour_qualifications": 90,
+    "youth_prospects": 3,
+    "career_player_state": 1032,
+    "career_staff_state": 820,
+    "career_pool_team_state": 120,
+    "competitors": 62,
+    "competitor_rankings": 20,
+    "world_tour_fixtures": 570,
+    "board_seasons": 2,
+    "player_ranking_points": 87,
+    "olympic_matches": 0,
+    "olympic_medals": 0,
+    "olympic_tournaments": 0,
+    "youth_intakes": 0,
+    "club_hall_of_fame": 0,
+    "player_retirements": 0,
+    "pool_club_seasons": 120,
+    "pool_player_contracts": 240,
+    "youth_loans": 70,
+    "career_graduate_portraits": 0,
+    "staff_absences": 0,
+    "career_injuries": 13,
+    "career_manager_faces": 76,
+    "career_scout_reports": 5,
+    "career_watch_list": 0,
+    "preseason_choices": 0,
+    "ai_market_moves": 144,
+    "career_ceremonies": 0,
+    "career_new_seniors": 0,
+    "national_coach_jobs": 0,
+    "national_coach_offers": 0,
+    "nations_cup_fixtures": 0,
+    "nations_cup_prep": 0,
+    "pool_club_start_tiers": 18,
+    "scouting_jobs": 91,
+    "transfer_deals": 0
+  },
+  "teamBefore": {
+    "name": "Sydney Riptide",
+    "budget": 218110,
+    "wins": 3,
+    "losses": 18
+  },
+  "matchDay": "MATCH DAY! | WORLD TOUR R23 | BRONZE | Sydney RiptidevsMiami Shoreline Queens | ",
+  "match": {
+    "id": 688,
+    "recorded": {
+      "score": "0-2",
+      "sets": [
+        {
+          "home": 4,
+          "away": 11
+        },
+        {
+          "home": 1,
+          "away": 11
+        }
+      ],
+      "home": "Sydney Riptide",
+      "away": "Miami Shoreline Queens"
+    },
+    "minutes": 8.4,
+    "playedServes": 1,
+    "presses": 3453
+  },
+  "saveAfter": {
+    "sessions": 17,
+    "users": 2,
+    "achievements": 1,
+    "active_camps": 0,
+    "calendar_state": 2,
+    "career_history_entries": 0,
+    "career_saves": 2,
+    "club_templates": 10,
+    "continental_pool_players": 120,
+    "continental_pool_teams": 60,
+    "continental_scouting_missions": 2,
+    "contracts": 10,
+    "facilities": 22,
+    "finance_transactions": 140,
+    "hall_of_fame": 0,
+    "injury_history": 1,
+    "locations": 11,
+    "manager_season_summaries": 0,
+    "match_live_state": 0,
+    "matches": 118,
+    "outfits": 5,
+    "players": 1117,
+    "promo_deals": 21,
+    "regional_league_fixtures": 900,
+    "regional_league_results": 396,
+    "regional_league_seasons": 30,
+    "season_final_standings": 0,
+    "season_injury_stats": 1,
+    "seasons": 4,
+    "staff": 410,
+    "teams": 2,
+    "training_sessions": 2,
+    "trophies": 0,
+    "unity_match_stats": 0,
+    "user_profiles": 0,
+    "wellbeing_effects": 0,
+    "world_tour_qualifications": 90,
+    "youth_prospects": 3,
+    "career_player_state": 1033,
+    "career_staff_state": 820,
+    "career_pool_team_state": 120,
+    "competitors": 62,
+    "competitor_rankings": 20,
+    "world_tour_fixtures": 570,
+    "board_seasons": 2,
+    "player_ranking_points": 87,
+    "olympic_matches": 0,
+    "olympic_medals": 0,
+    "olympic_tournaments": 0,
+    "youth_intakes": 0,
+    "club_hall_of_fame": 0,
+    "player_retirements": 0,
+    "pool_club_seasons": 120,
+    "pool_player_contracts": 240,
+    "youth_loans": 74,
+    "career_graduate_portraits": 0,
+    "staff_absences": 0,
+    "career_injuries": 15,
+    "career_manager_faces": 76,
+    "career_scout_reports": 5,
+    "career_watch_list": 0,
+    "preseason_choices": 0,
+    "ai_market_moves": 180,
+    "career_ceremonies": 0,
+    "career_new_seniors": 0,
+    "national_coach_jobs": 0,
+    "national_coach_offers": 0,
+    "nations_cup_fixtures": 0,
+    "nations_cup_prep": 0,
+    "pool_club_start_tiers": 18,
+    "scouting_jobs": 127,
+    "transfer_deals": 0,
+    "exhibition_competitions": 0,
+    "store_owned": 2,
+    "store_wallets": 1
+  },
+  "newTables": [
+    "exhibition_competitions",
+    "store_owned",
+    "store_wallets"
+  ]
+}
