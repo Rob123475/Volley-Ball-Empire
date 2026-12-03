@@ -1,0 +1,148 @@
+{
+  "save": "C:\\build\\vbe-1.2-main-2026-12-03\\test-saves\\copy-of-live-save\\before-read-only.sqlite",
+  "until": "2027-02-01",
+  "checks": [
+    {
+      "label": "the 1.2 server opens the 1.1.3 save",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Rob (Sydney Riptide): played on from 2026-05-27 to 2027-02-01, 33 matches, with no request failing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Garry (Sydney Riptide): played on from 2026-01-07 to 2027-02-01, 54 matches, with no request failing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "at least one career in the save",
+      "pass": true,
+      "detail": "2"
+    },
+    {
+      "label": "nothing that was in the save lost: every row of the career's 16 own tables still there (by id)",
+      "pass": true,
+      "detail": "{}"
+    },
+    {
+      "label": "the 20 matches played before keep their scores",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "careers": [
+    {
+      "profile": "Rob",
+      "club": "Sydney Riptide",
+      "from": "2026-05-27",
+      "days": 282,
+      "matches": 33,
+      "rollovers": [
+        "2027-01-01 rolled"
+      ],
+      "failures": [],
+      "to": "2027-02-01",
+      "clubAfter": "Sydney Riptide",
+      "budget": 230325
+    },
+    {
+      "profile": "Garry",
+      "club": "Sydney Riptide",
+      "from": "2026-01-07",
+      "days": 443,
+      "matches": 54,
+      "rollovers": [
+        "2027-01-01 rolled"
+      ],
+      "failures": [],
+      "to": "2027-02-01",
+      "clubAfter": "Sydney Riptide",
+      "budget": 412928
+    }
+  ],
+  "otherTablesRowsGone": {
+    "match_live_state": "1 of 1",
+    "career_player_state": "68 of 1032",
+    "youth_loans": "20 of 70"
+  },
+  "rowsAfter": {
+    "sessions": 18,
+    "users": 2,
+    "achievements": 10,
+    "active_camps": 0,
+    "calendar_state": 2,
+    "career_history_entries": 2,
+    "career_saves": 2,
+    "club_templates": 10,
+    "continental_pool_players": 120,
+    "continental_pool_teams": 60,
+    "continental_scouting_missions": 2,
+    "contracts": 13,
+    "facilities": 22,
+    "finance_transactions": 671,
+    "hall_of_fame": 0,
+    "injury_history": 1,
+    "locations": 11,
+    "manager_season_summaries": 0,
+    "match_live_state": 0,
+    "matches": 236,
+    "outfits": 5,
+    "players": 1548,
+    "promo_deals": 27,
+    "regional_league_fixtures": 1080,
+    "regional_league_results": 792,
+    "regional_league_seasons": 36,
+    "season_final_standings": 38,
+    "season_injury_stats": 1,
+    "seasons": 6,
+    "staff": 410,
+    "teams": 2,
+    "training_sessions": 2,
+    "trophies": 0,
+    "unity_match_stats": 0,
+    "user_profiles": 0,
+    "wellbeing_effects": 0,
+    "world_tour_qualifications": 108,
+    "youth_prospects": 3,
+    "career_player_state": 1322,
+    "career_staff_state": 820,
+    "career_pool_team_state": 120,
+    "competitors": 62,
+    "competitor_rankings": 38,
+    "world_tour_fixtures": 1146,
+    "board_seasons": 4,
+    "player_ranking_points": 152,
+    "olympic_matches": 0,
+    "olympic_medals": 0,
+    "olympic_tournaments": 0,
+    "youth_intakes": 2,
+    "club_hall_of_fame": 0,
+    "player_retirements": 9,
+    "pool_club_seasons": 240,
+    "pool_player_contracts": 240,
+    "youth_loans": 246,
+    "career_graduate_portraits": 51,
+    "staff_absences": 3,
+    "career_injuries": 197,
+    "career_manager_faces": 76,
+    "career_scout_reports": 5,
+    "career_watch_list": 0,
+    "preseason_choices": 120,
+    "ai_market_moves": 1659,
+    "career_ceremonies": 0,
+    "career_new_seniors": 40,
+    "national_coach_jobs": 0,
+    "national_coach_offers": 0,
+    "nations_cup_fixtures": 0,
+    "nations_cup_prep": 0,
+    "pool_club_start_tiers": 36,
+    "scouting_jobs": 970,
+    "transfer_deals": 20,
+    "exhibition_competitions": 0,
+    "store_owned": 0,
+    "store_wallets": 0
+  }
+}

@@ -1,0 +1,15 @@
+$ pnpm run typecheck && pnpm -r --if-present run build && pnpm run sync:public && pnpm run test:harness
+$ pnpm run check:writes && pnpm run check:starter-db && pnpm run check:continents && pnpm run check:roster && pnpm run check:captions && pnpm run check:image-formats && pnpm run check:build-env && pnpm run typecheck:libs && pnpm -r --filter "./artifacts/**" --filter "./scripts" --if-present run typecheck
+$ node scripts/check-write-boundaries.cjs
+[check-write-boundaries] OK - no raw writes or untyped update objects outside lib/playerDto.ts
+$ node scripts/check-starter-db.cjs
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  STARTER DATABASE DRIFT: 1
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+  C:\Users\rbonn\Documents\Volley-Ball-Empire\lib\db\volleyball-empire.sqlite
+   - table `exhibition_competitions` is in the model but NOT in the shipped database
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[ELIFECYCLE] Command failed with exit code 1.
+[ELIFECYCLE] Command failed with exit code 1.
+[ELIFECYCLE] Command failed with exit code 1.

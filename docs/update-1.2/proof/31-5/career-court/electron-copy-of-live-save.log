@@ -1,0 +1,661 @@
+
+
+DevTools listening on ws://127.0.0.1:9341/devtools/browser/00d5a72c-b97b-48ee-9598-70b2e884f106
+[steam] off for this run (VBE_STEAM_OFF=1)
+[server] [static-debug] PUBLIC_DIR=C:\build\vbe-1.2-main-2026-12-04\win-unpacked\resources\public staticDir=C:\build\vbe-1.2-main-2026-12-04\win-unpacked\resources\public exists=true
+
+[server] {"level":30,"time":1796293006026,"pid":10172,"hostname":"Beast","tablesChecked":73,"columnsChecked":915,"tablesCreated":["exhibition_competitions","store_owned","store_wallets"],"columnsAdded":[],"indexesCreated":["exhibition_competitions_user","store_owned_user"],"problems":[],"msg":"schema brought forward for an older save"}
+
+[server] [migrate] could not drop players.team_id: Failed to run the query 'ALTER TABLE players DROP COLUMN team_id'
+
+[server] [migrate] could not drop players.outfit_id: Failed to run the query 'ALTER TABLE players DROP COLUMN outfit_id'
+
+[server] [migrate] could not drop staff.team_id: Failed to run the query 'ALTER TABLE staff DROP COLUMN team_id'
+
+[server] {"level":30,"time":1796293006079,"pid":10172,"hostname":"Beast","starterDbPath":"C:\\build\\vbe-1.2-main-2026-12-04\\test-saves\\copy-of-live-save\\Beach Volleyball Empire\\starter-reference.db","inserted":{},"updated":{"players":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,302,303,304,305,306]},"seededIntoCareers":{},"renamedStaff":[],"renamedYouth":[],"msg":"reference data backfilled from starter DB"}
+{"level":30,"time":1796293006143,"pid":10172,"hostname":"Beast","forfeited":[{"matchId":687,"round":32}],"msg":"watched matches left open when the window closed were forfeited"}
+{"level":30,"time":1796293006144,"pid":10172,"hostname":"Beast","port":4173,"msg":"Server listening"}
+
+[server] {"level":30,"time":1796293006383,"pid":10172,"hostname":"Beast","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293006464,"pid":10172,"hostname":"Beast","req":{"id":2,"method":"GET","url":"/"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293006476,"pid":10172,"hostname":"Beast","req":{"id":4,"method":"GET","url":"/assets/index-ndODHOZq.css"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293006603,"pid":10172,"hostname":"Beast","req":{"id":3,"method":"GET","url":"/assets/index-RcorwXfD.js"},"res":{"statusCode":200},"responseTime":130,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293006641,"pid":10172,"hostname":"Beast","req":{"id":5,"method":"GET","url":"/"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293006648,"pid":10172,"hostname":"Beast","req":{"id":6,"method":"GET","url":"/assets/index-RcorwXfD.js"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293006648,"pid":10172,"hostname":"Beast","req":{"id":7,"method":"GET","url":"/assets/index-ndODHOZq.css"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293006955,"pid":10172,"hostname":"Beast","req":{"id":8,"method":"GET","url":"/api/auth/user"},"res":{"statusCode":401},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293006957,"pid":10172,"hostname":"Beast","req":{"id":9,"method":"GET","url":"/api/seasons/current"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293006963,"pid":10172,"hostname":"Beast","req":{"id":10,"method":"GET","url":"/images/brand/bve-title-large.png"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293006993,"pid":10172,"hostname":"Beast","req":{"id":12,"method":"GET","url":"/api/profiles"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293006994,"pid":10172,"hostname":"Beast","req":{"id":13,"method":"GET","url":"/api/store/testing"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293007003,"pid":10172,"hostname":"Beast","req":{"id":11,"method":"GET","url":"/audio/music/beach-volleyball-empire.mp3"},"res":{"statusCode":206},"responseTime":22,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293010714,"pid":10172,"hostname":"Beast","req":{"id":14,"method":"GET","url":"/api/profiles"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293010718,"pid":10172,"hostname":"Beast","req":{"id":15,"method":"POST","url":"/api/profiles/a0ede943-72fa-41da-96d7-15f37f76cb6e/select"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293010725,"pid":10172,"hostname":"Beast","req":{"id":16,"method":"GET","url":"/"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293010730,"pid":10172,"hostname":"Beast","req":{"id":17,"method":"GET","url":"/assets/index-RcorwXfD.js"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293010730,"pid":10172,"hostname":"Beast","req":{"id":18,"method":"GET","url":"/assets/index-ndODHOZq.css"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293010746,"pid":10172,"hostname":"Beast","req":{"id":19,"method":"GET","url":"/images/brand/bve-title-large.png"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293010748,"pid":10172,"hostname":"Beast","req":{"id":20,"method":"GET","url":"/api/auth/user"},"res":{"statusCode":200},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293010749,"pid":10172,"hostname":"Beast","req":{"id":21,"method":"GET","url":"/api/seasons/current"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293010759,"pid":10172,"hostname":"Beast","req":{"id":22,"method":"GET","url":"/api/team"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293014765,"pid":10172,"hostname":"Beast","req":{"id":23,"method":"GET","url":"/api/achievements"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293014770,"pid":10172,"hostname":"Beast","req":{"id":24,"method":"GET","url":"/api/calendar"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+{"level":30,"time":1796293014772,"pid":10172,"hostname":"Beast","req":{"id":25,"method":"GET","url":"/api/calendar/round-names"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796293014773,"pid":10172,"hostname":"Beast","req":{"id":26,"method":"GET","url":"/api/ceremonies/pending"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293014775,"pid":10172,"hostname":"Beast","req":{"id":27,"method":"GET","url":"/api/national-coach"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796293014776,"pid":10172,"hostname":"Beast","req":{"id":28,"method":"GET","url":"/api/store"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293014783,"pid":10172,"hostname":"Beast","req":{"id":29,"method":"GET","url":"/api/attention-items"},"res":{"statusCode":200},"responseTime":7,"msg":"request completed"}
+{"level":30,"time":1796293014785,"pid":10172,"hostname":"Beast","req":{"id":30,"method":"GET","url":"/api/day1-draft"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293014787,"pid":10172,"hostname":"Beast","req":{"id":31,"method":"GET","url":"/api/preseason"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293014789,"pid":10172,"hostname":"Beast","req":{"id":32,"method":"GET","url":"/api/transfers"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796293014797,"pid":10172,"hostname":"Beast","req":{"id":33,"method":"GET","url":"/api/dashboard"},"res":{"statusCode":200},"responseTime":8,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293014799,"pid":10172,"hostname":"Beast","req":{"id":34,"method":"GET","url":"/api/seasons/18/ladder"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796293014802,"pid":10172,"hostname":"Beast","req":{"id":35,"method":"GET","url":"/api/club-rating"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796293014803,"pid":10172,"hostname":"Beast","req":{"id":36,"method":"GET","url":"/api/facilities"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293014807,"pid":10172,"hostname":"Beast","req":{"id":37,"method":"GET","url":"/api/news"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796293014809,"pid":10172,"hostname":"Beast","req":{"id":38,"method":"GET","url":"/api/events/upcoming"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293014813,"pid":10172,"hostname":"Beast","req":{"id":39,"method":"GET","url":"/api/board-confidence"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+{"level":30,"time":1796293014814,"pid":10172,"hostname":"Beast","req":{"id":40,"method":"GET","url":"/api/auth/user"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293014815,"pid":10172,"hostname":"Beast","req":{"id":41,"method":"GET","url":"/api/seasons/current"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293014827,"pid":10172,"hostname":"Beast","req":{"id":42,"method":"GET","url":"/images/hero-women-volleyball.webp"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293016274,"pid":10172,"hostname":"Beast","req":{"id":43,"method":"GET","url":"/exhibition"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293016280,"pid":10172,"hostname":"Beast","req":{"id":44,"method":"GET","url":"/assets/index-RcorwXfD.js"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293016280,"pid":10172,"hostname":"Beast","req":{"id":45,"method":"GET","url":"/assets/index-ndODHOZq.css"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293016298,"pid":10172,"hostname":"Beast","req":{"id":46,"method":"GET","url":"/api/exhibition/options"},"res":{"statusCode":200},"responseTime":6,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293016301,"pid":10172,"hostname":"Beast","req":{"id":47,"method":"GET","url":"/unity-build/StreamingAssets/commentary/TEAM.json"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293016314,"pid":10172,"hostname":"Beast","req":{"id":49,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_01_p2.webp"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293016314,"pid":10172,"hostname":"Beast","req":{"id":51,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_02_p2.webp"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293016315,"pid":10172,"hostname":"Beast","req":{"id":48,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_01_p1.webp"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796293016315,"pid":10172,"hostname":"Beast","req":{"id":50,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_02_p1.webp"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293017688,"pid":10172,"hostname":"Beast","req":{"id":52,"method":"GET","url":"/"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293017694,"pid":10172,"hostname":"Beast","req":{"id":53,"method":"GET","url":"/assets/index-RcorwXfD.js"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293017694,"pid":10172,"hostname":"Beast","req":{"id":54,"method":"GET","url":"/assets/index-ndODHOZq.css"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293017708,"pid":10172,"hostname":"Beast","req":{"id":55,"method":"GET","url":"/api/auth/user"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293017709,"pid":10172,"hostname":"Beast","req":{"id":56,"method":"GET","url":"/api/seasons/current"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293017712,"pid":10172,"hostname":"Beast","req":{"id":57,"method":"GET","url":"/api/team"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293017721,"pid":10172,"hostname":"Beast","req":{"id":58,"method":"GET","url":"/api/achievements"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293017724,"pid":10172,"hostname":"Beast","req":{"id":59,"method":"GET","url":"/api/calendar"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796293017724,"pid":10172,"hostname":"Beast","req":{"id":60,"method":"GET","url":"/api/calendar/round-names"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+{"level":30,"time":1796293017725,"pid":10172,"hostname":"Beast","req":{"id":61,"method":"GET","url":"/api/ceremonies/pending"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+{"level":30,"time":1796293017727,"pid":10172,"hostname":"Beast","req":{"id":62,"method":"GET","url":"/api/national-coach"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293017727,"pid":10172,"hostname":"Beast","req":{"id":63,"method":"GET","url":"/api/store"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293017728,"pid":10172,"hostname":"Beast","req":{"id":64,"method":"GET","url":"/api/auth/user"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293017730,"pid":10172,"hostname":"Beast","req":{"id":65,"method":"GET","url":"/api/attention-items"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796293017731,"pid":10172,"hostname":"Beast","req":{"id":66,"method":"GET","url":"/api/day1-draft"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293017732,"pid":10172,"hostname":"Beast","req":{"id":67,"method":"GET","url":"/api/preseason"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293017733,"pid":10172,"hostname":"Beast","req":{"id":68,"method":"GET","url":"/api/transfers"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293017737,"pid":10172,"hostname":"Beast","req":{"id":69,"method":"GET","url":"/api/dashboard"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+{"level":30,"time":1796293017738,"pid":10172,"hostname":"Beast","req":{"id":70,"method":"GET","url":"/api/seasons/current"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+{"level":30,"time":1796293017740,"pid":10172,"hostname":"Beast","req":{"id":71,"method":"GET","url":"/api/seasons/18/ladder"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796293017742,"pid":10172,"hostname":"Beast","req":{"id":72,"method":"GET","url":"/api/club-rating"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796293017744,"pid":10172,"hostname":"Beast","req":{"id":73,"method":"GET","url":"/api/facilities"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293017746,"pid":10172,"hostname":"Beast","req":{"id":74,"method":"GET","url":"/api/news"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796293017748,"pid":10172,"hostname":"Beast","req":{"id":75,"method":"GET","url":"/api/events/upcoming"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796293017751,"pid":10172,"hostname":"Beast","req":{"id":76,"method":"GET","url":"/api/board-confidence"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293017752,"pid":10172,"hostname":"Beast","req":{"id":77,"method":"GET","url":"/images/hero-women-volleyball.webp"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293018206,"pid":10172,"hostname":"Beast","req":{"id":78,"method":"GET","url":"/api/team"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293018211,"pid":10172,"hostname":"Beast","req":{"id":79,"method":"GET","url":"/api/finances"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293019055,"pid":10172,"hostname":"Beast","req":{"id":80,"method":"POST","url":"/api/calendar/next-match"},"res":{"statusCode":200},"responseTime":694,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293019059,"pid":10172,"hostname":"Beast","req":{"id":81,"method":"GET","url":"/api/auth/user"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293019060,"pid":10172,"hostname":"Beast","req":{"id":82,"method":"GET","url":"/api/team"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293019061,"pid":10172,"hostname":"Beast","req":{"id":83,"method":"GET","url":"/api/seasons/current"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293019062,"pid":10172,"hostname":"Beast","req":{"id":84,"method":"GET","url":"/api/achievements"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293019065,"pid":10172,"hostname":"Beast","req":{"id":85,"method":"GET","url":"/api/calendar"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796293019066,"pid":10172,"hostname":"Beast","req":{"id":86,"method":"GET","url":"/api/calendar/round-names"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+{"level":30,"time":1796293019067,"pid":10172,"hostname":"Beast","req":{"id":87,"method":"GET","url":"/api/ceremonies/pending"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293019068,"pid":10172,"hostname":"Beast","req":{"id":88,"method":"GET","url":"/api/national-coach"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293019069,"pid":10172,"hostname":"Beast","req":{"id":89,"method":"GET","url":"/api/store"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293019074,"pid":10172,"hostname":"Beast","req":{"id":90,"method":"GET","url":"/api/attention-items"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293019075,"pid":10172,"hostname":"Beast","req":{"id":91,"method":"GET","url":"/api/day1-draft"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293019076,"pid":10172,"hostname":"Beast","req":{"id":92,"method":"GET","url":"/api/preseason"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293019077,"pid":10172,"hostname":"Beast","req":{"id":93,"method":"GET","url":"/api/transfers"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293019082,"pid":10172,"hostname":"Beast","req":{"id":94,"method":"GET","url":"/api/dashboard"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+{"level":30,"time":1796293019084,"pid":10172,"hostname":"Beast","req":{"id":95,"method":"GET","url":"/api/seasons/18/ladder"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293019087,"pid":10172,"hostname":"Beast","req":{"id":96,"method":"GET","url":"/api/club-rating"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796293019088,"pid":10172,"hostname":"Beast","req":{"id":97,"method":"GET","url":"/api/facilities"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293019091,"pid":10172,"hostname":"Beast","req":{"id":98,"method":"GET","url":"/api/news"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796293019093,"pid":10172,"hostname":"Beast","req":{"id":99,"method":"GET","url":"/api/events/upcoming"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796293019095,"pid":10172,"hostname":"Beast","req":{"id":100,"method":"GET","url":"/api/board-confidence"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293019535,"pid":10172,"hostname":"Beast","req":{"id":101,"method":"POST","url":"/api/matches/688/watch"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293019543,"pid":10172,"hostname":"Beast","req":{"id":102,"method":"GET","url":"/api/careers"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293019544,"pid":10172,"hostname":"Beast","req":{"id":103,"method":"HEAD","url":"/unity-build/index.html"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293019555,"pid":10172,"hostname":"Beast","req":{"id":104,"method":"GET","url":"/unity-build/index.html"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293019561,"pid":10172,"hostname":"Beast","req":{"id":105,"method":"GET","url":"/unity-build/Build/Volleyball_WebGL_Uncompressed_2.loader.js"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293019579,"pid":10172,"hostname":"Beast","req":{"id":106,"method":"GET","url":"/unity-build/Build/Volleyball_WebGL_Uncompressed_2.framework.js"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293019977,"pid":10172,"hostname":"Beast","req":{"id":107,"method":"GET","url":"/unity-build/Build/Volleyball_WebGL_Uncompressed_2.wasm"},"res":{"statusCode":200},"responseTime":364,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293021473,"pid":10172,"hostname":"Beast","req":{"id":108,"method":"GET","url":"/unity-build/Build/Volleyball_WebGL_Uncompressed_2.data"},"res":{"statusCode":200},"responseTime":1858,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293024779,"pid":10172,"hostname":"Beast","req":{"id":110,"method":"GET","url":"/api/unity/match-state"},"careerSaveId":16,"careerSource":"query","teamId":16,"msg":"unity/match-state career resolved"}
+
+[server] {"level":30,"time":1796293024782,"pid":10172,"hostname":"Beast","req":{"id":110,"method":"GET","url":"/api/unity/match-state"},"matchId":688,"status":"in_progress","playerCount":4,"msg":"unity/match-state served"}
+{"level":30,"time":1796293024786,"pid":10172,"hostname":"Beast","req":{"id":110,"method":"GET","url":"/api/unity/match-state"},"res":{"statusCode":200},"responseTime":9,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293024787,"pid":10172,"hostname":"Beast","req":{"id":111,"method":"GET","url":"/unity-build/StreamingAssets/commentary/TEAM.json"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293024788,"pid":10172,"hostname":"Beast","req":{"id":109,"method":"GET","url":"/unity-build/StreamingAssets/commentary/LINES.txt"},"res":{"statusCode":200},"responseTime":11,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026161,"pid":10172,"hostname":"Beast","req":{"id":112,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_serve_1.mp3"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026174,"pid":10172,"hostname":"Beast","req":{"id":113,"method":"GET","url":"/unity-build/StreamingAssets/commentary/S_walkon_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026193,"pid":10172,"hostname":"Beast","req":{"id":116,"method":"GET","url":"/unity-build/StreamingAssets/commentary/S_walkon_2.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026194,"pid":10172,"hostname":"Beast","req":{"id":115,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_serve_2.mp3"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026255,"pid":10172,"hostname":"Beast","req":{"id":117,"method":"GET","url":"/unity-build/StreamingAssets/commentary/S_walkon_3.mp3"},"res":{"statusCode":404},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026284,"pid":10172,"hostname":"Beast","req":{"id":118,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_serve_3.mp3"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026301,"pid":10172,"hostname":"Beast","req":{"id":119,"method":"GET","url":"/unity-build/StreamingAssets/commentary/S_setend_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026342,"pid":10172,"hostname":"Beast","req":{"id":121,"method":"GET","url":"/unity-build/StreamingAssets/commentary/S_setend_2.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026345,"pid":10172,"hostname":"Beast","req":{"id":120,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_dig_1.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026391,"pid":10172,"hostname":"Beast","req":{"id":122,"method":"GET","url":"/unity-build/StreamingAssets/commentary/S_setend_3.mp3"},"res":{"statusCode":404},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026393,"pid":10172,"hostname":"Beast","req":{"id":123,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_dig_2.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026407,"pid":10172,"hostname":"Beast","req":{"id":124,"method":"GET","url":"/unity-build/StreamingAssets/commentary/S_drinks_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026452,"pid":10172,"hostname":"Beast","req":{"id":126,"method":"GET","url":"/unity-build/StreamingAssets/commentary/S_drinks_2.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026453,"pid":10172,"hostname":"Beast","req":{"id":125,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_dig_3.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026472,"pid":10172,"hostname":"Beast","req":{"id":127,"method":"GET","url":"/unity-build/StreamingAssets/commentary/S_decider_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026475,"pid":10172,"hostname":"Beast","req":{"id":128,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_set_1.mp3"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026493,"pid":10172,"hostname":"Beast","req":{"id":129,"method":"GET","url":"/unity-build/StreamingAssets/commentary/S_band_1.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026539,"pid":10172,"hostname":"Beast","req":{"id":131,"method":"GET","url":"/unity-build/StreamingAssets/commentary/S_weather_1.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026540,"pid":10172,"hostname":"Beast","req":{"id":130,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_set_2.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026570,"pid":10172,"hostname":"Beast","req":{"id":132,"method":"GET","url":"/unity-build/StreamingAssets/commentary/S_night_1.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026572,"pid":10172,"hostname":"Beast","req":{"id":133,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_set_3.mp3"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026610,"pid":10172,"hostname":"Beast","req":{"id":134,"method":"GET","url":"/unity-build/StreamingAssets/commentary/S_matchwon_1.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026649,"pid":10172,"hostname":"Beast","req":{"id":136,"method":"GET","url":"/unity-build/StreamingAssets/commentary/S_matchwon_2.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026651,"pid":10172,"hostname":"Beast","req":{"id":135,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_spike_1.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026714,"pid":10172,"hostname":"Beast","req":{"id":137,"method":"GET","url":"/unity-build/StreamingAssets/commentary/S_matchwon_3.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026717,"pid":10172,"hostname":"Beast","req":{"id":138,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_spike_2.mp3"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026747,"pid":10172,"hostname":"Beast","req":{"id":139,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_intro_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026794,"pid":10172,"hostname":"Beast","req":{"id":141,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_intro_2.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026796,"pid":10172,"hostname":"Beast","req":{"id":140,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_spike_3.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026859,"pid":10172,"hostname":"Beast","req":{"id":142,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_ace_1.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026863,"pid":10172,"hostname":"Beast","req":{"id":143,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_blockattempt_1.mp3"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026905,"pid":10172,"hostname":"Beast","req":{"id":144,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_ace_2.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026950,"pid":10172,"hostname":"Beast","req":{"id":146,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_block_1.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293026951,"pid":10172,"hostname":"Beast","req":{"id":145,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_blockattempt_2.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027008,"pid":10172,"hostname":"Beast","req":{"id":147,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_block_2.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027011,"pid":10172,"hostname":"Beast","req":{"id":148,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_blockattempt_3.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027049,"pid":10172,"hostname":"Beast","req":{"id":149,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_error_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027105,"pid":10172,"hostname":"Beast","req":{"id":151,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_error_2.mp3"},"res":{"statusCode":404},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027107,"pid":10172,"hostname":"Beast","req":{"id":150,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_block_1.mp3"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027156,"pid":10172,"hostname":"Beast","req":{"id":152,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_rally_1.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027159,"pid":10172,"hostname":"Beast","req":{"id":153,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_block_2.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027223,"pid":10172,"hostname":"Beast","req":{"id":154,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_rally_2.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027309,"pid":10172,"hostname":"Beast","req":{"id":156,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_setpoint_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027311,"pid":10172,"hostname":"Beast","req":{"id":155,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_block_3.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027368,"pid":10172,"hostname":"Beast","req":{"id":157,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_matchpoint_1.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027371,"pid":10172,"hostname":"Beast","req":{"id":158,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_point_1.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027423,"pid":10172,"hostname":"Beast","req":{"id":159,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_comeback_1.mp3"},"res":{"statusCode":404},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027483,"pid":10172,"hostname":"Beast","req":{"id":161,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_film_1.mp3"},"res":{"statusCode":404},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027484,"pid":10172,"hostname":"Beast","req":{"id":160,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_point_2.mp3"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027494,"pid":10172,"hostname":"Beast","req":{"id":114,"method":"GET","url":"/unity-build/StreamingAssets/Venues/venue-europe.bundle"},"res":{"statusCode":200},"responseTime":1303,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027518,"pid":10172,"hostname":"Beast","req":{"id":162,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_film_2.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027519,"pid":10172,"hostname":"Beast","req":{"id":163,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_point_3.mp3"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293027947,"pid":10172,"hostname":"Beast","req":{"id":164,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_matchwon_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028018,"pid":10172,"hostname":"Beast","req":{"id":166,"method":"GET","url":"/unity-build/StreamingAssets/commentary/C_matchwon_2.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028020,"pid":10172,"hostname":"Beast","req":{"id":165,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_rally_1.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028070,"pid":10172,"hostname":"Beast","req":{"id":167,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_guest_roxy_1.mp3"},"res":{"statusCode":404},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028072,"pid":10172,"hostname":"Beast","req":{"id":168,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_rally_2.mp3"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028117,"pid":10172,"hostname":"Beast","req":{"id":169,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_intro_1.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028185,"pid":10172,"hostname":"Beast","req":{"id":171,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_intro_2.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028186,"pid":10172,"hostname":"Beast","req":{"id":170,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_rally_3.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028226,"pid":10172,"hostname":"Beast","req":{"id":172,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_ace_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028229,"pid":10172,"hostname":"Beast","req":{"id":173,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_serve_1.mp3"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028271,"pid":10172,"hostname":"Beast","req":{"id":174,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_ace_2.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028313,"pid":10172,"hostname":"Beast","req":{"id":176,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_block_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028314,"pid":10172,"hostname":"Beast","req":{"id":175,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_serve_2.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028362,"pid":10172,"hostname":"Beast","req":{"id":177,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_block_2.mp3"},"res":{"statusCode":404},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028364,"pid":10172,"hostname":"Beast","req":{"id":178,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_serve_3.mp3"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028384,"pid":10172,"hostname":"Beast","req":{"id":179,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_error_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028445,"pid":10172,"hostname":"Beast","req":{"id":181,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_error_2.mp3"},"res":{"statusCode":404},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028447,"pid":10172,"hostname":"Beast","req":{"id":180,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_dig_1.mp3"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028514,"pid":10172,"hostname":"Beast","req":{"id":182,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_rally_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293028516,"pid":10172,"hostname":"Beast","req":{"id":183,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_dig_2.mp3"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293030967,"pid":10172,"hostname":"Beast","req":{"id":184,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_rally_2.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293031085,"pid":10172,"hostname":"Beast","req":{"id":186,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_setpoint_1.mp3"},"res":{"statusCode":404},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293031089,"pid":10172,"hostname":"Beast","req":{"id":185,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_dig_3.mp3"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293031258,"pid":10172,"hostname":"Beast","req":{"id":187,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_matchpoint_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293031261,"pid":10172,"hostname":"Beast","req":{"id":188,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_set_1.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293031339,"pid":10172,"hostname":"Beast","req":{"id":189,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_comeback_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293031497,"pid":10172,"hostname":"Beast","req":{"id":191,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_past_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293031499,"pid":10172,"hostname":"Beast","req":{"id":190,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_set_2.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032472,"pid":10172,"hostname":"Beast","req":{"id":192,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_past_2.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032474,"pid":10172,"hostname":"Beast","req":{"id":193,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_set_3.mp3"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032486,"pid":10172,"hostname":"Beast","req":{"id":194,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_matchwon_1.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032542,"pid":10172,"hostname":"Beast","req":{"id":196,"method":"GET","url":"/unity-build/StreamingAssets/commentary/D_matchwon_2.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032544,"pid":10172,"hostname":"Beast","req":{"id":195,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_spike_1.mp3"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032609,"pid":10172,"hostname":"Beast","req":{"id":197,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_guest_kai_1.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032612,"pid":10172,"hostname":"Beast","req":{"id":198,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_spike_2.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032702,"pid":10172,"hostname":"Beast","req":{"id":199,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_tosideline_1.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032774,"pid":10172,"hostname":"Beast","req":{"id":201,"method":"GET","url":"/unity-build/StreamingAssets/commentary/A_tosideline_2.mp3"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032775,"pid":10172,"hostname":"Beast","req":{"id":200,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_spike_3.mp3"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032822,"pid":10172,"hostname":"Beast","req":{"id":202,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_tosideline_1.mp3"},"res":{"statusCode":404},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032825,"pid":10172,"hostname":"Beast","req":{"id":203,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_blockattempt_1.mp3"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032846,"pid":10172,"hostname":"Beast","req":{"id":204,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_fromsideline_1.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032913,"pid":10172,"hostname":"Beast","req":{"id":206,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_guest_react_1.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032915,"pid":10172,"hostname":"Beast","req":{"id":205,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_blockattempt_2.mp3"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032953,"pid":10172,"hostname":"Beast","req":{"id":207,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_guest_react_2.mp3"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293032956,"pid":10172,"hostname":"Beast","req":{"id":208,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_blockattempt_3.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293033031,"pid":10172,"hostname":"Beast","req":{"id":209,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_block_1.mp3"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293033093,"pid":10172,"hostname":"Beast","req":{"id":210,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_block_2.mp3"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293033124,"pid":10172,"hostname":"Beast","req":{"id":211,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_block_3.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293033180,"pid":10172,"hostname":"Beast","req":{"id":212,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_point_1.mp3"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293033221,"pid":10172,"hostname":"Beast","req":{"id":213,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_point_2.mp3"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293033263,"pid":10172,"hostname":"Beast","req":{"id":214,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_point_3.mp3"},"res":{"statusCode":200},"responseTime":14,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293033284,"pid":10172,"hostname":"Beast","req":{"id":215,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_rally_1.mp3"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293033322,"pid":10172,"hostname":"Beast","req":{"id":216,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_rally_2.mp3"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293033356,"pid":10172,"hostname":"Beast","req":{"id":217,"method":"GET","url":"/unity-build/StreamingAssets/commentary/B_rally_3.mp3"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293044595,"pid":10172,"hostname":"Beast","req":{"id":218,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":12,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293049117,"pid":10172,"hostname":"Beast","req":{"id":219,"method":"GET","url":"/api/matches"},"res":{"statusCode":200},"responseTime":8,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293054277,"pid":10172,"hostname":"Beast","req":{"id":220,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":6,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293056421,"pid":10172,"hostname":"Beast","req":{"id":221,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293059390,"pid":10172,"hostname":"Beast","req":{"id":222,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":6,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293064522,"pid":10172,"hostname":"Beast","req":{"id":223,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293069665,"pid":10172,"hostname":"Beast","req":{"id":224,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":6,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293074768,"pid":10172,"hostname":"Beast","req":{"id":225,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293075691,"pid":10172,"hostname":"Beast","req":{"id":226,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293079895,"pid":10172,"hostname":"Beast","req":{"id":227,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293084989,"pid":10172,"hostname":"Beast","req":{"id":228,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293090115,"pid":10172,"hostname":"Beast","req":{"id":229,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293095214,"pid":10172,"hostname":"Beast","req":{"id":230,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293100328,"pid":10172,"hostname":"Beast","req":{"id":231,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293101926,"pid":10172,"hostname":"Beast","req":{"id":232,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293105455,"pid":10172,"hostname":"Beast","req":{"id":233,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293110556,"pid":10172,"hostname":"Beast","req":{"id":234,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293115649,"pid":10172,"hostname":"Beast","req":{"id":235,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293120767,"pid":10172,"hostname":"Beast","req":{"id":236,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293125852,"pid":10172,"hostname":"Beast","req":{"id":237,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293129156,"pid":10172,"hostname":"Beast","req":{"id":238,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293130922,"pid":10172,"hostname":"Beast","req":{"id":239,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293136016,"pid":10172,"hostname":"Beast","req":{"id":240,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293141045,"pid":10172,"hostname":"Beast","req":{"id":241,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293146135,"pid":10172,"hostname":"Beast","req":{"id":242,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":6,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293151163,"pid":10172,"hostname":"Beast","req":{"id":243,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293156207,"pid":10172,"hostname":"Beast","req":{"id":244,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293159918,"pid":10172,"hostname":"Beast","req":{"id":245,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293161337,"pid":10172,"hostname":"Beast","req":{"id":246,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293161649,"pid":10172,"hostname":"Beast","req":{"id":247,"method":"GET","url":"/audio/music/burn-under-the-sun.mp3"},"res":{"statusCode":206},"responseTime":61,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293166512,"pid":10172,"hostname":"Beast","req":{"id":248,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293169984,"pid":10172,"hostname":"Beast","req":{"id":249,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293171624,"pid":10172,"hostname":"Beast","req":{"id":250,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293176652,"pid":10172,"hostname":"Beast","req":{"id":251,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293180174,"pid":10172,"hostname":"Beast","req":{"id":252,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293181725,"pid":10172,"hostname":"Beast","req":{"id":253,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293186819,"pid":10172,"hostname":"Beast","req":{"id":254,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293191848,"pid":10172,"hostname":"Beast","req":{"id":255,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293196936,"pid":10172,"hostname":"Beast","req":{"id":256,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293198202,"pid":10172,"hostname":"Beast","req":{"id":257,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":6,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293202025,"pid":10172,"hostname":"Beast","req":{"id":258,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293207092,"pid":10172,"hostname":"Beast","req":{"id":259,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293212159,"pid":10172,"hostname":"Beast","req":{"id":260,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293213213,"pid":10172,"hostname":"Beast","req":{"id":261,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293217243,"pid":10172,"hostname":"Beast","req":{"id":262,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293222317,"pid":10172,"hostname":"Beast","req":{"id":263,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293227369,"pid":10172,"hostname":"Beast","req":{"id":264,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293227400,"pid":10172,"hostname":"Beast","req":{"id":265,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293232455,"pid":10172,"hostname":"Beast","req":{"id":266,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293237540,"pid":10172,"hostname":"Beast","req":{"id":267,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293239299,"pid":10172,"hostname":"Beast","req":{"id":268,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293242619,"pid":10172,"hostname":"Beast","req":{"id":269,"method":"GET","url":"/api/matches"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293247712,"pid":10172,"hostname":"Beast","req":{"id":270,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293252726,"pid":10172,"hostname":"Beast","req":{"id":271,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293257834,"pid":10172,"hostname":"Beast","req":{"id":272,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293262910,"pid":10172,"hostname":"Beast","req":{"id":273,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293263558,"pid":10172,"hostname":"Beast","req":{"id":274,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293267990,"pid":10172,"hostname":"Beast","req":{"id":275,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293270555,"pid":10172,"hostname":"Beast","req":{"id":276,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293273077,"pid":10172,"hostname":"Beast","req":{"id":277,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293278104,"pid":10172,"hostname":"Beast","req":{"id":278,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293280038,"pid":10172,"hostname":"Beast","req":{"id":279,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293283420,"pid":10172,"hostname":"Beast","req":{"id":280,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293288471,"pid":10172,"hostname":"Beast","req":{"id":281,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293293561,"pid":10172,"hostname":"Beast","req":{"id":282,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293296376,"pid":10172,"hostname":"Beast","req":{"id":283,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293298673,"pid":10172,"hostname":"Beast","req":{"id":284,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293303628,"pid":10172,"hostname":"Beast","req":{"id":285,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293303745,"pid":10172,"hostname":"Beast","req":{"id":286,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293308779,"pid":10172,"hostname":"Beast","req":{"id":287,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293311886,"pid":10172,"hostname":"Beast","req":{"id":288,"method":"GET","url":"/audio/music/under-the-lights.mp3"},"res":{"statusCode":206},"responseTime":36,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293313872,"pid":10172,"hostname":"Beast","req":{"id":289,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293318968,"pid":10172,"hostname":"Beast","req":{"id":290,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293324088,"pid":10172,"hostname":"Beast","req":{"id":291,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293324767,"pid":10172,"hostname":"Beast","req":{"id":292,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293329159,"pid":10172,"hostname":"Beast","req":{"id":293,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293334240,"pid":10172,"hostname":"Beast","req":{"id":294,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293339357,"pid":10172,"hostname":"Beast","req":{"id":295,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293342760,"pid":10172,"hostname":"Beast","req":{"id":296,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293344425,"pid":10172,"hostname":"Beast","req":{"id":297,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293349474,"pid":10172,"hostname":"Beast","req":{"id":298,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293354143,"pid":10172,"hostname":"Beast","req":{"id":299,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293354541,"pid":10172,"hostname":"Beast","req":{"id":300,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293359679,"pid":10172,"hostname":"Beast","req":{"id":301,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293364770,"pid":10172,"hostname":"Beast","req":{"id":302,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293367696,"pid":10172,"hostname":"Beast","req":{"id":303,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293369865,"pid":10172,"hostname":"Beast","req":{"id":304,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293374472,"pid":10172,"hostname":"Beast","req":{"id":305,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293374909,"pid":10172,"hostname":"Beast","req":{"id":306,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293380040,"pid":10172,"hostname":"Beast","req":{"id":307,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293382006,"pid":10172,"hostname":"Beast","req":{"id":308,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293385136,"pid":10172,"hostname":"Beast","req":{"id":309,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293390190,"pid":10172,"hostname":"Beast","req":{"id":310,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293395287,"pid":10172,"hostname":"Beast","req":{"id":311,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293400369,"pid":10172,"hostname":"Beast","req":{"id":312,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293400719,"pid":10172,"hostname":"Beast","req":{"id":313,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293405457,"pid":10172,"hostname":"Beast","req":{"id":314,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293410542,"pid":10172,"hostname":"Beast","req":{"id":315,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293415652,"pid":10172,"hostname":"Beast","req":{"id":316,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293420722,"pid":10172,"hostname":"Beast","req":{"id":317,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293424814,"pid":10172,"hostname":"Beast","req":{"id":318,"method":"POST","url":"/api/unity/match-progress"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293425821,"pid":10172,"hostname":"Beast","req":{"id":319,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293430919,"pid":10172,"hostname":"Beast","req":{"id":320,"method":"GET","url":"/api/matches"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293433162,"pid":10172,"hostname":"Beast","req":{"id":321,"method":"POST","url":"/api/unity/match-result"},"res":{"statusCode":200},"responseTime":33,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293436004,"pid":10172,"hostname":"Beast","req":{"id":322,"method":"GET","url":"/api/matches"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293447650,"pid":10172,"hostname":"Beast","req":{"id":323,"method":"GET","url":"/api/auth/user"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293447651,"pid":10172,"hostname":"Beast","req":{"id":324,"method":"GET","url":"/api/team"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293447652,"pid":10172,"hostname":"Beast","req":{"id":325,"method":"GET","url":"/api/seasons/current"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293447653,"pid":10172,"hostname":"Beast","req":{"id":326,"method":"GET","url":"/api/careers"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293447985,"pid":10172,"hostname":"Beast","req":{"id":327,"method":"GET","url":"/api/achievements"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293447988,"pid":10172,"hostname":"Beast","req":{"id":328,"method":"GET","url":"/api/calendar"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796293447989,"pid":10172,"hostname":"Beast","req":{"id":329,"method":"GET","url":"/api/calendar/round-names"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293447991,"pid":10172,"hostname":"Beast","req":{"id":330,"method":"GET","url":"/api/ceremonies/pending"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293447992,"pid":10172,"hostname":"Beast","req":{"id":331,"method":"GET","url":"/api/national-coach"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293447993,"pid":10172,"hostname":"Beast","req":{"id":332,"method":"GET","url":"/api/store"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+{"level":30,"time":1796293447997,"pid":10172,"hostname":"Beast","req":{"id":333,"method":"GET","url":"/api/attention-items"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796293447998,"pid":10172,"hostname":"Beast","req":{"id":334,"method":"GET","url":"/api/day1-draft"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293447999,"pid":10172,"hostname":"Beast","req":{"id":335,"method":"GET","url":"/api/preseason"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293448001,"pid":10172,"hostname":"Beast","req":{"id":336,"method":"GET","url":"/api/transfers"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293448008,"pid":10172,"hostname":"Beast","req":{"id":337,"method":"GET","url":"/api/dashboard"},"res":{"statusCode":200},"responseTime":7,"msg":"request completed"}
+{"level":30,"time":1796293448010,"pid":10172,"hostname":"Beast","req":{"id":338,"method":"GET","url":"/api/seasons/18/ladder"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796293448013,"pid":10172,"hostname":"Beast","req":{"id":339,"method":"GET","url":"/api/club-rating"},"res":{"statusCode":304},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293448015,"pid":10172,"hostname":"Beast","req":{"id":340,"method":"GET","url":"/api/facilities"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796293448018,"pid":10172,"hostname":"Beast","req":{"id":341,"method":"GET","url":"/api/news"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796293448021,"pid":10172,"hostname":"Beast","req":{"id":342,"method":"GET","url":"/api/events/upcoming"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+{"level":30,"time":1796293448025,"pid":10172,"hostname":"Beast","req":{"id":343,"method":"GET","url":"/api/board-confidence"},"res":{"statusCode":304},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293448026,"pid":10172,"hostname":"Beast","req":{"id":344,"method":"GET","url":"/images/hero-women-volleyball.webp"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293453243,"pid":10172,"hostname":"Beast","req":{"id":345,"method":"GET","url":"/api/team"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293453246,"pid":10172,"hostname":"Beast","req":{"id":346,"method":"GET","url":"/api/finances"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796293453265,"pid":10172,"hostname":"Beast","msg":"WAL checkpointed and database closed for shutdown"}
+
+[shutdown] server child exited, quitting

@@ -1,0 +1,19 @@
+A6P THE AIDS' PRESETS: THE AVERAGE PLAYER WITH A PAD AT FULL, SOME AND OFF (15d), WHOLE MATCHES, HEADLESS
+  as A6 (the same player, partner, opponents, pairs and seeds; 200 matches a cell), her seat now a person's to the engine with the preset's aids
+  Full: every aid. Some: positioning, player switching, pass aim. Off: player switching only (Manual as it was).
+
+  | Difficulty | Preset | Weak (45) v strong (80) | Slightly weaker (57) v (67) | Even (62) v even (62) | Strong (80) v weak (45) |
+  |---|---|---|---|---|---|
+  | Easy | Full | 14% (±5%; points 43%) | 85% (±5%; points 55%) | 99% (±1%; points 61%) | 100% (±0%; points 73%) |
+  | Easy | Some | 12% (±5%; points 43%) | 67% (±7%; points 53%) | 92% (±4%; points 58%) | 100% (±0%; points 70%) |
+  | Easy | Off | 8% (±4%; points 42%) | 58% (±7%; points 51%) | 84% (±5%; points 56%) | 100% (±0%; points 68%) |
+  | Medium | Full | 3% (±2%; points 40%) | 58% (±7%; points 51%) | 83% (±5%; points 55%) | 100% (±0%; points 67%) |
+  | Medium | Some | 4% (±3%; points 40%) | 47% (±7%; points 50%) | 79% (±6%; points 54%) | 99% (±1%; points 66%) |
+  | Medium | Off | 1% (±1%; points 38%) | 45% (±7%; points 49%) | 63% (±7%; points 52%) | 100% (±0%; points 64%) |
+  | Hard | Full | 1% (±1%; points 33%) | 12% (±5%; points 44%) | 27% (±6%; points 47%) | 95% (±3%; points 60%) |
+  | Hard | Some | 1% (±1%; points 35%) | 28% (±6%; points 47%) | 58% (±7%; points 52%) | 99% (±1%; points 66%) |
+  | Hard | Off | 1% (±1%; points 35%) | 18% (±5%; points 45%) | 48% (±7%; points 50%) | 99% (±1%; points 63%) |
+
+  (each cell: the person's pair's match win rate, its 95% margin, and the share of points it won)
+  CHECK every match finished: PASS  0 not finished
+RESULT: PASS (1 passed, 0 failed)

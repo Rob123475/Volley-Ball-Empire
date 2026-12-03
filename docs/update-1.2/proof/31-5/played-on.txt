@@ -1,0 +1,11 @@
+PASS  the 1.2 server opens the 1.1.3 save  
+INFO  profiles: Rob, Garry
+INFO  {"profile":"Rob","club":"Sydney Riptide","from":"2026-05-27","days":282,"matches":33,"rollovers":["2027-01-01 rolled"],"failures":[],"to":"2027-02-01","clubAfter":"Sydney Riptide","budget":230325}
+PASS  Rob (Sydney Riptide): played on from 2026-05-27 to 2027-02-01, 33 matches, with no request failing  
+INFO  {"profile":"Garry","club":"Sydney Riptide","from":"2026-01-07","days":443,"matches":54,"rollovers":["2027-01-01 rolled"],"failures":[],"to":"2027-02-01","clubAfter":"Sydney Riptide","budget":412928}
+PASS  Garry (Sydney Riptide): played on from 2026-01-07 to 2027-02-01, 54 matches, with no request failing  
+PASS  at least one career in the save  2
+PASS  nothing that was in the save lost: every row of the career's 16 own tables still there (by id)  {}
+PASS  the 20 matches played before keep their scores  
+INFO  other tables with rows gone (the game's own housekeeping): {"match_live_state":"1 of 1","career_player_state":"68 of 1032","youth_loans":"20 of 70"}
+RESULT: PASS (6 of 6)

@@ -145,8 +145,10 @@ try {
       const lines = text.split("\n").filter((l) => /\[Team\] (walk-on|drinks break|match won|after the)/.test(l));
       check(`${tag} (${what}): the court played the match through`, r.status === 0 && /SUMMARY/.test(text), `exit ${r.status}; ${text.split("\n").find((l) => /SUMMARY/.test(l))?.trim() ?? ""}`);
       const guest = tag === "roxy" ? "Roxy Calderwood" : tag === "kai" ? "Kai Brennock" : null;
-      if (tag === "career") check("  the booth: Kailey, a guest (Roxy or Kai, the match's pick) and Hukum; Nicole on the sand", /Kailey/.test(booth) && /Roxy Calderwood|Kai Brennock/.test(booth) && /Hukum/.test(booth) && /on the sand: Nicole Dupont/.test(booth), booth);
-      if (guest) check(`  the booth: Kailey, ${guest} and Hukum${tag === "roxy" ? "; Nicole on the sand" : "; nobody on the sand"}`, booth.includes(guest) && (tag === "roxy") === /on the sand/.test(booth), booth);
+      // 22d item 15 (Rob, demo 7): in a venue with stands of its own (every venue since 12b/14) Nicole is heard, not stood on the sand.
+      const sand = (on) => on ? /on the sand: Nicole Dupont/.test(booth) || !/on the sand/.test(booth) : !/on the sand/.test(booth);
+      if (tag === "career") check("  the booth: Kailey, a guest (Roxy or Kai, the match's pick) and Hukum; Nicole on the sand, or heard only where the venue has stands (22d)", /Kailey/.test(booth) && /Roxy Calderwood|Kai Brennock/.test(booth) && /Hukum/.test(booth) && sand(true), booth);
+      if (guest) check(`  the booth: Kailey, ${guest} and Hukum${tag === "roxy" ? "; Nicole on the sand, or heard only where the venue has stands (22d)" : "; nobody on the sand"}`, booth.includes(guest) && sand(tag === "roxy"), booth);
       if (tag === "residents") check("  the booth: Kailey, an empty seat, Hukum; nobody on the sand", /empty \(no guest\)/.test(booth) && !/on the sand/.test(booth), booth);
       const sideline = lines.filter((l) => /Nicole Dupont/.test(l)).length, guestLines = lines.filter((l) => /after the residents/.test(l)).length;
       if (tag === "career" || tag === "roxy") check("  Nicole decided at the walk-on, every drinks break and the match won; the guest after the residents' calls, never two in three points", sideline >= 3 && guestLines >= 2 && lines.some((l) => /walk-on: (Roxy|Kai)/.test(l)), `${sideline} sideline lines, ${guestLines} guest lines`);
