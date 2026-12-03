@@ -106,7 +106,8 @@ console.log("\n0. ONE NORMALISER");
   walk(path.join(REPO, "artifacts/api-server/src/lib"));
   walk(path.join(REPO, "artifacts/beach-volleyball/src/pages"));
   walk(path.join(REPO, "artifacts/beach-volleyball/src/components"));
-  const RAW = /\.role\s*(===|!==)\s*"[A-Za-z_ ]+"|\.includes\([a-z]+\.role\)|ROLE_[A-Z_]+\[(member|s|m)\.role\]|const normaliseRole\s*=/;
+  // 1.2 section 27: an online Exhibition's role is "host" or "guest", not a staff role.
+  const RAW = /\.role\s*(===|!==)\s*"(?!host"|guest")[A-Za-z_ ]+"|\.includes\([a-z]+\.role\)|ROLE_[A-Z_]+\[(member|s|m)\.role\]|const normaliseRole\s*=/;
   const offenders = files.filter((f) => RAW.test(stripComments(fs.readFileSync(f, "utf8"))))
     .map((f) => path.relative(REPO, f));
   check("no route or page compares a staff role as stored, or keeps its own normaliser", offenders.length === 0,

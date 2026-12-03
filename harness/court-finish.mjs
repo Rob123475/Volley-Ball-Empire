@@ -55,7 +55,8 @@ check("court.tsx: leaving POSTs /matches/:id/leave, then goes to the dashboard",
   // 1.1.3 rebuild (C1): a Nations Cup match (nationsMatchId, no matchId) goes back to the dashboard too, as Rob's rule says.
   // 1.2 D6: "the dashboard" is leaveTo, which is "/" for every career match and the pick screen for an exhibition.
   /fetch\(`\/api\/matches\/\$\{matchId\}\/leave`, \{ method: "POST"/.test(court) && /navigate\(leaveTo\)/.test(court) && !/olympic-schedule/.test(court)
-  && /const leaveTo = exhibitionId \? "\/exhibition" : "\/";/.test(court));
+  // 1.2 section 27: the online and competition Exhibitions go back to their own pages first.
+  && /const leaveTo = (\w+ \? "\/exhibition\/[a-z]+" : )*exhibitionId \? "\/exhibition" : "\/";/.test(court));
 check("court.tsx: on \"unity-match-finished\" it goes straight to the dashboard, every screen refreshed (a Nations Cup match too)",
   /e\.data === "unity-match-finished"\)\s*\{\s*queryClient\.invalidateQueries\(\);\s*navigate\(leaveTo\);/.test(court));
 

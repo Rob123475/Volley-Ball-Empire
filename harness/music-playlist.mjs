@@ -112,7 +112,8 @@ for (const [label, dir] of [
 // ── 3. One player, above the routes ─────────────────────────────────────────
 
 check("the provider is mounted inside WouterRouter and wraps the whole Router",
-  /<MusicProvider>\s*<Router \/>\s*<\/MusicProvider>/.test(app));
+  // 1.2 section 27: the online join listener (off in 1.2) sits beside <Router /> inside the provider.
+  /<WouterRouter[^>]*>[\s\S]*<MusicProvider>\s*<Router \/>\s*(\{ONLINE_ON && <OnlineJoinListener \/>\}\s*)?<\/MusicProvider>\s*<\/WouterRouter>/.test(app));
 
 check("nothing renders the provider inside Shell or a page",
   !/MusicProvider/.test(shell) && !/MusicProvider/.test(picker));

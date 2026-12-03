@@ -106,6 +106,9 @@ try {
       else if (/\.(tsx?|jsx?)$/.test(e.name)) {
         fs.readFileSync(f, "utf8").split("\n").forEach((l, i) => {
           if (/^\s*(\/\/|\*)/.test(l)) return;
+          // 1.2 section 27 (off in 1.2): a person, and a made-up competition team's starting name the player types over.
+          if (/"Your friend"/.test(l) && /exhibition-online\.tsx$/.test(f)) return;
+          if (/name: "My Team"/.test(l) && /exhibition-competition\.tsx$/.test(f)) return;
           if (PLACEHOLDER.test(l)) hits.push(`${path.relative(REPO, f)}:${i + 1} ${l.trim().slice(0, 60)}`);
         });
       }

@@ -269,7 +269,9 @@ try {
     red.length === 2 && red.every((i) => i.priority === "red" && /11 days/.test(i.description) && /renew/i.test(i.description)),
     JSON.stringify(red.map((i) => [i.priority, i.description])));
   check(`on the machine's clock (${realToday}) the same contracts are ${realDaysToEnd} days away, so these warnings come from the game clock`,
-    realDaysToEnd > 30 || realDaysToEnd < 0, `${realDaysToEnd} days on the real clock`);
+    // 4 Dec 2026: the real clock is now in December too, so "far away" no longer holds; what proves the game clock
+    // is that the real clock would not have given 21 or 11 days.
+    realDaysToEnd !== 21 && realDaysToEnd !== 11, `${realDaysToEnd} days on the real clock, not the 21 and 11 the warnings said`);
 
   console.log("\n4. SIGNING IS DATED ON THE GAME CLOCK");
   const squad = (await A("GET", "/contracts")).data ?? [];

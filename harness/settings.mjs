@@ -87,9 +87,12 @@ check("(source) a change is written and applied at once (fullscreen, size, zoom)
 // main.js passes as arguments (edition.js); nothing callable was added.
 check("(source) the preload exposes only get and set (and Exit game's quit, the name and version), and the window loads it with context isolation on",
   /exposeInMainWorld\("vbeWindow", \{\s*get:[^\n]*\n\s*set:[^\n]*\n\}\);/.test(PRELOAD)
-    && (PRELOAD.match(/exposeInMainWorld\(/g) ?? []).length === 2
+    // 1.2 section 31b: a third, vbeOnline, only behind --vbe-online=1, which main passes only when online is on.
+    && (PRELOAD.match(/exposeInMainWorld\(/g) ?? []).length === 3
+    && /if \(argValue\("vbe-online"\) === "1"\) contextBridge\.exposeInMainWorld\("vbeOnline"/.test(PRELOAD)
+    && /\.\.\.\(ONLINE_ON \? \["--vbe-online=1"\] : \[\]\)/.test(MAIN)
     && /exposeInMainWorld\("vbeApp", \{\s*quit: \(\) => ipcRenderer\.invoke\("app:quit"\),\s*name: argValue\("vbe-name"\),\s*version: argValue\("vbe-version"\),\s*\}\);/.test(PRELOAD)
-    && /additionalArguments: \[`--vbe-version=\$\{edition\.version\}`, `--vbe-name=\$\{APP_NAME\}`\]/.test(MAIN)
+    && /additionalArguments: \[`--vbe-version=\$\{edition\.version\}`, `--vbe-name=\$\{APP_NAME\}`(, \.\.\.\(ONLINE_ON \? \["--vbe-online=1"\] : \[\]\))?\]/.test(MAIN)
     && /preload: path\.join\(__dirname, "preload\.js"\)/.test(MAIN) && /contextIsolation: true/.test(MAIN));
 
 // ── 3. Controls ──────────────────────────────────────────────────────────────
@@ -175,7 +178,7 @@ const overlay = courtPage.slice(courtPage.indexOf("{settingsOpen && ("), courtPa
 check("(source) a Settings gear in the bar above the court, beside Leave match",
   /data-testid="button-court-settings"/.test(courtPage) && courtPage.indexOf('data-testid="button-court-settings"') < courtPage.indexOf('data-testid="button-leave-match"'));
 check("(source) it opens Sound (master, music, crowd, commentary) and Controls (Auto / Manual and the controls table) over the court",
-  /data-testid="court-settings-overlay"/.test(overlay) && /<SoundSettings onCourt \/>/.test(overlay) && /<ControlsSettings mode=\{mode\} onChoose=\{chooseMode\} \/>/.test(overlay));
+  /data-testid="court-settings-overlay"/.test(overlay) && /<SoundSettings onCourt \/>/.test(overlay) && /<ControlsSettings mode=\{mode\} onChoose=\{chooseMode\}( onAssists=\{sendAssists\})? \/>/.test(overlay));
 check("(source) nothing in it leaves the court (no navigation, no leave) but Exit game, which asks first (section 10)", overlay.length > 0 && !/navigate\(|leaveMatch/.test(overlay));
 check("(source) Auto / Manual chosen there goes to the court at once, and is remembered",
   // 1.1.3 (A4b): Manual is refused first for a Nations Cup match of a nation he doesn't coach.
