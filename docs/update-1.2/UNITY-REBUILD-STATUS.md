@@ -3,9 +3,14 @@
 Brief: `docs/update-1.2/UNITY-REBUILD-BRIEF.md`. Plan: `docs/update-1.2/PLAYABLE-MATCH-PLAN.md`.
 
 ## Questions for Rob
-None open. Rob answered the five of 2 Dec on 3 Dec, 8:29 am (PART-D section 29: "yes allk good"); what was done with each is under "Section 29" at the end of this file.
+Three, from sections 30 to 32 (3 Dec). Work goes on meanwhile.
+1. **The round robin competition (28c): in 1.2, or with online in 1.3?** Section 31d reads it as 1.3. It is built and proved, and switched off in 1.2 for now; turning it on is one switch.
+2. **For Steam's AI disclosure:** were your other models from section 11 (the commentary stand, the green tent, the umpire's chair, the thatched stall, the towels, the mascots) also made in Tripo from AI pictures, like the food van and the VIP tent? If so they go on the list too.
+3. **The Pendant:** its model is a necklace of silver beads with no pendant on it (the new picture shows it plainly; it looks much like the Anklet). Keep the name, or call it a bead necklace?
 
-**Which demo to play: demo 8** (`1.2.0-demo8`, installed 3 Dec, 1:47 am). It has the Store, the Inventory pill and an Exhibition's pay.
+Rob's five of 2 Dec were answered on 3 Dec, 8:29 am (section 29); what was done with each is under "Section 29" further down.
+
+**Which demo to play: demo 9** (`1.2.0-demo9`, installed 3 Dec, 12:37 pm). Over demo 8 it has the Store's nine new item pictures (30a) and two players on one PC in an Exhibition (28b). Online and the round robin are not in it (31b, 31d).
 
 ## Decisions made without Rob
 1. **Where the branches start.** The game repo's `update-1.2` starts from `update-1` at `da9bea65`. That is the same commit as `release-1.1.3`, the 1.1.3 squad-policy report. The Unity repo's `update-1.2` starts from `release-1.1.3` at `dd0a4875`. The 1.1.3 court was exported from that commit, and `feat-manual-controls` is already inside it.
@@ -3024,3 +3029,15 @@ Rob confirmed on 3 Dec: the two villas (Semi Modern House 2 and 1, HT-3d-World),
 
 ### 32c: the commentary lines
 Only the original 48 clips are in the game (`StreamingAssets/commentary`). The 99 new lines (57 in `COMMENTARY-TEAM-LINES.md`, 42 in `COMMENTARY-NEW-LINES.md`) are not recorded yet; the `voices\recorded\` folder does not exist yet. Where a line's clip is missing the court skips it in silence (the words still drive who speaks when; nothing is heard). When the checker says a batch is there: every name checked against the sheets, each clip levelled to the 48's loudness, copied into the commentary folder, and a list of which lines are in and which are missing. No voice is made here.
+
+### Demo 9 (3 Dec): built, proved on its package, installed, the USB copy swapped
+- **Built** from Unity `ea81af30` and the game at `2e494289`: `C:uildbe-1.2-demo-2026-12-03b` (`1.2.0-demo9`). The Store's testing switch was checked off before packing.
+- **The Store on the package** (`store-27.mjs`, 8 of 8, `proof/demo9/store`): no testing banner; the Store and Inventory pills; $2,000 with the Sunglasses and the Bangle his from the start; the Sun hat bought for $900; the Inventory 3 of 29; the set-up screen offers only what he owns; the testing switch is not in a production server (404). The pictures are the new ones (`27-store.png`, `27-inventory.png`).
+- **An Exhibition played to its end and paid** (`exhibition-pay-27.mjs`, 5 of 5, `proof/demo9/pay`): hard, a win, $400 in, $2,000 to $2,400, and the line says so.
+- **Installed** (`proof/demo9/install`, 25 of 26): Rob's demo save set aside first (342 files, 1,439 MB, every SHA-1 matched), demo 8 uninstalled, demo 9 installed, first run, then a copy of the live 1.1.3 save played on: Watch Match, the match to its end, the result back in the game, Recent Results, the ledger. The real save folder, the old folders, the Steam install, the live save's SHA-1 and the real game's Uninstall entries all unchanged. Rob's demo save put back, 342 files byte for byte. The one fail is the set-up check that the demo has no folder before the install: demo 8's uninstaller leaves the program folder, as before; nothing to do with the game. Frame rate on the installed demo, 60 s in the TV look at 1280x720: 53 fps, p95 35 ms, worst 263 ms.
+- **The USB copy:** the 3 Dec 1:49 am copy deleted (only that one), then `D:olleyball-unity-backup-2026-12-03-1237` from Unity `ea81af30`: 22,979 files, 27.23 GB, none missing, none extra, none a different size; `git fsck` and `git lfs fsck` clean. Done at 4:34 pm.
+
+### Done / in hand / left (3 Dec, 4:40 pm)
+- **Done:** 31c steps 1 to 3 (section 30's pictures, two players on one PC both ways, demo 9 installed and the USB copy swapped); 31b and 31d (online and the round robin switched off, kept); section 32 noted.
+- **In hand:** step 4, the court in the career, proved on the main game's package (not the demo) with a copy of the live save.
+- **Left:** step 5 overnight (the full harness, at most 3 runs; a real 1.1.3 save opened by 1.2 and played on; the win-rate table for Rob), step 6 (the Steam package and its checks), steps 7 and 8 (Rob's yes). The three questions at the top.
