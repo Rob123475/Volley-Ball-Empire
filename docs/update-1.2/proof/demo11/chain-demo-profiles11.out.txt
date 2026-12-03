@@ -1,0 +1,18 @@
+PASS  (set-up) a copy of Rob's demo folder in the demo's folder (his own stays in the guard's backup)  
+PASS  1: the installed demo's title screen: START NEW CAREER and EXHIBITION GAME (ret has no career)  
+PASS  1: EXHIBITION GAME opens the set-up page  
+PASS  1: Play, Store, Load / Save; ret's first profile: $2,000, 2 of 29  Play,Store,Load / Save; ret · $2,000 · 2 of 29
+PASS  2: the Store opens with no career (38)  /exhibition/store
+PASS  2: the Bead necklace, by that name (36b)  Bead necklace$500NecklaceBuy for $500
+PASS  2: the Sun hat bought, $1,100 left, and it says Saved  $1,100
+PASS  2: the Inventory: 3 of 29  3 of 29 collected. Everything here is yours to wear in an Exhibition game, in any colour.
+FAIL  2: back on the set-up page: ret · $1,100 · 3 of 29  ret · $1,100 · 3 of 29
+PASS  2: quit  
+PASS  3: the installed demo's title screen: START NEW CAREER and EXHIBITION GAME (ret has no career)  
+PASS  3: started again, EXHIBITION GAME  
+PASS  3: after closing and opening the demo: $1,100, 3 of 29, the hat on offer  ret · $1,100 · 3 of 29
+PASS  4: Load / Save: eight places, inside the window at 1280x720  8 places
+PASS  4: a second profile in use: its own $2,000 and 2 of 29  Second · $2,000 · 2 of 29
+PASS  4: ret loaded again: $1,100, 3 of 29  ret · $1,100 · 3 of 29
+PASS  4: quit  
+{"ok":false,"checks":["PASS (set-up) a copy of Rob's demo folder in the demo's folder (his own stays in the guard's backup)","PASS 1: the installed demo's title screen: START NEW CAREER and EXHIBITION GAME (ret has no career)","PASS 1: EXHIBITION GAME opens the set-up page","PASS 1: Play, Store, Load / Save; ret's first profile: $2,000, 2 of 29","PASS 2: the Store opens with no career (38)","PASS 2: the Bead necklace, by that name (36b)","PASS 2: the Sun hat bought, $1,100 left, and it says Saved","PASS 2: the Inventory: 3 of 29","FAIL 2: back on the set-up page: ret · $1,100 · 3 of 29","PASS 2: quit","PASS 3: the installed demo's title screen: START NEW CAREER and EXHIBITION GAME (ret has no career)","PASS 3: started again, EXHIBITION GAME","PASS 3: after closing and opening the demo: $1,100, 3 of 29, the hat on offer","PASS 4: Load / Save: eight places, inside the window at 1280x720","PASS 4: a second profile in use: its own $2,000 and 2 of 29","PASS 4: ret loaded again: $1,100, 3 of 29","PASS 4: quit"]}

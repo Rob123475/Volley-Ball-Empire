@@ -1,0 +1,10 @@
+[migrate] could not drop players.outfit_id: Failed to run the query 'ALTER TABLE players DROP COLUMN outfit_id'
+[migrate] could not drop staff.team_id: Failed to run the query 'ALTER TABLE staff DROP COLUMN team_id'
+PASS  an Exhibition set up with person 1 on the home side  200 {"id":"dc464938-cc78-4383-9d77-f93584101fce"}
+PASS  the match starts  
+PASS  the court reports the result when the match ends  [MatchReporter] exhibition paid: Won: $400 into your Store money ($2,400 now).
+
+PASS  the wallet up by the settings file's figure (hard, a win: $400)  $2000 -> $2400
+PASS  and the line says so  [MatchReporter] exhibition paid: Won: $400 into your Store money ($2,400 now).
+PASS  39b: the profile in use saved itself after the match  {"name":"Page Proof","balance":2400,"savedWhat":"a match"}
+{"ok":true,"checks":["PASS an Exhibition set up with person 1 on the home side","PASS the match starts","PASS the court reports the result when the match ends","PASS the wallet up by the settings file's figure (hard, a win: $400)","PASS and the line says so","PASS 39b: the profile in use saved itself after the match"]}

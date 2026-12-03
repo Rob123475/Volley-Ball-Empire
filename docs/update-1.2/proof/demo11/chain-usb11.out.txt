@@ -1,0 +1,28 @@
+start 03:21; new folder D:\volleyball-unity-backup-2026-12-04-0321
+Unity HEAD db7c3dd355b5fe28551e2c413628cc383cacb8b2
+deleted D:\volleyball-unity-backup-2026-12-03-1237 at 04:06; drive free: 37.8 GB
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :      5661      5657         4         0         0         0
+   Files :     23015     23015         0         0         0         0
+   Bytes :  25.361 g  25.361 g         0         0         0         0
+   Times :   1:50:57   1:42:58                       0:00:00   0:07:58
+
+
+   Speed :           4,407,285 Bytes/sec.
+   Speed :             252.187 MegaBytes/min.
+   Ended : Friday, 4 December 2026 5:57:48 AM
+
+copied at 05:57
+copy HEAD db7c3dd355b5fe28551e2c413628cc383cacb8b2
+git fsck exit 0
+dangling blob 12814784167dc9b3bd6d07c41e8f9131293c1231
+dangling blob 759f6ce321bee29294172eebcb0178eae013a733
+dangling blob 94c24a1587b72053c37df69e0807360ef6d80d47
+git lfs fsck exit 0
+Git LFS fsck OK
+source 23015 files, 27.23 GB; copy 23015 files, 27.23 GB
+missing on the copy 0, extra on the copy 0, different size 0
+USB10-DONE 07:20

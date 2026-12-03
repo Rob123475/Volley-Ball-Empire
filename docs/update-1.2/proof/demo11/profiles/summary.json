@@ -1,0 +1,168 @@
+{
+  "checks": [
+    {
+      "label": "the title screen (a profile with no career): START NEW CAREER and EXHIBITION GAME",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "EXHIBITION GAME opens the set-up page",
+      "pass": true,
+      "detail": "/exhibition"
+    },
+    {
+      "label": "40: Play, Store, Load / Save, in that order, on one line",
+      "pass": true,
+      "detail": "[[\"Play\",152],[\"Store\",152],[\"Load / Save\",152]]"
+    },
+    {
+      "label": "40: the same height and shape, each with a picture and a word",
+      "pass": true,
+      "detail": "[[48,\"3.35544e+07px\"],[48,\"3.35544e+07px\"],[48,\"3.35544e+07px\"]]"
+    },
+    {
+      "label": "40: three colours (blue, warm orange, teal)",
+      "pass": true,
+      "detail": "oklch(0.588 0.158 241.966) rgb(247, 171, 95) oklch(0.6 0.118 184.704)"
+    },
+    {
+      "label": "39b: the profile in use beside the pills (name · money · items)",
+      "pass": true,
+      "detail": "Rob · $2,000 · 2 of 29"
+    },
+    {
+      "label": "38: the Store pill opens the Store (not the title screen)",
+      "pass": true,
+      "detail": "/exhibition/store"
+    },
+    {
+      "label": "the Store: Rob's $2,000",
+      "pass": true,
+      "detail": "$2,000"
+    },
+    {
+      "label": "38b: bought with no career: the Sun hat, $900 off; and it says Saved (39b)",
+      "pass": true,
+      "detail": "$1,100; Sun hat bought. SavedIn your inventory and saved in this profile. Wear it on the Exhibition set-up screen, in any colour."
+    },
+    {
+      "label": "38b: the Inventory from the Store: 3 of 29, the hat there",
+      "pass": true,
+      "detail": "/exhibition/inventory; 3 of 29 collected. Everything here is yours to wear in an Exhibition game, in any colour."
+    },
+    {
+      "label": "38: back on the set-up page with its choices still set",
+      "pass": true,
+      "detail": "[\"europe\",\"Rob's Sharks\"]"
+    },
+    {
+      "label": "38b: the hat on offer on the set-up page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "39b: the profile line says so",
+      "pass": true,
+      "detail": "Rob · $1,100 · 3 of 29"
+    },
+    {
+      "label": "39: opened again from the title screen: the money, the hat and the last set-up are there",
+      "pass": true,
+      "detail": "[\"Rob · $1,100 · 3 of 29\",\"europe\",\"Rob's Sharks\"]"
+    },
+    {
+      "label": "41: all eight places shown, one in use, seven free",
+      "pass": true,
+      "detail": "[\"1. Rob · $1,100 · 3 of 29In usesaved Dec\",\"2. FreeNew profile\",\"3. FreeNew profile\",\"4. FreeNew profile\",\"5. FreeNew profile\",\"6. FreeNew profile\",\"7. FreeNew profile\",\"8. FreeNew profile\"]"
+    },
+    {
+      "label": "41: no scrolling at 2560x1440: the panel and all eight places inside the window",
+      "pass": true,
+      "detail": "{\"top\":475,\"bottom\":965,\"vh\":1440,\"scroll\":false,\"last\":940}"
+    },
+    {
+      "label": "41: no scrolling at 1280x720: the panel and all eight places inside the window",
+      "pass": true,
+      "detail": "{\"top\":115,\"bottom\":605,\"vh\":720,\"scroll\":false,\"last\":580}"
+    },
+    {
+      "label": "39b: a new profile, in use: its own money and items",
+      "pass": true,
+      "detail": "Garry · $2,000 · 2 of 29"
+    },
+    {
+      "label": "and the hat is not Garry's on the set-up page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "Garry's Store: $2,000, his name, the hat for sale",
+      "pass": true,
+      "detail": "[\"$2,000\",\"Garry\",true]"
+    },
+    {
+      "label": "39: switched back to Rob: his money, his hat, his set-up",
+      "pass": true,
+      "detail": "[\"Rob · $1,100 · 3 of 29\",\"europe\",\"Rob's Sharks\"]"
+    },
+    {
+      "label": "rename: place 2 is Garry B",
+      "pass": true,
+      "detail": "2. Garry B · $2,000 · 2 of 29"
+    },
+    {
+      "label": "delete asks first (nothing deleted yet)",
+      "pass": true,
+      "detail": "Delete Garry B, its money and its items?DeleteKeep it; 2 profiles"
+    },
+    {
+      "label": "deleted: place 2 free again, Rob still in use with his money",
+      "pass": true,
+      "detail": "[[\"Rob\",1100]]"
+    },
+    {
+      "label": "the last profile has no Delete",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "41: eight at most (the settings file's maxProfiles): a ninth is refused",
+      "pass": true,
+      "detail": "409 All 8 places are taken: delete one first."
+    }
+  ],
+  "shots": [
+    {
+      "name": "38-1-title.png",
+      "why": "the title screen, no career loaded"
+    },
+    {
+      "name": "40-set-up-pills.png",
+      "why": "the set-up page: Play, Store, Load / Save and the profile line"
+    },
+    {
+      "name": "38-2-store-bought.png",
+      "why": "the Store from the Exhibition, no career: the Sun hat bought"
+    },
+    {
+      "name": "38-3-inventory.png",
+      "why": "the Inventory, from the Store"
+    },
+    {
+      "name": "41-load-save-2560x1440.png",
+      "why": "the Load / Save panel at 2560x1440"
+    },
+    {
+      "name": "41-load-save-1280x720.png",
+      "why": "the Load / Save panel at 1280x720"
+    },
+    {
+      "name": "39-second-profile.png",
+      "why": "the second profile in use"
+    },
+    {
+      "name": "39-delete-asks.png",
+      "why": "delete asks first"
+    }
+  ]
+}

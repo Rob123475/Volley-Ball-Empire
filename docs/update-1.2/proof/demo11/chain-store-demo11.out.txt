@@ -1,0 +1,11 @@
+[migrate] could not drop players.outfit_id: Failed to run the query 'ALTER TABLE players DROP COLUMN outfit_id'
+[migrate] could not drop staff.team_id: Failed to run the query 'ALTER TABLE staff DROP COLUMN team_id'
+PASS  the title screen has no testing banner (the switch is off as shipped)  
+PASS  the side menu has the Store and Inventory pills  ["/store","/inventory"]
+PASS  the Store: $2,000 to spend, the Sunglasses and the Bangle his from the start  $2,000; ["sunglasses","bangle"]
+PASS  the Sun hat bought: $900 off  $1,100
+PASS  the Inventory: 3 of 29, the hat, the sunglasses and the bangle  3 of 29 collected. Everything here is yours to wear in an Exhibition game, in any colour.
+PASS  the set-up screen offers only what he owns  ["hat:sun-hat","sunglasses:sunglasses","bracelet:bangle"]
+PASS  and says what a game pays and what is in the Store  On Medium, a win pays $250 and a loss $30 into Page Proof's Store money (person 1's team).6 more accessories and 20 swimwear prints are in the Store.
+PASS  (the testing switch is the harness's: not in a production server)  404
+{"ok":true,"checks":["PASS the title screen has no testing banner (the switch is off as shipped)","PASS the side menu has the Store and Inventory pills","PASS the Store: $2,000 to spend, the Sunglasses and the Bangle his from the start","PASS the Sun hat bought: $900 off","PASS the Inventory: 3 of 29, the hat, the sunglasses and the bangle","PASS the set-up screen offers only what he owns","PASS and says what a game pays and what is in the Store","PASS (the testing switch is the harness's: not in a production server)"]}

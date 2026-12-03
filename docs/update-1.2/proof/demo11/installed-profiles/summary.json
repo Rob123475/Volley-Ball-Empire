@@ -1,0 +1,124 @@
+{
+  "ok": false,
+  "checks": [
+    {
+      "label": "(set-up) a copy of Rob's demo folder in the demo's folder (his own stays in the guard's backup)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1: the installed demo's title screen: START NEW CAREER and EXHIBITION GAME (ret has no career)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1: EXHIBITION GAME opens the set-up page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "1: Play, Store, Load / Save; ret's first profile: $2,000, 2 of 29",
+      "pass": true,
+      "detail": "Play,Store,Load / Save; ret · $2,000 · 2 of 29"
+    },
+    {
+      "label": "2: the Store opens with no career (38)",
+      "pass": true,
+      "detail": "/exhibition/store"
+    },
+    {
+      "label": "2: the Bead necklace, by that name (36b)",
+      "pass": true,
+      "detail": "Bead necklace$500NecklaceBuy for $500"
+    },
+    {
+      "label": "2: the Sun hat bought, $1,100 left, and it says Saved",
+      "pass": true,
+      "detail": "$1,100"
+    },
+    {
+      "label": "2: the Inventory: 3 of 29",
+      "pass": true,
+      "detail": "3 of 29 collected. Everything here is yours to wear in an Exhibition game, in any colour."
+    },
+    {
+      "label": "2: back on the set-up page: ret · $1,100 · 3 of 29",
+      "pass": false,
+      "detail": "ret · $1,100 · 3 of 29"
+    },
+    {
+      "label": "2: quit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "3: the installed demo's title screen: START NEW CAREER and EXHIBITION GAME (ret has no career)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "3: started again, EXHIBITION GAME",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "3: after closing and opening the demo: $1,100, 3 of 29, the hat on offer",
+      "pass": true,
+      "detail": "ret · $1,100 · 3 of 29"
+    },
+    {
+      "label": "4: Load / Save: eight places, inside the window at 1280x720",
+      "pass": true,
+      "detail": "8 places"
+    },
+    {
+      "label": "4: a second profile in use: its own $2,000 and 2 of 29",
+      "pass": true,
+      "detail": "Second · $2,000 · 2 of 29"
+    },
+    {
+      "label": "4: ret loaded again: $1,100, 3 of 29",
+      "pass": true,
+      "detail": "ret · $1,100 · 3 of 29"
+    },
+    {
+      "label": "4: quit",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "shots": [
+    {
+      "f": "01-1-title.png",
+      "why": "the installed demo's title screen"
+    },
+    {
+      "f": "02-1-set-up.png",
+      "why": "the set-up page on the installed demo"
+    },
+    {
+      "f": "03-2-store-bought.png",
+      "why": "the Store from the Exhibition on the installed demo: the hat bought"
+    },
+    {
+      "f": "04-2-inventory.png",
+      "why": "the Inventory"
+    },
+    {
+      "f": "05-3-title.png",
+      "why": "the installed demo's title screen"
+    },
+    {
+      "f": "06-3-reopened.png",
+      "why": "the demo opened again: the hat and the money kept"
+    },
+    {
+      "f": "07-4-load-save.png",
+      "why": "the Load / Save panel on the installed demo"
+    },
+    {
+      "f": "08-4-second-profile.png",
+      "why": "a second profile"
+    }
+  ]
+}

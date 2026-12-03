@@ -48,7 +48,7 @@ function ItemCard({ item, mine, free, currency, balance, testing }: { item: Stor
   const { toast } = useToast();
   const buy = useMutation({
     mutationFn: () => post("/api/store/buy", { itemId: item.id, colour: item.colour }),
-    onSuccess: () => { qc.invalidateQueries({ queryKey: ["store"] }); qc.invalidateQueries({ queryKey: ["exhibition-options"] }); qc.invalidateQueries({ queryKey: ["exhibition-profiles"] }); toast({ title: `${item.name} bought. Saved`, description: "In your inventory and saved in this profile. Wear it on the Exhibition set-up screen, in any colour." }); },
+    onSuccess: () => { qc.invalidateQueries({ queryKey: ["store"] }); qc.invalidateQueries({ queryKey: ["exhibition-options"], refetchType: "all" }); qc.invalidateQueries({ queryKey: ["exhibition-profiles"], refetchType: "all" }); toast({ title: `${item.name} bought. Saved`, description: "In your inventory and saved in this profile. Wear it on the Exhibition set-up screen, in any colour." }); },
     onError: (e: Error) => toast({ title: "Not bought", description: e.message, variant: "destructive" }),
   });
   const short = balance < item.price;

@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "label": "an Exhibition set up with person 1 on the home side",
+      "pass": true,
+      "detail": "200 {\"id\":\"dc464938-cc78-4383-9d77-f93584101fce\"}"
+    },
+    {
+      "label": "the match starts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "label": "the court reports the result when the match ends",
+      "pass": true,
+      "detail": "[MatchReporter] exhibition paid: Won: $400 into your Store money ($2,400 now).\n"
+    },
+    {
+      "label": "the wallet up by the settings file's figure (hard, a win: $400)",
+      "pass": true,
+      "detail": "$2000 -> $2400"
+    },
+    {
+      "label": "and the line says so",
+      "pass": true,
+      "detail": "[MatchReporter] exhibition paid: Won: $400 into your Store money ($2,400 now)."
+    },
+    {
+      "label": "39b: the profile in use saved itself after the match",
+      "pass": true,
+      "detail": "{\"name\":\"Page Proof\",\"balance\":2400,\"savedWhat\":\"a match\"}"
+    }
+  ],
+  "shots": [
+    {
+      "name": "27-result-box-paid.png",
+      "why": "the result box, with what the game paid"
+    }
+  ]
+}

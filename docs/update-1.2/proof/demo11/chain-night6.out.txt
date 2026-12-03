@@ -1,0 +1,78 @@
+night6 start 22:29; Unity b63b98dd; game 3f3abf72
+EXPORT copied ok=1 22:35
+compressed 0 22:41
+team proof exit 1 00:21
+19
+  FAIL  career (the reporter on, a guest at random): the court played the match through  exit null; SUMMARY: 24 decisions; 0 lines played (their clips were there); the guest Kai Brennock; the sideline
+  FAIL    every line decided has its clip and is heard (section 35); the residents alone: no team line  24 decisions, 0 lines played
+  FAIL  roxy (Roxy and the reporter): the court played the match through  exit null; SUMMARY: 16 decisions; 0 lines played (their clips were there); the guest Roxy Calderwood; the sideline reporter on
+  FAIL    every line decided has its clip and is heard (section 35); the residents alone: no team line  16 decisions, 0 lines played
+  FAIL  kai (Kai, no reporter): the court played the match through  exit null; SUMMARY: 18 decisions; 0 lines played (their clips were there); the guest Kai Brennock; the sideline reporter off
+  FAIL    every line decided has its clip and is heard (section 35); the residents alone: no team line  18 decisions, 0 lines played
+PRECHECKS exit 0 00:21
+HARNESS RUN 3: NOT PASSED 02:48
+  PASS  RollStrong2  S1 R1 #1 met +5 hon +15 -> 80, 0 strike(s), safe | S2 R1 #2 met +5 hon +8 -> 93, 0 strike(s), safe | S3 R1 #10 failed -25 -> 68, 1 strike(s), final_warning | S4 R1 #4 met +5 hon +4 -> 77, 0 strike(s), safe
+  PASS  L-02e: two failed seasons in a row are a final warning, not a sacking — results never end a career  S1 R1 #4 met +5 -> 65, 0 strike(s), safe | S2 R1 #4 met +5 -> 70, 0 strike(s), safe | S3 R1 #4 met +5 -> 75, 0 strike(s), safe | S4 R1 #4 met +5 -> 80, 0 strike(s), safe | S5 R1 #9 failed -25 -> 55, 1 strike(s), final_warning | S6 R1 #10 failed -25 -> 30, 2 strike(s), final_warning
+  PASS  R-48 run 1 RollStrong  S1 R1 #1 met +5 hon +8 -> 73, 0 strike(s), safe | S2 R1 #11 failed -25 -> 48, 1 strike(s), final_warning | S3 R1 #6 below -> 48, 1 strike(s), final_warning | S4 R1 #19 failed -25 -> 23, 2 strike(s), final_warning
+  PASS  R-48 run 2 RollWeak2  S1 R19 #19 met +5 -> 65, 0 strike(s), safe | S2 R19 #19 met +5 -> 70, 0 strike(s), safe | S3 R19 #19 failed -25 -> 45, 1 strike(s), final_warning | S4 R19 #19 failed -25 -> 20, 2 strike(s), final_warning
+  PASS  R-48 run 2 RollWeak3  S1 R19 #7 met +5 -> 65, 0 strike(s), safe | S2 R19 #16 met +5 -> 70, 0 strike(s), safe | S3 R19 #19 failed -25 -> 45, 1 strike(s), final_warning | S4 R19 #19 failed -25 -> 20, 2 strike(s), final_warning
+  PASS  R-55: two failed seasons in a row are a second strike (L-02e: a warning now, not a sacking)  S1 R1 #9 failed -25 -> 35, 1 strike(s), final_warning | S2 R1 #10 failed -25 -> 10, 2 strike(s), final_warning
+  PASS  R-55: a below season between two failed seasons resets nothing and adds nothing  S1 R1 #9 failed -25 -> 35, 1 strike(s), final_warning | S2 R1 #6 below -> 35, 1 strike(s), final_warning | S3 R1 #12 failed -25 -> 10, 2 strike(s), final_warning
+  PASS  R-55: a season that meets expectations clears the strike  S1 R1 #9 failed -25 -> 35, 1 strike(s), final_warning | S2 R1 #1 met +5 hon +15 -> 55, 0 strike(s), safe | S3 R1 #9 failed -25 -> 30, 1 strike(s), final_warning | S4 R1 #2 met +5 hon +8 -> 43, 0 strike(s), safe
+  PASS  R-55: an underdog is judged at its level (a #10 squad: top 13 met, 14th-17th below, 18th or worse failed)  S1 R10 #13 met +5 -> 65, 0 strike(s), safe | S2 R10 #15 below -> 65, 0 strike(s), warning | S3 R10 #18 failed -25 -> 40, 1 strike(s), final_warning | S4 R10 #19 failed -25 -> 15, 2 strike(s), final_warning
+  PASS  money is never an immunity either way: $5M and two failed seasons is still a final warning  S1 R1 #10 failed -25 -> 35, 1 strike(s), final_warning | S2 R1 #9 failed -25 -> 10, 2 strike(s), final_warning
+  PASS  half the season forfeited is a failed season, whatever the finish  S1 R19 #19 failed -25 -> 35, 1 strike(s), final_warning
+  PASS  an established starting pair (strength #1): top 4 met, 5th-8th below, 9th or worse failed  {"metLine":4,"belowFrom":5,"failedFrom":9}
+  PASS  the weakest squad (strength #19): any finish meets expectations, none fails  {"metLine":19,"belowFrom":null,"failedFrom":null}
+  PASS  projected 9th at confidence 60: failed, a warning, confidence + projection 35 does not freeze  60+(failed -25) warn=true frozen=false
+  PASS  projected 9th at confidence 55: 30 freezes spending  55+(failed -25) warn=true frozen=true
+pages 0
+server 0
+sync 0
+PACKAGED 0 02:49
+before-pack: the testing switch is off
+team proof (package) exit 0 02:57
+store proof exit 0
+pay proof exit 0
+profiles proof (package) exit 0
+install start 03:10
+aside: 357 files, 1888.3 MB copied to C:\build\vbe-1.2-demo11-2026-12-04-rob-demo-save, every SHA-1 matched; the demo's folder removed
+demo 9 uninstalled
+install proof exit 1
+25
+FAIL  (set-up) the demo is not installed yet and has no folder  C:\Users\rbonn\AppData\Local\Programs\Beach Volleyball Empire 1.2 Demo; C:\Users\rbonn\AppData\Roaming\Beach Volleyball Empire 1.2 Demo
+installed profiles proof exit 1 03:21
+PASS  (set-up) a copy of Rob's demo folder in the demo's folder (his own stays in the guard's backup)  
+PASS  1: the installed demo's title screen: START NEW CAREER and EXHIBITION GAME (ret has no career)  
+PASS  1: EXHIBITION GAME opens the set-up page  
+PASS  1: Play, Store, Load / Save; ret's first profile: $2,000, 2 of 29  Play,Store,Load / Save; ret · $2,000 · 2 of 29
+PASS  2: the Store opens with no career (38)  /exhibition/store
+PASS  2: the Bead necklace, by that name (36b)  Bead necklace$500NecklaceBuy for $500
+PASS  2: the Sun hat bought, $1,100 left, and it says Saved  $1,100
+PASS  2: the Inventory: 3 of 29  3 of 29 collected. Everything here is yours to wear in an Exhibition game, in any colour.
+FAIL  2: back on the set-up page: ret · $1,100 · 3 of 29  ret · $1,100 · 3 of 29
+PASS  2: quit  
+PASS  3: the installed demo's title screen: START NEW CAREER and EXHIBITION GAME (ret has no career)  
+PASS  3: started again, EXHIBITION GAME  
+PASS  3: after closing and opening the demo: $1,100, 3 of 29, the hat on offer  ret · $1,100 · 3 of 29
+PASS  4: Load / Save: eight places, inside the window at 1280x720  8 places
+PASS  4: a second profile in use: its own $2,000 and 2 of 29  Second · $2,000 · 2 of 29
+PASS  4: ret loaded again: $1,100, 3 of 29  ret · $1,100 · 3 of 29
+PASS  4: quit  
+what the test left in the demo's folder moved to C:\build\vbe-1.2-demo11-2026-12-04-rob-demo-save-left-by-test
+restore: Rob's demo save back, 357 files byte for byte as before (SHA-1 of each)
+restore exit 0
+DEMO11-INSTALLED 03:21
+
+copied at 05:57
+copy HEAD db7c3dd355b5fe28551e2c413628cc383cacb8b2
+git fsck exit 0
+dangling blob 12814784167dc9b3bd6d07c41e8f9131293c1231
+dangling blob 759f6ce321bee29294172eebcb0178eae013a733
+dangling blob 94c24a1587b72053c37df69e0807360ef6d80d47
+git lfs fsck exit 0
+Git LFS fsck OK
+source 23015 files, 27.23 GB; copy 23015 files, 27.23 GB
+missing on the copy 0, extra on the copy 0, different size 0
+USB10-DONE 07:20
+NIGHT6-DONE 07:20

@@ -1,0 +1,112 @@
+
+
+DevTools listening on ws://127.0.0.1:9341/devtools/browser/57e1261d-e311-44b4-a8af-4ef3bc521460
+[steam] off in Beach Volleyball Empire 1.2 Demo
+[server] [static-debug] PUBLIC_DIR=C:\Users\rbonn\AppData\Local\Programs\Beach Volleyball Empire 1.2 Demo\resources\public staticDir=C:\Users\rbonn\AppData\Local\Programs\Beach Volleyball Empire 1.2 Demo\resources\public exists=true
+
+[server] {"level":30,"time":1796314863710,"pid":41280,"hostname":"Beast","tablesChecked":74,"columnsChecked":925,"tablesCreated":["exhibition_competitions","exhibition_profiles"],"columnsAdded":[],"indexesCreated":["exhibition_competitions_user","exhibition_profiles_user"],"problems":[],"msg":"schema brought forward for an older save"}
+
+[server] [migrate] could not drop players.outfit_id: Failed to run the query 'ALTER TABLE players DROP COLUMN outfit_id'
+
+[server] [migrate] could not drop staff.team_id: Failed to run the query 'ALTER TABLE staff DROP COLUMN team_id'
+
+[server] {"level":30,"time":1796314863747,"pid":41280,"hostname":"Beast","starterDbPath":"C:\\Users\\rbonn\\AppData\\Roaming\\Beach Volleyball Empire 1.2 Demo\\starter-reference.db","inserted":{},"updated":{"players":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271,272,273,274,275,276,277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,302,303,304,305,306]},"seededIntoCareers":{},"renamedStaff":[],"renamedYouth":[],"msg":"reference data backfilled from starter DB"}
+{"level":30,"time":1796314863766,"pid":41280,"hostname":"Beast","port":4174,"msg":"Server listening"}
+
+[server] {"level":30,"time":1796314863837,"pid":41280,"hostname":"Beast","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314863879,"pid":41280,"hostname":"Beast","req":{"id":2,"method":"GET","url":"/"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314863907,"pid":41280,"hostname":"Beast","req":{"id":4,"method":"GET","url":"/assets/index-8CYrFZQq.css"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314863914,"pid":41280,"hostname":"Beast","req":{"id":3,"method":"GET","url":"/assets/index-PPVLCx-3.js"},"res":{"statusCode":200},"responseTime":10,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314863961,"pid":41280,"hostname":"Beast","req":{"id":5,"method":"GET","url":"/api/auth/user"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314863963,"pid":41280,"hostname":"Beast","req":{"id":6,"method":"GET","url":"/api/seasons/current"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314863968,"pid":41280,"hostname":"Beast","req":{"id":7,"method":"GET","url":"/images/brand/bve-title-large.png"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314863986,"pid":41280,"hostname":"Beast","req":{"id":8,"method":"GET","url":"/audio/music/beach-volleyball-empire.mp3"},"res":{"statusCode":206},"responseTime":3,"msg":"request aborted"}
+
+[server] {"level":30,"time":1796314863988,"pid":41280,"hostname":"Beast","req":{"id":10,"method":"GET","url":"/api/team"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314863991,"pid":41280,"hostname":"Beast","req":{"id":11,"method":"GET","url":"/api/job-market"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314863997,"pid":41280,"hostname":"Beast","req":{"id":9,"method":"GET","url":"/audio/music/beach-volleyball-empire.mp3"},"res":{"statusCode":206},"responseTime":11,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867215,"pid":41280,"hostname":"Beast","req":{"id":12,"method":"GET","url":"/api/exhibition/profiles"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867222,"pid":41280,"hostname":"Beast","req":{"id":13,"method":"GET","url":"/api/exhibition/options"},"res":{"statusCode":200},"responseTime":6,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867223,"pid":41280,"hostname":"Beast","req":{"id":14,"method":"GET","url":"/unity-build/StreamingAssets/commentary/TEAM.json"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867237,"pid":41280,"hostname":"Beast","req":{"id":18,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_02_p2.webp"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867237,"pid":41280,"hostname":"Beast","req":{"id":16,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_01_p2.webp"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867243,"pid":41280,"hostname":"Beast","req":{"id":15,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_01_p1.webp"},"res":{"statusCode":200},"responseTime":10,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867243,"pid":41280,"hostname":"Beast","req":{"id":17,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_02_p1.webp"},"res":{"statusCode":200},"responseTime":10,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867811,"pid":41280,"hostname":"Beast","req":{"id":19,"method":"POST","url":"/api/exhibition/profiles/save"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867815,"pid":41280,"hostname":"Beast","req":{"id":20,"method":"GET","url":"/api/store"},"res":{"statusCode":200},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867846,"pid":41280,"hostname":"Beast","req":{"id":21,"method":"GET","url":"/store/sun-hat.png"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867847,"pid":41280,"hostname":"Beast","req":{"id":22,"method":"GET","url":"/store/sunglasses.png"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796314867847,"pid":41280,"hostname":"Beast","req":{"id":24,"method":"GET","url":"/store/charm-bracelet.png"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+{"level":30,"time":1796314867847,"pid":41280,"hostname":"Beast","req":{"id":23,"method":"GET","url":"/store/bangle.png"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867848,"pid":41280,"hostname":"Beast","req":{"id":25,"method":"GET","url":"/store/chain-necklace.png"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867848,"pid":41280,"hostname":"Beast","req":{"id":26,"method":"GET","url":"/store/earrings.png"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867851,"pid":41280,"hostname":"Beast","req":{"id":27,"method":"GET","url":"/store/pendant.png"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867853,"pid":41280,"hostname":"Beast","req":{"id":28,"method":"GET","url":"/store/thigh-chain.png"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867854,"pid":41280,"hostname":"Beast","req":{"id":29,"method":"GET","url":"/store/anklet.png"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867856,"pid":41280,"hostname":"Beast","req":{"id":30,"method":"GET","url":"/prints/hibiscus-white-on-red.png"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867857,"pid":41280,"hostname":"Beast","req":{"id":31,"method":"GET","url":"/prints/hibiscus-red-on-white.png"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867858,"pid":41280,"hostname":"Beast","req":{"id":32,"method":"GET","url":"/prints/stripes-navy-white.png"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867862,"pid":41280,"hostname":"Beast","req":{"id":33,"method":"GET","url":"/prints/pinstripe-navy.png"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867862,"pid":41280,"hostname":"Beast","req":{"id":34,"method":"GET","url":"/prints/polka-dots-red-white.png"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867863,"pid":41280,"hostname":"Beast","req":{"id":35,"method":"GET","url":"/prints/houndstooth.png"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867864,"pid":41280,"hostname":"Beast","req":{"id":36,"method":"GET","url":"/prints/zebra.png"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867866,"pid":41280,"hostname":"Beast","req":{"id":37,"method":"GET","url":"/prints/tiger-flat.png"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867867,"pid":41280,"hostname":"Beast","req":{"id":38,"method":"GET","url":"/prints/cow.png"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867869,"pid":41280,"hostname":"Beast","req":{"id":39,"method":"GET","url":"/prints/palm-leaves-green-cream.png"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867870,"pid":41280,"hostname":"Beast","req":{"id":40,"method":"GET","url":"/prints/gingham-red-white.png"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867874,"pid":41280,"hostname":"Beast","req":{"id":41,"method":"GET","url":"/prints/camouflage.jpg"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867875,"pid":41280,"hostname":"Beast","req":{"id":42,"method":"GET","url":"/prints/leopard-fur.jpg"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867877,"pid":41280,"hostname":"Beast","req":{"id":43,"method":"GET","url":"/prints/tiger-fur.jpg"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314867879,"pid":41280,"hostname":"Beast","req":{"id":44,"method":"GET","url":"/prints/snakeskin.jpg"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314868320,"pid":41280,"hostname":"Beast","req":{"id":45,"method":"POST","url":"/api/store/buy"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314868322,"pid":41280,"hostname":"Beast","req":{"id":46,"method":"GET","url":"/api/store"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314870983,"pid":41280,"hostname":"Beast","req":{"id":47,"method":"GET","url":"/api/exhibition/options"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314870984,"pid":41280,"hostname":"Beast","req":{"id":48,"method":"GET","url":"/api/exhibition/profiles"},"res":{"statusCode":200},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314871009,"pid":41280,"hostname":"Beast","msg":"WAL checkpointed and database closed for shutdown"}
+
+[shutdown] server child exited, quitting

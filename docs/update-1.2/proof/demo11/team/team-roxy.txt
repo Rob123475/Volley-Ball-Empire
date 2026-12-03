@@ -1,0 +1,31 @@
+the booth: Kailey and Hukum, with roxy; the sideline reporter on
+57 team lines in TEAM.json (15 for Nicole Dupont, 17 for Roxy Calderwood, 17 for Kai Brennock, 6 hand-overs); 57 recorded
+walk-on: Kailey A_guest_roxy_1.mp3 "And joining us today, film star Roxy Calderwood!"
+walk-on: Roxy Calderwood C_intro_2.mp3 "I'm Roxy Calderwood, and I'm told there is no stunt double for commentary."
+walk-on: Kailey A_tosideline_1.mp3 "Let's go down to Nicole on the sand."
+walk-on: Nicole Dupont S_walkon_1.mp3 "Bonjour from the sand! The players are on their way out, and this crowd is ready."
+after the residents' Ace call: Roxy Calderwood C_ace_2.mp3 "An ace! That is what I call a clean take."
+dropped: Roxy Calderwood C_ace_2.mp3 (play went on)
+after the residents' Block call: Roxy Calderwood C_block_1.mp3 "Denied! That's a door slammed right in her face."
+after the guest: Hukum B_guest_react_2.mp3 "And that's why we invited you."
+dropped: Roxy Calderwood C_block_1.mp3 (play went on)
+dropped: Hukum B_guest_react_2.mp3 (play went on)
+after the residents' Error call: Roxy Calderwood C_error_2.mp3 "Long! We've all missed our mark, darling."
+dropped: Roxy Calderwood C_error_2.mp3 (play went on)
+after the residents' Comeback call: Roxy Calderwood C_comeback_1.mp3 "They're back in it! Now that is a plot twist."
+after the guest: Hukum B_guest_react_2.mp3 "And that's why we invited you."
+dropped: Roxy Calderwood C_comeback_1.mp3 (play went on)
+dropped: Hukum B_guest_react_2.mp3 (play went on)
+after the residents' Rally call: Roxy Calderwood C_rally_2.mp3 "I'm exhausted just watching. Somebody yell cut!"
+dropped: Roxy Calderwood C_rally_2.mp3 (play went on)
+after the residents' Block call: Roxy Calderwood C_block_2.mp3 "What a block! I felt that one from up here."
+after the guest: Hukum B_guest_react_2.mp3 "And that's why we invited you."
+dropped: Roxy Calderwood C_block_2.mp3 (play went on)
+dropped: Hukum B_guest_react_2.mp3 (play went on)
+drinks break: Hukum B_tosideline_1.mp3 "What's it like down there, Nicole?"
+drinks break: Nicole Dupont S_drinks_2.mp3 "A quick drink, a quick word, and then we go again."
+drinks break: Hukum B_fromsideline_1.mp3 "Thanks, Nicole."
+after the residents' Block call: Roxy Calderwood C_block_2.mp3 "What a block! I felt that one from up here."
+dropped: Roxy Calderwood C_block_2.mp3 (play went on)
+after the residents' Ace call: Roxy Calderwood C_ace_2.mp3 "An ace! That is what I call a clean take."
+after the guest: Hukum B_guest_react_2.mp3 "And that's why we invited you."

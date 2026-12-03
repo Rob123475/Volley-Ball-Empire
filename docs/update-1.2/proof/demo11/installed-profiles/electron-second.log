@@ -1,0 +1,61 @@
+
+
+DevTools listening on ws://127.0.0.1:9341/devtools/browser/3c211b7c-5652-41ef-9b81-c0ea0e3bc221
+[steam] off in Beach Volleyball Empire 1.2 Demo
+[server] [static-debug] PUBLIC_DIR=C:\Users\rbonn\AppData\Local\Programs\Beach Volleyball Empire 1.2 Demo\resources\public staticDir=C:\Users\rbonn\AppData\Local\Programs\Beach Volleyball Empire 1.2 Demo\resources\public exists=true
+
+[server] {"level":30,"time":1796314871836,"pid":11008,"hostname":"Beast","tablesChecked":74,"columnsChecked":925,"msg":"schema check: save is up to date, 0 missing columns"}
+
+[server] [migrate] could not drop players.outfit_id: Failed to run the query 'ALTER TABLE players DROP COLUMN outfit_id'
+
+[server] [migrate] could not drop staff.team_id: Failed to run the query 'ALTER TABLE staff DROP COLUMN team_id'
+
+[server] {"level":30,"time":1796314871857,"pid":11008,"hostname":"Beast","starterDbPath":"C:\\Users\\rbonn\\AppData\\Roaming\\Beach Volleyball Empire 1.2 Demo\\starter-reference.db","msg":"reference data check: save is up to date, 0 rows missing, 0 rows stale"}
+{"level":30,"time":1796314871876,"pid":11008,"hostname":"Beast","port":4174,"msg":"Server listening"}
+
+[server] {"level":30,"time":1796314871966,"pid":11008,"hostname":"Beast","req":{"id":1,"method":"GET","url":"/api/healthz"},"res":{"statusCode":200},"responseTime":3,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314872007,"pid":11008,"hostname":"Beast","req":{"id":2,"method":"GET","url":"/"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314872029,"pid":11008,"hostname":"Beast","req":{"id":3,"method":"GET","url":"/assets/index-PPVLCx-3.js"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314872029,"pid":11008,"hostname":"Beast","req":{"id":4,"method":"GET","url":"/assets/index-8CYrFZQq.css"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314872082,"pid":11008,"hostname":"Beast","req":{"id":5,"method":"GET","url":"/api/auth/user"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314872084,"pid":11008,"hostname":"Beast","req":{"id":6,"method":"GET","url":"/api/seasons/current"},"res":{"statusCode":304},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314872085,"pid":11008,"hostname":"Beast","req":{"id":7,"method":"GET","url":"/images/brand/bve-title-large.png"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314872106,"pid":11008,"hostname":"Beast","req":{"id":9,"method":"GET","url":"/api/team"},"res":{"statusCode":404},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314872125,"pid":11008,"hostname":"Beast","req":{"id":10,"method":"GET","url":"/api/job-market"},"res":{"statusCode":404},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314872126,"pid":11008,"hostname":"Beast","req":{"id":8,"method":"GET","url":"/audio/music/beach-volleyball-empire.mp3"},"res":{"statusCode":206},"responseTime":21,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314875324,"pid":11008,"hostname":"Beast","req":{"id":11,"method":"GET","url":"/api/exhibition/options"},"res":{"statusCode":304},"responseTime":7,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314875325,"pid":11008,"hostname":"Beast","req":{"id":13,"method":"GET","url":"/api/exhibition/profiles"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314875325,"pid":11008,"hostname":"Beast","req":{"id":12,"method":"GET","url":"/unity-build/StreamingAssets/commentary/TEAM.json"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314875337,"pid":11008,"hostname":"Beast","req":{"id":14,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_01_p1.webp"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314875338,"pid":11008,"hostname":"Beast","req":{"id":15,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_01_p2.webp"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+{"level":30,"time":1796314875338,"pid":11008,"hostname":"Beast","req":{"id":16,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_02_p1.webp"},"res":{"statusCode":304},"responseTime":1,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314875338,"pid":11008,"hostname":"Beast","req":{"id":17,"method":"GET","url":"/images/players/seniors/ai/player_senior_ai_eur_02_p2.webp"},"res":{"statusCode":304},"responseTime":0,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314877634,"pid":11008,"hostname":"Beast","req":{"id":18,"method":"POST","url":"/api/exhibition/profiles"},"res":{"statusCode":200},"responseTime":6,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314877639,"pid":11008,"hostname":"Beast","req":{"id":19,"method":"GET","url":"/api/exhibition/options"},"res":{"statusCode":200},"responseTime":4,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314882420,"pid":11008,"hostname":"Beast","req":{"id":20,"method":"POST","url":"/api/exhibition/profiles/save"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314882424,"pid":11008,"hostname":"Beast","req":{"id":21,"method":"POST","url":"/api/exhibition/profiles/1/use"},"res":{"statusCode":200},"responseTime":2,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314882430,"pid":11008,"hostname":"Beast","req":{"id":22,"method":"GET","url":"/api/exhibition/options"},"res":{"statusCode":200},"responseTime":5,"msg":"request completed"}
+
+[server] {"level":30,"time":1796314886447,"pid":11008,"hostname":"Beast","msg":"WAL checkpointed and database closed for shutdown"}
+
+[shutdown] server child exited, quitting

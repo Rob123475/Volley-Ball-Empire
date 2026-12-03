@@ -1,0 +1,27 @@
+the booth: Kailey and Hukum, with kai; the sideline reporter on
+57 team lines in TEAM.json (15 for Nicole Dupont, 17 for Roxy Calderwood, 17 for Kai Brennock, 6 hand-overs); 57 recorded
+walk-on: Kailey A_guest_kai_1.mp3 "And with us today, a champion in his own right, Kai Brennock!"
+walk-on: Kai Brennock D_intro_1.mp3 "Good to be here! Different sport, same butterflies. I know that feeling well."
+walk-on: Kailey A_tosideline_1.mp3 "Let's go down to Nicole on the sand."
+walk-on: Nicole Dupont S_walkon_2.mp3 "I'm right beside the court, and I can tell you, the sand is hot and so is the mood."
+after the residents' Rally call: Kai Brennock D_rally_1.mp3 "Look at the legs on these players! That's real fitness."
+after the residents' Rally call: Kai Brennock D_rally_2.mp3 "Whoever wants it more wins this rally. Simple as that."
+after the guest: Hukum B_guest_react_1.mp3 "Ha! Couldn't have put it better myself."
+dropped: Kai Brennock D_rally_1.mp3 (play went on)
+dropped: Kai Brennock D_rally_2.mp3 (play went on)
+dropped: Hukum B_guest_react_1.mp3 (play went on)
+after the residents' Error call: Kai Brennock D_error_2.mp3 "Out. The next point is the only one that matters now."
+dropped: Kai Brennock D_error_2.mp3 (play went on)
+after the residents' Error call: Kai Brennock D_error_1.mp3 "Shake it off. Every champion has missed one like that."
+after the guest: Hukum B_guest_react_2.mp3 "And that's why we invited you."
+dropped: Kai Brennock D_error_1.mp3 (play went on)
+dropped: Hukum B_guest_react_2.mp3 (play went on)
+after the residents' Point call: Kai Brennock D_past_2.mp3 "I'll be honest, sand is harder than it looks. I've tried it. Once."
+dropped: Kai Brennock D_past_2.mp3 (play went on)
+after the residents' Block call: Kai Brennock D_block_2.mp3 "She read that early. That's hours of training right there."
+after the guest: Hukum B_guest_react_1.mp3 "Ha! Couldn't have put it better myself."
+dropped: Kai Brennock D_block_2.mp3 (play went on)
+dropped: Hukum B_guest_react_1.mp3 (play went on)
+drinks break: Kailey A_tosideline_2.mp3 "Nicole Dupont is courtside for us. Nicole?"
+drinks break: Nicole Dupont S_setend_2.mp3 "Set over, and the winners barely look out of breath. Incroyable."
+drinks break: Hukum B_fromsideline_1.mp3 "Thanks, Nicole."

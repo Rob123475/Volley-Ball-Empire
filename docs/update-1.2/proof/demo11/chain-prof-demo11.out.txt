@@ -1,0 +1,29 @@
+[migrate] could not drop players.outfit_id: Failed to run the query 'ALTER TABLE players DROP COLUMN outfit_id'
+[migrate] could not drop staff.team_id: Failed to run the query 'ALTER TABLE staff DROP COLUMN team_id'
+PASS  the title screen (a profile with no career): START NEW CAREER and EXHIBITION GAME  
+PASS  EXHIBITION GAME opens the set-up page  /exhibition
+PASS  40: Play, Store, Load / Save, in that order, on one line  [["Play",152],["Store",152],["Load / Save",152]]
+PASS  40: the same height and shape, each with a picture and a word  [[48,"3.35544e+07px"],[48,"3.35544e+07px"],[48,"3.35544e+07px"]]
+PASS  40: three colours (blue, warm orange, teal)  oklch(0.588 0.158 241.966) rgb(247, 171, 95) oklch(0.6 0.118 184.704)
+PASS  39b: the profile in use beside the pills (name · money · items)  Rob · $2,000 · 2 of 29
+PASS  38: the Store pill opens the Store (not the title screen)  /exhibition/store
+PASS  the Store: Rob's $2,000  $2,000
+PASS  38b: bought with no career: the Sun hat, $900 off; and it says Saved (39b)  $1,100; Sun hat bought. SavedIn your inventory and saved in this profile. Wear it on the Exhibition set-up screen, in any colour.
+PASS  38b: the Inventory from the Store: 3 of 29, the hat there  /exhibition/inventory; 3 of 29 collected. Everything here is yours to wear in an Exhibition game, in any colour.
+PASS  38: back on the set-up page with its choices still set  ["europe","Rob's Sharks"]
+PASS  38b: the hat on offer on the set-up page  
+PASS  39b: the profile line says so  Rob · $1,100 · 3 of 29
+PASS  39: opened again from the title screen: the money, the hat and the last set-up are there  ["Rob · $1,100 · 3 of 29","europe","Rob's Sharks"]
+PASS  41: all eight places shown, one in use, seven free  ["1. Rob · $1,100 · 3 of 29In usesaved Dec","2. FreeNew profile","3. FreeNew profile","4. FreeNew profile","5. FreeNew profile","6. FreeNew profile","7. FreeNew profile","8. FreeNew profile"]
+PASS  41: no scrolling at 2560x1440: the panel and all eight places inside the window  {"top":475,"bottom":965,"vh":1440,"scroll":false,"last":940}
+PASS  41: no scrolling at 1280x720: the panel and all eight places inside the window  {"top":115,"bottom":605,"vh":720,"scroll":false,"last":580}
+PASS  39b: a new profile, in use: its own money and items  Garry · $2,000 · 2 of 29
+PASS  and the hat is not Garry's on the set-up page  
+PASS  Garry's Store: $2,000, his name, the hat for sale  ["$2,000","Garry",true]
+PASS  39: switched back to Rob: his money, his hat, his set-up  ["Rob · $1,100 · 3 of 29","europe","Rob's Sharks"]
+PASS  rename: place 2 is Garry B  2. Garry B · $2,000 · 2 of 29
+PASS  delete asks first (nothing deleted yet)  Delete Garry B, its money and its items?DeleteKeep it; 2 profiles
+PASS  deleted: place 2 free again, Rob still in use with his money  [["Rob",1100]]
+PASS  the last profile has no Delete  
+PASS  41: eight at most (the settings file's maxProfiles): a ninth is refused  409 All 8 places are taken: delete one first.
+{"ok":true,"checks":["PASS the title screen (a profile with no career): START NEW CAREER and EXHIBITION GAME","PASS EXHIBITION GAME opens the set-up page","PASS 40: Play, Store, Load / Save, in that order, on one line","PASS 40: the same height and shape, each with a picture and a word","PASS 40: three colours (blue, warm orange, teal)","PASS 39b: the profile in use beside the pills (name · money · items)","PASS 38: the Store pill opens the Store (not the title screen)","PASS the Store: Rob's $2,000","PASS 38b: bought with no career: the Sun hat, $900 off; and it says Saved (39b)","PASS 38b: the Inventory from the Store: 3 of 29, the hat there","PASS 38: back on the set-up page with its choices still set","PASS 38b: the hat on offer on the set-up page","PASS 39b: the profile line says so","PASS 39: opened again from the title screen: the money, the hat and the last set-up are there","PASS 41: all eight places shown, one in use, seven free","PASS 41: no scrolling at 2560x1440: the panel and all eight places inside the window","PASS 41: no scrolling at 1280x720: the panel and all eight places inside the window","PASS 39b: a new profile, in use: its own money and items","PASS and the hat is not Garry's on the set-up page","PASS Garry's Store: $2,000, his name, the hat for sale","PASS 39: switched back to Rob: his money, his hat, his set-up","PASS rename: place 2 is Garry B","PASS delete asks first (nothing deleted yet)","PASS deleted: place 2 free again, Rob still in use with his money","PASS the last profile has no Delete","PASS 41: eight at most (the settings file's maxProfiles): a ninth is refused"]}

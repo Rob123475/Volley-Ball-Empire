@@ -1,0 +1,2737 @@
+2.1s [UnityMemory] Configuration Parameters - Can be set up in boot.config
+2.1s     "memorysetup-allocator-temp-initial-block-size-main=262144"
+2.1s     "memorysetup-allocator-temp-initial-block-size-worker=262144"
+2.1s     "memorysetup-temp-allocator-size-audio-worker=65536"
+2.1s     "memorysetup-temp-allocator-size-background-worker=32768"
+2.1s     "memorysetup-bucket-allocator-granularity=16"
+2.1s     "memorysetup-bucket-allocator-bucket-count=8"
+2.1s     "memorysetup-bucket-allocator-block-size=4194304"
+2.1s     "memorysetup-bucket-allocator-block-count=1"
+2.1s     "memorysetup-main-allocator-block-size=16777216"
+2.1s     "memorysetup-thread-allocator-block-size=16777216"
+2.1s     "memorysetup-gfx-main-allocator-block-size=16777216"
+2.1s     "memorysetup-gfx-thread-allocator-block-size=16777216"
+2.1s     "memorysetup-cache-allocator-block-size=4194304"
+2.1s     "memorysetup-typetree-allocator-block-size=2097152"
+2.1s     "memorysetup-profiler-bucket-allocator-granularity=16"
+2.1s     "memorysetup-profiler-bucket-allocator-bucket-count=8"
+2.1s     "memorysetup-profiler-bucket-allocator-block-size=4194304"
+2.1s     "memorysetup-profiler-bucket-allocator-block-count=1"
+2.1s     "memorysetup-profiler-allocator-block-size=16777216"
+2.1s     "memorysetup-profiler-editor-allocator-block-size=1048576"
+2.1s     "memorysetup-temp-allocator-size-main=4194304"
+2.1s     "memorysetup-job-temp-allocator-block-size=2097152"
+2.1s     "memorysetup-job-temp-allocator-block-size-background=1048576"
+2.1s     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+2.1s Input System module state changed to: Initialized.
+2.1s [Physics::Module] Initialized fallback backend.
+2.1s [Physics::Module] Id: 0xdecafbad
+2.1s Loading player data from data.unity3d
+2.1s Initialize engine version: 6000.3.16f1 (a56f230f6470)
+2.1s [Subsystems] Discovering subsystems at path UnitySubsystems
+2.1s Creating WebGL 2.0 context.
+2.1s Renderer: WebKit WebGL
+2.1s Vendor:   WebKit
+2.1s Version:  OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium))
+2.1s GLES:     3
+2.1s  EXT_clip_control EXT_color_buffer_float EXT_color_buffer_half_float EXT_conservative_depth EXT_depth_clamp EXT_disjoint_timer_query_webgl2 EXT_float_blend EXT_polygon_offset_clamp EXT_render_snorm EXT_texture_compression_bptc EXT_texture_compression_rgtc EXT_texture_filter_anisotropic EXT_texture_mirror_clamp_to_edge EXT_texture_norm16 KHR_parallel_shader_compile NV_shader_noperspective_interpolation OES_draw_buffers_indexed OES_sample_variables OES_shader_multisample_interpolation OES_texture_float_linear OVR_multiview2 WEBGL_blend_func_extended WEBGL_clip_cull_distance WEBGL_compressed_texture_s3tc WEBGL_compressed_texture_s3tc_srgb WEBGL_debug_renderer_info WEBGL_debug_shaders WEBGL_lose_context WEBGL_multi_draw WEBGL_polygon_mode WEBGL_provoking_vertex WEBGL_shader_pixel_local_storage WEBGL_stencil_texturing GL_EXT_clip_control GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_conservative_depth GL_EXT_depth_clamp GL_EXT_disjoint_timer_query_webgl2 GL_EXT_float_blend GL_EXT_polygon_offset_
+2.1s clamp GL_EXT_render_snorm GL_EXT_texture_compression_bptc GL_EXT_texture_compression_rgtc GL_EXT_texture_filter_anisotropic GL_EXT_texture_mirror_clamp_to_edge GL_EXT_texture_norm16 GL_KHR_parallel_shader_compile GL_NV_shader_noperspective_interpolation GL_OES_draw_buffers_indexed GL_OES_sample_variables GL_OES_shader_multisample_interpolation GL_OES_texture_float_linear GL_OVR_multiview2 GL_WEBGL_blend_func_extended GL_WEBGL_clip_cull_distance GL_WEBGL_compressed_texture_s3tc GL_WEBGL_compressed_texture_s3tc_srgb GL_WEBGL_debug_renderer_info GL_WEBGL_debug_shaders GL_WEBGL_lose_context GL_WEBGL_multi_draw GL_WEBGL_polygon_mode GL_WEBGL_provoking_vertex GL_WEBGL_shader_pixel_local_storage GL_WEBGL_stencil_texturing
+2.1s OPENGL LOG: Creating OpenGL ES 3.0 graphics device ; Context level  <OpenGL ES 3.0> ; Context handle 1
+2.2s [Physics::Module] Selected backend.
+2.2s [Physics::Module] Name: PhysX
+2.2s [Physics::Module] Id: 0xf2b8ea05
+2.2s [Physics::Module] SDK Version: 4.1.2
+2.2s [Physics::Module] Integration Version: 1.0.0
+2.2s [Physics::Module] Threading Mode: Single-Threaded
+2.2s ERROR: Shader 
+2.2s Hidden/CoreSRP/CoreCopy shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+2.2s ERROR: Shader 
+2.2s Hidden/Universal Render Pipeline/StencilDitherMaskSeed shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+2.2s ERROR: Shader 
+2.2s Hidden/Universal/HDRDebugView shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+2.2s <b>[App UI]</b> Unable to find an AppUISettings instance, creating a default one...
+2.3s Input System initialize...
+2.6s Couldn't create a Convex Mesh from source mesh, within the maximum polygons limit (256). The partial hull will be used. Consider simplifying your mesh. Source mesh name: SM_rack_balls_Volleyball_1
+3.1s UnloadTime: 1.000000 ms
+3.1s [CourtsideBoards] 18 boards dressed around the court: 9 Beach Volleyball Empire, 9 GB Sunglasses
+3.1s Audio context resumed after 0.944 seconds.
+3.2s [Sound] crowd volume 1.00
+3.2s [Sound] commentary volume 1.00
+3.2s [Camera] remembered looks from the page: played game:1, watched tv:1
+3.2s [Between points] from the page: skip to next serve off, skip replays off
+3.2s [Played] assists from the page: Full (positioning on, switching on, pass aim on, spike run-up on, timing window on, serve on)
+3.2s Manual synchronization of Unity Application.persistentDataPath via JS_FileSystem_Sync() is deprecated and will be later removed in a future Unity version. The persistent data directory will be automatically synchronized instead on file modification. Pass config.autoSyncPersistentDataPath = true; to configuration in createUnityInstance() to opt in to the new behavior.
+3.2s [Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5
+3.6s [UnityCache] 'http://localhost:4963/unity-build/Build/Volleyball_WebGL_Uncompressed_2.data' successfully downloaded and stored in the browser cache
+5.2s [Umpire] Umpire: humanoid (Girl_66Avatar), UmpireCitizens, seated; her head follows the ball
+5.2s [Camera] fixed views framed at 1.90 wide: 1 Behind your baseline 19.1 m, 16 deg up, zooms out 4.0 m; 2 Behind the far baseline 19.1 m, 16 deg up, zooms out 10.0 m; 3 Side-on at the net 21.6 m, 10 deg up, zooms out 3.0 m; 4 High sideline 19.6 m, 26 deg up, zooms out 8.0 m; 5 Overhead 14.8 m, 89 deg up, zooms out 16.0 m; 6 Low courtside 18.0 m, 6 deg up, zooms out 2.0 m
+5.2s [Camera] 28e view 1 zooms out 4.0 m (up to 4), by the lens: 38.0 -> 45.2 degrees, the camera where it stands
+5.2s [BoostUIController] Created Polished Attack and Defence boost buttons.
+5.2s [MatchManager] AudioManager initialized.
+5.2s [UnityMatchDataLoader] GET /api/unity/exhibition-state?id=8959d212-2f1c-4bc7-a4d6-cd88c58e9499
+5.2s WEATHER SUNNY
+5.2s Trying to get length of sound which is not loaded yet.
+5.2s Trying to get length of sound which is not loaded yet.
+5.2s [Director] Serve: beside the server
+5.3s The character with Unicode value \u2600 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [WeatherText].
+6.2s [UnityMatchDataLoader] point chance for the home pair: 0.5041
+6.2s [UnityMatchDataLoader] continent oceania, time of day midday, weather sunny
+6.3s [UnityMatchDataLoader] game difficulty medium (a played match grades and plays at it)
+6.3s [UnityMatchDataLoader] event (null), kits (null), boards (null) '(null)', manual not allowed
+6.3s [UnityMatchDataLoader] Player_A1: skin 'Medium' resolved via band 'Medium' -> #AA7339
+6.3s [UnityMatchDataLoader] Player_A1 <- Annika Bauer | team Berlin Sand Queens (home) | skinTone Medium | kit #5B2C83/#6CC5F0 | appearance controller found | applied ovr 84 pwr 80 spd 84 def 88 srv 86 blk 85 sta 82 mor 75 fit 100 fat 0 | (not applied: injured False)
+6.3s [UnityMatchDataLoader] Player_A2: skin 'Medium' resolved via band 'Medium' -> #AA7339
+6.3s [UnityMatchDataLoader] Player_A2 <- Sophie Müller | team Berlin Sand Queens (home) | skinTone Medium | kit #5B2C83/#6CC5F0 | appearance controller found | applied ovr 83 pwr 74 spd 88 def 90 srv 82 blk 76 sta 86 mor 75 fit 100 fat 0 | (not applied: injured False)
+6.3s [UnityMatchDataLoader] Player_B1: skin 'Medium Dark' resolved via band 'Medium Dark' -> #7A4626
+6.3s [UnityMatchDataLoader] Player_B1 <- María Alonso | team Barcelona Playa Elites (away) | skinTone Medium Dark | kit #00A3AD/#0B2545 | appearance controller found | applied ovr 81 pwr 78 spd 82 def 84 srv 84 blk 80 sta 80 mor 75 fit 100 fat 0 | (not applied: injured False)
+6.3s [UnityMatchDataLoader] Player_B2: skin 'Medium' resolved via band 'Medium' -> #AA7339
+6.3s [UnityMatchDataLoader] Player_B2 <- Carmen Ruiz | team Barcelona Playa Elites (away) | skinTone Medium | kit #00A3AD/#0B2545 | appearance controller found | applied ovr 82 pwr 76 spd 86 def 86 srv 80 blk 78 sta 84 mor 75 fit 100 fat 0 | (not applied: injured False)
+6.3s [UnityMatchDataLoader] team names: BERLIN SAND QUEENS (home) vs BARCELONA PLAYA ELITES (away)
+6.3s [UnityMatchDataLoader] applied 4 of 4 player(s)
+6.3s [UnityMatchDataLoader] exhibition: Player_A1 (Annika Bauer) seat AI; wears 
+6.3s [UnityMatchDataLoader] exhibition: Player_A2 (Sophie Müller) seat AI; wears 
+6.3s [UnityMatchDataLoader] exhibition: Player_B1 (María Alonso) seat AI; wears 
+6.3s [UnityMatchDataLoader] exhibition: Player_B2 (Carmen Ruiz) seat AI; wears 
+6.3s [Team] the booth: Kailey and Hukum, with roxy; the sideline reporter on
+6.3s Trying to get length of sound which is not loaded yet.
+6.3s Trying to get length of sound which is not loaded yet.
+6.3s Trying to get length of sound which is not loaded yet.
+6.3s Trying to get length of sound which is not loaded yet.
+6.3s Trying to get length of sound which is not loaded yet.
+6.3s Trying to get length of sound which is not loaded yet.
+6.3s Trying to get length of sound which is not loaded yet.
+6.4s Trying to get length of sound which is not loaded yet.
+6.4s Trying to get length of sound which is not loaded yet.
+6.4s Trying to get length of sound which is not loaded yet.
+6.4s Trying to get length of sound which is not loaded yet.
+6.4s Trying to get length of sound which is not loaded yet.
+6.4s Trying to get length of sound which is not loaded yet.
+6.4s Trying to get length of sound which is not loaded yet.
+6.4s Trying to get length of sound which is not loaded yet.
+6.4s Trying to get length of sound which is not loaded yet.
+6.4s Trying to get length of sound which is not loaded yet.
+6.4s Trying to get length of sound which is not loaded yet.
+6.5s Trying to get length of sound which is not loaded yet.
+6.5s Trying to get length of sound which is not loaded yet.
+6.5s Trying to get length of sound which is not loaded yet.
+6.5s Trying to get length of sound which is not loaded yet.
+6.5s Trying to get length of sound which is not loaded yet.
+6.5s Trying to get length of sound which is not loaded yet.
+6.5s Trying to get length of sound which is not loaded yet.
+6.5s Trying to get length of sound which is not loaded yet.
+6.5s Trying to get length of sound which is not loaded yet.
+6.5s Trying to get length of sound which is not loaded yet.
+6.5s Trying to get length of sound which is not loaded yet.
+6.5s Trying to get length of sound which is not loaded yet.
+6.6s Trying to get length of sound which is not loaded yet.
+6.6s Trying to get length of sound which is not loaded yet.
+6.6s Trying to get length of sound which is not loaded yet.
+6.6s Trying to get length of sound which is not loaded yet.
+6.6s Trying to get length of sound which is not loaded yet.
+6.6s Trying to get length of sound which is not loaded yet.
+6.6s Trying to get length of sound which is not loaded yet.
+6.6s Trying to get length of sound which is not loaded yet.
+6.6s Trying to get length of sound which is not loaded yet.
+6.6s Trying to get length of sound which is not loaded yet.
+6.6s Trying to get length of sound which is not loaded yet.
+6.7s Trying to get length of sound which is not loaded yet.
+6.7s Trying to get length of sound which is not loaded yet.
+6.7s Trying to get length of sound which is not loaded yet.
+6.7s Trying to get length of sound which is not loaded yet.
+6.7s Trying to get length of sound which is not loaded yet.
+6.7s Trying to get length of sound which is not loaded yet.
+6.7s Trying to get length of sound which is not loaded yet.
+6.7s Trying to get length of sound which is not loaded yet.
+6.7s Trying to get length of sound which is not loaded yet.
+6.7s Trying to get length of sound which is not loaded yet.
+6.7s Trying to get length of sound which is not loaded yet.
+6.8s Trying to get length of sound which is not loaded yet.
+6.8s Trying to get length of sound which is not loaded yet.
+6.8s Trying to get length of sound which is not loaded yet.
+6.8s Trying to get length of sound which is not loaded yet.
+6.8s Trying to get length of sound which is not loaded yet.
+6.8s Trying to get length of sound which is not loaded yet.
+6.8s Trying to get length of sound which is not loaded yet.
+6.8s Trying to get length of sound which is not loaded yet.
+6.8s Trying to get length of sound which is not loaded yet.
+6.8s Trying to get length of sound which is not loaded yet.
+6.9s Trying to get length of sound which is not loaded yet.
+6.9s Trying to get length of sound which is not loaded yet.
+6.9s Trying to get length of sound which is not loaded yet.
+6.9s Trying to get length of sound which is not loaded yet.
+6.9s Trying to get length of sound which is not loaded yet.
+6.9s Trying to get length of sound which is not loaded yet.
+7.1s Trying to get length of sound which is not loaded yet.
+7.1s Trying to get length of sound which is not loaded yet.
+7.2s Trying to get length of sound which is not loaded yet.
+7.2s Trying to get length of sound which is not loaded yet.
+7.2s Trying to get length of sound which is not loaded yet.
+7.2s Trying to get length of sound which is not loaded yet.
+7.2s Trying to get length of sound which is not loaded yet.
+7.3s Trying to get length of sound which is not loaded yet.
+7.3s Trying to get length of sound which is not loaded yet.
+7.3s Trying to get length of sound which is not loaded yet.
+7.3s Trying to get length of sound which is not loaded yet.
+7.3s Trying to get length of sound which is not loaded yet.
+7.3s Trying to get length of sound which is not loaded yet.
+7.4s Trying to get length of sound which is not loaded yet.
+7.4s Trying to get length of sound which is not loaded yet.
+7.4s Trying to get length of sound which is not loaded yet.
+7.4s Trying to get length of sound which is not loaded yet.
+7.4s Trying to get length of sound which is not loaded yet.
+7.5s Trying to get length of sound which is not loaded yet.
+7.5s Trying to get length of sound which is not loaded yet.
+7.5s [Foliage] Trees and shrubs: 1831 plants of 11 kinds, drawn as copies
+7.5s [Venue] oceania (Island Beach) in after 2.3s, 202.4 MB; features on 8, off 1
+7.5s [Arena] Arena: 1071 seats in 3 stands, 3 rows of real people from the front (40 animated), 29 people in the fan village, 8 VIP guests (4 seated), 32 people on the beach; the scene's old stands put away
+7.5s WEATHER SUNNY
+7.5s [TimeOfDay] ambient light (the probe the materials read): from above (0.30, 0.31, 0.33), the side (0.27, 0.26, 0.25), below (0.21, 0.19, 0.17)
+7.5s [TimeOfDay] Midday in Sunny: sun 50 degrees up, intensity 2.00, shadows 1.00; floodlights off
+7.5s [TimeOfDay] ambient light (the probe the materials read): from above (0.30, 0.31, 0.33), the side (0.27, 0.26, 0.25), below (0.21, 0.19, 0.17)
+7.5s [TimeOfDay] Midday in Sunny: sun 50 degrees up, intensity 2.00, shadows 1.00; floodlights off
+7.5s [Camera] fixed views framed at 1.90 wide: 1 Behind your baseline 20.8 m, 20 deg up (raised 4 degrees to see past what stood in the way (in the line: Arena/vip-tent-60k at 0.0, -18.6, 3.4 m tall)), zooms out 4.0 m; 2 Behind the far baseline 19.1 m, 16 deg up, zooms out 10.0 m; 3 Side-on at the net 19.7 m, 22 deg up (brought 1.5 m in, in front of the stand's back wall, the lens 39 degrees; raised 12 degrees to see past what stood in the way (in the line: a stand at -13.7, 0.0, 3.0 m tall)), zooms out 0.0 m; 4 High sideline 19.6 m, 26 deg up, zooms out 0.0 m; 5 Overhead 14.8 m, 89 deg up, zooms out 16.0 m; 6 Low courtside 20.0 m, 22 deg up (raised 16 degrees to see past what stood in the way (in the line: a stand at 11.9, 0.0, 2.1 m tall)), zooms out 0.0 m
+7.5s [Camera] 28e view 1 zooms out 4.0 m (up to 4), by the lens: 38.0 -> 44.7 degrees, the camera where it stands
+7.5s [Camera] keep-out rebuilt for the venue: 119 boxes, 61 of them props
+7.5s [Mascots] 2 on the crowd's side: sunny, bump
+7.5s [Venue] Venue_oceania: its own sea; the scene's sea put away
+7.5s [Light] a fill light on the 4 players only (light layer 1), from the camera
+7.5s [MatchManager] match starts after 5.2s: match data applied; home point chance 0.5041
+7.5s [MatchManager] ratings in play Player_A1 (Annika Bauer): ovr 84 pwr 80 spd 84 def 88 srv 86 blk 85 sta 82 mor 75
+7.5s [MatchManager] ratings in play Player_A2 (Sophie Müller): ovr 83 pwr 74 spd 88 def 90 srv 82 blk 76 sta 86 mor 75
+7.5s [MatchManager] ratings in play Player_B1 (María Alonso): ovr 81 pwr 78 spd 82 def 84 srv 84 blk 80 sta 80 mor 75
+7.5s [MatchManager] ratings in play Player_B2 (Carmen Ruiz): ovr 82 pwr 76 spd 86 def 86 srv 80 blk 78 sta 84 mor 75
+9.0s [Crowd] 40 real people in the front 1 row(s), 357 posed still, 714 cards behind, 29 bystanders, 8 VIP guests; 375 team fans (A #5B2C83, B #00A3AD); 42 different people; cards baked in 297 ms
+9.0s [Booth] seat 1: Kailey (casual21_f_highpoly); seat 2: Roxy Calderwood (Girl_44); seat 3: Hukum (casual01_m_highpoly)
+9.0s [CrowdBanners] 10 banners up (GO BERLIN SAND QUEENS! | GO BARCELONA PLAYA ELITES! | ACE IT! | BLOCK PARTY | DIG DEEP | SET. SPIKE. SCORE. | SUN'S OUT, SPIKES OUT | NO SAND, NO GLORY | SIDE OUT! | BEACH VOLLEYBALL FOREVER)
+9.3s Trying to get length of sound which is not loaded yet.
+9.4s Trying to get length of sound which is not loaded yet.
+9.4s Trying to get length of sound which is not loaded yet.
+9.4s Trying to get length of sound which is not loaded yet.
+9.4s Trying to get length of sound which is not loaded yet.
+9.4s Trying to get length of sound which is not loaded yet.
+9.4s Trying to get length of sound which is not loaded yet.
+9.4s Trying to get length of sound which is not loaded yet.
+9.4s Trying to get length of sound which is not loaded yet.
+9.4s Trying to get length of sound which is not loaded yet.
+9.4s Trying to get length of sound which is not loaded yet.
+9.4s Trying to get length of sound which is not loaded yet.
+9.5s Trying to get length of sound which is not loaded yet.
+9.5s Trying to get length of sound which is not loaded yet.
+9.5s Trying to get length of sound which is not loaded yet.
+9.5s Trying to get length of sound which is not loaded yet.
+9.5s Trying to get length of sound which is not loaded yet.
+9.5s Trying to get length of sound which is not loaded yet.
+9.5s Trying to get length of sound which is not loaded yet.
+9.5s Trying to get length of sound which is not loaded yet.
+9.5s Trying to get length of sound which is not loaded yet.
+9.5s Trying to get length of sound which is not loaded yet.
+9.5s Trying to get length of sound which is not loaded yet.
+9.6s Trying to get length of sound which is not loaded yet.
+9.6s Trying to get length of sound which is not loaded yet.
+9.6s [Team] 57 team lines in TEAM.json (15 for Nicole Dupont, 17 for Roxy Calderwood, 17 for Kai Brennock, 6 hand-overs); 57 recorded
+9.6s Trying to get length of sound which is not loaded yet.
+9.6s Trying to get length of sound which is not loaded yet.
+9.6s Trying to get length of sound which is not loaded yet.
+9.6s Trying to get length of sound which is not loaded yet.
+9.6s Trying to get length of sound which is not loaded yet.
+9.7s Trying to get length of sound which is not loaded yet.
+9.7s Trying to get length of sound which is not loaded yet.
+9.7s Trying to get length of sound which is not loaded yet.
+9.7s Trying to get length of sound which is not loaded yet.
+9.7s Trying to get length of sound which is not loaded yet.
+9.7s Trying to get length of sound which is not loaded yet.
+9.8s Trying to get length of sound which is not loaded yet.
+9.8s Trying to get length of sound which is not loaded yet.
+9.8s Trying to get length of sound which is not loaded yet.
+9.8s Trying to get length of sound which is not loaded yet.
+9.8s Trying to get length of sound which is not loaded yet.
+9.8s Trying to get length of sound which is not loaded yet.
+9.9s Trying to get length of sound which is not loaded yet.
+9.9s [Curtain] the court on show after 5.9 s (venue oceania, crowd built)
+9.9s Trying to get length of sound which is not loaded yet.
+9.9s [Director] cutaway: the walk-on (5.5 s)
+10.5s [Team] walk-on: Kailey A_guest_roxy_1.mp3 "And joining us today, film star Roxy Calderwood!"
+10.5s [Team] walk-on: Roxy Calderwood C_intro_2.mp3 "I'm Roxy Calderwood, and I'm told there is no stunt double for commentary."
+10.5s [Team] walk-on: Kailey A_tosideline_1.mp3 "Let's go down to Nicole on the sand."
+10.6s [Team] walk-on: Nicole Dupont S_walkon_1.mp3 "Bonjour from the sand! The players are on their way out, and this crowd is ready."
+10.6s Trying to get length of sound which is not loaded yet.
+10.6s Trying to get length of sound which is not loaded yet.
+10.6s Trying to get length of sound which is not loaded yet.
+10.8s Trying to get length of sound which is not loaded yet.
+10.8s Trying to get length of sound which is not loaded yet.
+10.8s Trying to get length of sound which is not loaded yet.
+10.9s [Band] a still copy of 106 skinned meshes (499,594 vertices), shown beyond 30 m
+10.9s [Band] 84 people in front of the stage, clapping and cheering
+10.9s Trying to get length of sound which is not loaded yet.
+10.9s Trying to get length of sound which is not loaded yet.
+11.0s Trying to get length of sound which is not loaded yet.
+11.0s Trying to get length of sound which is not loaded yet.
+11.0s Trying to get length of sound which is not loaded yet.
+11.0s Trying to get length of sound which is not loaded yet.
+11.0s Trying to get length of sound which is not loaded yet.
+11.0s Trying to get length of sound which is not loaded yet.
+11.2s Trying to get length of sound which is not loaded yet.
+11.2s Trying to get length of sound which is not loaded yet.
+11.2s Trying to get length of sound which is not loaded yet.
+11.2s Trying to get length of sound which is not loaded yet.
+11.3s Trying to get length of sound which is not loaded yet.
+11.3s Trying to get length of sound which is not loaded yet.
+11.3s Trying to get length of sound which is not loaded yet.
+11.3s Trying to get length of sound which is not loaded yet.
+11.3s Trying to get length of sound which is not loaded yet.
+11.3s Trying to get length of sound which is not loaded yet.
+11.4s Trying to get length of sound which is not loaded yet.
+11.4s Trying to get length of sound which is not loaded yet.
+11.4s Trying to get length of sound which is not loaded yet.
+11.4s Trying to get length of sound which is not loaded yet.
+11.5s Trying to get length of sound which is not loaded yet.
+11.5s Trying to get length of sound which is not loaded yet.
+11.5s Trying to get length of sound which is not loaded yet.
+11.5s [UnityCache] 'http://localhost:4963/unity-build/StreamingAssets/Venues/venue-oceania.bundle' successfully downloaded and stored in the browser cache
+11.5s Trying to get length of sound which is not loaded yet.
+11.6s Trying to get length of sound which is not loaded yet.
+11.6s Trying to get length of sound which is not loaded yet.
+11.7s Trying to get length of sound which is not loaded yet.
+11.7s Trying to get length of sound which is not loaded yet.
+11.8s Trying to get length of sound which is not loaded yet.
+11.8s Trying to get length of sound which is not loaded yet.
+11.8s Trying to get length of sound which is not loaded yet.
+11.8s [Commentary] 114 of 114 clips loaded from http://localhost:4963/unity-build/StreamingAssets/commentary: the 171 its LINES.txt lists (48 recorded before 1.2; B4's 42 are Rob's to record)
+14.9s [Director] cutaway: the walk-on: Player_A1 (1.5 s)
+16.4s [Director] Serve: low off the sand
+16.4s [Director] cutaway: the walk-on: Player_A2 (1.5 s)
+17.9s [Director] cutaway: the walk-on: Player_B1 (1.5 s)
+19.4s [Director] Serve: beside the server
+19.9s [Director] cutaway: the walk-on: Player_B2 (1.5 s)
+21.4s [Match moments] walk-on took 10.8 s
+21.4s [Director] Serve: push-in from behind the server
+22.1s [Point] decided: BERLIN SAND QUEENS by Ace (server A, final attack by A after 0, chance 0.504)
+22.1s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+22.1s RATING CHECK: Player_A2 Serve 239 SpeedMult:2.10
+22.1s RALLY ACTION: TeamA Player_A2 1 Serve
+22.1s [MatchManager] jump heights: net top 2.24 m, spike lift 0.58 m, block lift 0.46 m
+22.1s [Director] Rally: end-on drift
+22.7s [Point] awarded: BERLIN SAND QUEENS by Ace after 1 attack(s), 1 touches
+22.7s Trying to get length of sound which is not loaded yet.
+22.7s Trying to get length of sound which is not loaded yet.
+22.7s BERLIN SAND QUEENS point: set 1 1-0, sets 0-0
+22.7s Trying to get length of sound which is not loaded yet.
+22.7s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+22.7s [Director] Kill: swoop in close
+22.7s [Team] after the residents' Ace call: Roxy Calderwood C_ace_2.mp3 "An ace! That is what I call a clean take."
+22.7s [Director] cutaway: the scorer, Player_A2 (1.1 s)
+23.8s [Director] Between: the commentary booth
+23.8s [Director] cutaway: the other side, Player_B2 (0.7 s)
+24.5s [Director] cutaway: replay (2.2 s)
+26.7s [Between points] 4.0 s: point to A by Ace (big: an ace) | score BERLIN SAND QUEENS 0 1 - 0 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_A1 Won_MC2 | Player_A2 Won_ThumbsUp2 | Player_B1 Lost_MC1 | Player_B2 Lost_MC2 | close-up: Player_A2 | the other side: Player_B2 | replay 1.2 s at 0.6x (2.1 s)
+26.7s [Director] Serve: low off the sand
+27.1s [Point] decided: BERLIN SAND QUEENS by Kill (server A, final attack by A after 2, chance 0.504)
+27.1s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+27.1s RATING CHECK: Player_A1 Serve 249 SpeedMult:2.16
+27.1s RALLY ACTION: TeamA Player_A1 1 Serve
+27.3s [Director] Rally: high on the umpire's side
+27.7s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+27.7s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+27.7s RALLY ACTION: TeamB Player_B2 1 Dig
+28.4s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+28.4s RALLY ACTION: TeamB Player_B1 2 Set
+29.2s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+29.2s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+29.2s BLOCK ATTEMPT: Player_A2
+29.2s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+29.2s RALLY ACTION: TeamB Player_B2 3 Spike
+29.3s BLOCK SUCCESS: Player_A2
+29.3s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+30.3s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+30.3s RALLY ACTION: TeamB Player_B1 2 Set
+30.9s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+30.9s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+30.9s BLOCK ATTEMPT: Player_A2
+30.9s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+30.9s RALLY ACTION: TeamB Player_B2 3 Spike
+31.0s BLOCK SUCCESS: Player_A2
+31.0s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+31.8s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+31.8s RALLY ACTION: TeamB Player_B1 2 Set
+32.6s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+32.6s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+32.6s BLOCK ATTEMPT: Player_A2
+32.6s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+32.6s RALLY ACTION: TeamB Player_B2 3 Spike
+32.7s BLOCK SUCCESS: Player_A2
+32.7s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+33.7s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+33.7s RALLY ACTION: TeamB Player_B1 2 Set
+34.6s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+34.6s RATING CHECK: Player_A2 Block 224 Outcome:Touch
+34.6s BLOCK ATTEMPT: Player_A2
+34.6s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+34.6s RALLY ACTION: TeamB Player_B2 3 Spike
+34.7s BLOCK TOUCH: Player_A2
+34.7s [COMMENTARY] Touch! Player_A2 got a hand on the ball, slowing it down. The rally continues!
+34.8s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+34.8s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+34.8s RALLY ACTION: TeamA Player_A1 1 Dig
+35.6s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+35.6s RALLY ACTION: TeamA Player_A2 2 Set
+36.2s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+36.3s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+36.3s RALLY ACTION: TeamA Player_A1 3 Spike
+36.4s [Point] awarded: BERLIN SAND QUEENS by Kill after 6 attack(s), 17 touches
+36.4s BERLIN SAND QUEENS point: set 1 2-0, sets 0-0
+36.5s Trying to get length of sound which is not loaded yet.
+36.5s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+36.5s [Director] Kill: cut close on the scorer
+36.5s [Director] cutaway: the scorer, Player_A1 (1.7 s)
+38.2s [Director] cutaway: the other side, Player_B2 (1.0 s)
+39.2s [Director] Serve: beside the server
+39.5s [Between points] 3.0 s: point to A by Kill | score BERLIN SAND QUEENS 0 2 - 0 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_A1 Won_Yay | Player_A2 Won_Cheer | Player_B1 Lost_Angry | Player_B2 Lost_MC1 | close-up: Player_A1 | the other side: Player_B2
+39.8s [Point] decided: BERLIN SAND QUEENS by Kill (server A, final attack by A after 2, chance 0.504)
+39.8s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+39.8s RATING CHECK: Player_A2 Serve 239 SpeedMult:2.10
+39.8s RALLY ACTION: TeamA Player_A2 1 Serve
+39.8s [Director] Rally: broadcast-side orbit
+40.6s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+40.6s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+40.6s RALLY ACTION: TeamB Player_B2 1 Dig
+41.1s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+41.1s RALLY ACTION: TeamB Player_B1 2 Set
+41.9s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+41.9s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+41.9s BLOCK ATTEMPT: Player_A2
+41.9s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+41.9s RALLY ACTION: TeamB Player_B2 3 Spike
+42.0s BLOCK SUCCESS: Player_A2
+42.0s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+42.9s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+42.9s RALLY ACTION: TeamB Player_B1 2 Set
+43.8s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+43.8s RATING CHECK: Player_A2 Block 224 Outcome:Touch
+43.8s BLOCK ATTEMPT: Player_A2
+43.8s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+43.8s RALLY ACTION: TeamB Player_B2 3 Spike
+43.9s BLOCK TOUCH: Player_A2
+43.9s [COMMENTARY] Touch! Player_A2 got a hand on the ball, slowing it down. The rally continues!
+44.0s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+44.0s RATING CHECK: Player_A2 Dig 272 JitterMult:0.15
+44.0s RALLY ACTION: TeamA Player_A2 1 Dig
+44.6s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+44.6s RALLY ACTION: TeamA Player_A1 2 Set
+45.5s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+45.5s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+45.5s RALLY ACTION: TeamA Player_A2 3 Spike
+45.7s [Point] awarded: BERLIN SAND QUEENS by Kill after 4 attack(s), 11 touches
+45.7s BERLIN SAND QUEENS point: set 1 3-0, sets 0-0
+45.7s Trying to get length of sound which is not loaded yet.
+45.7s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+45.7s [Director] Kill: swoop in close
+45.7s [Director] cutaway: the scorer, Player_A2 (1.1 s)
+46.8s [Director] cutaway: the other side, Player_B2 (0.7 s)
+47.5s [Director] cutaway: replay (2.2 s)
+49.7s [Between points] 4.0 s: point to A by Kill (big: a diving save) | score BERLIN SAND QUEENS 0 3 - 0 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_A1 Won_MC1 | Player_A2 Won_ThumbsUp2 | Player_B1 Lost_Cry | Player_B2 Lost_FeelDown | close-up: Player_A2 | the other side: Player_B2 | replay 1.2 s at 0.6x (2.1 s)
+49.7s [Director] Serve: push-in from behind the server
+50.0s [Point] decided: BERLIN SAND QUEENS by BlockStuff (server A, final attack by B after 2, chance 0.504)
+50.0s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+50.0s RATING CHECK: Player_A2 Serve 239 SpeedMult:2.10
+50.0s RALLY ACTION: TeamA Player_A2 1 Serve
+50.3s [Director] Rally: high on the umpire's side
+50.6s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+50.6s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+50.6s RALLY ACTION: TeamB Player_B1 1 Dig
+51.3s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+51.3s RALLY ACTION: TeamB Player_B2 2 Set
+51.4s [Team] dropped: Roxy Calderwood C_ace_2.mp3 (play went on)
+52.2s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+52.2s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+52.2s BLOCK ATTEMPT: Player_A1
+52.2s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+52.2s RALLY ACTION: TeamB Player_B1 3 Spike
+52.2s BLOCK SUCCESS: Player_A1
+52.3s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+52.7s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+52.7s RALLY ACTION: TeamB Player_B2 2 Set
+53.7s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+53.7s RATING CHECK: Player_A1 Block 234 Outcome:Stuff
+53.7s BLOCK ATTEMPT: Player_A1
+53.7s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+53.7s RALLY ACTION: TeamB Player_B1 3 Spike
+53.8s BLOCK SUCCESS: Player_A1
+53.8s RALLY ACTION: TeamA Player_A1 1 Block
+53.8s [COMMENTARY] INCREDIBLE BLOCK WINNER! Player_A1 completely shut down the spike straight down!
+54.4s [Point] awarded: BERLIN SAND QUEENS by BlockStuff after 3 attack(s), 8 touches
+54.4s Trying to get length of sound which is not loaded yet.
+54.4s BERLIN SAND QUEENS point: set 1 4-0, sets 0-0
+54.4s Trying to get length of sound which is not loaded yet.
+54.4s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+54.4s [Director] Kill: cut close on the scorer
+54.4s [Team] after the residents' Block call: Roxy Calderwood C_block_1.mp3 "Denied! That's a door slammed right in her face."
+54.4s [Team] after the guest: Hukum B_guest_react_2.mp3 "And that's why we invited you."
+54.4s [Director] cutaway: the scorer, Player_A1 (1.1 s)
+55.5s [Director] cutaway: the other side, Player_B1 (0.7 s)
+56.2s [Director] cutaway: replay (2.2 s)
+58.4s [Between points] 4.0 s: point to A by BlockStuff (big: a block) | score BERLIN SAND QUEENS 0 4 - 0 0 BARCELONA PLAYA ELITES [BLOCK] | umpire: team to serve | Player_A1 Won_Cheers | Player_A2 Won_Yay | Player_B1 Lost_MC1 | Player_B2 Lost_MC3 | close-up: Player_A1 | the other side: Player_B1 | replay 1.2 s at 0.6x (2.1 s)
+58.4s [Director] Serve: low off the sand
+58.7s [Point] decided: BARCELONA PLAYA ELITES by Kill (server A, final attack by B after 1, chance 0.504)
+58.7s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+58.7s RATING CHECK: Player_A2 Serve 239 SpeedMult:2.10
+58.7s RALLY ACTION: TeamA Player_A2 1 Serve
+59.0s [Director] Rally: broadcast-side orbit
+59.3s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+59.3s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+59.3s RALLY ACTION: TeamB Player_B2 1 Dig
+59.7s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+59.7s RALLY ACTION: TeamB Player_B1 2 Set
+60.3s [Team] dropped: Roxy Calderwood C_block_1.mp3 (play went on)
+60.3s [Team] dropped: Hukum B_guest_react_2.mp3 (play went on)
+60.6s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+60.6s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+60.6s RALLY ACTION: TeamB Player_B2 3 Spike
+60.8s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 2 attack(s), 4 touches
+60.8s BARCELONA PLAYA ELITES point: set 1 4-1, sets 0-0
+60.8s Trying to get length of sound which is not loaded yet.
+60.8s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+60.8s [Director] Kill: swoop in close
+60.8s [Director] cutaway: the scorer, Player_B2 (1.7 s)
+62.5s [Director] cutaway: the other side, Player_A2 (1.0 s)
+63.5s [Director] Serve: push-in from behind the server
+63.9s [Between points] 3.1 s: point to B by Kill | score BERLIN SAND QUEENS 0 4 - 1 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_B1 Won_Yay | Player_B2 Won_JumpForJoy | Player_A1 Lost_MC1 | Player_A2 Lost_MC1 | close-up: Player_B2 | the other side: Player_A2
+64.2s [Point] decided: BARCELONA PLAYA ELITES by Kill (server B, final attack by B after 1, chance 0.504)
+64.2s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+64.2s RATING CHECK: Player_B1 Serve 245 SpeedMult:2.13
+64.2s RALLY ACTION: TeamB Player_B1 1 Serve
+64.2s [Director] Rally: high on the umpire's side
+64.7s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+64.7s RATING CHECK: Player_A2 Dig 272 JitterMult:0.15
+64.7s RALLY ACTION: TeamA Player_A2 1 Dig
+65.1s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+65.2s RALLY ACTION: TeamA Player_A1 2 Set
+65.9s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+65.9s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+65.9s BLOCK ATTEMPT: Player_B2
+65.9s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+65.9s RALLY ACTION: TeamA Player_A2 3 Spike
+66.0s BLOCK SUCCESS: Player_B2
+66.0s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+66.4s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+66.4s RALLY ACTION: TeamA Player_A1 2 Set
+67.2s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+67.2s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+67.2s BLOCK ATTEMPT: Player_B2
+67.2s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+67.2s RALLY ACTION: TeamA Player_A2 3 Spike
+67.3s BLOCK SUCCESS: Player_B2
+67.3s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+68.2s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+68.2s RALLY ACTION: TeamA Player_A1 2 Set
+69.1s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+69.1s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+69.1s BLOCK ATTEMPT: Player_B2
+69.1s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+69.1s RALLY ACTION: TeamA Player_A2 3 Spike
+69.2s BLOCK SUCCESS: Player_B2
+69.2s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+70.1s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+70.1s RALLY ACTION: TeamA Player_A1 2 Set
+71.0s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+71.0s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+71.0s BLOCK ATTEMPT: Player_B2
+71.0s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+71.0s RALLY ACTION: TeamA Player_A2 3 Spike
+71.1s BLOCK SUCCESS: Player_B2
+71.1s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+72.1s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+72.1s RALLY ACTION: TeamA Player_A1 2 Set
+72.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+72.8s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+72.8s BLOCK ATTEMPT: Player_B2
+72.8s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+72.8s RALLY ACTION: TeamA Player_A2 3 Spike
+72.9s BLOCK SUCCESS: Player_B2
+72.9s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+73.8s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+73.8s RALLY ACTION: TeamA Player_A1 2 Set
+74.7s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+74.7s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+74.7s BLOCK ATTEMPT: Player_B2
+74.7s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+74.7s RALLY ACTION: TeamA Player_A2 3 Spike
+74.8s BLOCK SUCCESS: Player_B2
+74.8s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+75.8s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+75.8s RALLY ACTION: TeamA Player_A1 2 Set
+76.7s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+76.7s RATING CHECK: Player_B2 Block 225 Outcome:Touch
+76.7s BLOCK ATTEMPT: Player_B2
+76.7s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+76.7s RALLY ACTION: TeamA Player_A2 3 Spike
+76.8s BLOCK TOUCH: Player_B2
+76.8s [COMMENTARY] Touch! Player_B2 got a hand on the ball, slowing it down. The rally continues!
+76.9s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+76.9s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+76.9s RALLY ACTION: TeamB Player_B1 1 Dig
+77.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+77.4s RALLY ACTION: TeamB Player_B2 2 Set
+78.0s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+78.0s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+78.0s RALLY ACTION: TeamB Player_B1 3 Spike
+78.1s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 9 attack(s), 26 touches
+78.1s BARCELONA PLAYA ELITES point: set 1 4-2, sets 0-0
+78.1s Trying to get length of sound which is not loaded yet.
+78.1s Trying to get length of sound which is not loaded yet.
+78.1s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+78.1s [Director] Kill: cut close on the scorer
+78.1s [Director] cutaway: the scorer, Player_B1 (1.1 s)
+79.2s [Director] cutaway: the other side, Player_A2 (0.7 s)
+79.9s [Director] Serve: beside the server
+80.0s [Director] cutaway: replay (2.2 s)
+82.1s [Between points] 4.0 s: point to B by Kill (big: a hard spike, 60 m/s) | score BERLIN SAND QUEENS 0 4 - 2 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_B1 Won_MC2 | Player_B2 Won_Clap | Player_A1 Lost_MC2 | Player_A2 Lost_MC1 | close-up: Player_B1 | the other side: Player_A2 | replay 1.2 s at 0.6x (2.1 s)
+82.1s [Director] Serve: low off the sand
+82.4s [Point] decided: BERLIN SAND QUEENS by AttackError (server B, final attack by B after 2, chance 0.504)
+82.4s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+82.5s RATING CHECK: Player_B1 Serve 245 SpeedMult:2.13
+82.5s RALLY ACTION: TeamB Player_B1 1 Serve
+82.7s [Director] Rally: broadcast-side orbit
+83.0s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+83.0s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+83.0s RALLY ACTION: TeamA Player_A1 1 Dig
+83.4s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+83.4s RALLY ACTION: TeamA Player_A2 2 Set
+84.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+84.4s RATING CHECK: Player_B1 Block 226 Outcome:Controlled
+84.4s BLOCK ATTEMPT: Player_B1
+84.4s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+84.4s RALLY ACTION: TeamA Player_A1 3 Spike
+84.4s BLOCK SUCCESS: Player_B1
+84.4s [COMMENTARY] Controlled block! Player_B1 rebounded the ball back to the attacker's side!
+84.9s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+84.9s RALLY ACTION: TeamA Player_A2 2 Set
+85.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+85.8s RATING CHECK: Player_B1 Block 226 Outcome:Touch
+85.8s BLOCK ATTEMPT: Player_B1
+85.8s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+85.8s RALLY ACTION: TeamA Player_A1 3 Spike
+85.9s BLOCK TOUCH: Player_B1
+85.9s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+86.0s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+86.0s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+86.1s RALLY ACTION: TeamB Player_B1 1 Dig
+86.7s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+86.7s RALLY ACTION: TeamB Player_B2 2 Set
+87.4s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+87.4s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+87.4s RALLY ACTION: TeamB Player_B1 3 Spike
+87.6s [Point] awarded: BERLIN SAND QUEENS by AttackError after 4 attack(s), 11 touches
+87.6s BERLIN SAND QUEENS point: set 1 5-2, sets 0-0
+87.6s Trying to get length of sound which is not loaded yet.
+87.6s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+87.6s [Director] Between: the band
+87.6s [Team] after the residents' Error call: Roxy Calderwood C_error_2.mp3 "Long! We've all missed our mark, darling."
+87.6s [Director] cutaway: the scorer, Player_A1 (1.7 s)
+89.3s [Director] cutaway: the other side, Player_B1 (1.0 s)
+90.3s [Director] Serve: beside the server
+90.7s [Between points] 3.0 s: point to A by AttackError | score BERLIN SAND QUEENS 0 5 - 2 0 BARCELONA PLAYA ELITES [ATTACK ERROR] | umpire: team to serve | high five: Player_A1 and Player_A2 | Player_B1 Lost_MC1 | Player_B2 Lost_MC3 | close-up: Player_A1 | placed: Player_A2 at (0.20, 0.72) in Player_A1's frame, turned 145°, scales 1.00/1.00 | the other side: Player_B1
+91.0s [Point] decided: BARCELONA PLAYA ELITES by AttackError (server A, final attack by A after 1, chance 0.504)
+91.0s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+91.0s RATING CHECK: Player_A2 Serve 239 SpeedMult:2.10
+91.1s RALLY ACTION: TeamA Player_A2 1 Serve
+91.1s [Director] Rally: high on the umpire's side
+91.4s [Team] dropped: Roxy Calderwood C_error_2.mp3 (play went on)
+91.7s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+91.7s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+91.7s RALLY ACTION: TeamB Player_B1 1 Dig
+92.1s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+92.1s RALLY ACTION: TeamB Player_B2 2 Set
+93.3s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+93.3s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+93.3s BLOCK ATTEMPT: Player_A1
+93.3s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+93.3s RALLY ACTION: TeamB Player_B1 3 Spike
+93.3s BLOCK SUCCESS: Player_A1
+93.3s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+94.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+94.4s RALLY ACTION: TeamB Player_B2 2 Set
+95.1s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+95.1s RATING CHECK: Player_A1 Block 234 Outcome:Touch
+95.1s BLOCK ATTEMPT: Player_A1
+95.1s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+95.1s RALLY ACTION: TeamB Player_B1 3 Spike
+95.2s BLOCK TOUCH: Player_A1
+95.2s [COMMENTARY] Touch! Player_A1 got a hand on the ball, slowing it down. The rally continues!
+95.3s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+95.3s RATING CHECK: Player_A2 Dig 272 JitterMult:0.15
+95.3s RALLY ACTION: TeamA Player_A2 1 Dig
+96.0s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+96.1s RALLY ACTION: TeamA Player_A1 2 Set
+96.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+96.8s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+96.8s RALLY ACTION: TeamA Player_A2 3 Spike
+97.0s [Point] awarded: BARCELONA PLAYA ELITES by AttackError after 4 attack(s), 11 touches
+97.0s BARCELONA PLAYA ELITES point: set 1 5-3, sets 0-0
+97.0s Trying to get length of sound which is not loaded yet.
+97.0s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+97.0s [Director] Between: crane on the scorer
+97.0s [Director] cutaway: the scorer, Player_B2 (1.1 s)
+98.1s [Director] cutaway: the other side, Player_A2 (0.7 s)
+98.8s [Director] cutaway: replay (2.2 s)
+100.9s [Between points] 4.0 s: point to B by AttackError (big: a diving save) | score BERLIN SAND QUEENS 0 5 - 3 0 BARCELONA PLAYA ELITES [ATTACK ERROR] | umpire: team to serve | Player_B1 Won_JumpForJoy | Player_B2 Won_MC3 | Player_A1 Lost_Cry | Player_A2 Lost_MC1 | close-up: Player_B2 | the other side: Player_A2 | replay 1.2 s at 0.6x (2.1 s)
+101.0s [Director] Serve: low off the sand
+101.3s [Point] decided: BARCELONA PLAYA ELITES by Kill (server B, final attack by B after 3, chance 0.504)
+101.3s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+101.3s RATING CHECK: Player_B2 Serve 239 SpeedMult:2.09
+101.3s RALLY ACTION: TeamB Player_B2 1 Serve
+101.6s [Director] Rally: broadcast-side orbit
+101.8s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+101.8s RATING CHECK: Player_A2 Dig 272 JitterMult:0.15
+101.9s RALLY ACTION: TeamA Player_A2 1 Dig
+102.3s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+102.4s RALLY ACTION: TeamA Player_A1 2 Set
+103.1s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+103.1s RATING CHECK: Player_B2 Block 225 Outcome:Touch
+103.1s BLOCK ATTEMPT: Player_B2
+103.1s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+103.1s RALLY ACTION: TeamA Player_A2 3 Spike
+103.2s BLOCK TOUCH: Player_B2
+103.2s [COMMENTARY] Touch! Player_B2 got a hand on the ball, slowing it down. The rally continues!
+103.3s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+103.3s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+103.3s RALLY ACTION: TeamB Player_B2 1 Dig
+104.1s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+104.1s RALLY ACTION: TeamB Player_B1 2 Set
+104.9s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+104.9s RATING CHECK: Player_A2 Block 224 Outcome:Touch
+104.9s BLOCK ATTEMPT: Player_A2
+104.9s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+104.9s RALLY ACTION: TeamB Player_B2 3 Spike
+104.9s BLOCK TOUCH: Player_A2
+104.9s [COMMENTARY] Touch! Player_A2 got a hand on the ball, slowing it down. The rally continues!
+105.0s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+105.0s RATING CHECK: Player_A2 Dig 272 JitterMult:0.15
+105.0s RALLY ACTION: TeamA Player_A2 1 Dig
+105.3s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+105.3s RALLY ACTION: TeamA Player_A1 2 Set
+106.0s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+106.0s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+106.0s BLOCK ATTEMPT: Player_B2
+106.0s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+106.0s RALLY ACTION: TeamA Player_A2 3 Spike
+106.1s BLOCK SUCCESS: Player_B2
+106.2s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+107.1s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+107.1s RALLY ACTION: TeamA Player_A1 2 Set
+108.0s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+108.0s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+108.0s BLOCK ATTEMPT: Player_B2
+108.0s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+108.0s RALLY ACTION: TeamA Player_A2 3 Spike
+108.1s BLOCK SUCCESS: Player_B2
+108.1s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+109.1s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+109.1s RALLY ACTION: TeamA Player_A1 2 Set
+109.8s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+109.8s RATING CHECK: Player_B2 Block 225 Outcome:Touch
+109.8s BLOCK ATTEMPT: Player_B2
+109.8s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+109.8s RALLY ACTION: TeamA Player_A2 3 Spike
+109.9s BLOCK TOUCH: Player_B2
+109.9s [COMMENTARY] Touch! Player_B2 got a hand on the ball, slowing it down. The rally continues!
+110.2s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+110.2s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+110.2s RALLY ACTION: TeamB Player_B2 1 Dig
+111.0s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+111.0s RALLY ACTION: TeamB Player_B1 2 Set
+111.7s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+111.7s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+111.7s RALLY ACTION: TeamB Player_B2 3 Spike
+112.0s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 7 attack(s), 22 touches
+112.0s BARCELONA PLAYA ELITES point: set 1 5-4, sets 0-0
+112.0s Trying to get length of sound which is not loaded yet.
+112.0s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+112.0s [Director] Kill: swoop in close
+112.0s [Director] cutaway: the scorer, Player_B2 (1.7 s)
+113.7s [Director] cutaway: the other side, Player_A2 (1.0 s)
+114.7s [Director] Serve: beside the server
+115.0s [Between points] 3.0 s: point to B by Kill | score BERLIN SAND QUEENS 0 5 - 4 0 BARCELONA PLAYA ELITES | umpire: team to serve | high five: Player_B2 and Player_B1 | Player_A1 Lost_MC2 | Player_A2 Lost_MC2 | close-up: Player_B2 | placed: Player_B1 at (0.20, 0.72) in Player_B2's frame, turned 145°, scales 1.00/1.00 | the other side: Player_A2
+115.4s [Point] decided: BARCELONA PLAYA ELITES by BlockStuff (server B, final attack by A after 1, chance 0.504)
+115.4s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+115.4s RATING CHECK: Player_B1 Serve 245 SpeedMult:2.13
+115.4s RALLY ACTION: TeamB Player_B1 1 Serve
+115.4s [Director] Rally: high on the umpire's side
+115.9s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+115.9s RATING CHECK: Player_A2 Dig 272 JitterMult:0.15
+115.9s RALLY ACTION: TeamA Player_A2 1 Dig
+116.4s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+116.4s RALLY ACTION: TeamA Player_A1 2 Set
+117.5s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+117.5s RATING CHECK: Player_B2 Block 225 Outcome:Stuff
+117.5s BLOCK ATTEMPT: Player_B2
+117.5s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+117.5s RALLY ACTION: TeamA Player_A2 3 Spike
+117.6s BLOCK SUCCESS: Player_B2
+117.6s RALLY ACTION: TeamB Player_B2 1 Block
+117.6s [COMMENTARY] INCREDIBLE BLOCK WINNER! Player_B2 completely shut down the spike straight down!
+118.2s [Point] awarded: BARCELONA PLAYA ELITES by BlockStuff after 2 attack(s), 5 touches
+118.2s BARCELONA PLAYA ELITES point: set 1 5-5, sets 0-0
+118.2s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+118.2s [Director] Kill: cut close on the scorer
+118.2s [Team] after the residents' Comeback call: Roxy Calderwood C_comeback_1.mp3 "They're back in it! Now that is a plot twist."
+118.2s [Team] after the guest: Hukum B_guest_react_2.mp3 "And that's why we invited you."
+118.3s [Director] cutaway: the scorer, Player_B2 (1.1 s)
+119.3s [Director] cutaway: the other side, Player_A2 (0.7 s)
+120.0s [Director] Serve: low off the sand
+120.1s [Director] cutaway: replay (2.2 s)
+122.2s [Between points] 4.0 s: point to B by BlockStuff (big: a block) | score BERLIN SAND QUEENS 0 5 - 5 0 BARCELONA PLAYA ELITES [BLOCK] | umpire: team to serve | Player_B1 Won_MC1 | Player_B2 Won_MC1 | Player_A1 Lost_MC3 | Player_A2 Lost_MC2 | close-up: Player_B2 | the other side: Player_A2 | replay 1.2 s at 0.6x (2.1 s)
+122.2s [Director] Serve: push-in from behind the server
+122.5s [Point] decided: BARCELONA PLAYA ELITES by Kill (server B, final attack by B after 4, chance 0.504)
+122.5s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+122.5s RATING CHECK: Player_B1 Serve 245 SpeedMult:2.13
+122.5s RALLY ACTION: TeamB Player_B1 1 Serve
+122.8s [Director] Rally: broadcast-side orbit
+123.0s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+123.0s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+123.1s RALLY ACTION: TeamA Player_A1 1 Dig
+123.5s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+123.5s RALLY ACTION: TeamA Player_A2 2 Set
+124.4s [Team] dropped: Roxy Calderwood C_comeback_1.mp3 (play went on)
+124.4s [Team] dropped: Hukum B_guest_react_2.mp3 (play went on)
+124.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+124.4s RATING CHECK: Player_B1 Block 226 Outcome:Controlled
+124.4s BLOCK ATTEMPT: Player_B1
+124.4s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+124.4s RALLY ACTION: TeamA Player_A1 3 Spike
+124.5s BLOCK SUCCESS: Player_B1
+124.5s [COMMENTARY] Controlled block! Player_B1 rebounded the ball back to the attacker's side!
+125.5s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+125.5s RALLY ACTION: TeamA Player_A2 2 Set
+126.2s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+126.3s RATING CHECK: Player_B1 Block 226 Outcome:Touch
+126.3s BLOCK ATTEMPT: Player_B1
+126.3s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+126.3s RALLY ACTION: TeamA Player_A1 3 Spike
+126.4s BLOCK TOUCH: Player_B1
+126.4s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+126.5s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+126.5s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+126.5s RALLY ACTION: TeamB Player_B1 1 Dig
+127.2s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+127.2s RALLY ACTION: TeamB Player_B2 2 Set
+128.0s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+128.0s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+128.0s BLOCK ATTEMPT: Player_A1
+128.0s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+128.0s RALLY ACTION: TeamB Player_B1 3 Spike
+128.0s BLOCK SUCCESS: Player_A1
+128.0s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+128.5s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+128.5s RALLY ACTION: TeamB Player_B2 2 Set
+129.2s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+129.2s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+129.2s RALLY ACTION: TeamB Player_B1 3 Spike
+129.4s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 5 attack(s), 14 touches
+129.4s BARCELONA PLAYA ELITES point: set 1 5-6, sets 0-0
+129.4s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+129.4s [Director] Kill: swoop in close
+129.4s [Director] cutaway: the scorer, Player_B1 (1.7 s)
+131.1s [Director] cutaway: the other side, Player_A1 (1.0 s)
+132.1s [Director] Serve: low off the sand
+132.4s [Between points] 3.1 s: point to B by Kill | score BERLIN SAND QUEENS 0 5 - 6 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_B1 Won_Motivated | Player_B2 Won_Motivated | Player_A1 Lost_Angry | Player_A2 Lost_Angry | close-up: Player_B1 | the other side: Player_A1
+132.8s [Point] decided: BARCELONA PLAYA ELITES by Kill (server B, final attack by B after 2, chance 0.504)
+132.8s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+132.8s RATING CHECK: Player_B1 Serve 245 SpeedMult:2.13
+132.8s RALLY ACTION: TeamB Player_B1 1 Serve
+132.8s [Director] Rally: high on the umpire's side
+133.3s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+133.3s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+133.3s RALLY ACTION: TeamA Player_A1 1 Dig
+133.7s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+133.8s RALLY ACTION: TeamA Player_A2 2 Set
+134.5s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+134.5s RATING CHECK: Player_B1 Block 226 Outcome:Controlled
+134.5s BLOCK ATTEMPT: Player_B1
+134.5s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+134.5s RALLY ACTION: TeamA Player_A1 3 Spike
+134.5s BLOCK SUCCESS: Player_B1
+134.5s [COMMENTARY] Controlled block! Player_B1 rebounded the ball back to the attacker's side!
+135.0s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+135.0s RALLY ACTION: TeamA Player_A2 2 Set
+135.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+135.8s RATING CHECK: Player_B1 Block 226 Outcome:Touch
+135.8s BLOCK ATTEMPT: Player_B1
+135.8s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+135.8s RALLY ACTION: TeamA Player_A1 3 Spike
+135.9s BLOCK TOUCH: Player_B1
+135.9s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+136.1s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+136.1s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+136.1s RALLY ACTION: TeamB Player_B1 1 Dig
+136.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+136.8s RALLY ACTION: TeamB Player_B2 2 Set
+137.8s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+137.8s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+137.8s RALLY ACTION: TeamB Player_B1 3 Spike
+137.9s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 4 attack(s), 11 touches
+137.9s BARCELONA PLAYA ELITES point: set 1 5-7, sets 0-0
+138.0s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+138.0s [Director] Kill: cut close on the scorer
+138.0s [Director] cutaway: the scorer, Player_B1 (1.1 s)
+139.1s [Director] cutaway: the other side, Player_A1 (0.7 s)
+139.8s [Director] Serve: push-in from behind the server
+139.8s [Director] cutaway: replay (2.2 s)
+141.9s [Between points] 4.0 s: point to B by Kill (big: a diving save) | score BERLIN SAND QUEENS 0 5 - 7 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_B1 Won_Taunt | Player_B2 Won_Cartwheel | Player_A1 Lost_FeelDown | Player_A2 Lost_MC2 | close-up: Player_B1 | the other side: Player_A1 | replay 1.2 s at 0.6x (2.1 s)
+141.9s [Director] Serve: beside the server
+142.2s [Point] decided: BARCELONA PLAYA ELITES by Kill (server B, final attack by B after 3, chance 0.504)
+142.2s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+142.3s RATING CHECK: Player_B2 Serve 239 SpeedMult:2.09
+142.3s RALLY ACTION: TeamB Player_B2 1 Serve
+142.6s [Director] Rally: broadcast-side orbit
+142.8s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+142.8s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+142.8s RALLY ACTION: TeamA Player_A1 1 Dig
+143.2s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+143.2s RALLY ACTION: TeamA Player_A2 2 Set
+143.9s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+143.9s RATING CHECK: Player_B1 Block 226 Outcome:Touch
+143.9s BLOCK ATTEMPT: Player_B1
+143.9s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+143.9s RALLY ACTION: TeamA Player_A1 3 Spike
+144.0s BLOCK TOUCH: Player_B1
+144.0s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+144.2s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+144.2s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+144.2s RALLY ACTION: TeamB Player_B2 1 Dig
+145.0s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+145.0s RALLY ACTION: TeamB Player_B1 2 Set
+145.4s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+145.4s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+145.4s BLOCK ATTEMPT: Player_A2
+145.4s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+145.4s RALLY ACTION: TeamB Player_B2 3 Spike
+145.4s BLOCK SUCCESS: Player_A2
+145.4s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+146.4s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+146.4s RALLY ACTION: TeamB Player_B1 2 Set
+147.1s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+147.1s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+147.1s RALLY ACTION: TeamB Player_B2 3 Spike
+147.3s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 4 attack(s), 11 touches
+147.3s BARCELONA PLAYA ELITES point: set 1 5-8, sets 0-0
+147.3s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+147.3s [Director] Kill: swoop in close
+147.3s [Director] cutaway: the scorer, Player_B2 (1.7 s)
+149.0s [Director] cutaway: the other side, Player_A1 (1.0 s)
+150.0s [Director] Serve: push-in from behind the server
+150.2s [Team] after the residents' Rally call: Roxy Calderwood C_rally_2.mp3 "I'm exhausted just watching. Somebody yell cut!"
+150.3s [Between points] 3.0 s: point to B by Kill | score BERLIN SAND QUEENS 0 5 - 8 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_B1 Won_JumpForJoy | Player_B2 Won_ThumbsUp2 | Player_A1 Lost_Angry | Player_A2 Lost_FeelDown | close-up: Player_B2 | the other side: Player_A1
+150.6s [Point] decided: BARCELONA PLAYA ELITES by Kill (server B, final attack by B after 2, chance 0.504)
+150.6s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+150.6s RATING CHECK: Player_B1 Serve 245 SpeedMult:2.13
+150.6s RALLY ACTION: TeamB Player_B1 1 Serve
+150.6s [Director] Rally: high on the umpire's side
+151.1s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+151.1s RATING CHECK: Player_A2 Dig 272 JitterMult:0.15
+151.1s RALLY ACTION: TeamA Player_A2 1 Dig
+151.6s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+151.6s RALLY ACTION: TeamA Player_A1 2 Set
+152.6s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+152.6s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+152.6s BLOCK ATTEMPT: Player_B2
+152.6s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+152.6s RALLY ACTION: TeamA Player_A2 3 Spike
+152.6s BLOCK SUCCESS: Player_B2
+152.7s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+153.6s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+153.6s RALLY ACTION: TeamA Player_A1 2 Set
+154.2s [Team] dropped: Roxy Calderwood C_rally_2.mp3 (play went on)
+154.5s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+154.5s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+154.5s BLOCK ATTEMPT: Player_B2
+154.5s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+154.5s RALLY ACTION: TeamA Player_A2 3 Spike
+154.6s BLOCK SUCCESS: Player_B2
+154.6s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+155.5s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+155.5s RALLY ACTION: TeamA Player_A1 2 Set
+156.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+156.4s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+156.4s BLOCK ATTEMPT: Player_B2
+156.4s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+156.4s RALLY ACTION: TeamA Player_A2 3 Spike
+156.5s BLOCK SUCCESS: Player_B2
+156.5s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+157.0s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+157.0s RALLY ACTION: TeamA Player_A1 2 Set
+157.7s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+157.7s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+157.8s BLOCK ATTEMPT: Player_B2
+157.8s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+157.8s RALLY ACTION: TeamA Player_A2 3 Spike
+157.8s BLOCK SUCCESS: Player_B2
+157.9s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+158.8s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+158.8s RALLY ACTION: TeamA Player_A1 2 Set
+159.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+159.8s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+159.8s BLOCK ATTEMPT: Player_B2
+159.8s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+159.8s RALLY ACTION: TeamA Player_A2 3 Spike
+159.9s BLOCK SUCCESS: Player_B2
+159.9s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+160.9s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+160.9s RALLY ACTION: TeamA Player_A1 2 Set
+161.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+161.8s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+161.8s BLOCK ATTEMPT: Player_B2
+161.8s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+161.8s RALLY ACTION: TeamA Player_A2 3 Spike
+161.9s BLOCK SUCCESS: Player_B2
+161.9s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+162.8s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+162.8s RALLY ACTION: TeamA Player_A1 2 Set
+163.6s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+163.6s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+163.6s BLOCK ATTEMPT: Player_B2
+163.6s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+163.6s RALLY ACTION: TeamA Player_A2 3 Spike
+163.7s BLOCK SUCCESS: Player_B2
+163.7s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+164.7s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+164.7s RALLY ACTION: TeamA Player_A1 2 Set
+165.3s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+165.3s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+165.3s BLOCK ATTEMPT: Player_B2
+165.3s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+165.4s RALLY ACTION: TeamA Player_A2 3 Spike
+165.4s BLOCK SUCCESS: Player_B2
+165.4s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+166.4s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+166.4s RALLY ACTION: TeamA Player_A1 2 Set
+167.2s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+167.2s RATING CHECK: Player_B2 Block 225 Outcome:Touch
+167.2s BLOCK ATTEMPT: Player_B2
+167.2s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+167.2s RALLY ACTION: TeamA Player_A2 3 Spike
+167.3s BLOCK TOUCH: Player_B2
+167.3s [COMMENTARY] Touch! Player_B2 got a hand on the ball, slowing it down. The rally continues!
+167.4s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+167.4s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+167.4s RALLY ACTION: TeamB Player_B1 1 Dig
+168.0s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+168.0s RALLY ACTION: TeamB Player_B2 2 Set
+168.8s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+168.8s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+168.8s RALLY ACTION: TeamB Player_B1 3 Spike
+169.0s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 11 attack(s), 32 touches
+169.0s BARCELONA PLAYA ELITES point: set 1 5-9, sets 0-0
+169.0s Trying to get length of sound which is not loaded yet.
+169.0s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+169.0s [Director] Kill: cut close on the scorer
+169.0s [Director] cutaway: the scorer, Player_B1 (1.1 s)
+170.1s [Director] cutaway: the other side, Player_A2 (0.7 s)
+170.8s [Director] Serve: low off the sand
+170.8s [Director] cutaway: replay (2.2 s)
+173.0s [Between points] 4.0 s: point to B by Kill (big: a diving save) | score BERLIN SAND QUEENS 0 5 - 9 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_B1 Won_Cartwheel | Player_B2 Won_Shout | Player_A1 Lost_MC1 | Player_A2 Lost_MC1 | close-up: Player_B1 | the other side: Player_A2 | replay 1.2 s at 0.6x (2.1 s)
+173.0s [Director] Serve: beside the server
+173.3s [Point] decided: BARCELONA PLAYA ELITES by Ace (server B, final attack by B after 0, chance 0.504)
+173.3s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+173.3s RATING CHECK: Player_B2 Serve 239 SpeedMult:2.09
+173.3s RALLY ACTION: TeamB Player_B2 1 Serve
+173.6s [Director] Rally: broadcast-side orbit
+173.8s [Point] awarded: BARCELONA PLAYA ELITES by Ace after 1 attack(s), 1 touches
+173.8s BARCELONA PLAYA ELITES point: set 1 5-10, sets 0-0
+173.8s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+173.8s [Director] Kill: swoop in close
+173.8s [Director] cutaway: the scorer, Player_B2 (1.1 s)
+174.9s [Director] cutaway: the other side, Player_A2 (0.7 s)
+175.6s [Director] cutaway: replay (2.2 s)
+177.8s [Between points] 4.0 s: point to B by Ace (big: an ace) | score BERLIN SAND QUEENS 0 5 - 10 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_B1 Won_MC3 | Player_B2 Won_Cheer | Player_A1 Lost_MC3 | Player_A2 Lost_Angry | close-up: Player_B2 | the other side: Player_A2 | replay 1.2 s at 0.6x (2.1 s)
+177.8s [Director] Serve: low off the sand
+178.1s [Point] decided: BERLIN SAND QUEENS by BlockStuff (server B, final attack by B after 4, chance 0.504)
+178.1s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+178.1s RATING CHECK: Player_B1 Serve 245 SpeedMult:2.13
+178.1s RALLY ACTION: TeamB Player_B1 1 Serve
+178.4s [Director] Rally: end-on drift
+178.6s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+178.6s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+178.6s RALLY ACTION: TeamA Player_A1 1 Dig
+179.1s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+179.1s RALLY ACTION: TeamA Player_A2 2 Set
+179.9s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+179.9s RATING CHECK: Player_B1 Block 226 Outcome:Touch
+179.9s BLOCK ATTEMPT: Player_B1
+179.9s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+179.9s RALLY ACTION: TeamA Player_A1 3 Spike
+179.9s BLOCK TOUCH: Player_B1
+179.9s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+180.0s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+180.0s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+180.0s RALLY ACTION: TeamB Player_B1 1 Dig
+180.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+180.5s RALLY ACTION: TeamB Player_B2 2 Set
+181.2s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+181.2s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+181.2s BLOCK ATTEMPT: Player_A1
+181.2s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+181.2s RALLY ACTION: TeamB Player_B1 3 Spike
+181.3s BLOCK SUCCESS: Player_A1
+181.3s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+181.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+181.8s RALLY ACTION: TeamB Player_B2 2 Set
+182.8s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+182.8s RATING CHECK: Player_A1 Block 234 Outcome:Touch
+182.8s BLOCK ATTEMPT: Player_A1
+182.8s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+182.8s RALLY ACTION: TeamB Player_B1 3 Spike
+182.9s BLOCK TOUCH: Player_A1
+182.9s [COMMENTARY] Touch! Player_A1 got a hand on the ball, slowing it down. The rally continues!
+182.9s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+183.0s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+183.0s RALLY ACTION: TeamA Player_A1 1 Dig
+183.6s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+183.6s RALLY ACTION: TeamA Player_A2 2 Set
+184.5s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+184.5s RATING CHECK: Player_B1 Block 226 Outcome:Controlled
+184.5s BLOCK ATTEMPT: Player_B1
+184.5s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+184.5s RALLY ACTION: TeamA Player_A1 3 Spike
+184.6s BLOCK SUCCESS: Player_B1
+184.6s [COMMENTARY] Controlled block! Player_B1 rebounded the ball back to the attacker's side!
+185.5s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+185.5s RALLY ACTION: TeamA Player_A2 2 Set
+186.3s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+186.3s RATING CHECK: Player_B1 Block 226 Outcome:Controlled
+186.3s BLOCK ATTEMPT: Player_B1
+186.3s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+186.3s RALLY ACTION: TeamA Player_A1 3 Spike
+186.4s BLOCK SUCCESS: Player_B1
+186.5s [COMMENTARY] Controlled block! Player_B1 rebounded the ball back to the attacker's side!
+187.4s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+187.4s RALLY ACTION: TeamA Player_A2 2 Set
+188.3s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+188.3s RATING CHECK: Player_B1 Block 226 Outcome:Touch
+188.3s BLOCK ATTEMPT: Player_B1
+188.3s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+188.3s RALLY ACTION: TeamA Player_A1 3 Spike
+188.4s BLOCK TOUCH: Player_B1
+188.4s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+188.6s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+188.6s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+188.6s RALLY ACTION: TeamB Player_B1 1 Dig
+189.3s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+189.3s RALLY ACTION: TeamB Player_B2 2 Set
+190.0s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+190.0s RATING CHECK: Player_A1 Block 234 Outcome:Stuff
+190.1s BLOCK ATTEMPT: Player_A1
+190.1s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+190.1s RALLY ACTION: TeamB Player_B1 3 Spike
+190.1s BLOCK SUCCESS: Player_A1
+190.2s RALLY ACTION: TeamA Player_A1 1 Block
+190.2s [COMMENTARY] INCREDIBLE BLOCK WINNER! Player_A1 completely shut down the spike straight down!
+190.9s [Point] awarded: BERLIN SAND QUEENS by BlockStuff after 8 attack(s), 26 touches
+190.9s BERLIN SAND QUEENS point: set 1 6-10, sets 0-0
+190.9s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+190.9s [Director] Kill: cut close on the scorer
+190.9s [Team] after the residents' Block call: Roxy Calderwood C_block_2.mp3 "What a block! I felt that one from up here."
+190.9s [Team] after the guest: Hukum B_guest_react_2.mp3 "And that's why we invited you."
+191.0s [Director] cutaway: the scorer, Player_A1 (1.1 s)
+192.1s [Director] cutaway: the other side, Player_B1 (0.7 s)
+192.8s [Director] cutaway: replay (2.2 s)
+194.9s [Between points] 4.0 s: point to A by BlockStuff (big: a block) | score BERLIN SAND QUEENS 0 6 - 10 0 BARCELONA PLAYA ELITES [BLOCK] | umpire: team to serve | Player_A1 Won_DoublePeace | Player_A2 Won_Motivated | Player_B1 Lost_MC2 | Player_B2 Lost_FeelDown | close-up: Player_A1 | the other side: Player_B1 | replay 1.2 s at 0.6x (2.1 s)
+194.9s [Director] Serve: push-in from behind the server
+195.2s [Point] decided: BARCELONA PLAYA ELITES by Kill (server A, final attack by B after 2, chance 0.504)
+195.2s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+195.2s RATING CHECK: Player_A2 Serve 239 SpeedMult:2.10
+195.2s RALLY ACTION: TeamA Player_A2 1 Serve
+195.5s [Director] Rally: broadcast-side orbit
+195.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+195.8s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+195.8s RALLY ACTION: TeamB Player_B2 1 Dig
+196.1s [Team] dropped: Roxy Calderwood C_block_2.mp3 (play went on)
+196.1s [Team] dropped: Hukum B_guest_react_2.mp3 (play went on)
+196.2s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+196.2s RALLY ACTION: TeamB Player_B1 2 Set
+197.3s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+197.3s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+197.3s BLOCK ATTEMPT: Player_A2
+197.3s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+197.3s RALLY ACTION: TeamB Player_B2 3 Spike
+197.4s BLOCK SUCCESS: Player_A2
+197.4s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+198.4s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+198.4s RALLY ACTION: TeamB Player_B1 2 Set
+199.2s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+199.2s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+199.2s RALLY ACTION: TeamB Player_B2 3 Spike
+199.3s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 3 attack(s), 7 touches
+199.3s BARCELONA PLAYA ELITES point: set 2 6-11, sets 0-1
+199.3s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+199.3s [Director] Kill: swoop in close
+199.3s [Pace] after set 1: ball: pass 61 flights 0.74 s median (0.44-1.00), 6.8 m, 9.3 m/s, rising 3.3 m; serve 17 flights 0.54 s median (0.52-0.82), 16.9 m, 31.1 m/s, rising 1.7 m; set 61 flights 0.79 s median (0.65-1.02), 4.5 m, 5.6 m/s, rising 6.0 m; spike 61 flights 0.14 s median (0.05-0.37), 5.4 m, 52.1 m/s, rising 1.9 m; ball jumps 3. Players running: 17.1 m/s median, 17.7 at the 95th, fastest 17.7; 18% of their rally time faster than the run cycle's full stride (2 m/s); stalls 12, jumps 0. Clock: 191.0 s of game time in 197.0 s (time scale 1.00 to 1.00); 53 frames a second
+199.3s [Director] cutaway: the scorer, Player_B2 (1.7 s)
+201.0s [Director] cutaway: the other side, Player_A1 (1.0 s)
+202.0s [Director] Serve: low off the sand
+202.3s [Between points] 3.0 s: point to B by Kill | score BERLIN SAND QUEENS 0 6 - 11 1 BARCELONA PLAYA ELITES | umpire: team to serve | Player_B1 Won_Cheer | Player_B2 Won_ThumbsUp | Player_A1 Lost_Angry | Player_A2 Lost_MC3 | close-up: Player_B2 | the other side: Player_A1
+202.3s [Director] cutaway: the band, the end of set 1 (4.0 s)
+202.3s [Match moments] cut to the band: the end of set 1 (playing)
+202.3s [Team] drinks break: Hukum B_tosideline_1.mp3 "What's it like down there, Nicole?"
+202.3s [Team] drinks break: Nicole Dupont S_drinks_2.mp3 "A quick drink, a quick word, and then we go again."
+202.4s [Team] drinks break: Hukum B_fromsideline_1.mp3 "Thanks, Nicole."
+206.3s [Director] cutaway: the drinks break: BERLIN SAND QUEENS (3.0 s)
+209.3s [Director] cutaway: the drinks break: BARCELONA PLAYA ELITES (3.0 s)
+212.3s [Match moments] drinks break took 10.0 s
+212.3s [Director] Serve: beside the server
+212.7s [Point] decided: BARCELONA PLAYA ELITES by Kill (server B, final attack by B after 2, chance 0.504)
+212.7s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+212.7s RATING CHECK: Player_B2 Serve 239 SpeedMult:2.09
+212.7s RALLY ACTION: TeamB Player_B2 1 Serve
+212.9s [Director] Rally: high on the umpire's side
+213.2s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+213.2s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+213.2s RALLY ACTION: TeamA Player_A1 1 Dig
+213.7s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+213.7s RALLY ACTION: TeamA Player_A2 2 Set
+214.6s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+214.6s RATING CHECK: Player_B1 Block 226 Outcome:Controlled
+214.6s BLOCK ATTEMPT: Player_B1
+214.6s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+214.6s RALLY ACTION: TeamA Player_A1 3 Spike
+214.7s BLOCK SUCCESS: Player_B1
+214.7s [COMMENTARY] Controlled block! Player_B1 rebounded the ball back to the attacker's side!
+215.7s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+215.7s RALLY ACTION: TeamA Player_A2 2 Set
+216.5s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+216.5s RATING CHECK: Player_B1 Block 226 Outcome:Touch
+216.5s BLOCK ATTEMPT: Player_B1
+216.5s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+216.5s RALLY ACTION: TeamA Player_A1 3 Spike
+216.5s BLOCK TOUCH: Player_B1
+216.6s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+216.7s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+216.7s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+216.7s RALLY ACTION: TeamB Player_B2 1 Dig
+217.4s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+217.4s RALLY ACTION: TeamB Player_B1 2 Set
+218.0s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+218.0s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+218.0s RALLY ACTION: TeamB Player_B2 3 Spike
+218.1s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 4 attack(s), 11 touches
+218.1s BARCELONA PLAYA ELITES point: set 2 0-1, sets 0-1
+218.1s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+218.1s [Director] Kill: cut close on the scorer
+218.1s [Director] cutaway: the scorer, Player_B2 (1.1 s)
+219.2s [Director] cutaway: the other side, Player_A1 (0.7 s)
+219.9s [Director] cutaway: replay (2.2 s)
+222.1s [Between points] 4.0 s: point to B by Kill (big: a diving save) | score BERLIN SAND QUEENS 0 0 - 1 1 BARCELONA PLAYA ELITES | umpire: team to serve | Player_B1 Won_JumpForJoy | Player_B2 Won_Cartwheel | Player_A1 Lost_MC1 | Player_A2 Lost_Angry | close-up: Player_B2 | the other side: Player_A1 | replay 1.2 s at 0.6x (2.1 s)
+222.1s [Director] Serve: push-in from behind the server
+222.4s [Point] decided: BERLIN SAND QUEENS by BlockStuff (server B, final attack by B after 1, chance 0.504)
+222.4s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+222.4s RATING CHECK: Player_B1 Serve 245 SpeedMult:2.13
+222.4s RALLY ACTION: TeamB Player_B1 1 Serve
+222.7s [Director] Rally: end-on drift
+222.9s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+222.9s RATING CHECK: Player_A2 Dig 272 JitterMult:0.15
+222.9s RALLY ACTION: TeamA Player_A2 1 Dig
+223.4s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+223.4s RALLY ACTION: TeamA Player_A1 2 Set
+224.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+224.4s RATING CHECK: Player_B2 Block 225 Outcome:Touch
+224.4s BLOCK ATTEMPT: Player_B2
+224.4s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+224.4s RALLY ACTION: TeamA Player_A2 3 Spike
+224.5s BLOCK TOUCH: Player_B2
+224.5s [COMMENTARY] Touch! Player_B2 got a hand on the ball, slowing it down. The rally continues!
+224.6s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+224.6s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+224.6s RALLY ACTION: TeamB Player_B1 1 Dig
+225.3s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+225.3s RALLY ACTION: TeamB Player_B2 2 Set
+226.1s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+226.1s RATING CHECK: Player_A1 Block 234 Outcome:Stuff
+226.2s BLOCK ATTEMPT: Player_A1
+226.2s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+226.2s RALLY ACTION: TeamB Player_B1 3 Spike
+226.2s BLOCK SUCCESS: Player_A1
+226.2s RALLY ACTION: TeamA Player_A1 1 Block
+226.2s [COMMENTARY] INCREDIBLE BLOCK WINNER! Player_A1 completely shut down the spike straight down!
+226.8s [Point] awarded: BERLIN SAND QUEENS by BlockStuff after 3 attack(s), 9 touches
+226.8s BERLIN SAND QUEENS point: set 2 1-1, sets 0-1
+226.8s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+226.8s [Director] Kill: swoop in close
+226.8s [Team] after the residents' Block call: Roxy Calderwood C_block_2.mp3 "What a block! I felt that one from up here."
+226.9s [Director] cutaway: the scorer, Player_A1 (1.1 s)
+228.0s [Director] cutaway: the other side, Player_B1 (0.7 s)
+228.7s [Director] cutaway: replay (2.2 s)
+230.8s [Between points] 4.0 s: point to A by BlockStuff (big: a block) | score BERLIN SAND QUEENS 0 1 - 1 1 BARCELONA PLAYA ELITES [BLOCK] | umpire: team to serve | Player_A1 Won_Cheers | Player_A2 Won_Cheer | Player_B1 Lost_Angry | Player_B2 Lost_Angry | close-up: Player_A1 | the other side: Player_B1 | replay 1.2 s at 0.6x (2.1 s)
+230.8s [Director] Serve: low off the sand
+231.1s [Point] decided: BERLIN SAND QUEENS by BlockStuff (server A, final attack by B after 2, chance 0.504)
+231.1s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+231.1s RATING CHECK: Player_A1 Serve 249 SpeedMult:2.16
+231.1s RALLY ACTION: TeamA Player_A1 1 Serve
+231.4s [Director] Rally: high on the umpire's side
+231.7s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+231.7s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+231.7s RALLY ACTION: TeamB Player_B2 1 Dig
+232.2s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+232.2s RALLY ACTION: TeamB Player_B1 2 Set
+232.3s [Team] dropped: Roxy Calderwood C_block_2.mp3 (play went on)
+233.0s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+233.0s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+233.0s BLOCK ATTEMPT: Player_A2
+233.0s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+233.0s RALLY ACTION: TeamB Player_B2 3 Spike
+233.0s BLOCK SUCCESS: Player_A2
+233.1s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+234.0s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+234.0s RALLY ACTION: TeamB Player_B1 2 Set
+234.9s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+234.9s RATING CHECK: Player_A2 Block 224 Outcome:Stuff
+234.9s BLOCK ATTEMPT: Player_A2
+234.9s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+234.9s RALLY ACTION: TeamB Player_B2 3 Spike
+235.0s BLOCK SUCCESS: Player_A2
+235.0s RALLY ACTION: TeamA Player_A2 1 Block
+235.0s [COMMENTARY] INCREDIBLE BLOCK WINNER! Player_A2 completely shut down the spike straight down!
+235.6s [Point] awarded: BERLIN SAND QUEENS by BlockStuff after 3 attack(s), 8 touches
+235.6s BERLIN SAND QUEENS point: set 2 2-1, sets 0-1
+235.6s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+235.6s [Director] Kill: cut close on the scorer
+235.6s [Director] cutaway: the scorer, Player_A2 (1.1 s)
+236.7s [Director] cutaway: the other side, Player_B2 (0.7 s)
+237.4s [Director] cutaway: replay (2.2 s)
+239.5s [Between points] 4.0 s: point to A by BlockStuff (big: a block) | score BERLIN SAND QUEENS 0 2 - 1 1 BARCELONA PLAYA ELITES [BLOCK] | umpire: team to serve | Player_A1 Won_ThumbsUp | Player_A2 Won_Clap | Player_B1 Lost_FeelDown | Player_B2 Lost_MC3 | close-up: Player_A2 | the other side: Player_B2 | replay 1.2 s at 0.6x (2.1 s)
+239.5s [Director] Serve: beside the server
+239.8s [Point] decided: BARCELONA PLAYA ELITES by Kill (server A, final attack by B after 4, chance 0.504)
+239.8s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+239.8s RATING CHECK: Player_A2 Serve 239 SpeedMult:2.10
+239.8s RALLY ACTION: TeamA Player_A2 1 Serve
+240.1s [Director] Rally: end-on drift
+240.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+240.4s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+240.5s RALLY ACTION: TeamB Player_B2 1 Dig
+240.9s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+240.9s RALLY ACTION: TeamB Player_B1 2 Set
+241.7s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+241.7s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+241.8s BLOCK ATTEMPT: Player_A2
+241.8s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+241.8s RALLY ACTION: TeamB Player_B2 3 Spike
+241.8s BLOCK SUCCESS: Player_A2
+241.8s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+242.8s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+242.8s RALLY ACTION: TeamB Player_B1 2 Set
+243.7s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+243.7s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+243.7s BLOCK ATTEMPT: Player_A2
+243.7s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+243.7s RALLY ACTION: TeamB Player_B2 3 Spike
+243.8s BLOCK SUCCESS: Player_A2
+243.8s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+244.7s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+244.7s RALLY ACTION: TeamB Player_B1 2 Set
+245.4s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+245.4s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+245.4s BLOCK ATTEMPT: Player_A2
+245.4s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+245.4s RALLY ACTION: TeamB Player_B2 3 Spike
+245.5s BLOCK SUCCESS: Player_A2
+245.5s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+246.4s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+246.4s RALLY ACTION: TeamB Player_B1 2 Set
+247.3s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+247.3s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+247.3s RALLY ACTION: TeamB Player_B2 3 Spike
+247.5s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 5 attack(s), 13 touches
+247.5s BARCELONA PLAYA ELITES point: set 2 2-2, sets 0-1
+247.5s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+247.5s [Director] Kill: swoop in close
+247.5s [Director] cutaway: the scorer, Player_B2 (1.7 s)
+249.2s [Director] cutaway: the other side, Player_A2 (1.0 s)
+250.2s [Director] Serve: low off the sand
+250.5s [Between points] 3.0 s: point to B by Kill | score BERLIN SAND QUEENS 0 2 - 2 1 BARCELONA PLAYA ELITES | umpire: team to serve | high five: Player_B2 and Player_B1 | Player_A1 Lost_FeelDown | Player_A2 Lost_MC1 | close-up: Player_B2 | placed: Player_B1 at (0.20, 0.72) in Player_B2's frame, turned 145°, scales 1.00/1.00 | the other side: Player_A2
+250.9s [Point] decided: BARCELONA PLAYA ELITES by Ace (server B, final attack by B after 0, chance 0.504)
+250.9s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+250.9s RATING CHECK: Player_B1 Serve 245 SpeedMult:2.13
+250.9s RALLY ACTION: TeamB Player_B1 1 Serve
+250.9s [Director] Rally: high on the umpire's side
+251.4s [Point] awarded: BARCELONA PLAYA ELITES by Ace after 1 attack(s), 1 touches
+251.4s BARCELONA PLAYA ELITES point: set 2 2-3, sets 0-1
+251.4s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+251.4s [Director] Kill: cut close on the scorer
+251.4s [Team] after the residents' Ace call: Roxy Calderwood C_ace_2.mp3 "An ace! That is what I call a clean take."
+251.4s [Team] after the guest: Hukum B_guest_react_2.mp3 "And that's why we invited you."
+251.4s [Director] cutaway: the scorer, Player_B1 (1.1 s)
+254.2s [UnityMemory] Configuration Parameters - Can be set up in boot.config
+254.2s     "memorysetup-allocator-temp-initial-block-size-main=262144"
+254.2s     "memorysetup-allocator-temp-initial-block-size-worker=262144"
+254.2s     "memorysetup-temp-allocator-size-audio-worker=65536"
+254.2s     "memorysetup-temp-allocator-size-background-worker=32768"
+254.2s     "memorysetup-bucket-allocator-granularity=16"
+254.2s     "memorysetup-bucket-allocator-bucket-count=8"
+254.2s     "memorysetup-bucket-allocator-block-size=4194304"
+254.2s     "memorysetup-bucket-allocator-block-count=1"
+254.2s     "memorysetup-main-allocator-block-size=16777216"
+254.2s     "memorysetup-thread-allocator-block-size=16777216"
+254.2s     "memorysetup-gfx-main-allocator-block-size=16777216"
+254.2s     "memorysetup-gfx-thread-allocator-block-size=16777216"
+254.2s     "memorysetup-cache-allocator-block-size=4194304"
+254.2s     "memorysetup-typetree-allocator-block-size=2097152"
+254.2s     "memorysetup-profiler-bucket-allocator-granularity=16"
+254.2s     "memorysetup-profiler-bucket-allocator-bucket-count=8"
+254.2s     "memorysetup-profiler-bucket-allocator-block-size=4194304"
+254.2s     "memorysetup-profiler-bucket-allocator-block-count=1"
+254.2s     "memorysetup-profiler-allocator-block-size=16777216"
+254.2s     "memorysetup-profiler-editor-allocator-block-size=1048576"
+254.2s     "memorysetup-temp-allocator-size-main=4194304"
+254.2s     "memorysetup-job-temp-allocator-block-size=2097152"
+254.3s     "memorysetup-job-temp-allocator-block-size-background=1048576"
+254.3s     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+254.3s Input System module state changed to: Initialized.
+254.3s [Physics::Module] Initialized fallback backend.
+254.3s [Physics::Module] Id: 0xdecafbad
+254.3s Loading player data from data.unity3d
+254.3s Initialize engine version: 6000.3.16f1 (a56f230f6470)
+254.3s [Subsystems] Discovering subsystems at path UnitySubsystems
+254.3s Creating WebGL 2.0 context.
+254.3s Renderer: WebKit WebGL
+254.3s Vendor:   WebKit
+254.3s Version:  OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium))
+254.3s GLES:     3
+254.3s  EXT_clip_control EXT_color_buffer_float EXT_color_buffer_half_float EXT_conservative_depth EXT_depth_clamp EXT_disjoint_timer_query_webgl2 EXT_float_blend EXT_polygon_offset_clamp EXT_render_snorm EXT_texture_compression_bptc EXT_texture_compression_rgtc EXT_texture_filter_anisotropic EXT_texture_mirror_clamp_to_edge EXT_texture_norm16 KHR_parallel_shader_compile NV_shader_noperspective_interpolation OES_draw_buffers_indexed OES_sample_variables OES_shader_multisample_interpolation OES_texture_float_linear OVR_multiview2 WEBGL_blend_func_extended WEBGL_clip_cull_distance WEBGL_compressed_texture_s3tc WEBGL_compressed_texture_s3tc_srgb WEBGL_debug_renderer_info WEBGL_debug_shaders WEBGL_lose_context WEBGL_multi_draw WEBGL_polygon_mode WEBGL_provoking_vertex WEBGL_shader_pixel_local_storage WEBGL_stencil_texturing GL_EXT_clip_control GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_conservative_depth GL_EXT_depth_clamp GL_EXT_disjoint_timer_query_webgl2 GL_EXT_float_blend GL_EXT_polygon_offset_
+254.3s clamp GL_EXT_render_snorm GL_EXT_texture_compression_bptc GL_EXT_texture_compression_rgtc GL_EXT_texture_filter_anisotropic GL_EXT_texture_mirror_clamp_to_edge GL_EXT_texture_norm16 GL_KHR_parallel_shader_compile GL_NV_shader_noperspective_interpolation GL_OES_draw_buffers_indexed GL_OES_sample_variables GL_OES_shader_multisample_interpolation GL_OES_texture_float_linear GL_OVR_multiview2 GL_WEBGL_blend_func_extended GL_WEBGL_clip_cull_distance GL_WEBGL_compressed_texture_s3tc GL_WEBGL_compressed_texture_s3tc_srgb GL_WEBGL_debug_renderer_info GL_WEBGL_debug_shaders GL_WEBGL_lose_context GL_WEBGL_multi_draw GL_WEBGL_polygon_mode GL_WEBGL_provoking_vertex GL_WEBGL_shader_pixel_local_storage GL_WEBGL_stencil_texturing
+254.3s OPENGL LOG: Creating OpenGL ES 3.0 graphics device ; Context level  <OpenGL ES 3.0> ; Context handle 1
+254.3s [Physics::Module] Selected backend.
+254.3s [Physics::Module] Name: PhysX
+254.3s [Physics::Module] Id: 0xf2b8ea05
+254.3s [Physics::Module] SDK Version: 4.1.2
+254.3s [Physics::Module] Integration Version: 1.0.0
+254.3s [Physics::Module] Threading Mode: Single-Threaded
+254.3s ERROR: Shader 
+254.3s Hidden/CoreSRP/CoreCopy shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+254.3s ERROR: Shader 
+254.3s Hidden/Universal Render Pipeline/StencilDitherMaskSeed shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+254.3s ERROR: Shader 
+254.3s Hidden/Universal/HDRDebugView shader is not supported on this GPU (none of subshaders/fallbacks are suitable)
+254.3s <b>[App UI]</b> Unable to find an AppUISettings instance, creating a default one...
+254.3s Input System initialize...
+254.6s Couldn't create a Convex Mesh from source mesh, within the maximum polygons limit (256). The partial hull will be used. Consider simplifying your mesh. Source mesh name: SM_rack_balls_Volleyball_1
+255.0s UnloadTime: 0.300000 ms
+255.0s [CourtsideBoards] 18 boards dressed around the court: 9 Beach Volleyball Empire, 9 GB Sunglasses
+255.0s Audio context resumed after 0.735 seconds.
+255.0s [Sound] crowd volume 1.00
+255.0s [Sound] commentary volume 1.00
+255.0s [Camera] remembered looks from the page: played game:1, watched tv:1
+255.0s [Between points] from the page: skip to next serve off, skip replays off
+255.0s [Played] assists from the page: Full (positioning on, switching on, pass aim on, spike run-up on, timing window on, serve on)
+255.0s Manual synchronization of Unity Application.persistentDataPath via JS_FileSystem_Sync() is deprecated and will be later removed in a future Unity version. The persistent data directory will be automatically synchronized instead on file modification. Pass config.autoSyncPersistentDataPath = true; to configuration in createUnityInstance() to opt in to the new behavior.
+255.0s [Graphics] High: render scale 1, MSAA 4x, player shadow 4096 px, filtering ForceEnable, LOD bias 2.5
+255.5s [UnityCache] 'http://localhost:4963/unity-build/Build/Volleyball_WebGL_Uncompressed_2.data' successfully downloaded and stored in the browser cache
+257.0s [Umpire] Umpire: humanoid (Girl_66Avatar), UmpireCitizens, seated; her head follows the ball
+257.0s [Camera] fixed views framed at 1.90 wide: 1 Behind your baseline 19.1 m, 16 deg up, zooms out 4.0 m; 2 Behind the far baseline 19.1 m, 16 deg up, zooms out 10.0 m; 3 Side-on at the net 21.6 m, 10 deg up, zooms out 3.0 m; 4 High sideline 19.6 m, 26 deg up, zooms out 8.0 m; 5 Overhead 14.8 m, 89 deg up, zooms out 16.0 m; 6 Low courtside 18.0 m, 6 deg up, zooms out 2.0 m
+257.0s [Camera] 28e view 1 zooms out 4.0 m (up to 4), by the lens: 38.0 -> 45.2 degrees, the camera where it stands
+257.0s [BoostUIController] Created Polished Attack and Defence boost buttons.
+257.0s [MatchManager] AudioManager initialized.
+257.0s [UnityMatchDataLoader] GET /api/unity/exhibition-state?id=7eb438b6-91da-46bc-a28a-d6dfcf5b56c1
+257.0s WEATHER SUNNY
+257.0s Trying to get length of sound which is not loaded yet.
+257.0s Trying to get length of sound which is not loaded yet.
+257.0s [Director] Serve: beside the server
+257.0s The character with Unicode value \u2600 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [WeatherText].
+257.2s [UnityMatchDataLoader] point chance for the home pair: 0.5041
+257.2s [UnityMatchDataLoader] continent oceania, time of day midday, weather sunny
+257.2s [UnityMatchDataLoader] game difficulty medium (a played match grades and plays at it)
+257.2s [UnityMatchDataLoader] event (null), kits (null), boards (null) '(null)', manual not allowed
+257.2s [UnityMatchDataLoader] Player_A1: skin 'Medium' resolved via band 'Medium' -> #AA7339
+257.2s [UnityMatchDataLoader] Player_A1 <- Annika Bauer | team Berlin Sand Queens (home) | skinTone Medium | kit #5B2C83/#6CC5F0 | appearance controller found | applied ovr 84 pwr 80 spd 84 def 88 srv 86 blk 85 sta 82 mor 75 fit 100 fat 0 | (not applied: injured False)
+257.2s [UnityMatchDataLoader] Player_A2: skin 'Medium' resolved via band 'Medium' -> #AA7339
+257.2s [UnityMatchDataLoader] Player_A2 <- Sophie Müller | team Berlin Sand Queens (home) | skinTone Medium | kit #5B2C83/#6CC5F0 | appearance controller found | applied ovr 83 pwr 74 spd 88 def 90 srv 82 blk 76 sta 86 mor 75 fit 100 fat 0 | (not applied: injured False)
+257.2s [UnityMatchDataLoader] Player_B1: skin 'Medium Dark' resolved via band 'Medium Dark' -> #7A4626
+257.2s [UnityMatchDataLoader] Player_B1 <- María Alonso | team Barcelona Playa Elites (away) | skinTone Medium Dark | kit #00A3AD/#0B2545 | appearance controller found | applied ovr 81 pwr 78 spd 82 def 84 srv 84 blk 80 sta 80 mor 75 fit 100 fat 0 | (not applied: injured False)
+257.2s [UnityMatchDataLoader] Player_B2: skin 'Medium' resolved via band 'Medium' -> #AA7339
+257.2s [UnityMatchDataLoader] Player_B2 <- Carmen Ruiz | team Barcelona Playa Elites (away) | skinTone Medium | kit #00A3AD/#0B2545 | appearance controller found | applied ovr 82 pwr 76 spd 86 def 86 srv 80 blk 78 sta 84 mor 75 fit 100 fat 0 | (not applied: injured False)
+257.2s [UnityMatchDataLoader] team names: BERLIN SAND QUEENS (home) vs BARCELONA PLAYA ELITES (away)
+257.2s [UnityMatchDataLoader] applied 4 of 4 player(s)
+257.2s [UnityMatchDataLoader] exhibition: Player_A1 (Annika Bauer) seat AI; wears 
+257.2s [UnityMatchDataLoader] exhibition: Player_A2 (Sophie Müller) seat AI; wears 
+257.2s [UnityMatchDataLoader] exhibition: Player_B1 (María Alonso) seat AI; wears 
+257.2s [UnityMatchDataLoader] exhibition: Player_B2 (Carmen Ruiz) seat AI; wears 
+257.3s [Team] the booth: Kailey and Hukum, with kai; the sideline reporter on
+257.3s Trying to get length of sound which is not loaded yet.
+257.3s Trying to get length of sound which is not loaded yet.
+257.3s Trying to get length of sound which is not loaded yet.
+257.3s Trying to get length of sound which is not loaded yet.
+257.3s Trying to get length of sound which is not loaded yet.
+257.3s Trying to get length of sound which is not loaded yet.
+257.3s Trying to get length of sound which is not loaded yet.
+257.3s Trying to get length of sound which is not loaded yet.
+257.3s Trying to get length of sound which is not loaded yet.
+257.3s Trying to get length of sound which is not loaded yet.
+257.3s Trying to get length of sound which is not loaded yet.
+257.3s Trying to get length of sound which is not loaded yet.
+257.3s Trying to get length of sound which is not loaded yet.
+257.3s Trying to get length of sound which is not loaded yet.
+257.3s Trying to get length of sound which is not loaded yet.
+257.3s Trying to get length of sound which is not loaded yet.
+257.4s Trying to get length of sound which is not loaded yet.
+257.4s Trying to get length of sound which is not loaded yet.
+257.4s Trying to get length of sound which is not loaded yet.
+257.4s Trying to get length of sound which is not loaded yet.
+257.4s Trying to get length of sound which is not loaded yet.
+257.4s Trying to get length of sound which is not loaded yet.
+257.4s Trying to get length of sound which is not loaded yet.
+257.5s Trying to get length of sound which is not loaded yet.
+257.5s Trying to get length of sound which is not loaded yet.
+257.5s Trying to get length of sound which is not loaded yet.
+257.5s Trying to get length of sound which is not loaded yet.
+257.5s Trying to get length of sound which is not loaded yet.
+257.5s Trying to get length of sound which is not loaded yet.
+257.5s Trying to get length of sound which is not loaded yet.
+257.5s Trying to get length of sound which is not loaded yet.
+257.5s Trying to get length of sound which is not loaded yet.
+257.6s Trying to get length of sound which is not loaded yet.
+257.6s Trying to get length of sound which is not loaded yet.
+257.6s Trying to get length of sound which is not loaded yet.
+257.6s Trying to get length of sound which is not loaded yet.
+257.6s Trying to get length of sound which is not loaded yet.
+257.6s Trying to get length of sound which is not loaded yet.
+257.6s Trying to get length of sound which is not loaded yet.
+257.6s Trying to get length of sound which is not loaded yet.
+257.6s Trying to get length of sound which is not loaded yet.
+257.7s Trying to get length of sound which is not loaded yet.
+257.7s Trying to get length of sound which is not loaded yet.
+257.7s Trying to get length of sound which is not loaded yet.
+257.7s Trying to get length of sound which is not loaded yet.
+257.7s Trying to get length of sound which is not loaded yet.
+257.7s Trying to get length of sound which is not loaded yet.
+257.7s Trying to get length of sound which is not loaded yet.
+257.7s Trying to get length of sound which is not loaded yet.
+257.7s Trying to get length of sound which is not loaded yet.
+257.7s Trying to get length of sound which is not loaded yet.
+257.8s Trying to get length of sound which is not loaded yet.
+257.8s Trying to get length of sound which is not loaded yet.
+257.8s Trying to get length of sound which is not loaded yet.
+257.8s Trying to get length of sound which is not loaded yet.
+257.8s Trying to get length of sound which is not loaded yet.
+257.8s Trying to get length of sound which is not loaded yet.
+257.8s Trying to get length of sound which is not loaded yet.
+257.8s Trying to get length of sound which is not loaded yet.
+257.8s Trying to get length of sound which is not loaded yet.
+257.9s Trying to get length of sound which is not loaded yet.
+257.9s Trying to get length of sound which is not loaded yet.
+257.9s Trying to get length of sound which is not loaded yet.
+257.9s Trying to get length of sound which is not loaded yet.
+257.9s Trying to get length of sound which is not loaded yet.
+257.9s Trying to get length of sound which is not loaded yet.
+258.1s Trying to get length of sound which is not loaded yet.
+258.1s Trying to get length of sound which is not loaded yet.
+258.2s Trying to get length of sound which is not loaded yet.
+258.2s Trying to get length of sound which is not loaded yet.
+258.2s Trying to get length of sound which is not loaded yet.
+258.2s Trying to get length of sound which is not loaded yet.
+258.2s Trying to get length of sound which is not loaded yet.
+258.2s Trying to get length of sound which is not loaded yet.
+258.3s Trying to get length of sound which is not loaded yet.
+258.3s Trying to get length of sound which is not loaded yet.
+258.3s Trying to get length of sound which is not loaded yet.
+258.3s Trying to get length of sound which is not loaded yet.
+258.3s Trying to get length of sound which is not loaded yet.
+258.3s Trying to get length of sound which is not loaded yet.
+258.4s Trying to get length of sound which is not loaded yet.
+258.4s Trying to get length of sound which is not loaded yet.
+258.4s Trying to get length of sound which is not loaded yet.
+258.4s Trying to get length of sound which is not loaded yet.
+258.4s Trying to get length of sound which is not loaded yet.
+258.4s Trying to get length of sound which is not loaded yet.
+258.4s Trying to get length of sound which is not loaded yet.
+258.4s Trying to get length of sound which is not loaded yet.
+258.4s Trying to get length of sound which is not loaded yet.
+258.4s [Foliage] Trees and shrubs: 1831 plants of 11 kinds, drawn as copies
+258.4s [Venue] oceania (Island Beach) in after 1.4s, 202.4 MB; features on 8, off 1
+258.4s [Arena] Arena: 1071 seats in 3 stands, 3 rows of real people from the front (40 animated), 29 people in the fan village, 8 VIP guests (4 seated), 32 people on the beach; the scene's old stands put away
+258.4s WEATHER SUNNY
+258.5s [TimeOfDay] ambient light (the probe the materials read): from above (0.30, 0.31, 0.33), the side (0.27, 0.26, 0.25), below (0.21, 0.19, 0.17)
+258.5s [TimeOfDay] Midday in Sunny: sun 50 degrees up, intensity 2.00, shadows 1.00; floodlights off
+258.5s [TimeOfDay] ambient light (the probe the materials read): from above (0.30, 0.31, 0.33), the side (0.27, 0.26, 0.25), below (0.21, 0.19, 0.17)
+258.5s [TimeOfDay] Midday in Sunny: sun 50 degrees up, intensity 2.00, shadows 1.00; floodlights off
+258.5s [Camera] fixed views framed at 1.90 wide: 1 Behind your baseline 20.8 m, 20 deg up (raised 4 degrees to see past what stood in the way (in the line: Arena/vip-tent-60k at 0.0, -18.6, 3.4 m tall)), zooms out 4.0 m; 2 Behind the far baseline 19.1 m, 16 deg up, zooms out 10.0 m; 3 Side-on at the net 19.7 m, 22 deg up (brought 1.5 m in, in front of the stand's back wall, the lens 39 degrees; raised 12 degrees to see past what stood in the way (in the line: a stand at -13.7, 0.0, 3.0 m tall)), zooms out 0.0 m; 4 High sideline 19.6 m, 26 deg up, zooms out 0.0 m; 5 Overhead 14.8 m, 89 deg up, zooms out 16.0 m; 6 Low courtside 20.0 m, 22 deg up (raised 16 degrees to see past what stood in the way (in the line: a stand at 11.9, 0.0, 2.1 m tall)), zooms out 0.0 m
+258.5s [Camera] 28e view 1 zooms out 4.0 m (up to 4), by the lens: 38.0 -> 44.7 degrees, the camera where it stands
+258.5s [Camera] keep-out rebuilt for the venue: 119 boxes, 61 of them props
+258.5s [Mascots] 2 on the crowd's side: sunny, bump
+258.5s [Venue] Venue_oceania: its own sea; the scene's sea put away
+258.5s [Light] a fill light on the 4 players only (light layer 1), from the camera
+258.5s [MatchManager] match starts after 4.1s: match data applied; home point chance 0.5041
+258.5s [MatchManager] ratings in play Player_A1 (Annika Bauer): ovr 84 pwr 80 spd 84 def 88 srv 86 blk 85 sta 82 mor 75
+258.5s [MatchManager] ratings in play Player_A2 (Sophie Müller): ovr 83 pwr 74 spd 88 def 90 srv 82 blk 76 sta 86 mor 75
+258.5s [MatchManager] ratings in play Player_B1 (María Alonso): ovr 81 pwr 78 spd 82 def 84 srv 84 blk 80 sta 80 mor 75
+258.5s [MatchManager] ratings in play Player_B2 (Carmen Ruiz): ovr 82 pwr 76 spd 86 def 86 srv 80 blk 78 sta 84 mor 75
+258.9s [Crowd] 40 real people in the front 1 row(s), 357 posed still, 714 cards behind, 29 bystanders, 8 VIP guests; 375 team fans (A #5B2C83, B #00A3AD); 42 different people; cards baked in 198 ms
+258.9s [Booth] seat 1: Kailey (casual21_f_highpoly); seat 2: Kai Brennock (sportive09_m_highpoly); seat 3: Hukum (casual01_m_highpoly)
+258.9s [CrowdBanners] 10 banners up (GO BERLIN SAND QUEENS! | GO BARCELONA PLAYA ELITES! | ACE IT! | BLOCK PARTY | DIG DEEP | SET. SPIKE. SCORE. | SUN'S OUT, SPIKES OUT | NO SAND, NO GLORY | SIDE OUT! | BEACH VOLLEYBALL FOREVER)
+259.0s Trying to get length of sound which is not loaded yet.
+259.0s Trying to get length of sound which is not loaded yet.
+259.0s Trying to get length of sound which is not loaded yet.
+259.0s Trying to get length of sound which is not loaded yet.
+259.0s Trying to get length of sound which is not loaded yet.
+259.0s Trying to get length of sound which is not loaded yet.
+259.0s Trying to get length of sound which is not loaded yet.
+259.0s Trying to get length of sound which is not loaded yet.
+259.1s Trying to get length of sound which is not loaded yet.
+259.1s Trying to get length of sound which is not loaded yet.
+259.1s Trying to get length of sound which is not loaded yet.
+259.1s Trying to get length of sound which is not loaded yet.
+259.1s Trying to get length of sound which is not loaded yet.
+259.1s Trying to get length of sound which is not loaded yet.
+259.1s Trying to get length of sound which is not loaded yet.
+259.1s Trying to get length of sound which is not loaded yet.
+259.1s Trying to get length of sound which is not loaded yet.
+259.1s Trying to get length of sound which is not loaded yet.
+259.1s Trying to get length of sound which is not loaded yet.
+259.1s Trying to get length of sound which is not loaded yet.
+259.2s Trying to get length of sound which is not loaded yet.
+259.2s Trying to get length of sound which is not loaded yet.
+259.2s Trying to get length of sound which is not loaded yet.
+259.2s Trying to get length of sound which is not loaded yet.
+259.2s [Team] 57 team lines in TEAM.json (15 for Nicole Dupont, 17 for Roxy Calderwood, 17 for Kai Brennock, 6 hand-overs); 57 recorded
+259.2s Trying to get length of sound which is not loaded yet.
+259.2s Trying to get length of sound which is not loaded yet.
+259.2s Trying to get length of sound which is not loaded yet.
+259.2s Trying to get length of sound which is not loaded yet.
+259.3s Trying to get length of sound which is not loaded yet.
+259.3s Trying to get length of sound which is not loaded yet.
+259.3s Trying to get length of sound which is not loaded yet.
+259.3s Trying to get length of sound which is not loaded yet.
+259.3s Trying to get length of sound which is not loaded yet.
+259.3s Trying to get length of sound which is not loaded yet.
+259.4s Trying to get length of sound which is not loaded yet.
+259.4s Trying to get length of sound which is not loaded yet.
+259.4s Trying to get length of sound which is not loaded yet.
+259.4s Trying to get length of sound which is not loaded yet.
+259.4s Trying to get length of sound which is not loaded yet.
+259.5s Trying to get length of sound which is not loaded yet.
+259.5s Trying to get length of sound which is not loaded yet.
+259.5s Trying to get length of sound which is not loaded yet.
+259.5s [Curtain] the court on show after 3.9 s (venue oceania, crowd built)
+259.5s Trying to get length of sound which is not loaded yet.
+259.5s [Director] cutaway: the walk-on (5.5 s)
+259.6s [Team] walk-on: Kailey A_guest_kai_1.mp3 "And with us today, a champion in his own right, Kai Brennock!"
+259.6s [Team] walk-on: Kai Brennock D_intro_1.mp3 "Good to be here! Different sport, same butterflies. I know that feeling well."
+259.6s [Team] walk-on: Kailey A_tosideline_1.mp3 "Let's go down to Nicole on the sand."
+259.6s [Team] walk-on: Nicole Dupont S_walkon_2.mp3 "I'm right beside the court, and I can tell you, the sand is hot and so is the mood."
+259.6s Trying to get length of sound which is not loaded yet.
+259.6s Trying to get length of sound which is not loaded yet.
+259.7s Trying to get length of sound which is not loaded yet.
+259.7s Trying to get length of sound which is not loaded yet.
+259.8s Trying to get length of sound which is not loaded yet.
+259.8s Trying to get length of sound which is not loaded yet.
+259.8s Trying to get length of sound which is not loaded yet.
+259.9s Trying to get length of sound which is not loaded yet.
+259.9s Trying to get length of sound which is not loaded yet.
+259.9s Trying to get length of sound which is not loaded yet.
+260.0s Trying to get length of sound which is not loaded yet.
+260.0s Trying to get length of sound which is not loaded yet.
+260.0s Trying to get length of sound which is not loaded yet.
+260.1s Trying to get length of sound which is not loaded yet.
+260.1s Trying to get length of sound which is not loaded yet.
+260.1s Trying to get length of sound which is not loaded yet.
+260.1s Trying to get length of sound which is not loaded yet.
+260.2s Trying to get length of sound which is not loaded yet.
+260.2s [Band] a still copy of 106 skinned meshes (499,594 vertices), shown beyond 30 m
+260.2s [Band] 84 people in front of the stage, clapping and cheering
+260.2s Trying to get length of sound which is not loaded yet.
+260.3s Trying to get length of sound which is not loaded yet.
+260.3s Trying to get length of sound which is not loaded yet.
+260.3s Trying to get length of sound which is not loaded yet.
+260.3s Trying to get length of sound which is not loaded yet.
+260.3s Trying to get length of sound which is not loaded yet.
+260.4s Trying to get length of sound which is not loaded yet.
+260.4s Trying to get length of sound which is not loaded yet.
+260.4s Trying to get length of sound which is not loaded yet.
+260.4s Trying to get length of sound which is not loaded yet.
+260.5s Trying to get length of sound which is not loaded yet.
+260.5s Trying to get length of sound which is not loaded yet.
+260.5s Trying to get length of sound which is not loaded yet.
+260.6s Trying to get length of sound which is not loaded yet.
+260.6s Trying to get length of sound which is not loaded yet.
+260.6s [UnityCache] 'http://localhost:4963/unity-build/StreamingAssets/Venues/venue-oceania.bundle' successfully downloaded and stored in the browser cache
+260.6s Trying to get length of sound which is not loaded yet.
+260.6s Trying to get length of sound which is not loaded yet.
+260.6s Trying to get length of sound which is not loaded yet.
+260.7s Trying to get length of sound which is not loaded yet.
+260.7s Trying to get length of sound which is not loaded yet.
+260.7s Trying to get length of sound which is not loaded yet.
+260.7s [Commentary] 114 of 114 clips loaded from http://localhost:4963/unity-build/StreamingAssets/commentary: the 171 its LINES.txt lists (48 recorded before 1.2; B4's 42 are Rob's to record)
+264.2s [Director] cutaway: the walk-on: Player_A1 (1.5 s)
+265.7s [Director] Serve: low off the sand
+265.7s [Director] cutaway: the walk-on: Player_A2 (1.5 s)
+267.2s [Director] cutaway: the walk-on: Player_B1 (1.5 s)
+268.7s [Director] cutaway: the walk-on: Player_B2 (1.5 s)
+270.3s [Match moments] walk-on took 10.7 s
+270.3s [Director] Serve: beside the server
+270.5s [Point] decided: BERLIN SAND QUEENS by Kill (server A, final attack by A after 4, chance 0.504)
+270.5s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+270.5s RATING CHECK: Player_A2 Serve 239 SpeedMult:2.10
+270.6s RALLY ACTION: TeamA Player_A2 1 Serve
+270.6s [MatchManager] jump heights: net top 2.24 m, spike lift 0.58 m, block lift 0.46 m
+270.9s [Director] Rally: broadcast-side orbit
+271.2s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+271.2s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+271.2s RALLY ACTION: TeamB Player_B1 1 Dig
+271.6s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+271.6s RALLY ACTION: TeamB Player_B2 2 Set
+272.4s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+272.4s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+272.4s BLOCK ATTEMPT: Player_A1
+272.4s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+272.4s RALLY ACTION: TeamB Player_B1 3 Spike
+272.5s BLOCK SUCCESS: Player_A1
+272.5s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+273.5s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+273.5s RALLY ACTION: TeamB Player_B2 2 Set
+274.2s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+274.3s RATING CHECK: Player_A1 Block 234 Outcome:Touch
+274.3s BLOCK ATTEMPT: Player_A1
+274.3s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+274.3s RALLY ACTION: TeamB Player_B1 3 Spike
+274.3s BLOCK TOUCH: Player_A1
+274.3s [COMMENTARY] Touch! Player_A1 got a hand on the ball, slowing it down. The rally continues!
+274.4s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+274.4s RATING CHECK: Player_A2 Dig 272 JitterMult:0.15
+274.4s RALLY ACTION: TeamA Player_A2 1 Dig
+275.1s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+275.1s RALLY ACTION: TeamA Player_A1 2 Set
+275.9s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+275.9s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+275.9s BLOCK ATTEMPT: Player_B2
+275.9s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+275.9s RALLY ACTION: TeamA Player_A2 3 Spike
+275.9s BLOCK SUCCESS: Player_B2
+275.9s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+276.9s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+276.9s RALLY ACTION: TeamA Player_A1 2 Set
+277.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+277.8s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+277.8s RALLY ACTION: TeamA Player_A2 3 Spike
+278.0s [Point] awarded: BERLIN SAND QUEENS by Kill after 5 attack(s), 14 touches
+278.0s BERLIN SAND QUEENS point: set 1 1-0, sets 0-0
+278.0s Trying to get length of sound which is not loaded yet.
+278.0s Trying to get length of sound which is not loaded yet.
+278.0s Trying to get length of sound which is not loaded yet.
+278.0s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+278.0s [Director] Kill: swoop in close
+278.0s [Director] cutaway: the scorer, Player_A2 (1.1 s)
+279.1s [Director] cutaway: the other side, Player_B1 (0.7 s)
+279.8s [Director] Serve: low off the sand
+279.8s [Director] cutaway: replay (2.2 s)
+282.0s [Between points] 4.0 s: point to A by Kill (big: a diving save) | score BERLIN SAND QUEENS 0 1 - 0 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_A1 Won_MC2 | Player_A2 Won_ThumbsUp2 | Player_B1 Lost_MC1 | Player_B2 Lost_MC2 | close-up: Player_A2 | the other side: Player_B1 | replay 1.2 s at 0.6x (2.1 s)
+282.0s [Director] Serve: beside the server
+282.1s [Team] after the residents' Rally call: Kai Brennock D_rally_1.mp3 "Look at the legs on these players! That's real fitness."
+282.3s [Point] decided: BARCELONA PLAYA ELITES by Kill (server A, final attack by B after 4, chance 0.504)
+282.3s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+282.3s RATING CHECK: Player_A2 Serve 239 SpeedMult:2.10
+282.3s RALLY ACTION: TeamA Player_A2 1 Serve
+282.6s [Director] Rally: high on the umpire's side
+282.9s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+282.9s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+282.9s RALLY ACTION: TeamB Player_B1 1 Dig
+283.3s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+283.3s RALLY ACTION: TeamB Player_B2 2 Set
+284.3s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+284.3s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+284.3s BLOCK ATTEMPT: Player_A1
+284.3s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+284.3s RALLY ACTION: TeamB Player_B1 3 Spike
+284.3s BLOCK SUCCESS: Player_A1
+284.4s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+285.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+285.4s RALLY ACTION: TeamB Player_B2 2 Set
+286.2s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+286.2s RATING CHECK: Player_A1 Block 234 Outcome:Touch
+286.2s BLOCK ATTEMPT: Player_A1
+286.2s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+286.2s RALLY ACTION: TeamB Player_B1 3 Spike
+286.3s BLOCK TOUCH: Player_A1
+286.3s [COMMENTARY] Touch! Player_A1 got a hand on the ball, slowing it down. The rally continues!
+286.4s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+286.4s RATING CHECK: Player_A2 Dig 272 JitterMult:0.15
+286.4s RALLY ACTION: TeamA Player_A2 1 Dig
+287.1s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+287.1s RALLY ACTION: TeamA Player_A1 2 Set
+287.7s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+287.7s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+287.7s BLOCK ATTEMPT: Player_B2
+287.7s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+287.7s RALLY ACTION: TeamA Player_A2 3 Spike
+287.8s BLOCK SUCCESS: Player_B2
+287.8s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+288.7s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+288.7s RALLY ACTION: TeamA Player_A1 2 Set
+289.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+289.4s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+289.4s BLOCK ATTEMPT: Player_B2
+289.4s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+289.4s RALLY ACTION: TeamA Player_A2 3 Spike
+289.5s BLOCK SUCCESS: Player_B2
+289.5s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+290.0s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+290.0s RALLY ACTION: TeamA Player_A1 2 Set
+290.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+290.8s RATING CHECK: Player_B2 Block 225 Outcome:Touch
+290.8s BLOCK ATTEMPT: Player_B2
+290.8s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+290.8s RALLY ACTION: TeamA Player_A2 3 Spike
+290.9s BLOCK TOUCH: Player_B2
+290.9s [COMMENTARY] Touch! Player_B2 got a hand on the ball, slowing it down. The rally continues!
+291.0s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+291.0s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+291.0s RALLY ACTION: TeamB Player_B1 1 Dig
+291.6s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+291.7s RALLY ACTION: TeamB Player_B2 2 Set
+292.5s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+292.5s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+292.5s RALLY ACTION: TeamB Player_B1 3 Spike
+292.7s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 7 attack(s), 21 touches
+292.7s BARCELONA PLAYA ELITES point: set 1 1-1, sets 0-0
+292.7s Trying to get length of sound which is not loaded yet.
+292.7s Trying to get length of sound which is not loaded yet.
+292.7s Trying to get length of sound which is not loaded yet.
+292.7s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+292.7s [Director] Kill: cut close on the scorer
+292.7s [Director] cutaway: the scorer, Player_B1 (1.7 s)
+294.4s [Director] cutaway: the other side, Player_A2 (1.0 s)
+295.4s [Director] Serve: low off the sand
+295.8s [Between points] 3.0 s: point to B by Kill | score BERLIN SAND QUEENS 0 1 - 1 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_B1 Won_Yay | Player_B2 Won_Cheer | Player_A1 Lost_Angry | Player_A2 Lost_MC1 | close-up: Player_B1 | the other side: Player_A2
+296.1s [Point] decided: BERLIN SAND QUEENS by Kill (server B, final attack by A after 3, chance 0.504)
+296.1s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+296.1s RATING CHECK: Player_B2 Serve 239 SpeedMult:2.09
+296.1s RALLY ACTION: TeamB Player_B2 1 Serve
+296.1s [Director] Rally: end-on drift
+296.6s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+296.6s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+296.6s RALLY ACTION: TeamA Player_A1 1 Dig
+297.1s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+297.1s RALLY ACTION: TeamA Player_A2 2 Set
+297.9s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+297.9s RATING CHECK: Player_B1 Block 226 Outcome:Touch
+297.9s BLOCK ATTEMPT: Player_B1
+297.9s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+297.9s RALLY ACTION: TeamA Player_A1 3 Spike
+298.0s BLOCK TOUCH: Player_B1
+298.0s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+298.1s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+298.1s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+298.1s RALLY ACTION: TeamB Player_B2 1 Dig
+298.8s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+298.8s RALLY ACTION: TeamB Player_B1 2 Set
+299.5s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+299.5s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+299.5s BLOCK ATTEMPT: Player_A2
+299.5s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+299.5s RALLY ACTION: TeamB Player_B2 3 Spike
+299.6s BLOCK SUCCESS: Player_A2
+299.6s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+300.5s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+300.5s RALLY ACTION: TeamB Player_B1 2 Set
+301.2s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+301.2s RATING CHECK: Player_A2 Block 224 Outcome:Touch
+301.2s BLOCK ATTEMPT: Player_A2
+301.2s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+301.2s RALLY ACTION: TeamB Player_B2 3 Spike
+301.3s BLOCK TOUCH: Player_A2
+301.3s [COMMENTARY] Touch! Player_A2 got a hand on the ball, slowing it down. The rally continues!
+301.4s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+301.4s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+301.4s RALLY ACTION: TeamA Player_A1 1 Dig
+302.1s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+302.1s RALLY ACTION: TeamA Player_A2 2 Set
+302.7s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+302.7s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+302.7s RALLY ACTION: TeamA Player_A1 3 Spike
+303.0s [Point] awarded: BERLIN SAND QUEENS by Kill after 5 attack(s), 15 touches
+303.0s BERLIN SAND QUEENS point: set 1 2-1, sets 0-0
+303.0s Trying to get length of sound which is not loaded yet.
+303.0s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+303.0s [Director] Kill: swoop in close
+303.0s [Director] cutaway: the scorer, Player_A1 (1.1 s)
+304.1s [Director] cutaway: the other side, Player_B2 (0.7 s)
+304.8s [Director] cutaway: replay (2.2 s)
+307.0s [Between points] 4.0 s: point to A by Kill (big: a diving save) | score BERLIN SAND QUEENS 0 2 - 1 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_A1 Won_Cartwheel | Player_A2 Won_ThumbsUp | Player_B1 Lost_Cry | Player_B2 Lost_FeelDown | close-up: Player_A1 | the other side: Player_B2 | replay 1.2 s at 0.6x (2.1 s)
+307.0s [Director] Serve: beside the server
+307.3s [Point] decided: BARCELONA PLAYA ELITES by Kill (server A, final attack by B after 4, chance 0.504)
+307.3s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+307.3s RATING CHECK: Player_A1 Serve 249 SpeedMult:2.16
+307.3s RALLY ACTION: TeamA Player_A1 1 Serve
+307.6s [Director] Rally: broadcast-side orbit
+307.9s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+307.9s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+307.9s RALLY ACTION: TeamB Player_B1 1 Dig
+308.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+308.4s RALLY ACTION: TeamB Player_B2 2 Set
+309.3s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+309.3s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+309.3s BLOCK ATTEMPT: Player_A1
+309.3s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+309.3s RALLY ACTION: TeamB Player_B1 3 Spike
+309.4s BLOCK SUCCESS: Player_A1
+309.4s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+310.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+310.4s RALLY ACTION: TeamB Player_B2 2 Set
+311.2s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+311.2s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+311.2s BLOCK ATTEMPT: Player_A1
+311.2s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+311.2s RALLY ACTION: TeamB Player_B1 3 Spike
+311.3s BLOCK SUCCESS: Player_A1
+311.3s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+312.2s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+312.2s RALLY ACTION: TeamB Player_B2 2 Set
+313.2s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+313.2s RATING CHECK: Player_A1 Block 234 Outcome:Touch
+313.2s BLOCK ATTEMPT: Player_A1
+313.2s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+313.2s RALLY ACTION: TeamB Player_B1 3 Spike
+313.3s BLOCK TOUCH: Player_A1
+313.3s [COMMENTARY] Touch! Player_A1 got a hand on the ball, slowing it down. The rally continues!
+313.4s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+313.4s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+313.4s RALLY ACTION: TeamA Player_A1 1 Dig
+314.2s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+314.2s RALLY ACTION: TeamA Player_A2 2 Set
+314.9s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+314.9s RATING CHECK: Player_B1 Block 226 Outcome:Controlled
+314.9s BLOCK ATTEMPT: Player_B1
+314.9s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+314.9s RALLY ACTION: TeamA Player_A1 3 Spike
+315.0s BLOCK SUCCESS: Player_B1
+315.0s [COMMENTARY] Controlled block! Player_B1 rebounded the ball back to the attacker's side!
+315.9s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+315.9s RALLY ACTION: TeamA Player_A2 2 Set
+316.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+316.8s RATING CHECK: Player_B1 Block 226 Outcome:Touch
+316.8s BLOCK ATTEMPT: Player_B1
+316.8s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+316.8s RALLY ACTION: TeamA Player_A1 3 Spike
+316.9s BLOCK TOUCH: Player_B1
+316.9s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+317.0s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+317.0s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+317.0s RALLY ACTION: TeamB Player_B1 1 Dig
+317.7s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+317.7s RALLY ACTION: TeamB Player_B2 2 Set
+318.6s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+318.6s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+318.6s RALLY ACTION: TeamB Player_B1 3 Spike
+318.8s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 7 attack(s), 21 touches
+318.9s BARCELONA PLAYA ELITES point: set 1 2-2, sets 0-0
+318.9s Trying to get length of sound which is not loaded yet.
+318.9s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+318.9s [Director] Kill: cut close on the scorer
+318.9s [Director] cutaway: the scorer, Player_B1 (1.7 s)
+320.6s [Director] cutaway: the other side, Player_A1 (1.0 s)
+321.6s [Director] Serve: low off the sand
+321.9s [Between points] 3.0 s: point to B by Kill | score BERLIN SAND QUEENS 0 2 - 2 0 BARCELONA PLAYA ELITES | umpire: team to serve | high five: Player_B1 and Player_B2 | Player_A1 Lost_FeelDown | Player_A2 Lost_MC1 | close-up: Player_B1 | placed: Player_B2 at (0.20, 0.72) in Player_B1's frame, turned 145°, scales 1.00/1.00 | the other side: Player_A1
+322.3s [Point] decided: BARCELONA PLAYA ELITES by Kill (server B, final attack by B after 4, chance 0.504)
+322.3s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+322.3s RATING CHECK: Player_B2 Serve 239 SpeedMult:2.09
+322.3s RALLY ACTION: TeamB Player_B2 1 Serve
+322.3s [Director] Rally: high on the umpire's side
+322.6s [Team] after the residents' Rally call: Kai Brennock D_rally_2.mp3 "Whoever wants it more wins this rally. Simple as that."
+322.6s [Team] after the guest: Hukum B_guest_react_1.mp3 "Ha! Couldn't have put it better myself."
+322.8s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+322.8s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+322.8s RALLY ACTION: TeamA Player_A1 1 Dig
+323.5s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+323.5s RALLY ACTION: TeamA Player_A2 2 Set
+324.2s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+324.2s RATING CHECK: Player_B1 Block 226 Outcome:Touch
+324.2s BLOCK ATTEMPT: Player_B1
+324.2s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+324.2s RALLY ACTION: TeamA Player_A1 3 Spike
+324.3s BLOCK TOUCH: Player_B1
+324.3s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+324.5s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+324.5s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+324.5s RALLY ACTION: TeamB Player_B2 1 Dig
+325.1s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+325.1s RALLY ACTION: TeamB Player_B1 2 Set
+326.0s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+326.0s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+326.0s BLOCK ATTEMPT: Player_A2
+326.0s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+326.0s RALLY ACTION: TeamB Player_B2 3 Spike
+326.1s BLOCK SUCCESS: Player_A2
+326.1s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+326.6s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+326.6s RALLY ACTION: TeamB Player_B1 2 Set
+327.5s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+327.6s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+327.6s BLOCK ATTEMPT: Player_A2
+327.6s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+327.6s RALLY ACTION: TeamB Player_B2 3 Spike
+327.6s BLOCK SUCCESS: Player_A2
+327.6s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+328.7s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+328.7s RALLY ACTION: TeamB Player_B1 2 Set
+329.5s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+329.5s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+329.5s RALLY ACTION: TeamB Player_B2 3 Spike
+329.6s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 5 attack(s), 14 touches
+329.6s BARCELONA PLAYA ELITES point: set 1 2-3, sets 0-0
+329.6s Trying to get length of sound which is not loaded yet.
+329.6s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+329.6s [Director] Kill: swoop in close
+329.6s [Director] cutaway: the scorer, Player_B2 (1.1 s)
+330.7s [Director] cutaway: the other side, Player_A1 (0.7 s)
+331.4s [Director] cutaway: replay (2.2 s)
+333.6s [Between points] 4.0 s: point to B by Kill (big: a diving save) | score BERLIN SAND QUEENS 0 2 - 3 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_B1 Won_ArmsUp | Player_B2 Won_DoublePeace | Player_A1 Lost_Cry | Player_A2 Lost_Cry | close-up: Player_B2 | the other side: Player_A1 | replay 1.2 s at 0.6x (2.1 s)
+333.6s [Director] Serve: beside the server
+333.9s [Point] decided: BERLIN SAND QUEENS by AttackError (server B, final attack by B after 2, chance 0.504)
+333.9s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+333.9s RATING CHECK: Player_B1 Serve 245 SpeedMult:2.13
+333.9s RALLY ACTION: TeamB Player_B1 1 Serve
+334.2s [Director] Rally: broadcast-side orbit
+334.5s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+334.5s RATING CHECK: Player_A2 Dig 272 JitterMult:0.15
+334.5s RALLY ACTION: TeamA Player_A2 1 Dig
+334.9s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+334.9s RALLY ACTION: TeamA Player_A1 2 Set
+335.9s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+335.9s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+335.9s BLOCK ATTEMPT: Player_B2
+336.0s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+336.0s RALLY ACTION: TeamA Player_A2 3 Spike
+336.0s BLOCK SUCCESS: Player_B2
+336.0s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+337.0s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+337.0s RALLY ACTION: TeamA Player_A1 2 Set
+337.7s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+337.7s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+337.7s BLOCK ATTEMPT: Player_B2
+337.7s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+337.7s RALLY ACTION: TeamA Player_A2 3 Spike
+337.8s BLOCK SUCCESS: Player_B2
+337.8s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+338.8s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+338.8s RALLY ACTION: TeamA Player_A1 2 Set
+339.6s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+339.6s RATING CHECK: Player_B2 Block 225 Outcome:Touch
+339.6s BLOCK ATTEMPT: Player_B2
+339.6s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+339.6s RALLY ACTION: TeamA Player_A2 3 Spike
+339.7s BLOCK TOUCH: Player_B2
+339.7s [COMMENTARY] Touch! Player_B2 got a hand on the ball, slowing it down. The rally continues!
+339.8s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+339.8s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+339.8s RALLY ACTION: TeamB Player_B1 1 Dig
+340.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+340.4s RALLY ACTION: TeamB Player_B2 2 Set
+340.8s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+340.8s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+340.8s RALLY ACTION: TeamB Player_B1 3 Spike
+341.0s [Point] awarded: BERLIN SAND QUEENS by AttackError after 5 attack(s), 14 touches
+341.0s BERLIN SAND QUEENS point: set 1 3-3, sets 0-0
+341.0s Trying to get length of sound which is not loaded yet.
+341.0s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+341.0s [Director] Between: the commentary booth
+341.0s [Director] cutaway: the scorer, Player_A2 (1.7 s)
+342.7s [Director] cutaway: the other side, Player_B1 (1.0 s)
+343.7s [Director] Serve: push-in from behind the server
+344.0s [Between points] 3.0 s: point to A by AttackError | score BERLIN SAND QUEENS 0 3 - 3 0 BARCELONA PLAYA ELITES [ATTACK ERROR] | umpire: team to serve | Player_A1 Won_Taunt | Player_A2 Won_MC2 | Player_B1 Lost_MC3 | Player_B2 Lost_MC2 | close-up: Player_A2 | the other side: Player_B1
+344.2s [Point] decided: BERLIN SAND QUEENS by AttackError (server A, final attack by B after 4, chance 0.504)
+344.2s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+344.2s RATING CHECK: Player_A2 Serve 239 SpeedMult:2.10
+344.2s RALLY ACTION: TeamA Player_A2 1 Serve
+344.3s [Director] Rally: end-on drift
+344.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+344.8s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+344.8s RALLY ACTION: TeamB Player_B2 1 Dig
+345.3s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+345.3s RALLY ACTION: TeamB Player_B1 2 Set
+346.3s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+346.3s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+346.3s BLOCK ATTEMPT: Player_A2
+346.3s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+346.3s RALLY ACTION: TeamB Player_B2 3 Spike
+346.3s BLOCK SUCCESS: Player_A2
+346.3s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+347.3s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+347.3s RALLY ACTION: TeamB Player_B1 2 Set
+348.1s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+348.2s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+348.2s BLOCK ATTEMPT: Player_A2
+348.2s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+348.2s RALLY ACTION: TeamB Player_B2 3 Spike
+348.2s BLOCK SUCCESS: Player_A2
+348.2s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+349.2s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+349.2s RALLY ACTION: TeamB Player_B1 2 Set
+349.8s [Team] dropped: Kai Brennock D_rally_1.mp3 (play went on)
+349.8s [Team] dropped: Kai Brennock D_rally_2.mp3 (play went on)
+349.8s [Team] dropped: Hukum B_guest_react_1.mp3 (play went on)
+350.1s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+350.1s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+350.1s BLOCK ATTEMPT: Player_A2
+350.1s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+350.1s RALLY ACTION: TeamB Player_B2 3 Spike
+350.2s BLOCK SUCCESS: Player_A2
+350.2s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+351.1s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+351.1s RALLY ACTION: TeamB Player_B1 2 Set
+352.1s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+352.1s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+352.1s RALLY ACTION: TeamB Player_B2 3 Spike
+352.2s [Point] awarded: BERLIN SAND QUEENS by AttackError after 5 attack(s), 13 touches
+352.2s BERLIN SAND QUEENS point: set 1 4-3, sets 0-0
+352.2s Trying to get length of sound which is not loaded yet.
+352.2s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+352.2s [Director] Between: the band
+352.2s [Team] after the residents' Error call: Kai Brennock D_error_2.mp3 "Out. The next point is the only one that matters now."
+352.2s [Director] cutaway: the scorer, Player_A2 (1.7 s)
+353.9s [Director] cutaway: the other side, Player_B2 (1.0 s)
+355.0s [Director] Serve: beside the server
+355.3s [Between points] 3.1 s: point to A by AttackError | score BERLIN SAND QUEENS 0 4 - 3 0 BARCELONA PLAYA ELITES [ATTACK ERROR] | umpire: team to serve | Player_A1 Won_JumpForJoy | Player_A2 Won_Backflip | Player_B1 Lost_MC3 | Player_B2 Lost_Cry | close-up: Player_A2 | the other side: Player_B2
+355.6s [Point] decided: BARCELONA PLAYA ELITES by Kill (server A, final attack by B after 3, chance 0.504)
+355.6s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+355.6s RATING CHECK: Player_A2 Serve 239 SpeedMult:2.10
+355.6s RALLY ACTION: TeamA Player_A2 1 Serve
+355.6s [Director] Rally: high on the umpire's side
+356.2s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+356.2s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+356.2s RALLY ACTION: TeamB Player_B1 1 Dig
+356.7s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+356.7s RALLY ACTION: TeamB Player_B2 2 Set
+357.4s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+357.4s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+357.4s BLOCK ATTEMPT: Player_A1
+357.4s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+357.4s RALLY ACTION: TeamB Player_B1 3 Spike
+357.5s BLOCK SUCCESS: Player_A1
+357.5s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+358.0s [Team] dropped: Kai Brennock D_error_2.mp3 (play went on)
+358.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+358.4s RALLY ACTION: TeamB Player_B2 2 Set
+359.2s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+359.2s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+359.2s BLOCK ATTEMPT: Player_A1
+359.2s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+359.2s RALLY ACTION: TeamB Player_B1 3 Spike
+359.3s BLOCK SUCCESS: Player_A1
+359.3s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+360.2s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+360.2s RALLY ACTION: TeamB Player_B2 2 Set
+360.9s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+361.0s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+361.0s RALLY ACTION: TeamB Player_B1 3 Spike
+361.1s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 4 attack(s), 10 touches
+361.1s BARCELONA PLAYA ELITES point: set 1 4-4, sets 0-0
+361.1s Trying to get length of sound which is not loaded yet.
+361.1s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+361.1s [Director] Kill: cut close on the scorer
+361.1s [Director] cutaway: the scorer, Player_B1 (1.1 s)
+362.2s [Director] cutaway: the other side, Player_A2 (0.7 s)
+362.9s [Director] cutaway: replay (2.2 s)
+365.1s [Between points] 4.0 s: point to B by Kill (big: a hard spike, 60 m/s) | score BERLIN SAND QUEENS 0 4 - 4 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_B1 Won_MC3 | Player_B2 Won_Shout | Player_A1 Lost_MC1 | Player_A2 Lost_FeelDown | close-up: Player_B1 | the other side: Player_A2 | replay 1.2 s at 0.6x (2.1 s)
+365.1s [Director] Serve: low off the sand
+365.4s [Point] decided: BERLIN SAND QUEENS by Kill (server B, final attack by A after 2, chance 0.504)
+365.4s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+365.4s RATING CHECK: Player_B2 Serve 239 SpeedMult:2.09
+365.4s RALLY ACTION: TeamB Player_B2 1 Serve
+365.7s [Director] Rally: broadcast-side orbit
+365.9s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+365.9s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+365.9s RALLY ACTION: TeamA Player_A1 1 Dig
+366.4s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+366.4s RALLY ACTION: TeamA Player_A2 2 Set
+367.3s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+367.3s RATING CHECK: Player_B1 Block 226 Outcome:Controlled
+367.3s BLOCK ATTEMPT: Player_B1
+367.3s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+367.3s RALLY ACTION: TeamA Player_A1 3 Spike
+367.4s BLOCK SUCCESS: Player_B1
+367.4s [COMMENTARY] Controlled block! Player_B1 rebounded the ball back to the attacker's side!
+368.4s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+368.4s RALLY ACTION: TeamA Player_A2 2 Set
+369.4s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+369.4s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+369.4s RALLY ACTION: TeamA Player_A1 3 Spike
+369.6s [Point] awarded: BERLIN SAND QUEENS by Kill after 3 attack(s), 7 touches
+369.6s BERLIN SAND QUEENS point: set 1 5-4, sets 0-0
+369.6s Trying to get length of sound which is not loaded yet.
+369.6s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+369.6s [Director] Kill: swoop in close
+369.6s [Director] cutaway: the scorer, Player_A1 (1.7 s)
+371.3s [Director] cutaway: the other side, Player_B2 (1.0 s)
+372.3s [Director] Serve: push-in from behind the server
+372.6s [Between points] 3.1 s: point to A by Kill | score BERLIN SAND QUEENS 0 5 - 4 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_A1 Won_MC2 | Player_A2 Won_MC1 | Player_B1 Lost_MC2 | Player_B2 Lost_MC3 | close-up: Player_A1 | the other side: Player_B2
+372.9s [Point] decided: BERLIN SAND QUEENS by AttackError (server A, final attack by B after 4, chance 0.504)
+372.9s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+372.9s RATING CHECK: Player_A1 Serve 249 SpeedMult:2.16
+372.9s RALLY ACTION: TeamA Player_A1 1 Serve
+372.9s [Director] Rally: end-on drift
+373.5s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+373.5s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+373.5s RALLY ACTION: TeamB Player_B1 1 Dig
+373.9s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+373.9s RALLY ACTION: TeamB Player_B2 2 Set
+374.8s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+374.8s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+374.8s BLOCK ATTEMPT: Player_A1
+374.8s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+374.8s RALLY ACTION: TeamB Player_B1 3 Spike
+374.9s BLOCK SUCCESS: Player_A1
+374.9s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+375.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+375.8s RALLY ACTION: TeamB Player_B2 2 Set
+376.7s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+376.7s RATING CHECK: Player_A1 Block 234 Outcome:Touch
+376.8s BLOCK ATTEMPT: Player_A1
+376.8s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+376.8s RALLY ACTION: TeamB Player_B1 3 Spike
+376.8s BLOCK TOUCH: Player_A1
+376.8s [COMMENTARY] Touch! Player_A1 got a hand on the ball, slowing it down. The rally continues!
+377.0s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+377.0s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+377.0s RALLY ACTION: TeamA Player_A1 1 Dig
+377.8s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+377.8s RALLY ACTION: TeamA Player_A2 2 Set
+378.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+378.8s RATING CHECK: Player_B1 Block 226 Outcome:Controlled
+378.8s BLOCK ATTEMPT: Player_B1
+378.8s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+378.8s RALLY ACTION: TeamA Player_A1 3 Spike
+378.9s BLOCK SUCCESS: Player_B1
+378.9s [COMMENTARY] Controlled block! Player_B1 rebounded the ball back to the attacker's side!
+379.8s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+379.8s RALLY ACTION: TeamA Player_A2 2 Set
+380.6s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+380.6s RATING CHECK: Player_B1 Block 226 Outcome:Controlled
+380.6s BLOCK ATTEMPT: Player_B1
+380.6s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+380.6s RALLY ACTION: TeamA Player_A1 3 Spike
+380.7s BLOCK SUCCESS: Player_B1
+380.7s [COMMENTARY] Controlled block! Player_B1 rebounded the ball back to the attacker's side!
+381.7s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+381.7s RALLY ACTION: TeamA Player_A2 2 Set
+382.7s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+382.7s RATING CHECK: Player_B1 Block 226 Outcome:Touch
+382.7s BLOCK ATTEMPT: Player_B1
+382.7s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+382.7s RALLY ACTION: TeamA Player_A1 3 Spike
+382.8s BLOCK TOUCH: Player_B1
+382.8s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+382.9s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+382.9s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+382.9s RALLY ACTION: TeamB Player_B1 1 Dig
+383.6s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+383.6s RALLY ACTION: TeamB Player_B2 2 Set
+384.5s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+384.5s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+384.5s RALLY ACTION: TeamB Player_B1 3 Spike
+384.8s [Point] awarded: BERLIN SAND QUEENS by AttackError after 7 attack(s), 21 touches
+384.8s BERLIN SAND QUEENS point: set 1 6-4, sets 0-0
+384.8s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+384.8s [Director] Between: the venue
+384.8s [Team] after the residents' Error call: Kai Brennock D_error_1.mp3 "Shake it off. Every champion has missed one like that."
+384.8s [Team] after the guest: Hukum B_guest_react_2.mp3 "And that's why we invited you."
+384.8s [Director] cutaway: the scorer, Player_A1 (1.7 s)
+386.5s [Director] Serve: low off the sand
+386.5s [Director] cutaway: the other side, Player_B2 (1.0 s)
+387.5s [Director] Serve: push-in from behind the server
+387.8s [Between points] 3.1 s: point to A by AttackError | score BERLIN SAND QUEENS 0 6 - 4 0 BARCELONA PLAYA ELITES [ATTACK ERROR] | umpire: team to serve | Player_A1 Won_MC1 | Player_A2 Won_Motivated | Player_B1 Lost_Angry | Player_B2 Lost_Angry | close-up: Player_A1 | the other side: Player_B2
+388.1s [Point] decided: BARCELONA PLAYA ELITES by BlockStuff (server A, final attack by A after 3, chance 0.504)
+388.1s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+388.1s RATING CHECK: Player_A1 Serve 249 SpeedMult:2.16
+388.1s RALLY ACTION: TeamA Player_A1 1 Serve
+388.1s [Director] Rally: high on the umpire's side
+388.7s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+388.7s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+388.7s RALLY ACTION: TeamB Player_B2 1 Dig
+389.2s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+389.2s RALLY ACTION: TeamB Player_B1 2 Set
+390.0s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+390.0s RATING CHECK: Player_A2 Block 224 Outcome:Touch
+390.0s BLOCK ATTEMPT: Player_A2
+390.0s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+390.0s RALLY ACTION: TeamB Player_B2 3 Spike
+390.0s BLOCK TOUCH: Player_A2
+390.1s [COMMENTARY] Touch! Player_A2 got a hand on the ball, slowing it down. The rally continues!
+390.2s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+390.2s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+390.2s RALLY ACTION: TeamA Player_A1 1 Dig
+390.9s [Team] dropped: Kai Brennock D_error_1.mp3 (play went on)
+391.0s [Team] dropped: Hukum B_guest_react_2.mp3 (play went on)
+391.0s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+391.0s RALLY ACTION: TeamA Player_A2 2 Set
+391.8s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+391.8s RATING CHECK: Player_B1 Block 226 Outcome:Controlled
+391.8s BLOCK ATTEMPT: Player_B1
+391.8s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+391.8s RALLY ACTION: TeamA Player_A1 3 Spike
+391.9s BLOCK SUCCESS: Player_B1
+391.9s [COMMENTARY] Controlled block! Player_B1 rebounded the ball back to the attacker's side!
+392.9s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+392.9s RALLY ACTION: TeamA Player_A2 2 Set
+393.6s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+393.7s RATING CHECK: Player_B1 Block 226 Outcome:Stuff
+393.7s BLOCK ATTEMPT: Player_B1
+393.7s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+393.7s RALLY ACTION: TeamA Player_A1 3 Spike
+393.7s BLOCK SUCCESS: Player_B1
+393.7s RALLY ACTION: TeamB Player_B1 1 Block
+393.7s [COMMENTARY] INCREDIBLE BLOCK WINNER! Player_B1 completely shut down the spike straight down!
+394.4s [Point] awarded: BARCELONA PLAYA ELITES by BlockStuff after 4 attack(s), 12 touches
+394.4s Trying to get length of sound which is not loaded yet.
+394.4s BARCELONA PLAYA ELITES point: set 1 6-5, sets 0-0
+394.4s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+394.4s [Director] Kill: cut close on the scorer
+394.4s [Director] cutaway: the scorer, Player_B1 (1.1 s)
+395.5s [Director] cutaway: the other side, Player_A1 (0.7 s)
+396.2s [Director] cutaway: replay (2.2 s)
+398.4s [Between points] 4.0 s: point to B by BlockStuff (big: a block) | score BERLIN SAND QUEENS 0 6 - 5 0 BARCELONA PLAYA ELITES [BLOCK] | umpire: team to serve | Player_B1 Won_Motivated | Player_B2 Won_Taunt | Player_A1 Lost_MC1 | Player_A2 Lost_FeelDown | close-up: Player_B1 | the other side: Player_A1 | replay 1.2 s at 0.6x (2.1 s)
+398.4s [Director] Serve: beside the server
+398.7s [Point] decided: BARCELONA PLAYA ELITES by Kill (server B, final attack by B after 4, chance 0.504)
+398.7s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+398.7s RATING CHECK: Player_B1 Serve 245 SpeedMult:2.13
+398.7s RALLY ACTION: TeamB Player_B1 1 Serve
+399.0s [Director] Rally: end-on drift
+399.2s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+399.2s RATING CHECK: Player_A2 Dig 272 JitterMult:0.15
+399.2s RALLY ACTION: TeamA Player_A2 1 Dig
+399.6s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+399.6s RALLY ACTION: TeamA Player_A1 2 Set
+400.6s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+400.6s RATING CHECK: Player_B2 Block 225 Outcome:Controlled
+400.6s BLOCK ATTEMPT: Player_B2
+400.6s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+400.6s RALLY ACTION: TeamA Player_A2 3 Spike
+400.7s BLOCK SUCCESS: Player_B2
+400.7s [COMMENTARY] Controlled block! Player_B2 rebounded the ball back to the attacker's side!
+401.6s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+401.6s RALLY ACTION: TeamA Player_A1 2 Set
+402.2s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+402.2s RATING CHECK: Player_B2 Block 225 Outcome:Touch
+402.2s BLOCK ATTEMPT: Player_B2
+402.3s RATING CHECK: Player_A2 Spike 251 SpeedMult:2.18
+402.3s RALLY ACTION: TeamA Player_A2 3 Spike
+402.3s BLOCK TOUCH: Player_B2
+402.4s [COMMENTARY] Touch! Player_B2 got a hand on the ball, slowing it down. The rally continues!
+402.5s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+402.5s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+402.5s RALLY ACTION: TeamB Player_B1 1 Dig
+403.1s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+403.1s RALLY ACTION: TeamB Player_B2 2 Set
+403.8s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+403.8s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+403.8s BLOCK ATTEMPT: Player_A1
+403.8s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+403.8s RALLY ACTION: TeamB Player_B1 3 Spike
+403.9s BLOCK SUCCESS: Player_A1
+403.9s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+404.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+404.4s RALLY ACTION: TeamB Player_B2 2 Set
+405.3s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+405.3s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+405.3s RALLY ACTION: TeamB Player_B1 3 Spike
+405.5s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 5 attack(s), 14 touches
+405.5s BARCELONA PLAYA ELITES point: set 1 6-6, sets 0-0
+405.5s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+405.5s [Director] Kill: swoop in close
+405.5s [Director] cutaway: the scorer, Player_B1 (1.7 s)
+407.2s [Director] cutaway: the other side, Player_A2 (1.0 s)
+408.2s [Director] Serve: low off the sand
+408.5s [Between points] 3.0 s: point to B by Kill | score BERLIN SAND QUEENS 0 6 - 6 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_B1 Won_Taunt | Player_B2 Won_JumpForJoy | Player_A1 Lost_Angry | Player_A2 Lost_Angry | close-up: Player_B1 | the other side: Player_A2
+408.8s [Point] decided: BERLIN SAND QUEENS by Kill (server B, final attack by A after 2, chance 0.504)
+408.8s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+408.8s RATING CHECK: Player_B1 Serve 245 SpeedMult:2.13
+408.9s RALLY ACTION: TeamB Player_B1 1 Serve
+408.9s [Director] Rally: high on the umpire's side
+409.4s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+409.4s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+409.4s RALLY ACTION: TeamA Player_A1 1 Dig
+409.8s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+409.8s RALLY ACTION: TeamA Player_A2 2 Set
+410.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+410.8s RATING CHECK: Player_B1 Block 226 Outcome:Touch
+410.8s BLOCK ATTEMPT: Player_B1
+410.8s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+410.8s RALLY ACTION: TeamA Player_A1 3 Spike
+410.9s BLOCK TOUCH: Player_B1
+410.9s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+411.0s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+411.0s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+411.0s RALLY ACTION: TeamB Player_B1 1 Dig
+411.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+411.8s RALLY ACTION: TeamB Player_B2 2 Set
+412.4s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+412.4s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+412.5s BLOCK ATTEMPT: Player_A1
+412.5s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+412.5s RALLY ACTION: TeamB Player_B1 3 Spike
+412.5s BLOCK SUCCESS: Player_A1
+412.5s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+413.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+413.5s RALLY ACTION: TeamB Player_B2 2 Set
+414.3s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+414.3s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+414.3s BLOCK ATTEMPT: Player_A1
+414.3s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+414.3s RALLY ACTION: TeamB Player_B1 3 Spike
+414.4s BLOCK SUCCESS: Player_A1
+414.4s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+415.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+415.4s RALLY ACTION: TeamB Player_B2 2 Set
+416.2s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+416.2s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+416.2s BLOCK ATTEMPT: Player_A1
+416.2s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+416.2s RALLY ACTION: TeamB Player_B1 3 Spike
+416.2s BLOCK SUCCESS: Player_A1
+416.3s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+417.2s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+417.2s RALLY ACTION: TeamB Player_B2 2 Set
+418.0s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+418.0s RATING CHECK: Player_A1 Block 234 Outcome:Touch
+418.0s BLOCK ATTEMPT: Player_A1
+418.0s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+418.0s RALLY ACTION: TeamB Player_B1 3 Spike
+418.0s BLOCK TOUCH: Player_A1
+418.0s [COMMENTARY] Touch! Player_A1 got a hand on the ball, slowing it down. The rally continues!
+418.2s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+418.2s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+418.2s RALLY ACTION: TeamA Player_A1 1 Dig
+418.9s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+418.9s RALLY ACTION: TeamA Player_A2 2 Set
+419.9s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+419.9s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+419.9s RALLY ACTION: TeamA Player_A1 3 Spike
+420.2s [Point] awarded: BERLIN SAND QUEENS by Kill after 7 attack(s), 21 touches
+420.2s BERLIN SAND QUEENS point: set 1 7-6, sets 0-0
+420.2s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+420.2s [Director] Kill: cut close on the scorer
+420.2s [Team] after the residents' Point call: Kai Brennock D_past_2.mp3 "I'll be honest, sand is harder than it looks. I've tried it. Once."
+420.2s [Director] cutaway: the scorer, Player_A1 (1.1 s)
+421.3s [Director] cutaway: the other side, Player_B1 (0.7 s)
+422.0s [Director] cutaway: replay (2.2 s)
+424.1s [Between points] 4.0 s: point to A by Kill (big: a diving save) | score BERLIN SAND QUEENS 0 7 - 6 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_A1 Won_Cheer | Player_A2 Won_Cartwheel | Player_B1 Lost_Cry | Player_B2 Lost_MC1 | close-up: Player_A1 | the other side: Player_B1 | replay 1.2 s at 0.6x (2.1 s)
+424.1s [Director] Serve: push-in from behind the server
+424.4s [Point] decided: BARCELONA PLAYA ELITES by Kill (server A, final attack by B after 2, chance 0.504)
+424.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+424.4s RATING CHECK: Player_A2 Serve 239 SpeedMult:2.10
+424.4s RALLY ACTION: TeamA Player_A2 1 Serve
+424.7s [Director] Rally: broadcast-side orbit
+425.0s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+425.0s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+425.0s RALLY ACTION: TeamB Player_B1 1 Dig
+425.4s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+425.4s RALLY ACTION: TeamB Player_B2 2 Set
+425.8s [Team] dropped: Kai Brennock D_past_2.mp3 (play went on)
+426.5s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+426.5s RATING CHECK: Player_A1 Block 234 Outcome:Controlled
+426.5s BLOCK ATTEMPT: Player_A1
+426.5s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+426.5s RALLY ACTION: TeamB Player_B1 3 Spike
+426.6s BLOCK SUCCESS: Player_A1
+426.6s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+427.6s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+427.6s RALLY ACTION: TeamB Player_B2 2 Set
+428.5s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+428.5s RATING CHECK: Player_B1 Spike 247 SpeedMult:2.15
+428.5s RALLY ACTION: TeamB Player_B1 3 Spike
+428.6s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 3 attack(s), 7 touches
+428.6s BARCELONA PLAYA ELITES point: set 1 7-7, sets 0-0
+428.6s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+428.6s [Director] Kill: swoop in close
+428.6s [Director] cutaway: the scorer, Player_B1 (1.7 s)
+430.3s [Director] cutaway: the other side, Player_A2 (1.0 s)
+431.3s [Director] Serve: beside the server
+431.7s [Between points] 3.1 s: point to B by Kill | score BERLIN SAND QUEENS 0 7 - 7 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_B1 Won_MC3 | Player_B2 Won_Cheer | Player_A1 Lost_MC3 | Player_A2 Lost_Angry | close-up: Player_B1 | the other side: Player_A2
+431.9s [Point] decided: BARCELONA PLAYA ELITES by AttackError (server B, final attack by A after 3, chance 0.504)
+432.0s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+432.0s RATING CHECK: Player_B2 Serve 239 SpeedMult:2.09
+432.0s RALLY ACTION: TeamB Player_B2 1 Serve
+432.0s [Director] Rally: high on the umpire's side
+432.5s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+432.5s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+432.5s RALLY ACTION: TeamA Player_A1 1 Dig
+433.0s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+433.0s RALLY ACTION: TeamA Player_A2 2 Set
+433.7s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+433.7s RATING CHECK: Player_B1 Block 226 Outcome:Touch
+433.7s BLOCK ATTEMPT: Player_B1
+433.7s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+433.7s RALLY ACTION: TeamA Player_A1 3 Spike
+433.8s BLOCK TOUCH: Player_B1
+433.8s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+433.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+433.9s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+433.9s RALLY ACTION: TeamB Player_B2 1 Dig
+434.3s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+434.3s RALLY ACTION: TeamB Player_B1 2 Set
+435.1s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+435.1s RATING CHECK: Player_A2 Block 224 Outcome:Controlled
+435.1s BLOCK ATTEMPT: Player_A2
+435.1s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+435.1s RALLY ACTION: TeamB Player_B2 3 Spike
+435.2s BLOCK SUCCESS: Player_A2
+435.2s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+436.2s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+436.2s RALLY ACTION: TeamB Player_B1 2 Set
+436.9s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+436.9s RATING CHECK: Player_A2 Block 224 Outcome:Touch
+436.9s BLOCK ATTEMPT: Player_A2
+436.9s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+436.9s RALLY ACTION: TeamB Player_B2 3 Spike
+437.0s BLOCK TOUCH: Player_A2
+437.0s [COMMENTARY] Touch! Player_A2 got a hand on the ball, slowing it down. The rally continues!
+437.1s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+437.1s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+437.1s RALLY ACTION: TeamA Player_A1 1 Dig
+437.7s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+437.7s RALLY ACTION: TeamA Player_A2 2 Set
+438.5s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+438.5s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+438.5s RALLY ACTION: TeamA Player_A1 3 Spike
+438.8s [Point] awarded: BARCELONA PLAYA ELITES by AttackError after 5 attack(s), 15 touches
+438.8s BARCELONA PLAYA ELITES point: set 1 7-8, sets 0-0
+438.8s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+438.8s [Director] Between: the crowd
+438.8s [Director] cutaway: the scorer, Player_B2 (1.1 s)
+439.9s [Director] cutaway: the other side, Player_A2 (0.7 s)
+440.6s [Director] cutaway: replay (2.2 s)
+442.8s [Between points] 4.0 s: point to B by AttackError (big: a diving save) | score BERLIN SAND QUEENS 0 7 - 8 0 BARCELONA PLAYA ELITES [ATTACK ERROR] | umpire: team to serve | Player_B1 Won_Motivated | Player_B2 Won_Motivated | Player_A1 Lost_MC2 | Player_A2 Lost_FeelDown | close-up: Player_B2 | the other side: Player_A2 | replay 1.2 s at 0.6x (2.1 s)
+442.8s [Director] Serve: low off the sand
+443.0s [Point] decided: BARCELONA PLAYA ELITES by Kill (server B, final attack by B after 2, chance 0.504)
+443.0s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+443.0s RATING CHECK: Player_B2 Serve 239 SpeedMult:2.09
+443.0s RALLY ACTION: TeamB Player_B2 1 Serve
+443.4s [Director] Rally: end-on drift
+443.5s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+443.6s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+443.6s RALLY ACTION: TeamA Player_A1 1 Dig
+444.0s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+444.0s RALLY ACTION: TeamA Player_A2 2 Set
+445.1s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+445.1s RATING CHECK: Player_B1 Block 226 Outcome:Controlled
+445.1s BLOCK ATTEMPT: Player_B1
+445.1s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+445.1s RALLY ACTION: TeamA Player_A1 3 Spike
+445.1s BLOCK SUCCESS: Player_B1
+445.1s [COMMENTARY] Controlled block! Player_B1 rebounded the ball back to the attacker's side!
+446.1s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+446.1s RALLY ACTION: TeamA Player_A2 2 Set
+447.0s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+447.0s RATING CHECK: Player_B1 Block 226 Outcome:Touch
+447.0s BLOCK ATTEMPT: Player_B1
+447.0s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+447.0s RALLY ACTION: TeamA Player_A1 3 Spike
+447.1s BLOCK TOUCH: Player_B1
+447.1s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+447.2s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+447.2s RATING CHECK: Player_B2 Dig 264 JitterMult:0.15
+447.2s RALLY ACTION: TeamB Player_B2 1 Dig
+447.9s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+447.9s RALLY ACTION: TeamB Player_B1 2 Set
+448.7s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+448.7s RATING CHECK: Player_B2 Spike 250 SpeedMult:2.17
+448.7s RALLY ACTION: TeamB Player_B2 3 Spike
+448.9s [Point] awarded: BARCELONA PLAYA ELITES by Kill after 4 attack(s), 11 touches
+448.9s BARCELONA PLAYA ELITES point: set 1 7-9, sets 0-0
+448.9s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+448.9s [Director] Kill: cut close on the scorer
+448.9s [Director] cutaway: the scorer, Player_B2 (1.7 s)
+450.6s [Director] cutaway: the other side, Player_A1 (1.0 s)
+451.6s [Director] Serve: beside the server
+451.9s [Between points] 3.0 s: point to B by Kill | score BERLIN SAND QUEENS 0 7 - 9 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_B1 Won_Cheer | Player_B2 Won_Shout | Player_A1 Lost_Angry | Player_A2 Lost_MC3 | close-up: Player_B2 | the other side: Player_A1
+452.2s [Point] decided: BERLIN SAND QUEENS by Kill (server B, final attack by A after 1, chance 0.504)
+452.2s RATING CHECK: Player_A1 Movement 200 SpeedMult:2.51
+452.2s RATING CHECK: Player_B2 Serve 275 SpeedMult:2.33
+452.2s RALLY ACTION: TeamB Player_B2 1 Serve
+452.2s [Director] Rally: high on the umpire's side
+452.6s RATING CHECK: Player_A2 Movement 209 SpeedMult:2.60
+452.7s RATING CHECK: Player_A1 Dig 301 JitterMult:0.15
+452.7s RALLY ACTION: TeamA Player_A1 1 Dig
+453.0s RATING CHECK: Player_A1 Movement 200 SpeedMult:2.51
+453.0s RALLY ACTION: TeamA Player_A2 2 Set
+454.0s RATING CHECK: Player_B2 Movement 204 SpeedMult:2.55
+454.0s RATING CHECK: Player_A1 Spike 292 SpeedMult:2.45
+454.0s RALLY ACTION: TeamA Player_A1 3 Spike
+454.2s [Point] awarded: BERLIN SAND QUEENS by Kill after 2 attack(s), 4 touches
+454.2s BERLIN SAND QUEENS point: set 1 8-9, sets 0-0
+454.2s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+454.2s [Director] Kill: swoop in close
+454.2s [Director] cutaway: the scorer, Player_A1 (1.1 s)
+455.3s [Director] cutaway: the other side, Player_B2 (0.7 s)
+456.0s [Director] Serve: low off the sand
+456.0s [Director] cutaway: replay (2.2 s)
+458.2s [Between points] 4.0 s: point to A by Kill (big: a hard spike, 60 m/s) | score BERLIN SAND QUEENS 0 8 - 9 0 BARCELONA PLAYA ELITES | umpire: team to serve | Player_A1 Won_JumpForJoy | Player_A2 Won_Backflip | Player_B1 Lost_MC1 | Player_B2 Lost_Angry | close-up: Player_A1 | the other side: Player_B2 | replay 1.2 s at 0.6x (2.1 s)
+458.2s [Director] Serve: push-in from behind the server
+458.5s [Point] decided: BERLIN SAND QUEENS by BlockStuff (server A, final attack by B after 3, chance 0.504)
+458.5s RATING CHECK: Player_B1 Movement 195 SpeedMult:2.46
+458.5s RATING CHECK: Player_A1 Serve 286 SpeedMult:2.41
+458.5s RALLY ACTION: TeamA Player_A1 1 Serve
+458.8s [Director] Rally: broadcast-side orbit
+459.0s RATING CHECK: Player_B2 Movement 204 SpeedMult:2.55
+459.0s RATING CHECK: Player_B1 Dig 292 JitterMult:0.15
+459.0s RALLY ACTION: TeamB Player_B1 1 Dig
+459.5s RATING CHECK: Player_B1 Movement 195 SpeedMult:2.46
+459.5s RALLY ACTION: TeamB Player_B2 2 Set
+460.3s RATING CHECK: Player_A1 Movement 200 SpeedMult:2.51
+460.3s RATING CHECK: Player_A1 Block 269 Outcome:Controlled
+460.3s BLOCK ATTEMPT: Player_A1
+460.3s RATING CHECK: Player_B1 Spike 284 SpeedMult:2.39
+460.3s RALLY ACTION: TeamB Player_B1 3 Spike
+460.4s BLOCK SUCCESS: Player_A1
+460.4s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+461.4s RATING CHECK: Player_B1 Movement 195 SpeedMult:2.46
+461.4s RALLY ACTION: TeamB Player_B2 2 Set
+462.2s RATING CHECK: Player_A1 Movement 200 SpeedMult:2.51
+462.2s RATING CHECK: Player_A1 Block 269 Outcome:Controlled
+462.2s BLOCK ATTEMPT: Player_A1
+462.2s RATING CHECK: Player_B1 Spike 284 SpeedMult:2.39
+462.2s RALLY ACTION: TeamB Player_B1 3 Spike
+462.2s BLOCK SUCCESS: Player_A1
+462.2s [COMMENTARY] Controlled block! Player_A1 rebounded the ball back to the attacker's side!
+462.7s RATING CHECK: Player_B1 Movement 195 SpeedMult:2.46
+462.7s RALLY ACTION: TeamB Player_B2 2 Set
+463.4s RATING CHECK: Player_A1 Movement 200 SpeedMult:2.51
+463.4s RATING CHECK: Player_A1 Block 269 Outcome:Stuff
+463.4s BLOCK ATTEMPT: Player_A1
+463.4s RATING CHECK: Player_B1 Spike 284 SpeedMult:2.39
+463.4s RALLY ACTION: TeamB Player_B1 3 Spike
+463.5s BLOCK SUCCESS: Player_A1
+463.5s RALLY ACTION: TeamA Player_A1 1 Block
+463.5s [COMMENTARY] INCREDIBLE BLOCK WINNER! Player_A1 completely shut down the spike straight down!
+464.0s [Point] awarded: BERLIN SAND QUEENS by BlockStuff after 4 attack(s), 11 touches
+464.0s BERLIN SAND QUEENS point: set 1 9-9, sets 0-0
+464.0s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+464.0s [Director] Kill: cut close on the scorer
+464.0s [Team] after the residents' Block call: Kai Brennock D_block_2.mp3 "She read that early. That's hours of training right there."
+464.0s [Team] after the guest: Hukum B_guest_react_1.mp3 "Ha! Couldn't have put it better myself."
+464.0s [Director] cutaway: the scorer, Player_A1 (1.1 s)
+465.1s [Director] cutaway: the other side, Player_B1 (0.7 s)
+465.8s [Director] cutaway: replay (2.2 s)
+468.0s [Between points] 4.0 s: point to A by BlockStuff (big: a block) | score BERLIN SAND QUEENS 0 9 - 9 0 BARCELONA PLAYA ELITES [BLOCK] | umpire: team to serve | Player_A1 Won_Cheers | Player_A2 Won_Cheer | Player_B1 Lost_Angry | Player_B2 Lost_Angry | close-up: Player_A1 | the other side: Player_B1 | replay 1.2 s at 0.6x (2.1 s)
+468.0s [Director] Serve: low off the sand
+468.3s [Point] decided: BARCELONA PLAYA ELITES by AttackError (server A, final attack by A after 2, chance 0.504)
+468.3s RATING CHECK: Player_B1 Movement 195 SpeedMult:2.46
+468.3s RATING CHECK: Player_A1 Serve 286 SpeedMult:2.41
+468.3s RALLY ACTION: TeamA Player_A1 1 Serve
+468.6s [Director] Rally: high on the umpire's side
+468.7s [Team] dropped: Kai Brennock D_block_2.mp3 (play went on)
+468.7s [Team] dropped: Hukum B_guest_react_1.mp3 (play went on)
+468.8s RATING CHECK: Player_B2 Movement 204 SpeedMult:2.55
+468.8s RATING CHECK: Player_B1 Dig 292 JitterMult:0.15
+468.8s RALLY ACTION: TeamB Player_B1 1 Dig
+469.2s RATING CHECK: Player_B1 Movement 195 SpeedMult:2.46
+469.3s RALLY ACTION: TeamB Player_B2 2 Set
+470.1s RATING CHECK: Player_A1 Movement 200 SpeedMult:2.51
+470.2s RATING CHECK: Player_A1 Block 269 Outcome:Touch
+470.2s BLOCK ATTEMPT: Player_A1
+470.2s RATING CHECK: Player_B1 Spike 284 SpeedMult:2.39
+470.2s RALLY ACTION: TeamB Player_B1 3 Spike
+470.2s BLOCK TOUCH: Player_A1
+470.2s [COMMENTARY] Touch! Player_A1 got a hand on the ball, slowing it down. The rally continues!
+470.3s RATING CHECK: Player_A2 Movement 209 SpeedMult:2.60
+470.3s RATING CHECK: Player_A1 Dig 301 JitterMult:0.15
+470.3s RALLY ACTION: TeamA Player_A1 1 Dig
+470.6s RATING CHECK: Player_A1 Movement 200 SpeedMult:2.51
+470.6s RALLY ACTION: TeamA Player_A2 2 Set
+471.3s RATING CHECK: Player_B1 Movement 195 SpeedMult:2.46
+471.3s RATING CHECK: Player_A1 Spike 292 SpeedMult:2.45
+471.3s RALLY ACTION: TeamA Player_A1 3 Spike
+471.5s [Point] awarded: BARCELONA PLAYA ELITES by AttackError after 3 attack(s), 8 touches
+471.5s BARCELONA PLAYA ELITES point: set 1 9-10, sets 0-0
+471.5s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+471.5s [Director] Between: the commentary booth
+471.5s [Director] cutaway: the scorer, Player_B2 (1.7 s)
+473.2s [Director] cutaway: the other side, Player_A2 (1.0 s)
+474.2s [Director] Serve: push-in from behind the server
+474.5s [Between points] 3.1 s: point to B by AttackError | score BERLIN SAND QUEENS 0 9 - 10 0 BARCELONA PLAYA ELITES [ATTACK ERROR] | umpire: team to serve | high five: Player_B2 and Player_B1 | Player_A1 Lost_FeelDown | Player_A2 Lost_MC3 | close-up: Player_B2 | placed: Player_B1 at (0.20, 0.72) in Player_B2's frame, turned 145°, scales 1.00/1.00 | the other side: Player_A2
+474.8s [Point] decided: BARCELONA PLAYA ELITES by BlockStuff (server B, final attack by A after 2, chance 0.504)
+474.8s RATING CHECK: Player_A1 Movement 200 SpeedMult:2.51
+474.8s RATING CHECK: Player_B2 Serve 275 SpeedMult:2.33
+474.8s RALLY ACTION: TeamB Player_B2 1 Serve
+474.8s [Director] Rally: broadcast-side orbit
+475.3s RATING CHECK: Player_A2 Movement 209 SpeedMult:2.60
+475.3s RATING CHECK: Player_A1 Dig 301 JitterMult:0.15
+475.3s RALLY ACTION: TeamA Player_A1 1 Dig
+475.8s RATING CHECK: Player_A1 Movement 200 SpeedMult:2.51
+475.8s RALLY ACTION: TeamA Player_A2 2 Set
+476.7s RATING CHECK: Player_B2 Movement 204 SpeedMult:2.55
+476.7s RATING CHECK: Player_B1 Block 260 Outcome:Touch
+476.7s BLOCK ATTEMPT: Player_B1
+476.7s RATING CHECK: Player_A1 Spike 292 SpeedMult:2.45
+476.7s RALLY ACTION: TeamA Player_A1 3 Spike
+476.7s BLOCK TOUCH: Player_B1
+476.7s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+476.8s RATING CHECK: Player_B1 Movement 195 SpeedMult:2.46
+476.8s RATING CHECK: Player_B2 Dig 303 JitterMult:0.15
+476.8s RALLY ACTION: TeamB Player_B2 1 Dig
+477.4s RATING CHECK: Player_B2 Movement 204 SpeedMult:2.55
+477.4s RALLY ACTION: TeamB Player_B1 2 Set
+478.3s RATING CHECK: Player_A1 Movement 200 SpeedMult:2.51
+478.3s RATING CHECK: Player_A2 Block 258 Outcome:Controlled
+478.3s BLOCK ATTEMPT: Player_A2
+478.3s RATING CHECK: Player_B2 Spike 287 SpeedMult:2.42
+478.3s RALLY ACTION: TeamB Player_B2 3 Spike
+478.4s BLOCK SUCCESS: Player_A2
+478.4s [COMMENTARY] Controlled block! Player_A2 rebounded the ball back to the attacker's side!
+479.3s RATING CHECK: Player_B2 Movement 204 SpeedMult:2.55
+479.3s RALLY ACTION: TeamB Player_B1 2 Set
+480.2s RATING CHECK: Player_A1 Movement 200 SpeedMult:2.51
+480.2s RATING CHECK: Player_A2 Block 258 Outcome:Touch
+480.2s BLOCK ATTEMPT: Player_A2
+480.2s RATING CHECK: Player_B2 Spike 287 SpeedMult:2.42
+480.2s RALLY ACTION: TeamB Player_B2 3 Spike
+480.3s BLOCK TOUCH: Player_A2
+480.3s [COMMENTARY] Touch! Player_A2 got a hand on the ball, slowing it down. The rally continues!
+480.4s RATING CHECK: Player_A2 Movement 209 SpeedMult:2.60
+480.4s RATING CHECK: Player_A1 Dig 301 JitterMult:0.15
+480.4s RALLY ACTION: TeamA Player_A1 1 Dig
+481.1s RATING CHECK: Player_A1 Movement 200 SpeedMult:2.51
+481.1s RALLY ACTION: TeamA Player_A2 2 Set
+481.9s RATING CHECK: Player_B2 Movement 204 SpeedMult:2.55
+481.9s RATING CHECK: Player_B1 Block 260 Outcome:Stuff
+481.9s BLOCK ATTEMPT: Player_B1
+481.9s RATING CHECK: Player_A1 Spike 292 SpeedMult:2.45
+481.9s RALLY ACTION: TeamA Player_A1 3 Spike
+482.0s BLOCK SUCCESS: Player_B1
+482.0s RALLY ACTION: TeamB Player_B1 1 Block
+482.0s [COMMENTARY] INCREDIBLE BLOCK WINNER! Player_B1 completely shut down the spike straight down!
+483.1s [Point] awarded: BARCELONA PLAYA ELITES by BlockStuff after 5 attack(s), 16 touches
+483.1s BARCELONA PLAYA ELITES point: set 2 9-11, sets 0-1
+483.1s [MatchReporter] progress not sent: an exhibition game: it touches nothing in a career
+483.1s [Director] Kill: swoop in close
+483.1s [Pace] after set 1: ball: pass 75 flights 0.70 s median (0.44-1.01), 6.5 m, 9.3 m/s, rising 3.3 m; serve 20 flights 0.55 s median (0.47-0.61), 16.9 m, 31.1 m/s, rising 1.7 m; set 75 flights 0.82 s median (0.65-1.02), 4.6 m, 5.6 m/s, rising 5.9 m; spike 75 flights 0.14 s median (0.07-0.30), 5.6 m, 52.1 m/s, rising 1.9 m; ball jumps 0. Players running: 17.1 m/s median, 19.0 at the 95th, fastest 19.7; 18% of their rally time faster than the run cycle's full stride (2 m/s); stalls 19, jumps 0. Clock: 225.8 s of game time in 228.7 s (time scale 1.00 to 1.00); 55 frames a second
+483.1s [Director] cutaway: the scorer, Player_B1 (1.1 s)
+484.2s [Director] cutaway: the other side, Player_A1 (0.7 s)
+484.9s [Director] cutaway: replay (2.2 s)
+487.1s [Between points] 4.0 s: point to B by BlockStuff (big: a block) | score BERLIN SAND QUEENS 0 9 - 11 1 BARCELONA PLAYA ELITES [BLOCK] | umpire: team to serve | Player_B1 Won_ThumbsUp2 | Player_B2 Won_Cheers | Player_A1 Lost_MC1 | Player_A2 Lost_MC2 | close-up: Player_B1 | the other side: Player_A1 | replay 1.2 s at 0.6x (2.1 s)
+487.1s [Director] Serve: beside the server
+487.1s [Director] cutaway: the band, the end of set 1 (4.0 s)
+487.1s [Match moments] cut to the band: the end of set 1 (playing)
+487.1s [Team] drinks break: Kailey A_tosideline_2.mp3 "Nicole Dupont is courtside for us. Nicole?"
+487.1s [Team] drinks break: Nicole Dupont S_setend_2.mp3 "Set over, and the winners barely look out of breath. Incroyable."
+487.1s [Team] drinks break: Hukum B_fromsideline_1.mp3 "Thanks, Nicole."
+491.1s [Director] cutaway: the drinks break: BERLIN SAND QUEENS (3.0 s)
+494.1s [Director] cutaway: the drinks break: BARCELONA PLAYA ELITES (3.0 s)
+497.1s [Match moments] drinks break took 10.0 s
+497.1s [Director] Serve: low off the sand
+497.5s [Point] decided: BERLIN SAND QUEENS by Kill (server B, final attack by A after 2, chance 0.504)
+497.5s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+497.5s RATING CHECK: Player_B1 Serve 245 SpeedMult:2.13
+497.5s RALLY ACTION: TeamB Player_B1 1 Serve
+497.7s [Director] Rally: high on the umpire's side
+498.0s RATING CHECK: Player_A2 Movement 182 SpeedMult:2.32
+498.0s RATING CHECK: Player_A1 Dig 262 JitterMult:0.15
+498.0s RALLY ACTION: TeamA Player_A1 1 Dig
+498.7s RATING CHECK: Player_A1 Movement 174 SpeedMult:2.24
+498.7s RALLY ACTION: TeamA Player_A2 2 Set
+499.8s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+499.8s RATING CHECK: Player_B1 Block 226 Outcome:Touch
+499.8s BLOCK ATTEMPT: Player_B1
+499.8s RATING CHECK: Player_A1 Spike 254 SpeedMult:2.20
+499.8s RALLY ACTION: TeamA Player_A1 3 Spike
+499.8s BLOCK TOUCH: Player_B1
+499.9s [COMMENTARY] Touch! Player_B1 got a hand on the ball, slowing it down. The rally continues!
+500.0s RATING CHECK: Player_B2 Movement 178 SpeedMult:2.28
+500.0s RATING CHECK: Player_B1 Dig 254 JitterMult:0.15
+500.0s RALLY ACTION: TeamB Player_B1 1 Dig
+500.7s RATING CHECK: Player_B1 Movement 170 SpeedMult:2.20
+500.7s RALLY ACTION: TeamB Player_B2 2 Set

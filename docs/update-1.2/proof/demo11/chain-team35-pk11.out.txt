@@ -1,0 +1,20 @@
+[migrate] could not drop players.outfit_id: Failed to run the query 'ALTER TABLE players DROP COLUMN outfit_id'
+[migrate] could not drop staff.team_id: Failed to run the query 'ALTER TABLE staff DROP COLUMN team_id'
+PASS  the package holds the game's commentary folder byte for byte (171 clips, LINES.txt, TEAM.json)  173 files, 0 differ: 
+PASS  Roxy Calderwood: an Exhibition with Roxy Calderwood in the booth and Nicole on the sand  200 {"id":"8959d212-2f1c-4bc7-a4d6-cd88c58e9499"}
+PASS  Roxy Calderwood: the residents' clips all loaded (48 + 42 + 24)  [Commentary] 114 of 114 clips loaded from http://localhost:4963/unity-build/StreamingAssets/commentary: the 171 its LINES.txt lists (48 recorded before 1.2; B4'
+PASS  Roxy Calderwood: the team's lines all recorded (57)  [Team] 57 team lines in TEAM.json (15 for Nicole Dupont, 17 for Roxy Calderwood, 17 for Kai Brennock, 6 hand-overs); 57 recorded
+
+PASS  Roxy Calderwood: the match starts  
+PASS  Roxy Calderwood: at the walk-on, Kailey introduces Roxy, who says hello, then a hand-over to Nicole and Nicole, each with its clip  walk-on: Kailey A_guest_roxy_1.mp3 "And joining us today, film star Ro | walk-on: Roxy Calderwood C_intro_2.mp3 "I'm Roxy Calderwood, and I'm t | walk-on: Kailey A_tosideline_1.mp3 "Let's go down to Nicole on the san | walk-on: Nicole Dupont S_walkon_1.mp3 "Bonjour from the sand! The play
+PASS  Roxy Calderwood: no team line was not recorded (31 decisions in 240 s)  
+PASS  Roxy Calderwood: no clip failed to load  
+PASS  Kai Brennock: an Exhibition with Kai Brennock in the booth and Nicole on the sand  200 {"id":"7eb438b6-91da-46bc-a28a-d6dfcf5b56c1"}
+PASS  Kai Brennock: the residents' clips all loaded (48 + 42 + 24)  [Commentary] 114 of 114 clips loaded from http://localhost:4963/unity-build/StreamingAssets/commentary: the 171 its LINES.txt lists (48 recorded before 1.2; B4'
+PASS  Kai Brennock: the team's lines all recorded (57)  [Team] 57 team lines in TEAM.json (15 for Nicole Dupont, 17 for Roxy Calderwood, 17 for Kai Brennock, 6 hand-overs); 57 recorded
+
+PASS  Kai Brennock: the match starts  
+PASS  Kai Brennock: at the walk-on, Kailey introduces Kai, who says hello, then a hand-over to Nicole and Nicole, each with its clip  walk-on: Kailey A_guest_kai_1.mp3 "And with us today, a champion in hi | walk-on: Kai Brennock D_intro_1.mp3 "Good to be here! Different sport, | walk-on: Kailey A_tosideline_1.mp3 "Let's go down to Nicole on the san | walk-on: Nicole Dupont S_walkon_2.mp3 "I'm right beside the court, and
+PASS  Kai Brennock: no team line was not recorded (27 decisions in 240 s)  
+PASS  Kai Brennock: no clip failed to load  
+{"ok":true,"checks":["PASS the package holds the game's commentary folder byte for byte (171 clips, LINES.txt, TEAM.json)","PASS Roxy Calderwood: an Exhibition with Roxy Calderwood in the booth and Nicole on the sand","PASS Roxy Calderwood: the residents' clips all loaded (48 + 42 + 24)","PASS Roxy Calderwood: the team's lines all recorded (57)","PASS Roxy Calderwood: the match starts","PASS Roxy Calderwood: at the walk-on, Kailey introduces Roxy, who says hello, then a hand-over to Nicole and Nicole, each with its clip","PASS Roxy Calderwood: no team line was not recorded (31 decisions in 240 s)","PASS Roxy Calderwood: no clip failed to load","PASS Kai Brennock: an Exhibition with Kai Brennock in the booth and Nicole on the sand","PASS Kai Brennock: the residents' clips all loaded (48 + 42 + 24)","PASS Kai Brennock: the team's lines all recorded (57)","PASS Kai Brennock: the match starts","PASS Kai Brennock: at the walk-on, Kailey introduces Kai, who says hello, then a hand-over to Nicole and Nicole, each with its clip","PASS Kai Brennock: no team line was not recorded (27 decisions in 240 s)","PASS Kai Brennock: no clip failed to load"]}
